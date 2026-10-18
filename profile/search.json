@@ -45,6 +45,10 @@
       {
         "place": "Toronto, ON",
         "radius_km": 50
+      },
+      {
+        "place": "Canada",
+        "radius_km": 2000
       }
     ],
     "home_city_terms": [],
