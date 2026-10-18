@@ -1,8 +1,20 @@
 {
- "updated": "2026-10-18T22:35:11+00:00",
+ "updated": "2026-10-18T22:36:38+00:00",
  "profiles": {
   "main": "Main",
   "cyber-security": "Cyber security"
  },
- "companies": {}
+ "companies": {
+  "iqvia": [
+   {
+    "title": "Chef de projet adjoint - Appareils connects / Connected Devices Associate Project Manager",
+    "company": "IQVIA",
+    "profile": "main",
+    "date": "2026-10-18",
+    "status": "applied",
+    "job_id": "af83d6687a299bc0",
+    "source": "app"
+   }
+  ]
+ }
 }
