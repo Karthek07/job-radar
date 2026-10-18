@@ -1,7 +1,33 @@
 {
-  "_readme": "Upload your resume in the Job Radar web app and this file is filled in for you.",
-  "contact": {
-    "name": ""
-  },
-  "experience": []
+ "contact": {
+  "name": "Karthek Cholleti",
+  "display_name": "KARTHEK CHOLLETI",
+  "location": "",
+  "phone": "+91 8555875453",
+  "email": "karthekcholleti@gmail.com",
+  "linkedin": "",
+  "work_authorization": ""
+ },
+ "headlines": {
+  "main": ""
+ },
+ "summary_base": "",
+ "summary_facts": [],
+ "skills": {
+  "Skills": []
+ },
+ "experience": [],
+ "projects": [],
+ "certifications": [],
+ "education": [],
+ "application_answers": {
+  "full_name": "Karthek Cholleti",
+  "email": "karthekcholleti@gmail.com",
+  "phone": "+91 8555875453"
+ },
+ "_readme": "Master resume data. Core bullets, companies, titles, dates, education and certifications are never changed by tailoring; only headlines, summary, skill order and optional (flex) bullets are chosen per job.",
+ "_imported": {
+  "method": "basic",
+  "file": "resume.docx"
+ }
 }
