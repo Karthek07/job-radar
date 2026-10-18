@@ -1,33 +1,121 @@
 {
- "contact": {
-  "name": "Karthek Cholleti",
-  "display_name": "KARTHEK CHOLLETI",
-  "location": "",
-  "phone": "+91 8555875453",
-  "email": "karthekcholleti@gmail.com",
-  "linkedin": "",
-  "work_authorization": ""
- },
- "headlines": {
-  "main": ""
- },
- "summary_base": "",
- "summary_facts": [],
- "skills": {
-  "Skills": []
- },
- "experience": [],
- "projects": [],
- "certifications": [],
- "education": [],
- "application_answers": {
-  "full_name": "Karthek Cholleti",
-  "email": "karthekcholleti@gmail.com",
-  "phone": "+91 8555875453"
- },
- "_readme": "Master resume data. Core bullets, companies, titles, dates, education and certifications are never changed by tailoring; only headlines, summary, skill order and optional (flex) bullets are chosen per job.",
- "_imported": {
-  "method": "basic",
-  "file": "resume.docx"
- }
+  "contact": {
+    "name": "Karthek Cholleti",
+    "display_name": "KARTHEK CHOLLETI",
+    "location": "Toronto, ON",
+    "phone": "+91 8555875453",
+    "email": "karthekcholleti@gmail.com",
+    "linkedin": "",
+    "work_authorization": ""
+  },
+  "headlines": {
+    "main": "Project Coordinator"
+  },
+  "summary_base": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+  "summary_facts": [],
+  "skills": {
+    "Skills": [
+      "Intake to completion",
+      "workflow management",
+      "priorities",
+      "timelines",
+      "approvals",
+      "handoffs",
+      "Cross-functional alignment",
+      "expectation management",
+      "point of contact for project questions",
+      "Project trackers",
+      "status reporting",
+      "process documentation",
+      "milestone tracking",
+      "Identifying issues",
+      "sound judgment",
+      "appropriate escalation",
+      "dependency tracking",
+      "Supporting process improvements",
+      "onboarding new team members",
+      "Jira",
+      "Microsoft Excel",
+      "Microsoft PowerPoint",
+      "Microsoft Teams",
+      "Agile/Scrum",
+      "Hybrid Delivery"
+    ]
+  },
+  "experience": [
+    {
+      "id": "identosinc",
+      "company": "IDENTOS Inc.",
+      "location": "",
+      "title": "Project Coordinator",
+      "start": "Jan 2025",
+      "end": "April 2026",
+      "core": [
+        "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
+        "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact."
+      ],
+      "flex": [
+        {
+          "text": "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+          "tags": []
+        },
+        {
+          "text": "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+          "tags": []
+        },
+        {
+          "text": "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "identosinc1",
+      "company": "IDENTOS Inc.",
+      "location": "",
+      "title": "Project Coordinator Intern",
+      "start": "Jan 2024",
+      "end": "Dec 2024",
+      "core": [
+        "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
+        "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard."
+      ],
+      "flex": [
+        {
+          "text": "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
+          "tags": []
+        },
+        {
+          "text": "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    "Certified Associate in Project Management (CAPM) — Project Management Institute (PMI) · 2025"
+  ],
+  "education": [
+    {
+      "credential": "Post Graduate Diploma – Project Management",
+      "school": "Algoma University · Mississauga, Canada",
+      "dates": "May 2023 – Dec 2024"
+    },
+    {
+      "credential": "Bachelor of Computer Applications (BCA)",
+      "school": "Hindustan Institute of Technology and Science · Chennai, India",
+      "dates": "Jul 2019 – May 2022"
+    }
+  ],
+  "application_answers": {
+    "full_name": "Karthek Cholleti",
+    "email": "karthekcholleti@gmail.com",
+    "phone": "+91 8555875453"
+  },
+  "_readme": "Master resume data. Core bullets, companies, titles, dates, education and certifications are never changed by tailoring; only headlines, summary, skill order and optional (flex) bullets are chosen per job.",
+  "_imported": {
+    "method": "basic",
+    "file": "resume.docx"
+  }
 }
