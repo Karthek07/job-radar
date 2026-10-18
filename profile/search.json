@@ -45,25 +45,21 @@
       {
         "place": "Toronto, ON",
         "radius_km": 50
-      },
-      {
-        "place": "Canada",
-        "radius_km": 2000
       }
     ],
     "home_city_terms": [],
-    "include_us_remote": false,
+    "include_us_remote": true,
     "include_us_onsite": false
   },
   "sources": {
     "amazon_jobs": true
   },
   "min_salary_cad": 0,
-  "max_age_days": 30,
+  "max_age_days": 50,
   "keep_days": 45,
   "min_score_to_save": 35,
   "min_score_to_tailor": 50,
-  "min_score_for_ai": 60,
+  "min_score_for_ai": 35,
   "max_ai_per_day": 40,
   "max_tailor_per_run": 25,
   "claude_model": "claude-sonnet-5-5",
@@ -79,6 +75,6 @@
     "hide_agencies": true,
     "hide_no_company": true,
     "hide_lmia": true,
-    "stale_days": 30
+    "stale_days": 50
   }
 }
