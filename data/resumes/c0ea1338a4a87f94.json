@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Status Reporting & Stakeholder Management",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated work across 25+ consecutive cycles with a cross-functional team of 8 to 12, maintaining trackers covering status, risks, and dependencies. Experienced in stakeholder expectation management, fortnightly status reporting to leadership, and escalating issues with sound judgment. Based in Toronto, ON.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
+  "status reporting",
+  "Project trackers",
+  "milestone tracking",
+  "dependency tracking",
+  "expectation management",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "appropriate escalation",
+  "Identifying issues",
+  "process documentation",
+  "workflow management",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Centre for Addiction and Mental Health hiring team,\n\nI'm applying for the Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Centre for Addiction and Mental Health.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Centre for Addiction and Mental Health Hiring Team,\n\nI am writing to apply for the Project Manager position with the Enterprise Project Management Office. I am a CAPM-certified Project Coordinator based in Toronto, and I am excited by the opportunity to support IT-related work for the Phase 1D Redevelopment.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across 25+ consecutive cycles, working with a cross-functional team of 8 to 12 spanning development, QA, and product. I managed workflows, priorities, timelines, approvals, and handoffs, and maintained project trackers covering status, risks, and dependencies. I also reported progress to product and engineering leadership through fortnightly status reports.\n\nStakeholder communication is a strength. I served as the point of contact for stakeholder questions, managed expectations, and escalated issues with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact. I started as an intern, took independent ownership of the project board, and was promoted to a full-time role.\n\nI would welcome the chance to bring this structured, detail-oriented approach to CAMH and to support your sponsors and the Senior Portfolio Manager.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination, status reporting, and stakeholder management with a CAPM credential. Biggest gap is that the role is a full Project Manager position (likely requiring PMP, infrastructure/IT redevelopment, and healthcare experience), while his background is at coordinator level with 2+ years of experience.",
  "keywords_matched": [],
  "keywords_missing": []
 }

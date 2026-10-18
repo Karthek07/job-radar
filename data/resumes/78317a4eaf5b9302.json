@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "Project Coordinator | CAPM-Certified | Release Coordination, Cross-Functional Handoffs & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, and handoffs. Maintained trackers covering status, risks, and dependencies, and escalated issues early with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
  "skills": [
-  "timelines",
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "handoffs",
   "approvals",
-  "handoffs"
+  "timelines",
+  "dependency tracking",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "Cross-functional alignment",
+  "appropriate escalation",
+  "Identifying issues",
+  "expectation management",
+  "workflow management",
+  "process documentation",
+  "Jira",
+  "Microsoft Excel",
+  "Agile/Scrum",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello CYNET SYSTEMS hiring team,\n\nI'm applying for the Network Release Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help CYNET SYSTEMS.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear CYNET SYSTEMS Hiring Team,\n\nI am writing to apply for the Network Release Manager position in Scarborough. I am a CAPM-certified Project Coordinator based in Toronto with over two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports. When a critical Sprint 4 environment blocker arose, I escalated with documented business impact and helped resolve it with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. These habits of clear coordination, early issue identification, and sound judgment are what I would bring to planning and coordinating releases.\n\nI should be transparent that my experience is shorter than the seven years listed, and I have not yet managed budgets, vendor quotes, or change orders. I am a fast learner with a track record of earning increased ownership, and I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination of handoffs, timelines, dependencies, and escalation across dev/QA/product. Biggest gap is the 7-year experience requirement plus no documented budget, financial tracking, vendor management, or roll-back/recovery planning experience.",
  "keywords_matched": [
   "timelines"
  ],

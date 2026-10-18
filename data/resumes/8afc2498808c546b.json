@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Jira, Agile/Scrum | Hybrid, Toronto",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across development, QA, and product teams of 8 to 12 over 25+ consecutive cycles. Detail-oriented in maintaining trackers, status reports, risks, and dependencies, and skilled at escalating issues with sound judgment. Experienced in Agile/Scrum and hybrid delivery, guiding cross-functional teams and managing stakeholder expectations in a technical environment.",
  "skills": [
+  "Cross-functional alignment",
   "Intake to completion",
   "workflow management",
-  "priorities",
+  "dependency tracking",
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "expectation management",
+  "Identifying issues",
+  "appropriate escalation",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "process documentation",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello OntarioMD hiring team,\n\nI'm applying for the Project Manager, Integration role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help OntarioMD.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear OntarioMD Hiring Team,\n\nI am writing to apply for the Project Manager, Integration role. I am a CAPM-certified Project Coordinator based in Toronto, and the hybrid, cross-functional nature of this position fits how I have worked for the past two years.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers and reporting covering status, risks, and dependencies, and I escalated issues early with documented business impact. That included resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also served as the point of contact for stakeholder questions and delivered fortnightly status reports to product and engineering leadership. When development and QA disagreed on story readiness, I facilitated a review of acceptance criteria and reached agreement within the same cycle. I began as an intern and was promoted to a full-time role after taking independent ownership of the project board.\n\nI would welcome the chance to bring this detail-oriented approach to OntarioMD's digital health initiatives and to keep growing as a project manager in a technical environment.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination in a technical Agile environment with strong tracking and escalation habits. Biggest gap is no healthcare IT or Ontario digital health experience and no formal Project Manager title or integration project leadership.",
  "keywords_matched": [],
  "keywords_missing": []
 }

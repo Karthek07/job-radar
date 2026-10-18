@@ -1,8 +1,20 @@
 {
- "updated": "2026-10-18T22:16:49+00:00",
+ "updated": "2026-10-18T22:24:13+00:00",
  "profiles": {
   "main": "Main",
   "cyber-security": "Cyber security"
  },
- "companies": {}
+ "companies": {
+  "clinchoice": [
+   {
+    "title": "Associate Project Manager",
+    "company": "ClinChoice",
+    "profile": "main",
+    "date": "2026-10-18",
+    "status": "applied",
+    "job_id": "29983beb8a43f883",
+    "source": "app"
+   }
+  ]
+ }
 }

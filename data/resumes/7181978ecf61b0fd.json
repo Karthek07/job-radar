@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals, Stakeholder Coordination & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, keeping work on schedule through disciplined management of timelines, approvals, and handoffs. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers covering status, risks, and dependencies. Skilled at managing stakeholder expectations, escalating issues with sound judgment, and reporting progress to leadership. Note: no direct construction or civil experience.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "milestone tracking",
+  "dependency tracking",
+  "Project trackers",
+  "status reporting",
+  "expectation management",
+  "Cross-functional alignment",
+  "point of contact for project questions",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "workflow management",
+  "priorities",
+  "Microsoft Excel",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Fuze HR Solutions Inc. hiring team,\n\nI'm applying for the Civil Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Fuze HR Solutions Inc..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Fuze HR Solutions Inc. hiring team,\n\nI am writing to apply for the Project Manager position in Oakville. I am a CAPM-certified Project Coordinator based in Toronto, with more than two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, reported progress to leadership through fortnightly status reports, and acted as the point of contact for stakeholder questions. When a critical environment blocker appeared in Sprint 4, I escalated it with documented business impact and resolved it with zero delivery impact.\n\nI understand this role calls for delivering projects on schedule and to client expectations, and for strong coordination with clients and teams. I bring disciplined tracking, clear communication, and sound judgment on escalation. I should be upfront that my experience is in software delivery rather than construction, and I am keen to learn the contract administration and field aspects of civil projects.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is schedule, stakeholder, and escalation coordination backed by CAPM and 25+ delivery cycles. The biggest gap is the lack of construction, contract administration, budget, and safety experience, plus a senior PM scope well beyond a coordinator role; I did not state work authorization since it isn't in your data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

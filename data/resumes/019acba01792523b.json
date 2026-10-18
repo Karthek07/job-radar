@@ -1,14 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Scheduling & Stakeholder Management",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across multidisciplinary teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing scope, timelines, approvals, and handoffs, tracking risks and dependencies, and keeping stakeholders informed through regular status reporting. Strong judgment in identifying issues and escalating appropriately. Eager to apply these project management fundamentals to infrastructure delivery.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "status reporting",
+  "Project trackers",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "onboarding new team members"
  ],
  "experience": [
   {
@@ -16,8 +26,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +42,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello LEA Consulting hiring team,\n\nI'm applying for the Senior Highway Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help LEA Consulting.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear LEA Consulting Hiring Team,\n\nI am writing to apply for the Senior Highway Project Manager position in your Civil Division in Markham. I am a CAPM-certified Project Coordinator based in Toronto, and I would like to be transparent that my experience is in coordinating multidisciplinary project teams rather than in highway design or civil engineering.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. I maintained trackers covering status, risks, and dependencies, and I escalated issues early with documented business impact. I also served as the point of contact for stakeholder questions, managed expectations, and reported progress to leadership through fortnightly status reports.\n\nYour role emphasizes managing scope, schedule, and quality while building strong client and stakeholder relationships. These are areas where I have built a solid foundation, and I hold a Post Graduate Diploma in Project Management from Algoma University. I would welcome the chance to discuss how my coordination discipline and communication skills could support your project teams, and how I could grow toward broader project leadership.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the cross-functional coordination, scheduling, and stakeholder communication experience with CAPM certification. The biggest gap is that this is a senior role requiring highway/civil engineering expertise, budget ownership, and team leadership and mentoring experience, which he lacks, so it is a significant stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }
