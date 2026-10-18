@@ -1,13 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Multi-Project Delivery, Status Reporting & Cross-Functional Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience supporting project delivery from intake through completion across development, QA, product, and operations teams. Coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, maintaining project trackers, status reporting, and documentation covering risks and dependencies. Experienced in Agile/Scrum and Jira backlog hygiene, with strong judgment in escalating issues and managing stakeholder expectations.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
-  "approvals",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Jira",
+  "Agile/Scrum",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams",
+  "appropriate escalation",
   "handoffs"
  ],
  "experience": [
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello CYNET SYSTEMS hiring team,\n\nI'm applying for the Project Coordinator - Remote / Telecommute role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help CYNET SYSTEMS.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear CYNET SYSTEMS Hiring Team,\n\nI am writing to apply for the Project Coordinator (Remote) position supporting your client. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. I also worked in Jira day to day, which supports the backlog management and schedule maintenance this role calls for.\n\nI am comfortable acting as the point of contact for stakeholder questions, routing requests to the right teams, and escalating issues with documented business impact. For example, I resolved a critical Sprint 4 environment blocker with zero delivery impact. I began as an intern and was promoted to full-time after taking independent ownership of the project board.\n\nI would welcome the opportunity to discuss how I can support your client's concurrent projects. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the multi-cycle coordination, Jira board ownership, status reporting, and documentation experience. Biggest gap is that the master data shows no explicit requirements gathering, scope definition, or governance materials experience, and no work authorization details are listed.",
  "keywords_matched": [],
  "keywords_missing": []
 }
