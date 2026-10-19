@@ -1,15 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Status Reporting, Risk & Dependency Tracking, Stakeholder Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience supporting planning, coordination, and monitoring of projects from intake through completion. Maintains project trackers, status reporting, and documentation covering risks and dependencies across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Experienced in Agile/Scrum and hybrid delivery, with strong stakeholder coordination and sound judgment in escalating issues appropriately.",
  "skills": [
+  "Project trackers",
   "status reporting",
-  "Intake to completion",
-  "workflow management",
-  "priorities",
+  "dependency tracking",
+  "milestone tracking",
+  "process documentation",
+  "Cross-functional alignment",
+  "expectation management",
   "timelines",
-  "approvals",
-  "handoffs"
+  "Identifying issues",
+  "appropriate escalation",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Intake to completion",
+  "approvals"
  ],
  "experience": [
   {
@@ -17,8 +27,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -33,7 +43,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Compu-Vision Consulting Inc. hiring team,\n\nI'm applying for the Project Manager - Junior - MSON 16 role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Compu-Vision Consulting Inc..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Compu-Vision Consulting Inc. hiring team,\n\nI am writing to apply for the Junior Project Manager position. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of project management experience, and the focus of this role on schedules, status reporting, stakeholder coordination, risk tracking, and documentation matches the work I have been doing.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. I also served as the point of contact for stakeholder questions, which taught me to manage expectations and route requests to the right teams.\n\nI began at IDENTOS as an intern, took independent ownership of the project board, and was promoted to a full-time role. I would welcome the chance to bring the same attention to detail, sound judgment, and collaborative approach to your team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the status reporting, risk and dependency tracking, and stakeholder coordination experience at IDENTOS, plus the CAPM certification. The biggest gap is that the master data shows no explicit OPS I&IT or Ontario government environment experience, and no work authorization details were provided.",
  "keywords_matched": [
   "status reporting"
  ],
