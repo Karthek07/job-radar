@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Approvals, Handoffs & Agile/Scrum",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, managing timelines, approvals, and handoffs across development, QA, product, and operations teams. Coordinated work across 25+ consecutive cycles with a cross-functional team of 8 to 12, maintaining trackers that covered status, risks, and dependencies. Skilled at identifying issues early, escalating appropriately, and managing stakeholder expectations in Agile/Scrum and hybrid delivery environments.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
-  "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "dependency tracking",
+  "timelines",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "Identifying issues",
+  "appropriate escalation",
+  "expectation management",
+  "process documentation",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello McKesson hiring team,\n\nI'm applying for the Lead, Release and Change Management role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help McKesson.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear McKesson Hiring Team,\n\nI am writing to apply for the Lead, Release and Change Management role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with more than two years of experience coordinating work from intake through completion, and I am drawn to McKesson's mission of making quality care more accessible and affordable.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and I reported progress to product and engineering leadership through fortnightly status reports. When a critical Sprint 4 environment blocker surfaced, I escalated it with documented business impact and resolved it with zero delivery impact.\n\nI also bring a collaborative approach to disagreements. When development and QA differed on story readiness, I facilitated a review of acceptance criteria and we reached agreement within the same cycle.\n\nI would welcome the chance to bring this discipline in coordination, escalation, and stakeholder communication to your release and change management work. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your cross-functional coordination of approvals, handoffs, and dependency tracking across dev, QA, and product, plus the Sprint 4 blocker escalation. The biggest gap is that the resume shows no direct release management, change management (e.g., CAB, ITIL), or team leadership experience, and the posting is for a Lead role; also, work authorization was not in your data so it is n",
  "keywords_matched": [],
  "keywords_missing": []
 }

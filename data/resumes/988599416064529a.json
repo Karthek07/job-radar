@@ -1,14 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Program Coordination, Stakeholder Support & Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating work from intake through completion, supporting teams and stakeholders with clear communication, organized trackers, and reliable follow-through. Served as the point of contact for stakeholder questions, managed expectations, and routed requests to the right teams across 25+ consecutive cycles with a cross-functional team of 8 to 12. Brings sound judgment, appropriate escalation, and a collaborative approach to resolving conflicts constructively.",
  "skills": [
   "Intake to completion",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
   "workflow management",
-  "priorities",
+  "status reporting",
+  "Project trackers",
+  "process documentation",
+  "milestone tracking",
+  "handoffs",
   "timelines",
-  "approvals",
-  "handoffs"
+  "priorities",
+  "appropriate escalation",
+  "sound judgment",
+  "Supporting process improvements",
+  "onboarding new team members"
  ],
  "experience": [
   {
@@ -26,13 +36,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Youthlink hiring team,\n\nI'm applying for the Program Coordinator, Peer Support role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Youthlink.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear YouthLink Hiring Team,\n\nI am writing to apply for the Program Coordinator, Peer Support position. YouthLink's belief in the potential of every youth and its commitment to equitable outcomes strongly resonate with me, and I would be glad to contribute my coordination skills to your work in Scarborough. I am based in Toronto, ON.\n\nAs a CAPM-certified Project Coordinator at IDENTOS Inc., I coordinated work from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I served as the point of contact for stakeholder questions, managed expectations, and made sure requests reached the right people. I maintained trackers and reporting documentation, and I escalated issues early with sound judgment and clear context.\n\nI also care about collaboration. When team members disagreed, I facilitated a focused conversation that led to agreement within the same cycle. I began as an intern, took on independent ownership of the project board, and was promoted to a full-time role, which reflects my reliability and willingness to grow.\n\nI would welcome the chance to bring this organized, people-focused approach to YouthLink's peer support program. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder point-of-contact work, cross-functional coordination, and constructive conflict resolution. The biggest gap is no direct experience in youth services, peer support, or community programs; the posting's full requirements were also truncated, and work authorization is not in the master data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

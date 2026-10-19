@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery Across Business & Technology Teams",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, product, and operations teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. Maintains project trackers covering status, risks, and dependencies, and escalates issues early with documented business impact. Experienced in Agile/Scrum and hybrid delivery, and in managing stakeholder expectations.",
  "skills": [
   "Intake to completion",
+  "Cross-functional alignment",
   "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "Project trackers",
+  "status reporting",
+  "expectation management",
+  "appropriate escalation",
+  "Identifying issues",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -16,7 +28,7 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional business and technology teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Moneris hiring team,\n\nI'm applying for the Project Manager - PMO role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Moneris.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Moneris Hiring Team,\n\nI am excited to apply for the Project Manager - PMO role in the Business Enablement portfolio. I am a CAPM-certified Project Coordinator based in Toronto, with over two years of project management experience coordinating work between business and technology teams.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. When a critical Sprint 4 environment blocker arose, I escalated it with documented business impact and resolved it with zero delivery impact.\n\nI began at IDENTOS as an intern, took on independent ownership of the project board, and was promoted to a full-time role. I am comfortable acting as the point of contact for stakeholders, managing expectations, and working in Agile/Scrum and hybrid delivery environments.\n\nI would welcome the chance to bring this disciplined, detail-oriented approach to supporting initiatives across Sales, Product & Partnerships, and Operations at Moneris. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: cross-functional coordination between business and technology teams, with tracking, status reporting, and escalation experience. Biggest gap: the role asks for leading enterprise projects as a Project Manager, while his experience is at coordinator level with only 2+ years, and no PMO or portfolio-level or budget experience is listed. Work authorization is not in the contact data,",
  "keywords_matched": [],
  "keywords_missing": []
 }

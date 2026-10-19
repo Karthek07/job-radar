@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Handoffs & Cross-Functional Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12. Skilled at managing timelines, priorities, approvals, and handoffs, and maintaining trackers and status reporting. Acts as a reliable point of contact, escalates issues with sound judgment, and works well independently while learning hands-on under direct supervision.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
   "timelines",
+  "priorities",
+  "handoffs",
   "approvals",
-  "handoffs"
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "point of contact for project questions",
+  "expectation management",
+  "workflow management",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "Microsoft Excel",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello HCS Contracting hiring team,\n\nI'm applying for the Junior Project Manager/Warehouse Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help HCS Contracting.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear HCS Contracting hiring team,\n\nI am writing to apply for the Junior Project Manager/Warehouse Coordinator role. As a CAPM-certified Project Coordinator based in Toronto, I am excited by an entry-level opportunity where I can learn hands-on alongside your Regional Manager while contributing to project coordination from day one.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing timelines, priorities, approvals, and handoffs. I maintained project trackers and reporting covering status, risks, and dependencies, and I served as the point of contact for stakeholder questions, making sure requests reached the right people. I began as an intern, took independent ownership of the project board in Q3 2024, and was promoted to a full-time role in January 2025.\n\nI am organized, detail-oriented, and comfortable following up on open items until they are resolved. I do not yet have construction or warehouse experience, but I am eager to learn the operations side and bring the same discipline to scheduling, tracking, and communication that I have applied in my previous work.\n\nThank you for your consideration. I would welcome the chance to speak with you.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your coordination experience (trackers, timelines, handoffs, stakeholder follow-up) and the entry-level, trainable nature of the role. Biggest gap is no construction or warehouse/inventory experience, and the master data does not state work authorization or a London, ON location, so Toronto relocation or commute may come up.",
  "keywords_matched": [],
  "keywords_missing": []
 }

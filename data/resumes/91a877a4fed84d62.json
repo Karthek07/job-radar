@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Coordination, Tracking & Documentation | Toronto, ON",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, with strong attention to detail and a commitment to quality. Skilled at tracking timelines, documenting progress, and keeping work aligned with agreed requirements while communicating with stakeholders and management. Works independently as a self-starter and collaborates effectively across teams, having coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12. Based in Toronto, ready to support a growing coordination function.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
-  "approvals",
-  "handoffs"
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
+  "process documentation",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "dependency tracking",
+  "priorities",
+  "handoffs",
+  "Microsoft Excel",
+  "onboarding new team members"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Wdk Management Inc hiring team,\n\nI'm applying for the Field Project Coordinator – Residential Renovations role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Wdk Management Inc.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear WDK Management Inc. Hiring Team,\n\nI am writing to apply for the Field Project Coordinator – Residential Renovations role. I am a CAPM-certified Project Coordinator based in Toronto, and I am excited by the chance to support your apartment turnover projects across the GTA.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I acted as the point of contact for stakeholder questions, making sure requests reached the right teams. That work built the attention to detail and documentation habits your role calls for in recording unit conditions and confirming work aligns with approved scopes.\n\nI began as an intern, took independent ownership of a project board within months, and was promoted to a full-time role in January 2025. That progression reflects the self-starter attitude you are looking for, along with my ability to work independently and as part of a team.\n\nI have not yet worked in residential renovation or on-site inspection, but I am eager to learn the field side and grow with WDK. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the documentation, tracking, and stakeholder coordination experience, plus the entry-level fit and a proven record of independent ownership. The biggest gap is no direct renovation, construction, or on-site inspection experience (scoping units, photo/video documentation), and the master data does not state work authorization.",
  "keywords_matched": [],
  "keywords_missing": []
 }
