@@ -1,16 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Jira, Agile/Scrum, Cross-Functional Dev & QA Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across development, QA, and product teams. Skilled at keeping sprint work visible through Jira, project trackers, and clear status reporting, and at spotting issues early and escalating with sound judgment. Comfortable working independently and collaborating cross-functionally, with experience coordinating a team of 8 to 12 across 25+ consecutive cycles.",
  "skills": [
-  "priorities",
   "Jira",
   "Agile/Scrum",
-  "Intake to completion",
-  "workflow management",
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "handoffs",
   "timelines",
-  "approvals",
-  "handoffs"
+  "priorities",
+  "point of contact for project questions",
+  "Supporting process improvements",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -34,7 +42,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Tether Operations Limited hiring team,\n\nI'm applying for the Junior Project Manager (Keet P2P) (100% remote) role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Tether Operations Limited.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Tether Operations Limited hiring team,\n\nI am excited to apply for the Junior Project Manager role on the Keet team. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of experience coordinating work between development, QA, and product teams.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I maintained project trackers covering status, risks, and dependencies, and wrote fortnightly status reports for product and engineering leadership. I also identified a critical Sprint 4 environment blocker and helped resolve it with zero delivery impact. When development and QA disagreed on story readiness, I facilitated a review of acceptance criteria and reached agreement within the same cycle.\n\nI began as an intern, taking meeting notes and maintaining Jira board hygiene, then took independent ownership of the project board, which led to a full-time promotion. That path reflects the self-starter, follow-through-focused approach your posting describes. I am comfortable with Jira, Agile/Scrum, and clear written updates, and I enjoy learning technical concepts from engineers.\n\nI would welcome the chance to help the Keet engine team keep work moving and visible. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: Jira and tracker-based coordination between dev, QA, and product, plus CAPM and Agile/Scrum. Biggest gap: no stated exposure to P2P/distributed systems, Git, release processes, open-source work, or multi-time-zone async work, and work authorization is not in the data.",
  "keywords_matched": [
   "priorities",
   "jira",

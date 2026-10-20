@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Stakeholder Communication",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs and stakeholder expectations, and at tracking dependencies and escalating issues with sound judgment. Comfortable supporting and onboarding new team members in a hybrid delivery environment. Not a licensed engineer, but brings strong project coordination discipline.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "expectation management",
+  "point of contact for project questions",
+  "status reporting",
+  "Project trackers",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "appropriate escalation",
+  "onboarding new team members",
+  "Supporting process improvements",
+  "process documentation",
+  "Hybrid Delivery",
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Trace Consulting Group hiring team,\n\nI'm applying for the Mechanical Engineer Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Trace Consulting Group.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Trace Consulting Group hiring team,\n\nI am writing to apply for the Mechanical Engineer Project Manager position. I am a CAPM-certified Project Coordinator based in Toronto, and I want to be upfront that I am not a licensed professional engineer. What I can offer is a strong foundation in project coordination that could support your engineers, designers and project managers.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals and handoffs. I maintained project trackers covering status, risks and dependencies, and escalated issues with sound judgment and documented business impact. I also acted as the point of contact for stakeholder questions and reported progress to leadership through fortnightly status reports.\n\nI began as an intern, took on independent ownership of the project board, and was promoted to a full-time role. I enjoy supporting teammates, resolving conflicts constructively and helping new team members get up to speed, which I understand matters for a role centred on mentoring.\n\nI would welcome the chance to discuss whether my coordination skills could be useful to TCG, perhaps in a related project management or coordination capacity.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional project coordination, stakeholder communication and tracking. The biggest gap is that the role requires a licensed professional engineer with mechanical building services experience, which Karthek does not have, so this is a likely poor fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

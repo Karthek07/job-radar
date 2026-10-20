@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Stakeholder Management & Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across 25+ consecutive cycles with cross-functional teams of 8 to 12. Skilled at managing timelines, approvals, handoffs, and status reporting to leadership, while tracking risks and dependencies and escalating issues with sound judgment. Experienced in managing stakeholder expectations and acting as the point of contact for project questions.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
+  "Cross-functional alignment",
+  "expectation management",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "Project trackers",
+  "Identifying issues",
+  "appropriate escalation",
+  "point of contact for project questions",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "process documentation",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Turner & Townsend hiring team,\n\nI'm applying for the Senior Project Manager - Retail, Commercial & Workplace Projects role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Turner & Townsend.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Turner & Townsend Hiring Team,\n\nI am writing to apply for the Senior Project Manager - Retail, Commercial & Workplace Projects role in Toronto. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience, and I am drawn to Turner & Townsend's focus on delivering complex projects in partnership with clients.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across 25+ consecutive cycles, working with a cross-functional team of 8 to 12 and managing workflows, priorities, timelines, approvals, and handoffs. I maintained project trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. When issues arose, I escalated with sound judgment and documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. I began as an intern, took on independent ownership of the project board, and was promoted to a full-time role.\n\nI recognize this is a senior position and that my experience is in a different setting than construction and real estate projects. I would bring strong organization, attention to detail, and a commitment to quality, and I am eager to grow within your team.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder management, status reporting, and timeline/risk tracking with CAPM certification. The biggest gap is seniority and the lack of any real estate, construction, or capital project delivery experience, plus no budget or cost management experience, which a Senior PM role at Turner & Townsend will likely require.",
  "keywords_matched": [],
  "keywords_missing": []
 }

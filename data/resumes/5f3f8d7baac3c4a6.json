@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Risk & Stakeholder Management",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Experienced in managing timelines, approvals, handoffs, risks and dependencies, and serving as the point of contact for stakeholders. Escalates issues with sound judgment and documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact. Grew from intern to full-time coordinator by taking independent ownership of the project board.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
   "timelines",
+  "dependency tracking",
+  "milestone tracking",
+  "expectation management",
+  "point of contact for project questions",
+  "status reporting",
+  "Project trackers",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "onboarding new team members",
+  "Supporting process improvements",
+  "Microsoft Excel",
+  "Agile/Scrum"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Vanderlande Industries hiring team,\n\nI'm applying for the Senior Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Vanderlande Industries.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Vanderlande Industries Hiring Team,\n\nI am writing to apply for the Senior Project Manager position in Toronto. I am a CAPM-certified Project Coordinator based in Toronto with 2+ years of experience coordinating projects from intake through completion, and I am eager to grow into a larger delivery role with your team.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, handoffs, risks and dependencies between development, QA and product teams. I served as the point of contact for stakeholder questions, managed expectations, and reported progress to leadership through fortnightly status reports. When a critical Sprint 4 environment blocker arose, I escalated it with documented business impact and helped resolve it with zero delivery impact.\n\nI also began as an intern and earned a full-time role by taking independent ownership of the project board, which reflects my commitment to accountability and to supporting colleagues as they develop.\n\nI should be transparent that my experience is in software delivery rather than construction or material handling, and I have not managed budgets, subcontractors or contracts directly. I would bring strong organization, sound judgment and clear communication, and I would welcome the chance to learn your industry.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match: cross-functional coordination, stakeholder communication, and risk/issue escalation with proven delivery over 25+ cycles. Biggest gap: this is a senior role requiring large construction/material handling project, budget, subcontractor and contract experience, plus mentoring PMs, none of which is in your background.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Stakeholder Communication & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs and stakeholder expectations, maintaining project trackers, and escalating issues appropriately with documented business impact. Strong communicator and reliable point of contact who works independently and collaborates effectively. Based in Toronto, ON.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Project trackers",
+  "status reporting",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "process documentation",
+  "Microsoft Excel",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello The Métis Nation of Ontario hiring team,\n\nI'm applying for the housing project manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help The Métis Nation of Ontario.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Métis Nation of Ontario Hiring Team,\n\nI am writing to apply for the Housing Project Manager position. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of project management experience, and I would welcome the chance to support your housing work.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I managed timelines, priorities, approvals and handoffs, maintained trackers covering status, risks and dependencies, and reported progress to leadership through fortnightly status reports. I also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams.\n\nI identify issues early and escalate them with sound judgment and documented business impact. When colleagues disagreed, I facilitated a focused review that reached agreement within the same cycle. I began as an intern in January 2024 and earned a full-time role by taking on independent ownership of the project board.\n\nI hold a Post Graduate Diploma in Project Management from Algoma University and would bring organization, clear communication and a collaborative approach to your team. I have not worked in housing or construction, but I am eager to learn. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his stakeholder coordination, tracking, reporting and escalation experience plus CAPM. Biggest gap is no housing, construction, budget management or Indigenous community engagement experience, and the role is likely senior to his 2+ years of coordination experience.",
  "keywords_matched": [],
  "keywords_missing": []
 }

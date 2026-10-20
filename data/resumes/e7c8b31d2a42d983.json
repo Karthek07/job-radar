@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals, Stakeholder Alignment & Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience managing projects from intake through completion, including timelines, approvals, handoffs and priorities across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Maintains trackers covering status, risks and dependencies, escalates issues with sound judgment, and manages stakeholder expectations as a point of contact. Seeking to build toward senior project management responsibility; no direct ICI construction experience.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "priorities",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "dependency tracking",
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "process documentation",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -32,7 +43,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello TalentSphere hiring team,\n\nI'm applying for the Senior Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help TalentSphere.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear TalentSphere hiring team,\n\nI am writing to apply for the Senior Project Manager role with your ICI construction client. I am a CAPM-certified Project Coordinator based in Toronto, ON, with more than two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, priorities and handoffs between development, QA and product teams. I maintained trackers covering status, risks and dependencies, and I escalated issues early with documented business impact. That included resolving a critical Sprint 4 environment blocker with zero delivery impact. I also acted as the point of contact for stakeholder questions, which taught me to manage expectations clearly and route requests to the right people.\n\nI should be transparent that my experience is in software project delivery rather than construction, and I have not managed technically complex builds such as cleanrooms or laboratories. What I can offer is disciplined coordination, careful tracking of dependencies and milestones, sound judgment on escalation, and a record of growing into greater ownership, which led to my promotion from intern to full-time coordinator.\n\nThank you for considering my application. I would welcome the chance to discuss how I could contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your tracking, approvals, stakeholder-expectation and escalation experience at IDENTOS. The biggest gap is that this is a senior ICI construction role requiring construction project management experience, budgets and contractor management, which you do not have, so it is likely a stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }
