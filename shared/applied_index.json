@@ -1,10 +1,21 @@
 {
- "updated": "2026-10-20T13:42:14+00:00",
+ "updated": "2026-10-20T17:15:10+00:00",
  "profiles": {
   "main": "Main",
   "cyber-security": "Cyber security"
  },
  "companies": {
+  "inter division 10": [
+   {
+    "title": "Junior Project Manager",
+    "company": "Inter-Co Division 10 Inc.",
+    "profile": "main",
+    "date": "2026-10-20",
+    "status": "applied",
+    "job_id": "3fecd9e421a79a94",
+    "source": "app"
+   }
+  ],
   "iqvia": [
    {
     "title": "Chef de projet adjoint - Appareils connects / Connected Devices Associate Project Manager",
@@ -13,6 +24,17 @@
     "date": "2026-10-18",
     "status": "applied",
     "job_id": "af83d6687a299bc0",
+    "source": "app"
+   }
+  ],
+  "moneris": [
+   {
+    "title": "Project Manager - PMO",
+    "company": "Moneris",
+    "profile": "main",
+    "date": "2026-10-20",
+    "status": "applied",
+    "job_id": "d1ec4f63175a36fa",
     "source": "app"
    }
   ],
