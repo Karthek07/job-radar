@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Stakeholder Alignment & Agile/Hybrid Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, product, and operations teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. Experienced in stakeholder communication, status reporting, risk and dependency tracking, and escalation with sound judgment, in Agile/Scrum and hybrid delivery environments.",
  "skills": [
   "Intake to completion",
+  "Cross-functional alignment",
+  "expectation management",
   "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "status reporting",
+  "dependency tracking",
+  "milestone tracking",
+  "Project trackers",
+  "point of contact for project questions",
+  "appropriate escalation",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "process documentation",
+  "Supporting process improvements"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Amicis Global hiring team,\n\nI'm applying for the Project Manager/Leader - Senior in Toronto, ON M5V 3C6. ( 3 days On-site) Hybrid role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Amicis Global.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Amicis Global hiring team,\n\nI am writing to apply for the Senior Project Manager/Leader role supporting your release management initiative in Toronto. I am based in Toronto, ON, and the hybrid arrangement with three days on-site suits me well.\n\nAs a CAPM-certified Project Coordinator at IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports.\n\nI am comfortable acting as the point of contact for stakeholders, managing expectations, and routing requests to the right teams. When I identified a critical Sprint 4 environment blocker, I escalated it with documented business impact and it was resolved with zero delivery impact. I have also facilitated a focused review that resolved a disagreement between development and QA within the same cycle.\n\nI work in Agile/Scrum and hybrid delivery environments and use Jira, Excel, and PowerPoint daily. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination, stakeholder communication, and status and risk reporting in Agile/hybrid delivery. The biggest gap is seniority and the absence of any ServiceNow or release management (DPRM) experience, plus no workshop facilitation or lead-level PM history; the role is Senior and he has 2+ years as a coordinator.",
  "keywords_matched": [],
  "keywords_missing": []
 }

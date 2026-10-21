@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Scheduling, Status Reporting & Escalation",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, dependencies, handoffs, and approvals, and at escalating issues early with documented business impact. Maintains project trackers and fortnightly status reports for leadership. Brings a structured, detail-oriented approach to supporting complex, milestone-driven project delivery.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "milestone tracking",
+  "dependency tracking",
   "timelines",
+  "status reporting",
+  "Project trackers",
+  "Cross-functional alignment",
+  "handoffs",
   "approvals",
-  "handoffs"
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "expectation management",
+  "point of contact for project questions",
+  "process documentation",
+  "Hybrid Delivery",
+  "Microsoft Excel",
+  "Jira"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Great Lakes Group hiring team,\n\nI'm applying for the Project Engineer - Press & Automation role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Great Lakes Group.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Great Lakes Group Hiring Team,\n\nI am writing to apply for the Project Engineer - Press & Automation role in Oshawa. I am a CAPM-certified Project Coordinator based in Toronto, Ontario, with more than two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, dependencies, and handoffs between development, QA, and product teams. I maintained project trackers and reported status, risks, and dependencies to leadership through fortnightly reports. When a critical Sprint 4 environment blocker emerged, I escalated it with documented business impact and helped resolve it with zero delivery impact.\n\nI understand this assignment involves installation, Final Acceptance Testing, and commissioning milestones with several stakeholders and travel between project sites. I bring strong organization, attention to detail, and sound judgment on when to escalate, and I am comfortable acting as the point of contact for project questions.\n\nI have not worked directly on press or automation equipment, but I am eager to learn and to contribute to coordination, scheduling, and reporting on your projects. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is milestone/dependency tracking, status reporting, and cross-functional coordination with escalation experience. Biggest gap is the lack of any engineering, press, automation, or commissioning experience (and no stated work authorization or relocation/travel confirmation for the US), which this engineer role likely requires.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Jira, Agile/Scrum & Hybrid Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project delivery experience coordinating work from intake through completion across development, QA, and product teams. Coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing timelines, approvals, handoffs, risks, and dependencies. Experienced in status reporting to product and engineering leadership, stakeholder expectation management, and appropriate escalation. Holds a Post Graduate Diploma in Project Management and a BCA.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "expectation management",
+  "status reporting",
+  "Project trackers",
+  "milestone tracking",
+  "appropriate escalation",
+  "Identifying issues",
+  "Jira",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "process documentation",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -33,6 +45,7 @@
  ],
  "projects": [],
  "cover_letter": "Hello Source Code hiring team,\n\nI'm applying for the RQ00790 - Project Manager/Leader - Senior role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Source Code.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "fit_notes": "Strongest match: cross-functional delivery coordination, status reporting, and risk/dependency tracking in Agile environments. Biggest gap: the posting requires 10+ years of experience in ITSM, release, or change management, while Karthek has about 2+ years and no stated ITSM or release management experience; work authorization is also not in the master data.",
  "keywords_matched": [],
  "keywords_missing": []
 }
