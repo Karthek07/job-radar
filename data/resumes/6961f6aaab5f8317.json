@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Coordination, Status Reporting & Process Documentation",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12. Skilled at maintaining trackers, status reporting, and process documentation, with strong attention to detail and sound judgment in identifying issues and escalating appropriately. Proficient in Microsoft Excel, PowerPoint and Teams, and experienced serving as the point of contact for stakeholder questions. Postgraduate-trained in project management and eager to bring organized coordination to multi-centre research.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "milestone tracking",
+  "Cross-functional alignment",
+  "point of contact for project questions",
+  "expectation management",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams",
   "timelines",
   "approvals",
-  "handoffs"
+  "Jira"
  ],
  "experience": [
   {
@@ -16,8 +27,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +43,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Hamilton Health Sciences hiring team,\n\nI'm applying for the Research Project Coordinator II role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Hamilton Health Sciences.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Hamilton Health Sciences Hiring Team,\n\nI am writing to apply for the Research Project Coordinator II position. I am a CAPM-certified Project Coordinator based in Toronto, Ontario, with over two years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 people.\n\nAt IDENTOS Inc., I maintained project trackers and reporting documentation covering status, risks, and dependencies, and delivered fortnightly status reports to leadership. I served as the point of contact for stakeholder questions, routing requests to the right teams and managing expectations. When issues arose, I escalated them early with documented business impact, including resolving a critical environment blocker with zero delivery impact. I am also proficient in Microsoft Excel, PowerPoint and Teams, and I pay close attention to detail.\n\nI should be transparent that my background is in technology project delivery rather than clinical research, and I do not yet have hands-on experience with ICH-GCP or electronic data capture systems. I hold a Post Graduate Diploma in Project Management and a BCA, and I learn new systems and requirements quickly. I would welcome the chance to bring my organized coordination skills to your multi-centre research studies.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: coordination, trackers, status reporting, stakeholder communication and Microsoft Office skills. Biggest gap: the required health/biology degree, multi-centre clinical research experience, ICH-GCP knowledge, and EDC systems (iDataFax/TrialMaster); work authorization is also not in the master data, so it was not mentioned.",
  "keywords_matched": [],
  "keywords_missing": []
 }

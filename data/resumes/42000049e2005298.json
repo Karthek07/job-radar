@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Program & Operations Support | Cross-Functional Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience supporting program operations from intake through completion. Coordinated projects across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, and handoffs. Maintains trackers and status reporting, serves as a point of contact for stakeholder questions, and escalates issues with sound judgment. Detail-oriented, organized, and comfortable working independently or with teams.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "point of contact for project questions",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "milestone tracking",
+  "expectation management",
+  "Cross-functional alignment",
+  "appropriate escalation",
+  "Supporting process improvements",
+  "onboarding new team members",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello The Law Foundation of BC hiring team,\n\nI'm applying for the Program and Operations Support role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help The Law Foundation of BC.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear The Law Foundation of BC hiring team,\n\nI am writing to apply for the Program and Operations Support role. As a CAPM-certified Project Coordinator based in Toronto, I am drawn to the position's focus on keeping program operations organized, timely, and well communicated.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. I maintained project trackers and reporting documentation, acted as the point of contact for stakeholder questions, and made sure requests were routed to the right people. I also delivered fortnightly status reports to leadership, which built my attention to detail and clear written communication.\n\nI began at IDENTOS as an intern, compiling weekly Excel status summaries that the team later adopted as its standard, and I earned a full-time promotion after taking independent ownership of the project board. I work well independently, escalate issues with sound judgment, and enjoy supporting colleagues through a busy cycle.\n\nI would welcome the chance to bring this experience to your team and support your grants and Board activities. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination, tracker/reporting, and stakeholder point-of-contact experience. Biggest gaps are no grants, nonprofit, or Board support experience, and he is based in Toronto while the role requires being in the Vancouver office weekly; work authorization is not in the data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

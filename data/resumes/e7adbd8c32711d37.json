@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Scheduling, Cross-Functional Coordination & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, priorities, approvals, and handoffs, and at maintaining trackers that capture status, risks, and dependencies. Acts as the point of contact for stakeholder questions, escalating issues with sound judgment. Eager to apply these coordination skills to DynaIndustrial's industrial projects.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "priorities",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "dependency tracking",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "expectation management",
+  "point of contact for project questions",
+  "appropriate escalation",
+  "process documentation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Identifying issues"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello DynaIndustrial hiring team,\n\nI'm applying for the Estimator/ Project Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help DynaIndustrial.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear DynaIndustrial hiring team,\n\nI am writing to apply for the Estimator / Project Coordinator position in Saskatoon. DynaIndustrial's work in engineering, machining, welding, and steel fabrication for the mining, oil & gas, and construction sectors depends on projects that are well coordinated from start to finish, and that is where I am strongest.\n\nI am a CAPM-certified Project Coordinator with 2+ years of experience. At IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs. I maintained trackers covering status, risks, and dependencies, and I escalated issues early with documented business impact. I also served as the point of contact for stakeholder questions, making sure requests reached the right people, and I reported progress to leadership through fortnightly status reports.\n\nI am comfortable working independently, managing expectations, and keeping details accurate, all of which matter in a role that supports both project delivery and quoting. I would welcome the chance to bring this discipline to your Saskatoon team and to learn your estimating processes.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the intake-to-completion coordination, tracking, and stakeholder communication experience. The biggest gap is estimating and any manufacturing, fabrication, or industrial background, as the master data shows only software team experience.",
  "keywords_matched": [],
  "keywords_missing": []
 }
