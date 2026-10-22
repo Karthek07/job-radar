@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Project Trackers, Status Reporting & Cross-Functional Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams. Skilled at maintaining project trackers, status reporting, process documentation, and approvals, with strong attention to detail and sound judgment in identifying issues and escalating appropriately. Proven point of contact for stakeholder questions, managing expectations and routing requests to the right teams. Strong time management, able to work independently while collaborating effectively.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
-  "timelines",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "timelines",
+  "milestone tracking",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams",
+  "Jira"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Northstar Access hiring team,\n\nI'm applying for the Project Administrator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Northstar Access.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Northstar Access hiring team,\n\nI am writing to apply for the Project Administrator role. Northstar's end-to-end service, from design and engineering through delivery, installation, and rental, depends on projects being coordinated carefully and handed off cleanly, and that is the kind of work I do best.\n\nI am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of project management experience at IDENTOS Inc. There I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I escalated issues early with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams, and I delivered fortnightly status reports to leadership. I am comfortable working independently, paying close attention to detail, and prioritizing under deadlines, and I work well with Excel, PowerPoint, and Teams.\n\nI would welcome the chance to bring this discipline to Northstar's projects and customers. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the intake-to-completion coordination, tracker/status reporting, and stakeholder point-of-contact experience. Biggest gap is no construction, scaffolding, or industrial-sector experience, and the posting text was truncated so other requirements (e.g., work authorization, contracts/billing admin) are unconfirmed.",
  "keywords_matched": [],
  "keywords_missing": []
 }
