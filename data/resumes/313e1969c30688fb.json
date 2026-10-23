@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Tracking, Reporting & Cross-Functional Delivery Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12. Maintains project trackers and status reporting covering progress, risks, and dependencies, and reports metrics to leadership through fortnightly status reports. Identifies issues early, escalates appropriately, and manages stakeholder expectations. Holds a Post Graduate Diploma in Project Management and a BCA in computer applications.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "priorities",
-  "timelines",
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "process documentation",
+  "Identifying issues",
+  "appropriate escalation",
+  "expectation management",
   "approvals",
-  "handoffs"
+  "timelines",
+  "priorities",
+  "Supporting process improvements",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "workflow management",
+  "sound judgment"
  ],
  "experience": [
   {
@@ -16,9 +27,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +37,16 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
  "cover_letter": "Hello Bantrel Co. hiring team,\n\nI'm applying for the Program Assurance Technical Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Bantrel Co..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
- "keywords_matched": [],
+ "fit_notes": "Strongest match is tracker, dashboard-style status reporting, and milestone and dependency tracking across cross-functional teams. Biggest gap is the required 5+ years of rail/civil experience, systems assurance knowledge (CMREA, EN50126, NFPA), and PEO status, none of which are in your background.",
+ "keywords_matched": [
+  "priorities"
+ ],
  "keywords_missing": []
 }

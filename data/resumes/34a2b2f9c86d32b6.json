@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals & Cross-Functional Project Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, managing timelines, approvals, handoffs and stakeholder expectations across multidisciplinary teams. Maintains project trackers and status reporting, acts as the point of contact for project questions, and escalates issues with sound judgment. Detail-oriented, organized and able to work independently while collaborating closely with technical teams.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "process documentation",
+  "Identifying issues",
+  "appropriate escalation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello TalentSphere hiring team,\n\nI'm applying for the Junior Technologist & Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help TalentSphere.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear TalentSphere hiring team,\n\nI am writing to apply for the Junior Technologist & Project Manager position in the High River and Calgary region. As a CAPM-certified Project Coordinator with 2+ years of experience, I have coordinated projects from intake through completion, keeping timelines, approvals and handoffs on track across cross-functional teams.\n\nAt IDENTOS Inc., I coordinated projects across a team of 8 to 12 over 25+ consecutive cycles, maintained project trackers and reporting covering status, risks and dependencies, and served as the point of contact for stakeholder questions. I escalated issues early with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact. I began as an intern in January 2024, took independent ownership of the project board, and was promoted to a full-time role in January 2025.\n\nI would bring strong organization, attention to detail and clear communication to your project team, along with a commitment to quality and the ability to work independently. I do not have architectural technologist experience, but I am eager to learn the discipline and contribute to the coordination side of your projects from day one.\n\nThank you for your consideration. I would welcome the chance to speak with you.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the project coordination experience (timelines, approvals, stakeholder communication, tracking) plus CAPM. Biggest gap is the lack of architectural or technologist background (e.g., drafting, CAD/Revit, building codes), and he is Toronto-based while the role is in-office in Calgary/High River.",
  "keywords_matched": [],
  "keywords_missing": []
 }
