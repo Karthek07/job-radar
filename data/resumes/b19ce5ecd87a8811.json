@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Program Coordination & Stakeholder Support",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating programs from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12. Skilled at serving as the point of contact for stakeholder questions, routing requests to the right teams, tracking progress, and reporting status clearly. Collaborative, detail-oriented, and able to resolve conflicts constructively while managing expectations and escalating issues appropriately.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "milestone tracking",
   "timelines",
-  "approvals",
-  "handoffs"
+  "priorities",
+  "handoffs",
+  "Identifying issues",
+  "appropriate escalation",
+  "Supporting process improvements",
+  "onboarding new team members",
+  "Microsoft Excel",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -17,8 +29,8 @@
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
    ]
   },
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Africa Centre hiring team,\n\nI'm applying for the Program Coordinator - Justice Connect role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Africa Centre.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Africa Centre Hiring Team,\n\nI am writing to apply for the Program Coordinator position with Justice Connect. Africa Centre's commitment to reducing systemic barriers and strengthening access to essential services for People of African Descent is work I would be proud to support, and I would bring strong coordination skills to it.\n\nAs a CAPM-certified Project Coordinator at IDENTOS Inc., I coordinated projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12. I served as the point of contact for stakeholder questions, managed expectations, and made sure requests reached the right people. I maintained trackers covering status, risks, and dependencies, and I reported progress through regular status reports. When teams disagreed, I facilitated constructive conversations that led to agreement within the same cycle.\n\nI began at IDENTOS as an intern, took on independent ownership of a project board, and was promoted to a full-time role. That path reflects my reliability, attention to detail, and willingness to learn. I hold a Post Graduate Diploma in Project Management from Algoma University.\n\nI am based in Toronto, Ontario, and would welcome the chance to discuss how I can support Justice Connect's participants and partners.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder-facing coordination, with tracking and reporting across 25+ cycles. Biggest gap is that he has no community-services, legal-access, or non-profit experience, and he is based in Toronto while the role is in Edmonton; his work authorization is not in the data, so confirm it before applying.",
  "keywords_matched": [],
  "keywords_missing": []
 }
