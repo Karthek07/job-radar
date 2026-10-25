@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Intake, Workflow & Cross-Functional Delivery | Jira, Excel Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience owning work from intake through completion. Coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. Maintains trackers and status reporting, spots issues early, and escalates with sound judgment while managing stakeholder expectations. Experienced owning a project board end to end and building reporting that became the team standard.",
  "skills": [
   "Intake to completion",
   "workflow management",
   "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "milestone tracking",
+  "dependency tracking",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "Supporting process improvements",
+  "Identifying issues",
+  "appropriate escalation",
+  "Jira",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello MaintainX hiring team,\n\nI'm applying for the Senior Project and Program Manager, Marketing Brand Creative role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help MaintainX.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear MaintainX Hiring Team,\n\nI am applying for the Senior Project and Program Manager role on the Brand Design team. Your focus on owning how work comes in, moves, and ships matches the work I have done as a Project Coordinator at IDENTOS Inc.\n\nI coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. I kept trackers and reporting covering status, risks, and dependencies, and sent fortnightly status reports to product and engineering leadership. I also acted as the point of contact for stakeholder questions, routing requests to the right teams and managing expectations.\n\nAs an intern, I compiled weekly Excel status summaries that the team later adopted as its standard, then took independent ownership of the project board, which led to my full-time promotion. I like noticing what is broken, escalating early with documented business impact, and bringing a fix.\n\nI am CAPM-certified and based in Toronto, ON. My experience is in Jira rather than Asana, and I would bring the same discipline to Asana and to creative workflows. I would welcome the chance to talk about how I can help your designers spend their days designing.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: intake-to-delivery coordination, stakeholder management, and tracker/status reporting across cross-functional teams. Biggest gaps: no Asana, in-house creative/brand design team, or B2B marketing experience, and the role is Senior with program-level planning, while you have 2+ years' experience. Work authorization for the USA is also not in your data, so confirm it before applying.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Project Controls, Status Reporting & Risk/Dependency Tracking",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience supporting project controls through trackers, status reporting, milestone tracking, and risk and dependency documentation. Coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, reporting progress to product and engineering leadership. Skilled at identifying issues early, escalating with documented business impact, and managing stakeholder expectations.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "priorities",
+  "status reporting",
+  "Project trackers",
+  "milestone tracking",
+  "dependency tracking",
   "timelines",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "Cross-functional alignment",
+  "expectation management",
+  "workflow management",
   "approvals",
-  "handoffs"
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Jira",
+  "Agile/Scrum",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -26,13 +37,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Dokainish & Company hiring team,\n\nI'm applying for the Senior Cost Manager - Project Controls - Calgary, AB role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Dokainish & Company.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Dokainish & Company hiring team,\n\nI am writing to apply for the Senior Cost Manager - Project Controls role in Calgary. Dokainish & Company's focus on project controls, reporting, and collaborative client delivery matches the work I have done as a CAPM-certified Project Coordinator, and I would like to grow in that direction.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. I identified issues early and escalated them with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI began as an intern in January 2024, took independent ownership of the project board in Q3 2024, and was promoted to a full-time role in January 2025. I hold a Post Graduate Diploma in Project Management from Algoma University.\n\nI am based in Toronto, ON. I should be upfront that my experience is in project coordination rather than cost management, but I bring strong tracking, reporting, and stakeholder skills and am eager to build cost control expertise. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his tracking, status reporting, and risk/dependency documentation experience, which maps to project controls. The biggest gap is that this is a Senior Cost Manager role and his master data shows no cost management, budgeting, estimating, or earned value experience, plus he is in Toronto while the role is in Calgary.",
  "keywords_matched": [],
  "keywords_missing": []
 }

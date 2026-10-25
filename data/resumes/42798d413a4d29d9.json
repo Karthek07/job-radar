@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Coordination, Status Reporting & Stakeholder Support",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, supported by strong administrative skills in tracking, documentation, and reporting. Served as the point of contact for stakeholder questions, routing requests to the right teams and managing expectations across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Detail-oriented, able to prioritize and work independently, and skilled at escalating issues appropriately.",
  "skills": [
   "Intake to completion",
   "workflow management",
   "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "point of contact for project questions",
+  "expectation management",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "Cross-functional alignment",
+  "appropriate escalation",
+  "milestone tracking",
+  "Microsoft Excel",
+  "Microsoft Teams",
+  "onboarding new team members"
  ],
  "experience": [
   {
@@ -16,9 +27,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +37,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Parkland Community Living and Supports Society hiring team,\n\nI'm applying for the Program Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Parkland Community Living and Supports Society.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Parkland CLASS Hiring Team,\n\nI am writing to apply for the Program Coordinator position on your Service Management Team in Red Deer. Parkland CLASS's work supporting children and adults with developmental disabilities across Central Alberta is meaningful, and I would welcome the chance to contribute to it through strong administrative and coordination skills.\n\nI am a CAPM-certified Project Coordinator with over two years of experience coordinating work from intake through completion. At IDENTOS Inc., I worked with a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. I maintained trackers and reporting documentation, delivered fortnightly status reports to leadership, and served as the point of contact for stakeholder questions, making sure requests reached the right people.\n\nI pay close attention to detail, manage my time well, and work independently while collaborating readily with others. When issues arise, I raise them early and escalate appropriately. I also helped resolve a disagreement between teams through a focused review that reached agreement within the same cycle, an approach I would bring to a service-focused environment.\n\nThank you for your consideration. I would be glad to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your administrative coordination, stakeholder point-of-contact work, and status reporting experience. The biggest gap is no direct experience in human services or disability support, and the master data has no work authorization details or Alberta ties, so the letter omits them; Red Deer relocation from Toronto may also come up.",
  "keywords_matched": [],
  "keywords_missing": []
 }

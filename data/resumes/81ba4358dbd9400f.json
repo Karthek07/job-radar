@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Project Trackers, Reporting & Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience keeping project workflows, trackers, and status reporting accurate and reliable. Coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, using Jira and Excel to support data-informed decisions. Skilled at documenting processes, identifying issues early, and serving as the point of contact for stakeholder questions.",
  "skills": [
-  "Intake to completion",
+  "Project trackers",
+  "status reporting",
+  "Jira",
+  "Microsoft Excel",
+  "process documentation",
   "workflow management",
-  "priorities",
-  "timelines",
-  "approvals",
-  "handoffs"
+  "Cross-functional alignment",
+  "point of contact for project questions",
+  "Supporting process improvements",
+  "onboarding new team members",
+  "dependency tracking",
+  "milestone tracking",
+  "Identifying issues",
+  "expectation management",
+  "Microsoft Teams",
+  "Microsoft PowerPoint",
+  "Agile/Scrum"
  ],
  "experience": [
   {
@@ -16,9 +27,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +37,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Jobgether hiring team,\n\nI'm applying for the Program Information & Technology Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Jobgether.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Jobgether Hiring Team,\n\nI am writing to apply for the Program Information & Technology Manager role. I am a CAPM-certified Project Coordinator based in Toronto, ON, and I am drawn to a position that centres on the systems behind effective program delivery and data-driven decision-making.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. I began as an intern compiling weekly Excel status summaries that the team later adopted as its standard, and I took on independent ownership of the Jira board, which led to my full-time promotion.\n\nI am comfortable acting as the point of contact for stakeholder questions, routing requests to the right teams, and escalating issues with documented business impact. This included resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI would welcome the chance to bring this attention to detail and structured approach to your partner's program environment. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: tracker/Jira ownership, status reporting, and stakeholder point-of-contact experience. Biggest gap: no stated experience administering enterprise systems, databases, or international development work, and the role is managerial in scope.",
  "keywords_matched": [],
  "keywords_missing": []
 }
