@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Agile/Scrum & Jira Workflow Management",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated work across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing approvals, handoffs, timelines, and dependencies in Jira under Agile/Scrum. Skilled at identifying issues early, escalating appropriately, and keeping stakeholders informed through clear status reporting.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
-  "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "workflow management",
+  "dependency tracking",
+  "timelines",
+  "Cross-functional alignment",
+  "Agile/Scrum",
+  "Jira",
+  "status reporting",
+  "milestone tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "Project trackers",
+  "process documentation",
+  "Hybrid Delivery",
+  "expectation management",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional development, QA, and product teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Hubclub Go hiring team,\n\nI'm applying for the SAP Release Manager [Canada] role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Hubclub Go.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Hubclub Go hiring team,\n\nI am writing to apply for the SAP Release Manager role in the Winnipeg region. I am a CAPM-certified Project Coordinator based in Toronto, ON, with experience coordinating work from intake through completion across development, QA, and product teams.\n\nAt IDENTOS Inc., I coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing workflows, approvals, timelines, and handoffs. I maintained trackers covering status, risks, and dependencies, and I escalated issues with documented business impact. That included resolving a critical Sprint 4 environment blocker with zero delivery impact. I also reported progress to product and engineering leadership through fortnightly status reports.\n\nI work in Agile/Scrum and Hybrid Delivery environments and use Jira daily. I began as an intern, took on independent ownership of the project board, and was promoted to a full-time role in January 2025. I understand that I have not held an SAP-specific release role, but I bring disciplined coordination, attention to detail, and a strong commitment to quality, and I am eager to learn your SAP environment.\n\nThank you for your consideration. I would welcome the chance to discuss how I can support your release process.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his hands-on coordination of approvals, handoffs, dependencies, and a critical environment blocker across dev/QA/product in Agile cycles. The biggest gap is no SAP, release management tooling, or deployment/change management experience, and his work authorization is not stated in the data, so it was not mentioned.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Risk Escalation & Stakeholder Communication",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, dependencies and risks, escalating issues with sound judgment, and keeping stakeholders informed through regular status reporting. Based in Toronto, ready to bring structured coordination discipline to a rail station upgrade project, while building toward project management in construction.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "Cross-functional alignment",
+  "expectation management",
+  "status reporting",
+  "Project trackers",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "point of contact for project questions",
+  "process documentation",
+  "workflow management",
+  "Microsoft Excel",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello General Contractor hiring team,\n\nI'm applying for the Project Manager, Rail / Stations | General Contractor | Toronto | Outpost Recruitment role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help General Contractor.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear General Contractor Hiring Team,\n\nI am writing to express my interest in the Project Manager, Rail / Stations position in Toronto. I am a CAPM-certified Project Coordinator based in Toronto, and I would like to bring my coordination experience to your newly awarded rail station upgrade project.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals and handoffs between teams. I maintained project trackers covering status, risks and dependencies, and I escalated issues early with documented business impact. That included resolving a critical Sprint 4 environment blocker with zero delivery impact. I also served as the point of contact for stakeholder questions and delivered fortnightly status reports to leadership.\n\nI should be transparent that my background is in technology project delivery rather than heavy civil construction. What I offer is a disciplined, detail-oriented approach to timelines, dependencies, stakeholder expectations and team alignment, along with a track record of growing from intern to full-time coordinator by taking ownership. I am eager to learn the construction environment and contribute to a team delivering major transportation infrastructure.\n\nThank you for your consideration. I would welcome the chance to discuss how I can support your project.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your cross-functional coordination, timeline/dependency tracking and risk escalation experience. The biggest gap is that the role requires extensive heavy civil/rail construction experience and site team leadership, which you do not have, so this is a significant stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }
