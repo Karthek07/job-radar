@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals, Handoffs & Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, priorities, approvals, and handoffs between teams, and at tracking risks and dependencies. Acts as the point of contact for stakeholder questions, identifies issues early, and escalates appropriately with sound judgment. Based in Toronto, ON.",
  "skills": [
   "Intake to completion",
+  "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "approvals",
+  "handoffs",
   "workflow management",
   "priorities",
-  "timelines",
-  "approvals",
-  "handoffs"
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Project trackers",
+  "status reporting",
+  "Identifying issues",
+  "appropriate escalation",
+  "Microsoft Excel",
+  "process documentation"
  ],
  "experience": [
   {
@@ -16,8 +27,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +43,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Benson Cabinetry & Millwork Ltd. hiring team,\n\nI'm applying for the project manager, construction role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Benson Cabinetry & Millwork Ltd..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Benson Cabinetry & Millwork Ltd. Hiring Team,\n\nI am writing to apply for the Project Manager, Construction position in Saanichton. I am a CAPM-certified Project Coordinator based in Toronto, ON, with more than two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between teams. I maintained project trackers covering status, risks, and dependencies, and I identified issues early and escalated them with documented business impact. That included resolving a critical Sprint 4 environment blocker with zero delivery impact. I also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams.\n\nI am detail-oriented, comfortable working independently, and committed to quality. I should be candid that my experience has been in technology project delivery rather than construction or millwork. I would bring strong coordination discipline and a willingness to learn your trade and processes quickly.\n\nThank you for your consideration. I would welcome the chance to discuss how I can support your projects.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the core coordination work: timelines, approvals, handoffs, stakeholder communication, and issue escalation. The biggest gap is the lack of construction or millwork experience, and likely also the on-site presence in BC, since you are based in Toronto and no work authorization details are in your data.",
  "keywords_matched": [],
  "keywords_missing": []
 }
