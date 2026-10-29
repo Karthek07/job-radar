@@ -1,14 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Scheduling, Stakeholder Communication & Cross-Team Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, keeping timelines, priorities, approvals, and handoffs on track. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers and status reports on risks and dependencies. Acts as a reliable point of contact for stakeholder questions, escalating issues early with sound judgment. Detail-oriented and able to work independently.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
+  "priorities",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "milestone tracking",
+  "dependency tracking",
+  "Project trackers",
+  "status reporting",
+  "point of contact for project questions",
+  "expectation management",
+  "Cross-functional alignment",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -16,8 +26,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -26,13 +36,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Standard Insulation and Siding Ltd hiring team,\n\nI'm applying for the construction project coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Standard Insulation and Siding Ltd.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Standard Insulation and Siding Ltd Hiring Team,\n\nI am writing to apply for the Construction Project Coordinator position in Surrey, BC. I am a CAPM-certified Project Coordinator with over two years of experience coordinating projects from intake through completion, and I would welcome the chance to bring that discipline to your team.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs. I maintained project trackers and reporting covering status, risks, and dependencies, and I acted as the point of contact for stakeholder questions, making sure requests reached the right people. When issues came up, I identified them early and escalated them with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI am detail-oriented, manage my time well, and work independently while collaborating closely with others. I also resolve disagreements constructively, which I believe matters on any job with multiple parties depending on one another.\n\nI have not worked in construction, but I am eager to learn your industry and apply my coordination skills to your projects. I am based in Toronto, ON. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the core coordination work: scheduling, trackers, stakeholder communication, and escalation. The biggest gap is no construction, insulation, or siding experience, and he is based in Toronto while the role is in Surrey, BC, so relocation should be addressed.",
  "keywords_matched": [],
  "keywords_missing": []
 }
