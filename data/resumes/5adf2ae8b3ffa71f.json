@@ -1,14 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Intake-to-Completion Delivery, Trackers & Cross-Functional Handoffs",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Builds and maintains project trackers and status reporting covering risks, dependencies, and milestones, and manages approvals and handoffs between teams. Skilled in Excel and Jira, with sound judgment in escalating issues and keeping stakeholders informed.",
  "skills": [
   "Intake to completion",
+  "Project trackers",
   "workflow management",
-  "priorities",
-  "timelines",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "handoffs",
   "approvals",
-  "handoffs"
+  "timelines",
+  "priorities",
+  "Cross-functional alignment",
+  "Microsoft Excel",
+  "process documentation",
+  "Supporting process improvements",
+  "Jira",
+  "point of contact for project questions"
  ],
  "experience": [
   {
@@ -17,8 +27,8 @@
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -32,7 +42,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Fuze HR Solutions Inc. hiring team,\n\nI'm applying for the Project Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Fuze HR Solutions Inc..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Fuze HR Solutions Inc. hiring team,\n\nI am writing to apply for the Project Coordinator position in Cambridge. I am a CAPM-certified Project Coordinator based in Toronto, and the combination of end-to-end project coordination and tracking tool development in this role is a strong match for my experience.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between teams. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I delivered fortnightly status reports to product and engineering leadership. When issues arose, I escalated them with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI began as an intern compiling weekly Excel status summaries that the team later adopted as its standard, and I earned a full-time promotion after taking independent ownership of the project board. I enjoy building clear tracking and reporting practices that keep everyone aligned.\n\nI would welcome the chance to discuss how I can support your projects from handover through close-out. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his intake-to-completion coordination, tracker and status reporting experience, and Excel-based reporting that became a team standard. Biggest gap is that the role involves industrial equipment projects, on-site work, and automation/digital tool development, none of which appear in his background; work authorization is also not in the data.",
  "keywords_matched": [],
  "keywords_missing": []
 }
