@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Status Reporting & Risk Escalation",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Maintains project trackers covering status, risks, and dependencies, and escalates issues early with documented business impact. Brings strong attention to detail and a commitment to quality, with a record of keeping stakeholders aligned and reporting progress to leadership through fortnightly status reports.",
  "skills": [
   "Intake to completion",
+  "Project trackers",
+  "status reporting",
+  "dependency tracking",
+  "milestone tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "Cross-functional alignment",
+  "expectation management",
   "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "process documentation",
+  "Supporting process improvements",
+  "Microsoft Excel",
+  "Jira",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Accenture hiring team,\n\nI'm applying for the Accenture Construct - Manager, CPG Project Quality Assurance, COM role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Accenture.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Accenture Hiring Team,\n\nI am writing to apply for the Manager, CPG Project Quality Assurance role with Accenture Construct in Toronto. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience, and I care about quality and getting the details right.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I escalated issues early with documented business impact. That included resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also reported progress to product and engineering leadership through fortnightly status reports and acted as the point of contact for stakeholder questions. When development and QA disagreed on story readiness, I facilitated a review of acceptance criteria and reached agreement within the same cycle.\n\nI recognize my experience is in software delivery rather than construction or infrastructure, but the discipline of project controls, risk tracking, and stakeholder alignment carries over. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your tracking, status reporting, and risk/dependency escalation across cross-functional teams, plus attention to quality. The biggest gap is the lack of construction, infrastructure, or CPG experience and the manager-level seniority the role expects; work authorization was not in your data so it is not mentioned.",
  "keywords_matched": [],
  "keywords_missing": []
 }

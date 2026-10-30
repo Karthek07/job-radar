@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals & Cross-Functional Delivery | Toronto, ON",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, supporting a Project Manager with planning, organizing, and executing delivery. Skilled at managing timelines, approvals, handoffs, and dependencies across multi-disciplinary teams of 8 to 12 over 25+ consecutive cycles. Maintains trackers and status reporting, identifies issues early, and escalates appropriately with sound judgment and strong attention to quality.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "milestone tracking",
+  "dependency tracking",
+  "Project trackers",
+  "status reporting",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "workflow management",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -17,8 +29,8 @@
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Ledcor hiring team,\n\nI'm applying for the Project Coordinator, Buildings Construction role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Ledcor.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Ledcor Hiring Team,\n\nI am writing to apply for the Project Coordinator, Buildings Construction role in Saskatoon. I am a CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, and I am based in Toronto, ON.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between multiple disciplines. I maintained project trackers and reporting covering status, risks, and dependencies, and I escalated issues early with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI work closely with leads to keep projects organized and moving, act as a reliable point of contact for stakeholder questions, and resolve disagreements constructively. I take quality and attention to detail seriously, which I believe aligns well with Ledcor's standards.\n\nMy experience is in software delivery rather than construction, but the coordination fundamentals of planning, tracking, communication, and escalation carry over directly. I would welcome the chance to learn your building projects and support your Project Manager and operations team.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the 2+ years of project coordination with approvals, timelines, dependency tracking, and stakeholder communication, plus CAPM. The biggest gap is no construction industry experience (commercial/residential, safety standards), and relocation to Saskatoon plus work authorization are not stated in the data.",
  "keywords_matched": [],
  "keywords_missing": []
 }
