@@ -1,21 +1,10 @@
 {
- "updated": "2026-10-31T18:17:36+00:00",
+ "updated": "2026-10-31T18:18:58+00:00",
  "profiles": {
   "main": "Main",
   "cyber-security": "Cyber security"
  },
  "companies": {
-  "aiim": [
-   {
-    "title": "Sr. Project Coordinator",
-    "company": "AIIM",
-    "profile": "main",
-    "date": "2026-10-31",
-    "status": "applied",
-    "job_id": "ce479cac11123ace",
-    "source": "app"
-   }
-  ],
   "division 15 mechanical": [
    {
     "title": "Senior Mechanical Project Coordinator",
@@ -24,17 +13,6 @@
     "date": "2026-10-31",
     "status": "applied",
     "job_id": "5bf1a93de118a9fe",
-    "source": "app"
-   }
-  ],
-  "inter division 10": [
-   {
-    "title": "Junior Project Manager",
-    "company": "Inter-Co Division 10 Inc.",
-    "profile": "main",
-    "date": "2026-10-20",
-    "status": "applied",
-    "job_id": "3fecd9e421a79a94",
     "source": "app"
    }
   ],
