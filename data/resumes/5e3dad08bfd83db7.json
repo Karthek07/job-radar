@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Jira, Status Reporting & Risk Escalation",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience supporting projects from intake through completion across development, QA, and product teams in Agile/Scrum and hybrid delivery. Skilled at maintaining project trackers, tracking risks, issues, and dependencies, and escalating appropriately with sound judgment. Experienced reporting progress to product and engineering leadership and serving as a point of contact for stakeholders. Holds a Bachelor of Computer Applications and a Post Graduate Diploma in Project Management.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Project trackers",
+  "status reporting",
+  "dependency tracking",
+  "milestone tracking",
   "timelines",
-  "approvals",
-  "handoffs"
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "Cross-functional alignment",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "process documentation",
+  "expectation management",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello CIBC hiring team,\n\nI'm applying for the Sr. Project Coordinator, IT role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help CIBC.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear CIBC Hiring Team,\n\nI am applying for the Senior Project Coordinator, IT role. I am a CAPM-certified Project Coordinator based in Toronto, and I am excited by the opportunity to support CIBC's technology teams with disciplined tracking, reporting, and follow-up.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and escalated issues with sound judgment and documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact. I also delivered fortnightly status reports to product and engineering leadership.\n\nI began at IDENTOS as an intern, taking ownership of the project board independently, which led to a full-time promotion in January 2025. I work daily in Jira, Excel, and PowerPoint, and I hold a Bachelor of Computer Applications and a Post Graduate Diploma in Project Management, which give me a solid grounding in the software development lifecycle.\n\nI would welcome the chance to discuss how I can support your project managers and help your teams deliver.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: tracking, risk/issue escalation, status reporting, and SDLC/Agile coordination with a BCA background. Biggest gaps: only about 2 years of experience versus the 3-5 requested, and no MS Project or project financials/budget reconciliation experience in the master data.",
  "keywords_matched": [],
  "keywords_missing": []
 }
