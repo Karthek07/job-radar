@@ -1,10 +1,21 @@
 {
- "updated": "2026-10-31T18:14:03+00:00",
+ "updated": "2026-10-31T18:17:08+00:00",
  "profiles": {
   "main": "Main",
   "cyber-security": "Cyber security"
  },
  "companies": {
+  "aiim": [
+   {
+    "title": "Sr. Project Coordinator",
+    "company": "AIIM",
+    "profile": "main",
+    "date": "2026-10-31",
+    "status": "interview",
+    "job_id": "ce479cac11123ace",
+    "source": "app"
+   }
+  ],
   "division 15 mechanical": [
    {
     "title": "Senior Mechanical Project Coordinator",
