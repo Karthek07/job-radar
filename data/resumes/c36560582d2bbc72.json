@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Timelines, Stakeholder Communication & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing workflows, priorities, timelines, and handoffs across cross-functional teams, and at keeping stakeholders informed through clear status reporting. Coordinated work across 25+ consecutive cycles with a team of 8 to 12, acting as the point of contact for stakeholder questions. Strong time management and attention to detail, working independently while collaborating well with others.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "priorities",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "status reporting",
+  "Project trackers",
+  "milestone tracking",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "process documentation",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Société historique du Saguenay hiring team,\n\nI'm applying for the marketing project manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Société historique du Saguenay.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Société historique du Saguenay hiring team,\n\nI am writing to apply for the Marketing Project Manager position in Chicoutimi. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. I maintained project trackers and status reporting, and acted as the point of contact for stakeholder questions, making sure requests reached the right people and expectations stayed clear. I also shared progress with leadership through fortnightly status reports.\n\nI work well independently, manage my time carefully, and pay close attention to detail. I also collaborate well with others, and when disagreements arose between teams I helped reach agreement within the same cycle. I would bring that same organized, communicative approach to your marketing projects and your team.\n\nThank you for considering my application. I would welcome the chance to discuss how I can contribute to the Société historique du Saguenay.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is end-to-end project coordination, stakeholder communication and status reporting. The biggest gap is that the master data shows no marketing experience, and the role in Chicoutimi may expect French and relocation from Toronto, neither of which is documented.",
  "keywords_matched": [],
  "keywords_missing": []
 }

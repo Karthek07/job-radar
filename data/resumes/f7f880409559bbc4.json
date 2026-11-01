@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals, Cross-Functional Delivery | 2+ Years",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience managing projects from intake through completion, keeping timelines, approvals, priorities, and handoffs on track across multiple teams. Maintains project trackers covering status, risks, and dependencies, and escalates issues early with documented business impact. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, serving as the point of contact for stakeholders and managing their expectations. Looking to bring this discipline to construction project management.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "milestone tracking",
+  "dependency tracking",
+  "Project trackers",
+  "status reporting",
+  "handoffs",
+  "priorities",
+  "workflow management",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "Microsoft Excel",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Concord Restorations Ltd hiring team,\n\nI'm applying for the project manager, construction role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Concord Restorations Ltd.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Concord Restorations Ltd Hiring Team,\n\nI am writing to apply for the Project Manager, Construction position in Quesnel, BC. I am a CAPM-certified Project Coordinator with more than two years of experience managing projects from intake through completion, and I am keen to apply that foundation to restoration and construction work.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. When issues arose, I escalated them early with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI also serve well as a point of contact for stakeholders, setting expectations and routing requests to the right people. I started as an intern, took ownership of the project board independently, and was promoted to a full-time role.\n\nI should be transparent that my experience is in software project environments rather than construction sites. I bring strong organization, sound judgment, and a commitment to quality, and I would work hard to learn the trade-specific side of the role. I would welcome the chance to discuss how I can contribute to Concord Restorations.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your track record in timelines, approvals, stakeholder management, and escalation across a cross-functional team. The biggest gap is that you have no construction or restoration experience, and this is a senior-level role with a salary of $80K-$100K that likely expects it; also, the role is in Quesnel, BC while you are in Toronto, and your work authorization isn't in your data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Project Trackers, Process Documentation & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience maintaining project trackers, reporting documentation, and process documentation across development, QA, and product teams. Coordinated projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing approvals, handoffs, and timelines with strong attention to detail. Experienced with Jira, Microsoft Excel, and Teams, and skilled at escalating issues appropriately and keeping stakeholders informed.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "priorities",
-  "timelines",
+  "Project trackers",
+  "process documentation",
+  "status reporting",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "workflow management",
+  "Intake to completion",
+  "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "point of contact for project questions",
+  "Cross-functional alignment",
+  "Jira",
+  "Microsoft Excel",
+  "Microsoft Teams",
+  "Microsoft PowerPoint",
+  "appropriate escalation"
  ],
  "experience": [
   {
@@ -16,8 +27,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -26,13 +37,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello eTeam Inc. hiring team,\n\nI'm applying for the Project Data Management Coordinator (Document Controller) role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help eTeam Inc..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear eTeam Inc. Hiring Team,\n\nI am applying for the Project Data Management Coordinator (Document Controller) role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of experience keeping project information organized, accurate, and current.\n\nAt IDENTOS Inc., I maintained project trackers and reporting documentation covering status, risks, and dependencies, and coordinated projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12. I managed approvals and handoffs between development, QA, and product teams, and delivered fortnightly status reports to product and engineering leadership. As an intern, I compiled weekly Excel status summaries that the team later adopted as its standard, and I kept the Jira board tidy before taking ownership of it, which led to my full-time promotion.\n\nI bring strong attention to detail, sound judgment in escalating issues, and a habit of documenting processes clearly. I work well independently and with cross-functional teams, and I am comfortable with Jira, Microsoft Excel, PowerPoint, and Teams.\n\nI would welcome the chance to support your document management needs and would be glad to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on tracker, reporting, and documentation maintenance with approvals and handoffs. Biggest gaps are the lack of bilingual French ability, formal document control or PDM system experience, and being based in Toronto versus the Montréal on-site requirement (3-4 days/week); no work authorization details are in your data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

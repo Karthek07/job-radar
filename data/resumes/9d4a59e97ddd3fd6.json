@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Action Tracking, Status Reporting & Cross-Functional Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience serving as the central point of coordination for project teams and stakeholders. Coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, maintaining project trackers, status reporting, and documentation of risks, dependencies, and decisions. Skilled at following commitments through, escalating issues with sound judgment, and managing stakeholder expectations.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "point of contact for project questions",
+  "Cross-functional alignment",
+  "expectation management",
+  "process documentation",
+  "appropriate escalation",
+  "Identifying issues",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams",
+  "Intake to completion"
  ],
  "experience": [
   {
@@ -16,8 +27,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +43,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello AtkinsRéalis hiring team,\n\nI'm applying for the Project Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help AtkinsRéalis.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear AtkinsRéalis Hiring Team,\n\nI am excited to apply for the Project Coordinator role supporting your transit programs. As a CAPM-certified coordinator based in Toronto, ON, I enjoy being the central point of coordination that keeps teams, stakeholders, and commitments aligned.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I delivered fortnightly status reports to product and engineering leadership. When issues arose, I escalated appropriately with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, routing requests to the right teams and managing expectations. Earlier, as an intern, I compiled weekly Excel status summaries that the team later adopted as its standard, and I went on to own the project board, which led to a full-time promotion.\n\nI would welcome the chance to bring this same follow-through, attention to detail, and clear communication to your project teams, discipline leads, and clients.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: tracker maintenance, status reporting, stakeholder point-of-contact work, and escalation experience. Biggest gap: no stated transit, engineering/construction, or subcontractor and client-facing experience, and the master data doesn't state work authorization.",
  "keywords_matched": [],
  "keywords_missing": []
 }
