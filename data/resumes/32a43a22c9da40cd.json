@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "Project Coordinator | CAPM-Certified | Cross-Functional Delivery, Status Reporting & Issue Escalation",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers covering status, risks, and dependencies, and resolving a critical Sprint 4 environment blocker with zero delivery impact. Strong in Excel, Jira, and structured problem-solving, with sound judgment to identify issues and escalate appropriately.",
  "skills": [
-  "timelines",
-  "Microsoft Excel",
   "Intake to completion",
   "workflow management",
-  "priorities",
-  "approvals",
+  "timelines",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "expectation management",
+  "onboarding new team members",
+  "Supporting process improvements",
+  "process documentation",
+  "Microsoft Excel",
+  "Jira",
+  "Agile/Scrum",
   "handoffs"
  ],
  "experience": [
@@ -33,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello GiveDirectly hiring team,\n\nI'm applying for the Technical Program Associate or Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help GiveDirectly.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear GiveDirectly hiring team,\n\nI am writing to apply for the Technical Program Associate or Manager role. GiveDirectly's approach of trusting people with cash, and building technology to deliver it at scale, is a mission I would be proud to support. I am based in Toronto, Canada, one of the countries where you can employ candidates.\n\nI am a CAPM-certified Project Coordinator with 2+ years of project management experience. At IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and I resolved a critical Sprint 4 environment blocker with zero delivery impact.\n\nI work comfortably in Excel and Jira, I pay close attention to detail, and I focus on identifying issues early and escalating them with documented business impact. I also helped onboard new team members and was promoted from intern to full-time after taking independent ownership of a project board.\n\nI would welcome the chance to bring this ownership and structured approach to your program launches. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on project management across dev, QA, and product teams, with Excel and Jira skills and issue escalation. Biggest gaps are the 3+ years of experience required (he has about 2+), no Python or scripting, and no data protection or international development experience.",
  "keywords_matched": [
   "timelines",
   "microsoft excel"
