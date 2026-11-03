@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Stakeholder Management & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, dependencies and risks, and at keeping stakeholders aligned through clear status reporting. Proven at identifying issues early and escalating with sound judgment and documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "dependency tracking",
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "process documentation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Raise - find a more meaningful working experience hiring team,\n\nI'm applying for the Transaction & Leasing Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Raise - find a more meaningful working experience.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Raise Hiring Team,\n\nI am writing to apply for the Transaction & Leasing Project Manager contract. I am a CAPM-certified Project Coordinator based in Toronto, ON, with more than two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, handoffs and dependencies. I maintained project trackers and reporting documentation covering status, risks and dependencies, and delivered fortnightly status reports to leadership. I also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams.\n\nI am comfortable identifying issues early and escalating them with sound judgment and documented business impact. For example, I resolved a critical Sprint 4 environment blocker with zero delivery impact. I would bring the same discipline to a portfolio optimization initiative involving multiple stakeholders and moving parts.\n\nI have not worked directly in real estate transactions or leasing, and I would approach that domain with a strong willingness to learn quickly while contributing structured coordination and reporting from day one.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can support this initiative.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is end-to-end coordination, stakeholder management, and status reporting with escalation judgment. Biggest gap is no real estate, leasing, or transaction experience, and the role is likely senior given the $88/hour rate and the Calgary/Edmonton location requirement; work authorization is not in the master data, so it was not mentioned.",
  "keywords_matched": [],
  "keywords_missing": []
 }
