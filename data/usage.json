@@ -15,18 +15,18 @@
   "updated": "2026-10-31T23:22:04+00:00"
  },
  "2026-11": {
-  "ai_resumes": 145,
-  "keyword_resumes": 80,
+  "ai_resumes": 160,
+  "keyword_resumes": 90,
   "edits": 0,
   "prep_sheets": 0,
-  "ai_calls": 145,
-  "input_tokens": 290,
-  "output_tokens": 179069,
-  "cache_read_tokens": 206862,
-  "cache_write_tokens": 172794,
-  "cost_usd": 2.503,
-  "cover_letters": 225,
-  "searches": 9,
-  "updated": "2026-11-04T00:36:30+00:00"
+  "ai_calls": 160,
+  "input_tokens": 320,
+  "output_tokens": 197621,
+  "cache_read_tokens": 227848,
+  "cache_write_tokens": 191989,
+  "cost_usd": 2.7673,
+  "cover_letters": 250,
+  "searches": 10,
+  "updated": "2026-11-04T12:05:35+00:00"
  }
 }
