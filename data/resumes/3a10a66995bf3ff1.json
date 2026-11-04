@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Software Development & QA Delivery | Jira, Agile/Scrum",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience supporting software delivery across development, QA, and product teams. Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers, status reports, and dependency tracking in Jira and Excel. Skilled at identifying issues early, escalating appropriately, and managing stakeholder expectations while working independently.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Project trackers",
+  "status reporting",
+  "Jira",
+  "Agile/Scrum",
+  "Cross-functional alignment",
+  "milestone tracking",
+  "dependency tracking",
   "timelines",
-  "approvals",
-  "handoffs"
+  "workflow management",
+  "Identifying issues",
+  "appropriate escalation",
+  "expectation management",
+  "process documentation",
+  "Supporting process improvements",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -17,8 +29,8 @@
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Select Source International hiring team,\n\nI'm applying for the Software Project Coordinator in Concord, ON L4K 4V8, Canada role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Select Source International.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Select Source International Hiring Team,\n\nI am excited to apply for the Software Project Coordinator position in Concord. I am a CAPM-certified Project Coordinator based in Toronto, and I would bring hands-on experience supporting software delivery across development, QA, and product teams.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. When a critical Sprint 4 environment blocker arose, I identified it early and escalated it with documented business impact, resolving it with zero delivery impact.\n\nI began at IDENTOS as an intern, compiling weekly Excel status summaries that the team later adopted as its standard, and took on independent ownership of the project board, which led to a full-time promotion. I am comfortable working with Jira, Excel, PowerPoint, and Teams, and I work well both independently and with cross-functional partners.\n\nI would welcome the chance to bring my organization, attention to detail, and proactive communication to your team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: direct experience coordinating software dev/QA/product projects with Jira, trackers, and status reporting. Biggest gap: the posting is truncated, so requirements are unclear, and the master data has no explicit work authorization or onsite Concord commute details, plus no stated process-improvement project experience beyond supporting it.",
  "keywords_matched": [],
  "keywords_missing": []
 }
