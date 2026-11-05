@@ -1,14 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Team Coordination, Scheduling and Stakeholder Communication",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating work from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing schedules, priorities, and handoffs, communicating with stakeholders, resolving conflicts constructively, and onboarding new team members. Able to work independently, use sound judgment, and escalate issues appropriately. Note: no sailing, camp, or youth program experience is listed.",
  "skills": [
   "Intake to completion",
   "workflow management",
   "priorities",
   "timelines",
-  "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "onboarding new team members",
+  "status reporting",
+  "milestone tracking",
+  "Identifying issues",
+  "sound judgment",
+  "appropriate escalation",
+  "process documentation",
+  "Supporting process improvements"
  ],
  "experience": [
   {
@@ -26,13 +36,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello All hiring team,\n\nI'm applying for the Sailing Program Head role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help All.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear All Hiring Team,\n\nI am writing to apply for the Sailing Program Head position at YMCA Camp Pine Crest. I am a CAPM-certified Project Coordinator based in Toronto, Ontario, and I am interested in bringing my coordination and team leadership skills to your summer program.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, and handoffs. I acted as the point of contact for stakeholder questions, set clear expectations, and resolved conflicts constructively. When two teams disagreed on story readiness, I facilitated a focused review and reached agreement within the same cycle. I also have experience onboarding new team members and working independently with sound judgment, escalating issues appropriately when needed.\n\nI should be transparent that my background is in project coordination rather than sailing instruction or camp programming, so I would be learning the specifics of your waterfront program. I am organized, dependable, and comfortable keeping a team aligned and a schedule on track. I am available for the seasonal contract and the 6-day work week.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is team coordination, conflict resolution, and onboarding experience; the biggest gap is that this is a sailing/camp leadership role and the master data shows no sailing credentials, certifications (e.g., instructor or lifeguard), or youth program experience. Also, work authorization is not in your data, so it was not mentioned, and the summary and cover letter state the gap openly",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Team Coordination, Communication & Onboarding",
+ "summary": "CAPM-certified Project Coordinator with 2+ years coordinating cross-functional teams of 8 to 12 across 25+ consecutive cycles. Skilled at managing priorities, timelines and handoffs, onboarding new team members, resolving conflicts constructively, and escalating issues with sound judgment. Brings a collaborative, detail-oriented approach to team leadership, though no direct ropes course or camp experience.",
  "skills": [
-  "Intake to completion",
+  "Cross-functional alignment",
+  "onboarding new team members",
+  "expectation management",
+  "appropriate escalation",
+  "sound judgment",
+  "Identifying issues",
   "workflow management",
   "priorities",
   "timelines",
-  "approvals",
-  "handoffs"
+  "handoffs",
+  "point of contact for project questions",
+  "status reporting",
+  "process documentation",
+  "Supporting process improvements",
+  "dependency tracking",
+  "Agile/Scrum"
  ],
  "experience": [
   {
@@ -26,13 +36,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello All hiring team,\n\nI'm applying for the Ropes Program Head role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help All.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear All hiring team,\n\nI am writing to apply for the Ropes Program Head position at YMCA Camp Pine Crest. I am a CAPM-certified Project Coordinator based in Toronto, Ontario, with over two years of experience coordinating teams, managing priorities and keeping people aligned.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I acted as the point of contact for questions, managed expectations, and resolved conflicts constructively. When two teams disagreed on story readiness, I facilitated a focused review and reached agreement within the same cycle. I also identified issues early and escalated them with sound judgment, which I understand is essential in a safety-focused environment like a ropes program.\n\nI began as an intern, took on independent ownership of a project board, and was promoted to a full-time role. That path reflects my reliability, initiative and willingness to learn quickly.\n\nI should be transparent that I do not have direct ropes course or camp programming experience. I would bring strong organization, clear communication, a collaborative approach to supporting and onboarding team members, and a commitment to quality. I would welcome the chance to discuss how I can contribute to your summer program.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is team coordination, conflict resolution, onboarding and sound judgment on escalation. Biggest gap is that the role requires ropes course/challenge facilitation, safety certifications and camp experience, none of which appear in your background, so this is a significant stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }
