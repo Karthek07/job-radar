@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals, Handoffs & Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, and stakeholder expectations, with sound judgment in identifying issues and escalating appropriately. Maintains trackers covering status, risks, and dependencies. Brings project management coordination skills, though not direct civil construction field experience.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "workflow management",
+  "process documentation",
+  "Microsoft Excel",
+  "Hybrid Delivery"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Landmark Solutions hiring team,\n\nI'm applying for the Civil Construction Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Landmark Solutions.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Landmark Solutions hiring team,\n\nI am writing to apply for the Civil Construction Project Manager role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of project management experience, and I am drawn to Landmark's focus on quality work and practical delivery.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and I identified issues early and escalated them with documented business impact. I also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams.\n\nI want to be direct: my experience is in software project delivery, not civil construction, and I do not have field experience with bridges or similar infrastructure. What I bring is disciplined coordination, clear reporting, sound judgment, and a collaborative approach to resolving conflicts, along with a Post Graduate Diploma in Project Management. I would welcome the chance to learn your portfolio and contribute as Landmark grows.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination, stakeholder management, and escalation experience with a CAPM credential. The biggest gap is the lack of any civil construction experience, which this role explicitly requires, so it is likely a stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }

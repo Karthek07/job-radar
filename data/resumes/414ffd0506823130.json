@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Scheduling, Risk & Stakeholder Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Managed workflows, priorities, timelines, approvals, and handoffs across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Maintained project trackers covering status, risks, and dependencies, and escalated issues early with documented business impact. Based in Toronto, ON, and seeking to bring strong coordination and stakeholder communication to PCL's project teams.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "expectation management",
+  "status reporting",
+  "Project trackers",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "workflow management",
+  "process documentation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "point of contact for project questions"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello PCL Construction hiring team,\n\nI'm applying for the construction project manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help PCL Construction.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear PCL Construction hiring team,\n\nI am writing to apply for the Construction Project Manager position in Calgary. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience coordinating work from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and I escalated issues early with documented business impact. That included resolving a critical Sprint 4 environment blocker with zero delivery impact. I also served as the point of contact for stakeholder questions and reported progress to leadership through fortnightly status reports.\n\nI should be transparent that my experience is in software project delivery rather than construction. The fundamentals, however, carry over: disciplined scheduling, clear communication between teams, early risk identification, and managing stakeholder expectations. I hold a Post Graduate Diploma in Project Management and am eager to apply these skills in a construction setting and learn from PCL's teams.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your core coordination, tracking, risk escalation and stakeholder communication experience plus CAPM. The biggest gap is the lack of any construction industry experience, and this role is titled Project Manager while the posted pay range suggests it may span levels, so confirm the seniority and any work authorization requirements for Alberta, since none are in your data.",
  "keywords_matched": [],
  "keywords_missing": []
 }
