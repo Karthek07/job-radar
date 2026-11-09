@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Risk & Escalation, Stakeholder Management",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, dependencies, and handoffs, maintaining trackers that cover status, risks, and dependencies, and escalating issues with documented business impact. Experienced in managing stakeholder expectations and reporting progress to leadership. Eager to grow into program-level delivery.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "Project trackers",
+  "status reporting",
+  "Identifying issues",
+  "appropriate escalation",
+  "point of contact for project questions",
+  "process documentation",
+  "Microsoft Excel",
+  "Hybrid Delivery",
+  "Jira"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Spark Power hiring team,\n\nI'm applying for the Program Manager, Major Projects. role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Spark Power.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Spark Power Hiring Team,\n\nI am writing to apply for the Program Manager, Major Projects role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of experience coordinating projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated work across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. When a critical Sprint 4 environment blocker arose, I identified it early and escalated it with documented business impact, resolving it with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. I began as an intern, took independent ownership of the project board, and was promoted to a full-time role.\n\nI recognize that Spark Power's major projects in high voltage and low voltage electrical infrastructure are larger and more complex than what I have managed to date. I bring disciplined tracking, sound judgment, and clear communication, and I am eager to grow into program-level delivery with your team.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match: end-to-end coordination, risk and dependency tracking, escalation, and stakeholder reporting. Biggest gap: no electrical infrastructure, construction, estimating, or budget/large-program leadership experience, and the role is senior (Edmonton-based, while you are in Toronto), so it is a significant stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }
