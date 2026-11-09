@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Process Improvement & Stakeholder Alignment",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience turning priorities into delivered work across development, QA, product, and operations teams. Coordinated projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12, maintaining trackers covering status, risks, and dependencies. Skilled at stakeholder expectation management, process documentation, and escalating issues with documented business impact.",
  "skills": [
-  "priorities",
+  "Cross-functional alignment",
   "Intake to completion",
-  "workflow management",
-  "timelines",
-  "approvals",
-  "handoffs"
+  "dependency tracking",
+  "Supporting process improvements",
+  "process documentation",
+  "expectation management",
+  "status reporting",
+  "Project trackers",
+  "milestone tracking",
+  "appropriate escalation",
+  "Identifying issues",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "approvals"
  ],
  "experience": [
   {
@@ -26,13 +37,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Proslide Technology hiring team,\n\nI'm applying for the Business Systems Program Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Proslide Technology.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Proslide Technology Hiring Team,\n\nI am writing to apply for the Business Systems Program Manager role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience, and I am drawn to a position that connects business priorities with technology delivery.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across 25+ consecutive cycles, working with a cross-functional team of 8 to 12 spanning development, QA, and product. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports. When a critical Sprint 4 environment blocker emerged, I escalated it with documented business impact and it was resolved with zero delivery impact.\n\nI am comfortable acting as the point of contact for stakeholder questions, managing expectations, and routing requests to the right teams. I also began as an intern, took on independent ownership of a project board, and was promoted to a full-time role, which reflects the initiative and accountability I would bring to your business systems initiatives.\n\nI would welcome the chance to discuss how I can support Proslide Technology's process improvements and system enhancements.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination, stakeholder management, and dependency/status tracking across dev, QA, and product. Biggest gap is hands-on experience with business systems (ERP/CRM), vendor management, integrations, and the senior program management scope, plus no stated work authorization or Ottawa location in your data.",
  "keywords_matched": [
   "priorities"
  ],

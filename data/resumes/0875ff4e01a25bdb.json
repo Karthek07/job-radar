@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Stakeholder Communication & Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams. Skilled at managing timelines, approvals, risks, and dependencies, and at keeping stakeholders informed through clear status reporting. Strong judgment in identifying issues and escalating appropriately, with a commitment to quality and attention to detail. Eager to apply these project management foundations to environment and land projects.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "status reporting",
+  "Project trackers",
+  "expectation management",
+  "point of contact for project questions",
+  "Cross-functional alignment",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "process documentation",
   "approvals",
-  "handoffs"
+  "Agile/Scrum",
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Canacre hiring team,\n\nI'm applying for the Environmental Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Canacre.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Canacre Hiring Team,\n\nI am writing to apply for the Environmental Project Manager role. Canacre's focus on leadership across the project lifecycle and on building collaborative relationships with stakeholders closely matches how I approach project work.\n\nI am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience. At IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs. I maintained project trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. When issues arose, I escalated appropriately with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. I hold a Post Graduate Diploma in Project Management from Algoma University.\n\nI should be transparent that my experience is in technology project delivery rather than environmental or land services. I would bring strong organization, sound judgment, and a commitment to quality, and I am eager to learn the regulatory and technical side of your work. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, tracking, and reporting across the full project lifecycle with CAPM certification. The biggest gap is no environmental, land, or regulatory experience, and the role is likely a full project manager level, above his coordinator experience.",
  "keywords_matched": [],
  "keywords_missing": []
 }
