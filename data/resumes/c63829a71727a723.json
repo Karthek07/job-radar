@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Multi-Project Delivery, Timelines, Stakeholder Coordination, Jira & Excel",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience advancing multiple projects at once, from intake through completion. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. Comfortable with technology tools such as Jira, Excel, and Teams, with strong stakeholder communication and escalation judgment. No direct construction or disaster recovery experience yet, but a strong foundation in project coordination.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "priorities",
+  "milestone tracking",
+  "dependency tracking",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "status reporting",
+  "Project trackers",
+  "appropriate escalation",
+  "Jira",
+  "Microsoft Excel",
+  "Microsoft Teams",
+  "Identifying issues"
  ],
  "experience": [
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello NexWav hiring team,\n\nI'm applying for the Project Manager, Disaster Recovery role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help NexWav.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear NexWav hiring team,\n\nI am writing to apply for the Project Manager, Disaster Recovery role in Greater Montréal. I am a CAPM-certified Project Coordinator based in Toronto, ON, and your need for someone who is comfortable with technology and can advance multiple files at once matches how I have worked.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. I maintained project trackers covering status, risks, and dependencies, and escalated issues early with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. I started as an intern, took independent ownership of the project board, and was promoted to a full-time role.\n\nI should be upfront that my experience is in technology project coordination rather than construction or disaster recovery. I would bring strong organization, reliable follow-through, and a willingness to learn your sector quickly. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is handling many parallel workstreams with tracking, stakeholder communication, and tool fluency (Jira, Excel). Biggest gap is no construction, insurance, or disaster recovery experience, and he is based in Toronto while the role is in Montréal (work authorization not in the data).",
  "keywords_matched": [],
  "keywords_missing": []
 }

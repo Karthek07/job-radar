@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Agile/Scrum & Hybrid, Jira",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, product, and operations teams. Coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, maintaining trackers covering status, risks, and dependencies. Skilled at stakeholder expectation management, status reporting, and escalating issues with sound judgment, using Jira, Excel, and Agile/Scrum and hybrid delivery.",
  "skills": [
   "Intake to completion",
+  "Cross-functional alignment",
   "workflow management",
-  "priorities",
   "timelines",
-  "approvals",
-  "handoffs"
+  "dependency tracking",
+  "status reporting",
+  "Project trackers",
+  "milestone tracking",
+  "expectation management",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "Supporting process improvements",
+  "Jira",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Microsoft Excel",
+  "approvals"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Price Industries hiring team,\n\nI'm applying for the Business Systems - Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Price Industries.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Price Industries Hiring Team,\n\nI am writing to apply for the Business Systems Project Manager role. Price's commitment to first-class service, reliable delivery, and knowledgeable follow-up reflects the way I approach project coordination, and I would value the chance to contribute to your business systems work.\n\nI am a CAPM-certified Project Coordinator with 2+ years of project management experience at IDENTOS Inc., where I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I managed workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams, and kept trackers current on status, risks, and dependencies. When issues arose, I escalated them with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managed expectations, and delivered fortnightly status reports to product and engineering leadership. I am comfortable working in Jira, Excel, and Agile/Scrum and hybrid delivery environments.\n\nI am based in Toronto, ON. I would welcome the opportunity to discuss how I can support Price Industries' business systems projects.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional project coordination with tracking, stakeholder reporting, and escalation experience. The biggest gap is that the posting is for a Project Manager in Winnipeg with likely ERP/business systems experience, which isn't in your data, and you're based in Toronto, so relocation would need addressing.",
  "keywords_matched": [],
  "keywords_missing": []
 }
