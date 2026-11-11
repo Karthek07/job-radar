@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Status Reporting & Escalation | Agile/Hybrid",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, product, and operations teams. Coordinated delivery across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, approvals, timelines, and handoffs. Maintained trackers covering status, risks, and dependencies, and escalated issues with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact. Experienced in Agile/Scrum and hybrid delivery using Jira.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
-  "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "timelines",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "Project trackers",
+  "status reporting",
+  "appropriate escalation",
+  "Identifying issues",
+  "milestone tracking",
+  "process documentation",
+  "Supporting process improvements",
+  "Jira",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "expectation management"
  ],
  "experience": [
   {
@@ -17,8 +29,8 @@
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Amicis Global hiring team,\n\nI'm applying for the Project Manager/Leader - Senior in Toronto, ON M5V 3C6. ( 3 days On-site) Hybrid role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Amicis Global.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Amicis Global hiring team,\n\nI am writing to apply for the Project Manager/Leader - Senior role in Toronto. I am based in Toronto, ON, and the hybrid schedule with three days on-site suits me.\n\nI am a CAPM-certified Project Coordinator with 2+ years of project management experience. At IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports.\n\nI am comfortable identifying issues early and escalating them with documented business impact. In one case this meant resolving a critical Sprint 4 environment blocker with zero delivery impact. I also facilitated agreement between development and QA on story readiness within the same cycle.\n\nI have a Post Graduate Diploma in Project Management and a Bachelor of Computer Applications, and I work daily in Jira within Agile/Scrum and hybrid delivery. I recognize this role calls for deeper release and change management experience than I currently have, and I would bring strong coordination discipline and a drive to learn quickly.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional delivery coordination, risk/dependency tracking, and escalation in Agile/hybrid environments. The biggest gap is the 10+ years of experience and the senior-level Release/Change Management background the posting requires; he has 2+ years and no stated release management experience.",
  "keywords_matched": [],
  "keywords_missing": []
 }

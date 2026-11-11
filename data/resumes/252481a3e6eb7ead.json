@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Program Operations, Workflow & Stakeholder Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating work from intake through completion across cross-functional teams. Coordinated projects across 25+ consecutive cycles with a team of 8 to 12, managing workflows, priorities, timelines, approvals, and handoffs. Skilled at status reporting, risk and dependency tracking, stakeholder expectation management, and appropriate escalation, with a commitment to quality and attention to detail.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
+  "Cross-functional alignment",
+  "expectation management",
+  "status reporting",
   "timelines",
+  "priorities",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Project trackers",
+  "process documentation",
+  "milestone tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "dependency tracking",
+  "Supporting process improvements",
+  "onboarding new team members",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello SickKids hiring team,\n\nI'm applying for the health program operations manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help SickKids.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear SickKids Hiring Team,\n\nI am writing to apply for the Health Program Operations Manager position. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience coordinating work from intake through completion across cross-functional teams.\n\nAt IDENTOS Inc., I coordinated projects across 25+ consecutive cycles with a team of 8 to 12, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I escalated issues early with documented business impact. I also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams, and reported progress to leadership through fortnightly status reports.\n\nI began at IDENTOS as an intern and earned a full-time promotion after taking independent ownership of a project board. I bring strong attention to detail, sound judgment, and a commitment to quality, and I would welcome the chance to bring that approach to SickKids' program operations. I have not worked in a healthcare setting, but I am eager to learn and contribute.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your cross-functional coordination, stakeholder management, and status reporting experience. The biggest gap is that this is a manager-level role in healthcare, and you have no healthcare or people/budget management experience listed, so it is a stretch. Work authorization isn't in your data, so it was left out of the letter.",
  "keywords_matched": [],
  "keywords_missing": []
 }
