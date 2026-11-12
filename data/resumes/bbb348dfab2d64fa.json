@@ -1,14 +1,24 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Program Coordination, Reporting & Escalation",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating work from intake through completion across cross-functional teams. Experienced in maintaining trackers and reporting documentation, identifying issues early, and escalating appropriately with sound judgment and documented business impact. Acts as a trusted point of contact for stakeholder questions, manages expectations, and reports progress to leadership through regular status reports. Strong attention to detail and a commitment to quality.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
-  "timelines",
+  "point of contact for project questions",
+  "expectation management",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "status reporting",
+  "Project trackers",
+  "process documentation",
+  "Cross-functional alignment",
+  "Supporting process improvements",
+  "milestone tracking",
+  "dependency tracking",
   "approvals",
-  "handoffs"
+  "onboarding new team members"
  ],
  "experience": [
   {
@@ -32,7 +42,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello WSP USA hiring team,\n\nI'm applying for the Manager, Ethics and Integrity Program role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help WSP USA.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear WSP USA Hiring Team,\n\nI am writing to apply for the Manager, Ethics and Integrity Program role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience, and I am drawn to a program that strengthens how a global organization acts on its values.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles. I maintained trackers and reporting documentation covering status, risks, and dependencies, and I identified issues early and escalated them appropriately, with sound judgment and documented business impact. I also served as the point of contact for stakeholder questions, managed expectations, and reported progress to leadership through fortnightly status reports.\n\nWhen colleagues disagreed on readiness, I facilitated a focused review and reached agreement within the same cycle. I bring discretion, attention to detail, and a steady approach to working with people across functions.\n\nI recognize that this role calls for deeper ethics and compliance program experience than I have today. I would bring strong coordination, reporting, and escalation skills, along with a genuine willingness to learn quickly. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his experience with escalation, stakeholder communication, and leadership reporting. The biggest gap is that he has no ethics, compliance, investigations, or program management experience at the manager level, so this is a significant stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Approvals & Stakeholder Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Manages timelines, approvals, handoffs, and priorities while keeping trackers and status reporting current. Acts as a trusted point of contact for stakeholders, identifies issues early, and escalates appropriately. Based in Toronto, ON.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Kasian Architecture Interior Design and Planning hiring team,\n\nI'm applying for the Senior Project Architect role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Kasian Architecture Interior Design and Planning.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Kasian Architecture Interior Design and Planning hiring team,\n\nI am writing to express my interest in the Senior Project Architect position in Toronto. I should be upfront: my background is in project coordination rather than architectural design, and I am not a licensed architect. I am applying because I believe the coordination side of delivering complex projects is where I can contribute, and I would value your view on whether it fits.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, priorities, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and I escalated issues early with documented business impact. I also served as the point of contact for stakeholder questions, which taught me to manage expectations and route requests to the right people.\n\nI hold a CAPM certification from PMI and a Post Graduate Diploma in Project Management from Algoma University. I am based in Toronto and would welcome the chance to discuss how my coordination skills could support your teams.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his cross-functional coordination, approvals, and stakeholder management experience. The biggest gap is that this is a Senior Project Architect role requiring architectural licensure and design experience, which he does not have, so it is a poor fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Handoffs & Escalation | Dev, QA, Product",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating work from intake through completion across development, QA, and product teams. Coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing approvals, timelines, handoffs, and dependencies. Maintained trackers covering status, risks, and dependencies, and escalated issues with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact. Experienced in Jira and Agile/Scrum delivery.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
-  "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "timelines",
+  "milestone tracking",
+  "appropriate escalation",
+  "Identifying issues",
+  "status reporting",
+  "Project trackers",
+  "workflow management",
+  "Jira",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "process documentation",
+  "expectation management"
  ],
  "experience": [
   {
@@ -16,9 +27,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -32,7 +43,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Cognizant Technology Solutions Corporation hiring team,\n\nI'm applying for the Salesforce Release Engineer role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Cognizant Technology Solutions Corporation.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Cognizant Technology Solutions Corporation Hiring Team,\n\nI am writing to apply for the Salesforce Release Engineer position in Toronto. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of experience coordinating work from intake through completion across development, QA, and product teams.\n\nAt IDENTOS Inc., I coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing approvals, timelines, handoffs, and dependencies. I maintained trackers covering status, risks, and dependencies, and I escalated issues with documented business impact. This included resolving a critical Sprint 4 environment blocker with zero delivery impact. I also reported progress to product and engineering leadership through fortnightly status reports and facilitated agreement between development and QA on story readiness within the same cycle.\n\nI understand this role requires coordinating releases across multiple teams while keeping governance and production readiness on track. I do not have hands-on experience with Salesforce, MuleSoft, or nCino, but I bring strong coordination, communication, and escalation skills and I am keen to learn these platforms.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute to your delivery team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination of handoffs, approvals, dependencies, and escalation across dev, QA, and product teams over 25+ cycles. Biggest gap is no Salesforce, MuleSoft, nCino, CI/CD, or release/deployment management experience, which this role centers on.",
  "keywords_matched": [],
  "keywords_missing": []
 }
