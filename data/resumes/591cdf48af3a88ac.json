@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Facilitation, Coordination & Stakeholder Support",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating work from intake through completion and supporting cross-functional teams of 8 to 12 across 25+ consecutive cycles. Skilled at facilitating communication, resolving conflicts constructively, and acting as a point of contact for questions. Experienced in onboarding new team members and keeping detailed documentation, with a collaborative, quality-focused approach to supporting participants and stakeholders.",
  "skills": [
+  "point of contact for project questions",
+  "Cross-functional alignment",
+  "expectation management",
+  "onboarding new team members",
   "Intake to completion",
   "workflow management",
-  "priorities",
-  "timelines",
+  "status reporting",
+  "process documentation",
+  "handoffs",
   "approvals",
-  "handoffs"
+  "timelines",
+  "priorities",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "Microsoft Excel",
+  "Microsoft Teams",
+  "Supporting process improvements"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Visions of Science hiring team,\n\nI'm applying for the Program Facilitator, Financial Aid & Scholarships (Part-Time) role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Visions of Science.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Visions of Science Hiring Team,\n\nI am writing to apply for the Program Facilitator, Financial Aid & Scholarships role. I am a CAPM-certified Project Coordinator based in Toronto, and I would welcome the chance to support your programs and the people they serve.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I acted as the point of contact for stakeholder questions, managed expectations, and made sure requests were routed to the right teams. When development and QA disagreed on story readiness, I facilitated a focused review of acceptance criteria and reached agreement within the same cycle. I take the same constructive, collaborative approach to resolving conflict in any group setting.\n\nI also kept project trackers and documentation accurate, and I identified issues early and escalated them appropriately. That attention to detail and sound judgment would serve well in a role involving financial aid and scholarship processes, alongside facilitation and prep work.\n\nThank you for considering my application. I would be glad to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the stakeholder point-of-contact work, conflict resolution and cross-functional facilitation at IDENTOS. The biggest gap is that there is no youth coaching, education, or financial aid/scholarship experience in the master data, and no information on Saturday and evening availability or work authorization.",
  "keywords_matched": [],
  "keywords_missing": []
 }

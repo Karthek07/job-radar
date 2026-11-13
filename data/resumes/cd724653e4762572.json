@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Status Reporting & Stakeholder Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience supporting projects from intake through completion, keeping work on time and on track. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, and handoffs between teams. Maintained project trackers covering status, risks, and dependencies, and escalated issues early with documented business impact. Strong communicator who serves as a point of contact for stakeholders and manages expectations. Based in Toronto, ON.",
  "skills": [
   "Intake to completion",
+  "timelines",
+  "milestone tracking",
+  "approvals",
+  "handoffs",
+  "Cross-functional alignment",
+  "Project trackers",
+  "status reporting",
+  "dependency tracking",
+  "expectation management",
+  "point of contact for project questions",
+  "Identifying issues",
+  "appropriate escalation",
+  "process documentation",
   "workflow management",
   "priorities",
-  "timelines",
-  "approvals",
-  "handoffs"
+  "Microsoft Excel",
+  "Jira"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello ITC Construction hiring team,\n\nI'm applying for the Project Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help ITC Construction.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear ITC Construction Hiring Team,\n\nI am writing to apply for the Project Coordinator position at ITC Construction. I am a CAPM-certified Project Coordinator with over two years of experience coordinating projects from intake through completion, and I would welcome the chance to support your project teams in delivering work on time and to a high standard.\n\nAt IDENTOS Inc., I coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and I reported progress to leadership through fortnightly status reports. When issues arose, I escalated them early with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managed expectations, and made sure requests reached the right teams. I know that coordinating clients, subcontractors, and internal teams demands the same organization, clear communication, and attention to detail.\n\nI am currently based in Toronto, ON. I have not included details on work authorization, and I am happy to discuss relocation to Vancouver and my availability. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination core: trackers, timelines, approvals, stakeholder communication, and escalation, plus CAPM. Biggest gap is no construction industry experience, and no budget, subcontractor, or client-facing experience in the master data; he is also based in Toronto while the role is in Vancouver.",
  "keywords_matched": [],
  "keywords_missing": []
 }

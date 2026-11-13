@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Stakeholder Management & Status Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience supporting multiple projects simultaneously and managing many stakeholders. Coordinated work from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, with strong tracking, dependency management, and reporting. Skilled at identifying issues early, escalating appropriately, and managing stakeholder expectations in busy, high-visibility environments.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "dependency tracking",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "Identifying issues",
+  "appropriate escalation",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "process documentation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams",
+  "Jira"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello CYNET SYSTEMS hiring team,\n\nI'm applying for the Project Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help CYNET SYSTEMS.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear CYNET SYSTEMS Hiring Team,\n\nI am writing to apply for the Project Coordinator position supporting your client's IT infrastructure and technical coordination across multiple capital construction and renovation projects. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of project management experience.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and I acted as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. I also reported progress to product and engineering leadership through fortnightly status reports.\n\nI identify issues early and escalate them appropriately, including resolving a critical Sprint 4 environment blocker with zero delivery impact. I began as a Project Coordinator Intern and earned a full-time role after taking independent ownership of a project board.\n\nI would welcome the chance to bring this organized, stakeholder-focused approach to your client's busy, high-visibility projects. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: stakeholder management, multi-stakeholder tracking, status reporting and escalation, plus CAPM. Biggest gap: no construction or IT infrastructure project experience, and the master data doesn't state work authorization or Regina relocation, so confirm both before applying.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines & Stakeholder Communication",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. Maintains project trackers and status reporting covering risks and dependencies, and escalates issues with sound judgment and documented business impact.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "priorities",
+  "Cross-functional alignment",
+  "dependency tracking",
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "expectation management",
+  "appropriate escalation",
+  "Identifying issues",
+  "process documentation",
+  "Microsoft Excel",
+  "Agile/Scrum",
+  "Jira"
  ],
  "experience": [
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Acmé Décors inc. hiring team,\n\nI'm applying for the engineering service project manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Acmé Décors inc..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Acmé Décors inc. hiring team,\n\nI am writing to apply for the Engineering Service Project Manager position in Saint-Mathieu-de-Beloeil. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience coordinating work from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports. When a critical Sprint 4 environment blocker arose, I escalated with documented business impact and helped resolve it with zero delivery impact.\n\nI also serve as a reliable point of contact for stakeholder questions, manage expectations, and resolve disagreements constructively, such as facilitating a review of acceptance criteria that brought development and QA to agreement within the same cycle.\n\nI would welcome the chance to bring this structured, detail-oriented approach to your engineering projects and discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your cross-functional coordination with engineering-oriented teams, tracking timelines, dependencies, and escalations. Biggest gap is that the posting is an on-site engineering service/manufacturing role in Quebec with no stated French or industry experience in your data, and your work authorization is not listed in your profile.",
  "keywords_matched": [],
  "keywords_missing": []
 }
