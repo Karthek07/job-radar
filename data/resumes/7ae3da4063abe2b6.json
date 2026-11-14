@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Intake-to-Completion Execution, Tracking & Cross-Team Handoffs",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience managing projects from intake through completion, coordinating priorities, timelines, approvals, and handoffs across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Serves as the point of contact for stakeholder questions, keeps trackers and status reporting accurate, and escalates issues early with documented business impact. Detail-oriented and service-minded, ready to support a sales team by owning project execution.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
+  "handoffs",
   "timelines",
+  "priorities",
   "approvals",
-  "handoffs"
+  "point of contact for project questions",
+  "Cross-functional alignment",
+  "expectation management",
+  "Project trackers",
+  "status reporting",
+  "milestone tracking",
+  "dependency tracking",
+  "appropriate escalation",
+  "process documentation",
+  "Microsoft Excel",
+  "Identifying issues",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Salit Steel hiring team,\n\nI'm applying for the Contractor Sales (CTS) Project Administrator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Salit Steel.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Salit Steel Hiring Team,\n\nI am writing to apply for the Contractor Sales (CTS) Project Administrator role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with more than two years of experience managing projects from intake through completion, and I would welcome the chance to be the execution lead that lets your sales team focus on selling.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs between teams. I was the point of contact for stakeholder questions, made sure requests reached the right people, and kept trackers and fortnightly status reports current so leadership always knew where projects stood. When issues came up, I flagged them early and escalated them with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI began at IDENTOS as an intern, took on independent ownership of the project board, and was promoted to a full-time role. That path reflects the reliability and attention to detail I would bring to your CTS team, from job setup through to completion.\n\nThank you for your consideration. I would be glad to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: end-to-end coordination from intake to completion, stakeholder point-of-contact work, and tracking/escalation discipline. Biggest gap: no steel, fabrication, installation, or contractor sales experience, and the role is based in Gormley (you're in Toronto) with no work authorization info in your data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

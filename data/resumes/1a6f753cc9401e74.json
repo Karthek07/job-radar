@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Schedules, Trackers, Approvals & Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience keeping projects organized and on track from intake through completion. Coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, maintaining trackers, timelines, approvals and status reporting for leadership. Acts as a reliable point of contact, identifies issues early and escalates appropriately. Based in Toronto, ON, and eager to support Project Managers and technical staff on infrastructure projects.",
  "skills": [
   "Intake to completion",
+  "timelines",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "approvals",
+  "handoffs",
+  "dependency tracking",
+  "Cross-functional alignment",
   "workflow management",
   "priorities",
-  "timelines",
-  "approvals",
-  "handoffs"
+  "point of contact for project questions",
+  "expectation management",
+  "appropriate escalation",
+  "Microsoft Excel",
+  "Microsoft PowerPoint",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello EXP hiring team,\n\nI'm applying for the Project Coordinator – Infrastructure role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help EXP.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear EXP Hiring Team,\n\nI am excited to apply for the Project Coordinator – Infrastructure role in Fredericton. As a CAPM-certified Project Coordinator based in Toronto, ON, I enjoy the hands-on work of keeping projects organized and on track, which is what this role centres on.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I managed timelines, approvals and handoffs, maintained project trackers and reporting documentation covering status, risks and dependencies, and delivered fortnightly status reports to leadership. I was the point of contact for stakeholder questions and made sure requests reached the right teams. When a critical Sprint 4 environment blocker arose, I escalated it with documented business impact and it was resolved with zero delivery impact.\n\nI began at IDENTOS as an intern, compiling weekly Excel status summaries that the team later adopted as its standard, and earned a full-time role by taking independent ownership of the project board. I would bring the same organization, attention to detail and collaborative approach to supporting your Project Managers and technical staff.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute to the Fredericton Infrastructure team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: end-to-end coordination, trackers, status reporting and stakeholder communication with a CAPM credential. Biggest gap: no infrastructure/engineering industry experience and no listed experience with budgets, invoicing or proposals, plus relocation to Fredericton (work authorization isn't in your data, so address it if asked).",
  "keywords_matched": [],
  "keywords_missing": []
 }
