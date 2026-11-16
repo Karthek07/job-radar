@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery across Development, QA & Product | Agile/Scrum",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, dependencies, approvals, and handoffs. Maintained project trackers covering status, risks, and dependencies, and escalated issues early with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact. Experienced in Agile/Scrum and Jira.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "milestone tracking",
+  "dependency tracking",
   "timelines",
+  "status reporting",
+  "Project trackers",
+  "workflow management",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Identifying issues",
+  "appropriate escalation",
+  "expectation management",
+  "Microsoft Excel",
+  "process documentation"
  ],
  "experience": [
   {
@@ -17,8 +29,8 @@
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams."
    ]
   },
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello PML Sound International hiring team,\n\nI'm applying for the Technical Project Manager - Embedded Software role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help PML Sound International.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear PML Sound International Hiring Team,\n\nI am writing to apply for the Technical Project Manager – Embedded Software role in your Ottawa R&D department. I am a CAPM-certified Project Coordinator based in Toronto, with over two years of experience coordinating projects from intake through completion across development, QA, and product teams.\n\nAt IDENTOS Inc., I coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports. When a critical Sprint 4 environment blocker arose, I escalated with documented business impact and it was resolved with zero delivery impact. I also helped development and QA reach agreement on story readiness within the same cycle by facilitating a review of acceptance criteria.\n\nI work in Agile/Scrum and Jira environments and bring strong attention to detail, sound judgment, and a habit of surfacing issues early. I do not have direct embedded software or firmware project management experience, but I am eager to grow into the role and bring disciplined coordination to your engineering teams.\n\nThank you for your consideration. I would welcome the chance to speak with you.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional dev/QA/product coordination with Agile/Scrum, risk and dependency tracking, and escalation. Biggest gap is the lack of embedded software/firmware or hardware project experience and the seniority gap for a full Technical Project Manager role (plus relocation to Ottawa from Toronto).",
  "keywords_matched": [],
  "keywords_missing": []
 }

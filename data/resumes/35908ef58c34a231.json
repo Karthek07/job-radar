@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Risk & Stakeholder Management",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers covering status, risks, and dependencies, and escalating issues early with documented business impact. Experienced in stakeholder communication, milestone tracking, and Agile/Scrum and hybrid delivery, and eager to grow toward leading complex implementations.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
+  "Cross-functional alignment",
   "timelines",
+  "milestone tracking",
+  "dependency tracking",
+  "status reporting",
+  "expectation management",
+  "appropriate escalation",
+  "Identifying issues",
+  "Project trackers",
+  "workflow management",
+  "handoffs",
   "approvals",
-  "handoffs"
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Jira",
+  "Microsoft Excel",
+  "process documentation"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Jesta I.S. hiring team,\n\nI'm applying for the Senior Project Manager - ERP Implementations | Gestionnaire de projets senior - Implantations ERP role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Jesta I.S..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Jesta I.S. hiring team,\n\nI am writing to apply for the Senior Project Manager - ERP Implementations role in Montréal. Jesta's work supporting retailers, wholesalers, and brand manufacturers through Vision Suite and FarsightIQ, and your expansion of Professional Services, is a team I would be glad to contribute to.\n\nI am a CAPM-certified Project Coordinator with 2+ years of project management experience. At IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and I resolved a critical Sprint 4 environment blocker with zero delivery impact. I also served as the point of contact for stakeholder questions and delivered fortnightly status reports to product and engineering leadership.\n\nI want to be transparent that I have not yet led ERP implementations, and this posting is a step above my current experience. What I can offer is disciplined coordination, clear communication, sound judgment in escalating issues, and a strong drive to learn quickly. I am based in Toronto, ON, and would welcome the chance to discuss how I can contribute to your delivery teams.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination, status reporting, and risk/dependency tracking with stakeholder management. Biggest gap is that this is a senior role requiring ERP implementation leadership and likely client-facing experience, plus possible French-language requirements, none of which are in your background.",
  "keywords_matched": [],
  "keywords_missing": []
 }
