@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Dependency Tracking & Stakeholder Reporting",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience integrating development, QA, and product teams into coherent delivery plans. Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, tracking status, risks, and dependencies and escalating issues with sound judgment. Experienced in fortnightly leadership reporting and stakeholder expectation management in Agile/Scrum and hybrid delivery environments.",
  "skills": [
+  "Cross-functional alignment",
+  "dependency tracking",
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
-  "approvals",
-  "handoffs"
+  "handoffs",
+  "expectation management",
+  "appropriate escalation",
+  "Identifying issues",
+  "process documentation",
+  "Hybrid Delivery",
+  "Agile/Scrum",
+  "Jira",
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello E&P Consulting hiring team,\n\nI'm applying for the Project Manager SAP Data role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help E&P Consulting.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear E&P Consulting Hiring Team,\n\nI am writing to apply for the Project Manager SAP Data role supporting your SAP S/4 transformation programme. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of project management experience, and I am drawn to the integrator role this position plays between technology and business teams.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports. When issues arose, I escalated appropriately with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI am comfortable acting as the point of contact for stakeholder questions, managing expectations, and bringing disagreements to constructive agreement. I would bring the same structure and attention to detail to a coherent data delivery plan. I do not have hands-on SAP or data migration experience, but I am a quick, disciplined learner and would welcome the chance to discuss how I can support your programme.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination, dependency/risk tracking, and leadership status reporting. The biggest gap is no SAP S/4, RISE, or data/analytics/AI delivery experience, and the role is senior (Delivery Manager level) versus his coordinator background; work authorization isn't in the data, so it was left out of the letter.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Release & Change Coordination, Jira, Agile/Scrum, Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating work from intake through completion across development, QA, and product teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing approvals, handoffs, timelines, dependencies, and handoffs between teams, with sound judgment in identifying issues and escalating appropriately. Experienced maintaining trackers, status reporting, and stakeholder communication in Agile/Scrum and hybrid delivery environments.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
-  "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "dependency tracking",
+  "timelines",
+  "workflow management",
+  "Cross-functional alignment",
+  "appropriate escalation",
+  "Identifying issues",
+  "status reporting",
+  "Project trackers",
+  "milestone tracking",
+  "process documentation",
+  "Jira",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "expectation management",
+  "Supporting process improvements"
  ],
  "experience": [
   {
@@ -16,9 +28,9 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello ABB Inc hiring team,\n\nI'm applying for the IS Change and Release Manager for SAP CFIN role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help ABB Inc.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear ABB Inc Hiring Team,\n\nI am writing to apply for the IS Change and Release Manager for SAP CFIN role. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of experience coordinating work from intake through completion across development, QA, and product teams.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, approvals, timelines, and handoffs. I maintained trackers covering status, risks, and dependencies, and I escalated issues with documented business impact. This included resolving a critical Sprint 4 environment blocker with zero delivery impact. I also reported progress to product and engineering leadership through fortnightly status reports.\n\nI am comfortable working in Agile/Scrum and hybrid delivery environments, using Jira to keep work moving and visible. When development and QA disagreed on story readiness, I facilitated a focused review of acceptance criteria and reached agreement within the same cycle.\n\nI do not have direct SAP Central Finance experience, but I bring disciplined coordination, sound judgment, and clear stakeholder communication, and I am eager to learn your landscape. I would welcome the chance to discuss how I can support your release and change processes.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the release-style coordination of approvals, handoffs, dependencies, and escalation across dev/QA/product teams. Biggest gap is no SAP CFIN, ITIL, or formal change/release management experience, and the posting may also favor Dutch or enterprise IS background; work authorization is not in the master data so it was not stated.",
  "keywords_matched": [],
  "keywords_missing": []
 }

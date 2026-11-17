@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Program Delivery, Reporting & Stakeholder Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, and handoffs, maintaining trackers and status reporting, and identifying issues early and escalating appropriately. Strong stakeholder communicator who keeps programs organized and moving. Based in Toronto, ON.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
+  "process documentation",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "Supporting process improvements",
   "approvals",
-  "handoffs"
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
+    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Coefficient RH hiring team,\n\nI'm applying for the environmental program manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Coefficient RH.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Coefficient RH hiring team,\n\nI am writing to apply for the Environmental Program Manager position in Trois-Rivières. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience, and I would welcome the chance to bring my coordination and program delivery skills to this role.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I reported progress to leadership through fortnightly status reports. When issues arose, I escalated them appropriately with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI also served as the point of contact for stakeholder questions, managed expectations, and helped teams reach agreement when views differed. I started as an intern, took on independent ownership of a project board, and was promoted to full-time.\n\nI do not have direct environmental sector experience, but I bring strong organization, attention to detail, and a commitment to quality that I would apply quickly to your programs. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your end-to-end coordination, status reporting, and stakeholder management experience. The biggest gap is the lack of any environmental sector experience (and likely French-language and Quebec-based requirements, plus no work authorization info in the data).",
  "keywords_matched": [],
  "keywords_missing": []
 }
