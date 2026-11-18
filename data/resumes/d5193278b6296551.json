@@ -1,14 +1,23 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Stakeholder Communication, Cross-Team Coordination & Follow-Through",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating work from intake through completion across cross-functional teams of 8 to 12. Skilled at serving as a point of contact, managing expectations, documenting progress, and escalating issues with sound judgment. Based in Toronto, ON. Note: my background is in project coordination rather than clinical nursing, so I am not applying as a Registered Nurse.",
  "skills": [
+  "point of contact for project questions",
+  "expectation management",
+  "Cross-functional alignment",
+  "appropriate escalation",
+  "Identifying issues",
+  "sound judgment",
+  "status reporting",
+  "process documentation",
+  "handoffs",
+  "onboarding new team members",
   "Intake to completion",
   "workflow management",
   "priorities",
   "timelines",
-  "approvals",
-  "handoffs"
+  "Project trackers"
  ],
  "experience": [
   {
@@ -17,8 +26,8 @@
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
    ]
   },
   {
@@ -32,7 +41,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello HealthOPM hiring team,\n\nI'm applying for the Registered Nurse – Diabetes Program – Bilingual role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help HealthOPM.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear HealthOPM Hiring Team,\n\nI am writing regarding the Registered Nurse – Diabetes Program – Bilingual posting. I want to be upfront: I am a CAPM-certified Project Coordinator, not a Registered Nurse, and I do not hold nursing registration or clinical credentials. I understand this role requires them, so I am not presenting myself as a qualified candidate for it.\n\nI am based in Toronto, ON, and I admire the work HealthOPM does supporting Francophone patients across the Greater Toronto Area. My experience is in coordinating projects from intake through completion across a cross-functional team of 8 to 12, acting as a point of contact for stakeholder questions, managing expectations, and resolving disagreements constructively. I began as a Project Coordinator Intern at IDENTOS Inc. in January 2024 and was promoted to full-time Project Coordinator in January 2025.\n\nIf HealthOPM has project coordination, program operations, or administrative openings that support your Diabetes Program or other services, I would welcome the chance to be considered. Thank you for your time.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder communication and cross-team coordination, but the biggest gap is disqualifying: the role requires RN registration, clinical diabetes education experience, and French bilingualism, none of which are in your background. This is not a realistic application; look for coordinator roles at HealthOPM instead.",
  "keywords_matched": [],
  "keywords_missing": []
 }
