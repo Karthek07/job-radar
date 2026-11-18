@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Workflow, Timelines & Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience organizing projects from intake through completion. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. Maintains project trackers and status reporting, identifies issues early, and escalates appropriately. Brings strong time management and the ability to work independently while collaborating with stakeholders.",
  "skills": [
   "Intake to completion",
   "workflow management",
   "priorities",
   "timelines",
+  "Project trackers",
+  "status reporting",
+  "process documentation",
+  "milestone tracking",
+  "handoffs",
   "approvals",
-  "handoffs"
+  "Cross-functional alignment",
+  "expectation management",
+  "Supporting process improvements",
+  "dependency tracking",
+  "appropriate escalation",
+  "Microsoft Excel",
+  "Jira",
+  "Microsoft Teams"
  ],
  "experience": [
   {
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello Grace Place hiring team,\n\nI'm applying for the organization and productivity project manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Grace Place.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Grace Place hiring team,\n\nI am applying for the Organization and Productivity Project Manager role in Scarborough. I am a CAPM-certified Project Coordinator based in Toronto with more than two years of experience keeping projects organized from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I shared progress with leadership through fortnightly status reports. When issues came up, I escalated them with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI began at IDENTOS as an intern, compiling weekly Excel status summaries that the team later adopted as its standard. I took on independent ownership of the project board and was promoted to a full-time role in January 2025. That path reflects how I work: I improve processes, follow through on stalled items, and keep stakeholders informed.\n\nI would welcome the chance to bring that organized, dependable approach to Grace Place and to discuss how I can support your team's productivity.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on coordination, tracker and status-reporting experience, plus process improvement (Excel summaries adopted as team standard). Biggest gap: the posting gives no details, and the role may expect a nonprofit or office-productivity focus and formal project manager scope, which his software-team coordination background does not directly show; work authorization is also not in th",
  "keywords_matched": [],
  "keywords_missing": []
 }

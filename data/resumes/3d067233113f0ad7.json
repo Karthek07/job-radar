@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "Project Coordinator | CAPM-Certified | Cross-Functional Delivery, Status Reporting & Agile/Scrum",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers and reporting on status, risks, and dependencies. Experienced in escalating issues with sound judgment, managing stakeholder expectations, and reporting progress to product and engineering leadership.",
  "skills": [
   "Intake to completion",
+  "Cross-functional alignment",
   "workflow management",
-  "priorities",
+  "status reporting",
+  "Project trackers",
+  "dependency tracking",
+  "milestone tracking",
   "timelines",
-  "approvals",
-  "handoffs"
+  "expectation management",
+  "appropriate escalation",
+  "Identifying issues",
+  "Jira",
+  "Agile/Scrum",
+  "Hybrid Delivery",
+  "Microsoft Excel",
+  "process documentation",
+  "point of contact for project questions",
+  "Supporting process improvements"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
  "cover_letter": "Hello 829 Studios hiring team,\n\nI'm applying for the Technical Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help 829 Studios.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "fit_notes": "Strongest match is your cross-functional coordination, tracker/status reporting, and escalation experience with dev teams. Biggest gap is the role's seniority as primary operational lead and any conversion tracking, data/reporting operations, or external development partner experience, none of which appear in your background; work authorization is also not in your data, so it was not mentioned.",
  "keywords_matched": [],
  "keywords_missing": []
 }

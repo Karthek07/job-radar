@@ -1,14 +1,25 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Schedules, Approvals, Handoffs & Cross-Functional Coordination",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, and status reporting, and at acting as the point of contact for stakeholders. Maintains project trackers covering status, risks, and dependencies, and escalates issues early with documented business impact. Looking to bring this coordination discipline to project delivery, though my experience is in software delivery rather than construction.",
  "skills": [
   "Intake to completion",
-  "workflow management",
-  "priorities",
   "timelines",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "milestone tracking",
+  "Project trackers",
+  "status reporting",
+  "dependency tracking",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "appropriate escalation",
+  "Identifying issues",
+  "process documentation",
+  "workflow management",
+  "Microsoft Excel",
+  "Microsoft PowerPoint"
  ],
  "experience": [
   {
@@ -16,8 +27,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -26,13 +37,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Actalent hiring team,\n\nI'm applying for the Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Actalent.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Actalent Hiring Team,\n\nI am writing to apply for the Project Manager position in Toronto. I am a CAPM-certified Project Coordinator based in Toronto with more than two years of project coordination experience, and I am drawn to a role that centers on schedules, documentation, and coordination between clients, trades, and site teams.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs. I maintained project trackers covering status, risks, and dependencies, and I reported progress to leadership through fortnightly status reports. I was the point of contact for stakeholder questions, and I escalated issues early with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI should be upfront that my experience is in software project delivery rather than construction, and I have not owned budgets, procurement, or trade performance. What I can offer is disciplined coordination, clear documentation, sound judgment, and a steady approach to stakeholder expectations, along with a strong desire to learn the construction side of the work.\n\nThank you for considering my application. I would welcome the opportunity to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination core: schedules, approvals, handoffs, status tracking, stakeholder communication, and escalation. The biggest gap is the lack of any construction experience, plus no budget, procurement, tendering, or trade management ownership, so this senior full-cycle PM role is a stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }
