@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines & Stakeholder Management",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, priorities, approvals, and handoffs, tracking risks and dependencies, and escalating issues with sound judgment. Experienced in reporting progress to leadership and acting as the point of contact for stakeholders. Eager to grow into project delivery leadership.",
  "skills": [
   "Intake to completion",
   "workflow management",
-  "priorities",
   "timelines",
+  "priorities",
   "approvals",
-  "handoffs"
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "dependency tracking",
+  "milestone tracking",
+  "status reporting",
+  "Project trackers",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
+  "point of contact for project questions",
+  "Microsoft Excel",
+  "Agile/Scrum"
  ],
  "experience": [
   {
@@ -26,13 +38,14 @@
    "bullets": [
     "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
     "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
+    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Tate ASP Access Floors Inc hiring team,\n\nI'm applying for the Project Delivery Director - Data Centre Solutions role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Tate ASP Access Floors Inc.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear Tate ASP Access Floors Inc Hiring Team,\n\nI am writing to express my interest in the Project Delivery Director role for Data Centre Solutions. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience, and I am drawn to Tate's focus on customer-focused project execution.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. When a critical Sprint 4 environment blocker arose, I escalated it with documented business impact and it was resolved with zero delivery impact.\n\nI also acted as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. I recognize this is a senior leadership position and that my experience is earlier in career, but I bring strong attention to detail, sound judgment, and a commitment to delivery quality. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your end-to-end coordination, stakeholder reporting, and escalation experience with cross-functional teams. The biggest gap is seniority: this is a Director role, and the posting likely expects extensive project delivery leadership and data centre or construction/manufacturing experience, which you don't have.",
  "keywords_matched": [],
  "keywords_missing": []
 }
