@@ -1,51 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Project Administration, Tracking & Documentation",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Maintains project trackers, status reporting and documentation covering status, risks and dependencies, and acts as the point of contact for stakeholder questions. Brings strong attention to detail, sound judgment and appropriate escalation to project administration support in a team environment. Based in Toronto, ON.",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Documentation, Collaboration & Technical Reporting",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, based in North York, ON. Experienced in documenting investigations, prioritizing multiple concurrent tasks against SLAs, and coordinating with internal teams and customers. Has supported junior analysts with technical troubleshooting and escalation procedures, and communicates findings to technical and non-technical stakeholders. Please note: my background is in security operations, not traffic signal design or CAD drafting.",
  "skills": [
-  "Intake to completion",
-  "Project trackers",
-  "status reporting",
-  "process documentation",
-  "milestone tracking",
-  "dependency tracking",
-  "Cross-functional alignment",
-  "handoffs",
-  "timelines",
-  "approvals",
-  "point of contact for project questions",
-  "expectation management",
-  "Identifying issues",
-  "appropriate escalation",
-  "onboarding new team members",
-  "Microsoft Excel",
-  "Microsoft PowerPoint",
-  "Microsoft Teams"
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Root Cause Analysis",
+  "Remediation Coordination",
+  "ServiceNow",
+  "Incident Triage",
+  "Incident Escalation",
+  "Security Tool Health Checks",
+  "Python",
+  "PowerShell"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Demand For HR Hiring Team,\n\nI am writing to apply for the Traffic Signal Drafting Technologist / Project Administrator role in Toronto. I am a CAPM-certified Project Coordinator based in Toronto, ON, and I am drawn to the project administration side of this position, supporting a design engineering team and keeping work organized and moving.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I maintained project trackers and reporting documentation covering status, risks and dependencies, and I acted as the point of contact for stakeholder questions, making sure requests reached the right teams. I also reported progress to leadership through fortnightly status reports and resolved disagreements between teams constructively.\n\nI began at IDENTOS as an intern, took on independent ownership of the project board, and was promoted to a full-time role. That path reflects my attention to detail, reliability and willingness to learn.\n\nI should be clear that I do not have traffic signal design or CAD drafting experience. I would bring strong coordination, documentation and communication skills to your team, and I am keen to learn the technical side of the work.\n\nThank you for your consideration. I would welcome the chance to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is the project administration side: trackers, status reporting, documentation and stakeholder coordination. The biggest gap is that the role is largely technical, requiring traffic signal design, CAD drafting, electrical design knowledge and site visits, none of which are in your background.",
+ "cover_letter": "Dear Demand For HR Hiring Team,\n\nI am writing to express interest in the Traffic Signal Drafting Technologist / Project Administrator role. I want to be upfront: my professional background is in cybersecurity operations rather than traffic signal design or CAD drafting, so I do not have experience with 2D CAD software or electrical engineering drawings.\n\nWhat I can offer is more than 5 years of experience in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously as a SOC Analyst at Infosys. In those roles I documented investigations and remediation in ServiceNow, managed multiple investigations prioritized by severity and SLA requirements, and collaborated with internal teams and customers to coordinate escalations and improvements. I also supported junior analysts with technical troubleshooting and escalation procedures, and I communicated findings to both technical and non-technical stakeholders.\n\nI am based in North York, Ontario. If the project administration and team coordination parts of this role are a fit for my background, I would welcome a conversation about how my skills could contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable documentation, stakeholder communication, and junior-team mentoring experience. The biggest gap is that the role requires traffic signal design and 2D CAD drafting expertise, which is absent from his background, so this is a poor fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

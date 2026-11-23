@@ -1,51 +1,55 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Jira, Status Reporting, Stakeholder Communication",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across development, QA, and product teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers, status reports, and timelines while managing stakeholder expectations. Skilled at identifying issues early and escalating appropriately. Experienced with Jira, Excel, and Agile/Scrum delivery, based in Toronto, ON.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled at managing multiple investigations at once, prioritizing by severity and SLA, and coordinating work across internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced in ServiceNow documentation, technical reporting for technical and non-technical stakeholders, and workflow automation with Python, PowerShell, and REST APIs. Holds SC-200, CompTIA CySA+, and GIAC GCIH certifications.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "timelines",
-  "milestone tracking",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "Project trackers",
-  "status reporting",
-  "dependency tracking",
-  "Identifying issues",
-  "appropriate escalation",
-  "process documentation",
-  "Jira",
-  "Microsoft Excel",
-  "Agile/Scrum",
-  "Hybrid Delivery",
-  "Microsoft PowerPoint"
+  "Incident Documentation",
+  "ServiceNow",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Change Management",
+  "Release Management",
+  "Security Recommendations",
+  "Root Cause Analysis"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello REXEL hiring team,\n\nI'm applying for the Web Project Coordinator role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help REXEL.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
- "fit_notes": "Strongest match is your cross-functional coordination with development, QA, and product teams, plus tracking, status reporting, and stakeholder communication. Biggest gap is that the posting excerpt was truncated, and your data shows no web, e-commerce, or CMS-specific experience, so check the full posting for those requirements. Also, work authorization isn't in your data, so it was not mentioned",
+ "cover_letter": "Dear REXEL Hiring Team,\n\nI am writing to apply for the Web Project Coordinator position in Mississauga. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work across teams in Security Operations, which I believe translates well to project coordination.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I document findings, timelines, and remediation actions in ServiceNow, and I communicate results and recommendations to both technical and non-technical stakeholders. I regularly collaborate with internal teams and customers to coordinate escalations and follow-through.\n\nAt Infosys, I worked with SOC, network, cloud, and IAM teams, and I helped reduce incident response time by approximately 40% through SOAR automation and streamlined workflows, using Python, PowerShell, and REST APIs. That experience taught me to organize process, reduce friction, and keep stakeholders informed.\n\nI recognize my background is in cybersecurity rather than web project management, but my strengths in coordination, documentation, prioritization, and communication would help me contribute quickly. I would welcome the chance to discuss how I can support Rexel's digital team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple priorities, stakeholder communication, and ServiceNow documentation. The biggest gap is the lack of any web project, e-commerce, or CMS experience, and the role appears to be non-security, so expect a career-pivot conversation.",
  "keywords_matched": [],
  "keywords_missing": []
 }

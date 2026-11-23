@@ -1,51 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Status Reporting & Stakeholder Management",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion for a cross-functional team of 8 to 12 across 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs and stakeholder expectations, maintaining trackers that cover status, risks and dependencies, and escalating issues with sound judgment. Based in Toronto, ready to support climate and decarbonization project delivery with strong attention to detail.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Reporting & Process Improvement",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple concurrent investigations by severity, business impact, and SLA requirements. Reduced incident response time by approximately 40% through automated workflows and streamlined processes, and improved SOC efficiency through playbooks and monitoring optimization. Experienced collaborating with internal teams and customers and reporting findings to technical and non-technical stakeholders. Seeking to apply strong coordination, documentation, and analytical skills to a project management role, while recognizing that my background is in cybersecurity rather than climate or real estate.",
  "skills": [
-  "Intake to completion",
-  "Cross-functional alignment",
-  "expectation management",
-  "timelines",
-  "milestone tracking",
-  "status reporting",
-  "Project trackers",
-  "dependency tracking",
-  "workflow management",
-  "approvals",
-  "handoffs",
-  "appropriate escalation",
-  "Identifying issues",
-  "point of contact for project questions",
-  "process documentation",
-  "Microsoft Excel",
-  "Microsoft PowerPoint",
-  "Hybrid Delivery"
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Change Management",
+  "Release Management",
+  "Root Cause Analysis",
+  "ServiceNow",
+  "Security Policy Reviews",
+  "Python"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple concurrent investigations, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Documented findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, coordinating triage, containment, and remediation.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections and emerging security threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear HighView Partners hiring team,\n\nI am excited to apply for the Associate Project Manager, Climate and Decarbonization role. I am a CAPM-certified Project Coordinator based in Toronto, with over two years of project management experience at IDENTOS Inc., where I coordinated projects from intake through completion.\n\nIn my most recent role, I managed workflows, priorities, timelines, approvals and handoffs across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I maintained project trackers covering status, risks and dependencies, and I reported progress to leadership through fortnightly status reports. When issues arose, I escalated them appropriately with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI also served as the point of contact for stakeholder questions, which taught me to manage expectations and route requests to the right teams. I began as an intern, took independent ownership of a project board, and was promoted to a full-time role.\n\nI have not worked in real estate or decarbonization directly, but I bring disciplined coordination, strong attention to detail and a commitment to quality that I would apply to your climate programs. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your cross-functional coordination, tracking and stakeholder management experience. Biggest gap is no real estate, energy or decarbonization domain experience, and the posting excerpt was truncated, so check the full requirements; work authorization isn't in your data, so confirm it before applying.",
+ "cover_letter": "Dear HighView Partners hiring team,\n\nI am writing to apply for the Associate Project Manager, Climate and Decarbonization role. I am based in North York, Ontario, and I am applying from a cybersecurity background, so I want to be upfront that I do not have direct climate or real estate experience.\n\nOver 5+ years in SOC and Blue Team operations, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I coordinated remediation with internal teams and customers, documented findings and timelines in ServiceNow, and communicated recommendations to technical and non-technical stakeholders. I also helped reduce incident response time by approximately 40% through automation and streamlined workflows, and I improved SOC efficiency with playbooks and process optimization.\n\nThese strengths in coordination, documentation, prioritization, and clear reporting are what I would bring to delivering decarbonization projects across a large property portfolio. I am keen to learn the climate and building-performance side of the work and to contribute quickly to project delivery.\n\nThank you for your consideration. I would welcome the chance to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: project coordination, prioritization, stakeholder reporting, and documentation from SOC work. Biggest gap: no climate, decarbonization, real estate, or formal project management experience, so this is a significant career pivot.",
  "keywords_matched": [],
  "keywords_missing": []
 }

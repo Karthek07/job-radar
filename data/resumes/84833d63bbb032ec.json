@@ -1,55 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Status Reporting & Escalation | Agile/Hybrid",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, product, and operations teams. Maintained project trackers covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. Experienced in Agile/Scrum and hybrid delivery, with sound judgment in identifying issues and escalating appropriately. Advanced Excel and PowerPoint reporting supports clear, executive-ready updates.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Reporting & Workflow Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in coordinating complex investigations across internal teams and customers, prioritizing work by severity, business impact, and SLA, and reporting to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved SOC efficiency through incident response playbooks, automated workflows, and optimized monitoring processes. Holds SC-200, CompTIA CySA+, and GIAC GCIH certifications.",
  "skills": [
-  "Project trackers",
-  "status reporting",
-  "dependency tracking",
-  "Identifying issues",
-  "appropriate escalation",
-  "Agile/Scrum",
-  "Hybrid Delivery",
-  "Jira",
-  "Microsoft Excel",
-  "Microsoft PowerPoint",
-  "Cross-functional alignment",
-  "expectation management",
-  "milestone tracking",
-  "timelines",
-  "approvals",
-  "process documentation",
-  "Supporting process improvements"
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Incident Escalation",
+  "Incident Triage",
+  "Remediation Coordination",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Security Orchestration",
+  "Security Recommendations",
+  "Root Cause Analysis"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Scotiabank Hiring Team,\n\nI am writing to apply for the Senior Project Coordinator role in the Enterprise Delivery Office's Wealth Management portfolio. I am a CAPM-certified Project Coordinator based in Toronto, with 2+ years of project management experience coordinating work from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and delivered fortnightly status reports to product and engineering leadership. When a critical Sprint 4 environment blocker emerged, I escalated it with documented business impact and resolved it with zero delivery impact.\n\nI work comfortably in Agile and hybrid environments, using Jira, Excel, and PowerPoint to keep stakeholders informed. I began as an intern, took on independent ownership of a project board, and was promoted to a full-time role, which reflects my interest in growing delivery management capabilities.\n\nI would welcome the chance to bring my attention to detail, sound judgment, and stakeholder focus to your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: cross-functional coordination, RAID-style tracking of risks and dependencies, escalation, and status reporting in Agile/hybrid settings. Biggest gap: the role asks for 5-7 years of experience, Wealth Management exposure, and budget/forecast/accrual ownership, none of which appear in your background.",
- "keywords_matched": [
-  "priorities",
-  "timelines",
-  "dependency tracking",
-  "jira"
- ],
+ "cover_letter": "Dear Scotiabank Hiring Team,\n\nI am writing to express my interest in the Senior Project Coordinator role supporting the Enterprise Delivery Office's Wealth Management portfolio. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work across teams in fast-moving, high-accountability environments.\n\nIn my SOC roles at CI Financial and Infosys, I managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I documented timelines, root causes, and remediation actions in ServiceNow, and I prepared reports that communicated findings and recommendations to both technical and non-technical stakeholders. I also coordinated escalations and remediation with internal teams and customers.\n\nI have a track record of improving how work gets done: through SOAR automation and streamlined workflows, I helped reduce incident response time by approximately 40%. I also contributed to playbooks and automated workflows that made operations more efficient and consistent.\n\nI recognize that my background is in security operations rather than formal project delivery, and I am eager to build on my coordination, reporting, and stakeholder skills in a delivery management setting. I would welcome the chance to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, SLA-based prioritization, documentation and reporting experience. Biggest gap is no direct project coordination, financial management, or portfolio/PMO experience, which this role emphasizes.",
+ "keywords_matched": [],
  "keywords_missing": []
 }

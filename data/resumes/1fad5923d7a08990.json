@@ -1,51 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Intake-to-Completion Delivery | Cross-Functional Stakeholder Alignment",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing workflows, priorities, timelines, approvals, and handoffs across cross-functional teams, and at serving as the point of contact for stakeholder questions. Coordinated a team of 8 to 12 across 25+ consecutive cycles, maintaining trackers and status reporting on risks and dependencies. Escalates issues early with documented business impact.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Process Improvement",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incident investigations across internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Skilled at prioritizing work by severity, business impact, and SLA, documenting outcomes in ServiceNow, and communicating findings to technical and non-technical stakeholders. Holds SC-200, CompTIA CySA+, and GIAC GCIH certifications.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "timelines",
-  "priorities",
-  "approvals",
-  "handoffs",
-  "Cross-functional alignment",
-  "point of contact for project questions",
-  "expectation management",
-  "Project trackers",
-  "status reporting",
-  "dependency tracking",
-  "milestone tracking",
-  "appropriate escalation",
-  "process documentation",
-  "Microsoft Excel",
-  "Jira",
-  "Microsoft Teams"
+  "Incident Documentation",
+  "ServiceNow",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Change Management",
+  "Release Management",
+  "Root Cause Analysis",
+  "Security Tool Health Checks",
+  "Security Policy Reviews"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Westburne Hiring Team,\n\nI am writing to apply for the Project Coordinator role at Westburne in Mississauga. I am a CAPM-certified Project Coordinator based in Toronto, with 2+ years of project management experience coordinating work from intake through completion, and I would welcome the chance to support Rexel's teams.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers and reporting covering status, risks, and dependencies, and I acted as the point of contact for stakeholder questions, routing requests to the right teams. I also resolved a critical Sprint 4 environment blocker with zero delivery impact, escalating appropriately and documenting business impact.\n\nI began at IDENTOS as an intern, took on independent ownership of the project board, and was promoted to full-time. I bring strong attention to detail, sound judgment, and a collaborative approach to keeping stakeholders informed. I would be glad to discuss how I can contribute to Westburne.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is the intake-to-completion coordination, stakeholder point-of-contact work, and tracker/status reporting. Biggest gap is that the posting excerpt was truncated and your background is in software delivery, with no electrical distribution or industry experience; work authorization is also not in your data, so it is not mentioned.",
+ "cover_letter": "Dear Westburne Hiring Team,\n\nI am writing to apply for the Project Coordinator position at Westburne. I am based in North York, Ontario, and I am drawn to Rexel's scale and its work in the changing energy market.\n\nOver more than five years in security operations, my day-to-day work has been coordinating people, priorities, and deadlines. At CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I work with internal teams and customers to coordinate escalations and remediation, and I document findings, timelines, and actions in ServiceNow. I also prepare reports that explain results to both technical and non-technical stakeholders.\n\nAt Infosys, I worked with SOC, network, cloud, and IAM teams to coordinate responses and document activity. I also helped reduce incident response time by approximately 40% through automation and streamlined workflows, which reflects my focus on process improvement.\n\nI would bring organization, clear communication, and follow-through to your project team. While my background is in cybersecurity rather than electrical distribution, I learn quickly and am keen to apply my coordination skills in a new industry.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple priorities, stakeholders, and documentation under SLAs, plus the 40% response-time improvement. The biggest gap is that you have no formal project coordination experience or electrical distribution industry background, and the posting details were truncated, so check the full requirements. Your master data lists no work authorization, so the",
  "keywords_matched": [],
  "keywords_missing": []
 }

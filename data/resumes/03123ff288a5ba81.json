@@ -1,50 +1,56 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Agile/Scrum Delivery, Dependency Tracking & Cross-Functional Alignment",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating delivery from intake through completion across development, QA, and product teams. Coordinated projects across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing priorities, timelines, approvals, handoffs, and dependencies. Experienced in Agile/Scrum, Jira, and status reporting to product and engineering leadership, with sound judgment in identifying issues and escalating appropriately.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Automation & Cross-Functional Delivery | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in coordinating complex work across multiple teams, managing priorities against SLAs, and communicating clearly with technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved SOC efficiency through playbooks and automated workflows. Skilled in documentation, escalation, and remediation coordination across SOC, network, cloud, and IAM teams. Holds SC-200, CompTIA CySA+, and GIAC GCIH certifications.",
  "skills": [
-  "Cross-functional alignment",
-  "dependency tracking",
-  "Agile/Scrum",
-  "Hybrid Delivery",
-  "Intake to completion",
-  "workflow management",
-  "timelines",
-  "milestone tracking",
-  "status reporting",
-  "Project trackers",
-  "appropriate escalation",
-  "expectation management",
-  "Jira",
-  "handoffs",
-  "approvals",
-  "Microsoft Excel",
-  "Microsoft PowerPoint"
+  "Incident Documentation",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Security Orchestration",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Incident Triage",
+  "Python",
+  "Root Cause Analysis"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication and alignment across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Armstrong Fluid Technology Hiring Team,\n\nI am excited to apply for the Program Manager, Business Systems role. I am based in Toronto, and I am drawn to a position focused on delivery coordination, dependency management, and alignment across teams rather than ownership of the roadmap itself.\n\nAs a CAPM-certified Project Coordinator at IDENTOS Inc., I coordinated projects from intake through completion across 25+ consecutive cycles with a cross-functional team of 8 to 12, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and I reported progress to product and engineering leadership through fortnightly status reports.\n\nI am comfortable identifying issues early and escalating them with documented business impact. That approach helped me resolve a critical Sprint 4 environment blocker with zero delivery impact. I also facilitate agreement when teams disagree, such as a development and QA disagreement on story readiness that we resolved within the same cycle.\n\nMy experience is in Agile/Scrum delivery using Jira, Excel, and PowerPoint. I would welcome the chance to grow into program-level work supporting your business systems initiatives. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is hands-on Agile delivery coordination, dependency tracking, and leadership status reporting across cross-functional teams. Biggest gap is program-manager seniority, SAFe experience, and any exposure to enterprise business systems such as PLM or configurator platforms.",
+ "cover_letter": "Dear Armstrong Fluid Technology Hiring Team,\n\nI am writing to express my interest in the Program Manager, Business Systems role. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work across teams in Security Operations Center environments.\n\nIn my current role at CI Financial and previously at Infosys, I managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I collaborated with SOC, network, cloud, and IAM teams as well as customers to coordinate escalations and remediation, and I documented findings in ServiceNow. I also communicated recommendations to both technical and non-technical stakeholders.\n\nAt Infosys, I reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, which taught me how to align people, process, and tooling to deliver measurable results.\n\nI should be transparent that my background is in cybersecurity rather than formal program management in Agile/SAFe or PLM and configurator platforms. I would bring strong delivery coordination, dependency awareness, clear reporting, and a quick-learning mindset to this role, and I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-team coordination, SLA-driven prioritization, stakeholder reporting and workflow automation experience. Biggest gap is no direct program management, Agile/SAFe, PLM or configurator platform experience, so this is a significant stretch.",
  "keywords_matched": [],
  "keywords_missing": []
 }
