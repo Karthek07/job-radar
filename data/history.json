@@ -1,47 +1,5 @@
 [
  {
-  "at": "2026-10-18T21:38:28+00:00",
-  "scanned": 6571,
-  "passed": 233,
-  "listed": 174,
-  "new": 153,
-  "companies": 996,
-  "sources": {
-   "linkedin": 11,
-   "eycareers": 1,
-   "talent.com": 5,
-   "eluta.ca": 3,
-   "jobleads": 8,
-   "ontariomd-jazzhr": 1,
-   "bebee": 3,
-   "workopolis": 1,
-   "randstad": 1,
-   "jobrapido.com": 4,
-   "simplyhired": 1,
-   "careerbeacon": 1,
-   "indeed": 1,
-   "recruit.net": 1,
-   "glassdoor": 1,
-   "remotequestjobs": 2,
-   "remotehive": 1,
-   "apexhire": 1,
-   "amazon.jobs": 1202,
-   "jobbank": 122,
-   "remotive": 12,
-   "himalayas": 152,
-   "jobicy": 161,
-   "themuse": 120,
-   "adzuna": 552,
-   "remoteok": 99,
-   "weworkremotely": 273,
-   "workingnomads": 46,
-   "greenhouse": 2033,
-   "ashby": 638,
-   "lever": 1103,
-   "smartrecruiters": 11
-  }
- },
- {
   "at": "2026-10-18T21:47:22+00:00",
   "scanned": 6443,
   "passed": 193,
@@ -3521,6 +3479,29 @@
    "greenhouse": 1945,
    "ashby": 539,
    "lever": 993,
+   "smartrecruiters": 11
+  }
+ },
+ {
+  "at": "2026-11-23T23:22:17+00:00",
+  "scanned": 6354,
+  "passed": 205,
+  "listed": 440,
+  "new": 4,
+  "companies": 991,
+  "sources": {
+   "amazon.jobs": 1174,
+   "jobbank": 165,
+   "remotive": 15,
+   "himalayas": 149,
+   "jobicy": 34,
+   "adzuna": 590,
+   "remoteok": 100,
+   "weworkremotely": 599,
+   "workingnomads": 37,
+   "greenhouse": 1951,
+   "ashby": 538,
+   "lever": 991,
    "smartrecruiters": 11
   }
  }
