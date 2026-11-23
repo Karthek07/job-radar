@@ -1,23 +1,7 @@
 == Main (main) in .
-Imported resume.docx (ai)
-fetched 6213 raw postings
-199 passed filters, 146 unique
-closed check: 150 links checked, 17 closed postings removed
-tailoring  70 AI  Program Manager, Business Systems (Agile/SAFe Delivery) @ Armstrong Fluid Technology
-tailoring  68 AI  Senior Project Coordinator – Segmental Construction, Form Traveller Pair @ Emplois
-tailoring  67 AI  Junior Project Manager @ Edelman PR Worldwide Canada In
-tailoring  67 AI  Graduate Project Manager: PM, Controls & Agile (Hybrid) @ targetjobs UK
-tailoring  67 AI  Program Coordinator, Principal Gifts Strategy and Initiatives @ University of Alberta
-tailoring  67 AI  Remote Associate Project Manager, Climate & Decarbonization @ Highview Partners
-tailoring  64 AI  Associate Project Manager, Climate and Decarbonization @ HighView Partners
-tailoring  64 AI  Associate Project Manager, Climate and Decarbonization Practice @ JLL
-tailoring  64 AI  Junior Project Manager @ Fuze HR Solutions Inc.
-tailoring  64 AI  Junior Project Manager - Mechanical Services @ Ainsworth Inc.
-tailoring  62 AI  Project Coordinator @ Improtech
-tailoring  62 AI  Web Project Coordinator @ REXEL
-tailoring  62 AI  Senior Project Coordinator @ Scotiabank
-tailoring  62 AI  Traffic Signal Drafting Technologist / Project Administrator @ Demand For HR
-tailoring  62 AI  Project Coordinator @ Westburne
+Import failed: Package not found at '/home/runner/work/job-radar/job-radar/uploads/resume.docx'
+fetched 0 raw postings
+0 passed filters, 0 unique
 tailoring  62 kw  construction project coordinator @ Limen Civil Ltd
 tailoring  62 kw  Pre-Production & Project Coordinator @ Magna International, Inc
 tailoring  62 kw  Project Coordinator @ Ameresco
@@ -26,8 +10,23 @@ tailoring  62 kw  Project Coordinator @ Bevertec
 tailoring  62 kw  Project Coordinator @ Forbes Bros. Group of Companies
 tailoring  62 kw  Construction Project Coordinator @ Maxan Interior Systems
 tailoring  62 kw  Project Coordinator @ PCL Construction
-tailoring  61 kw  Associate Director, Project Management @ University of Toronto
 tailoring  61 kw  Project Delivery Director - Data Centre Solutions @ Tate ASP Access Floors Inc
-done: 481 jobs listed, 13 new, 25 tailored, 0 prep, 1 requests
-== main finished in 488s (exit 0)
+tailoring  61 kw  Deputy Director, PMO Services - Airport @ AECOM
+tailoring  61 kw  Associate Director, Project Management @ University of Toronto
+tailoring  60 kw  Associate Project Manager - Global Remote @ StoneOne
+tailoring  60 kw  construction project manager @ SQUAREINCH CONTRACTORS LTD.
+tailoring  60 kw  project manager, construction @ McCain Foods
+tailoring  60 kw  organization and productivity project manager @ Grace Place
+tailoring  60 kw  Program Manager - Capital Markets (FSI) @ SIA
+tailoring  60 kw  Civil Project Manager @ Fuze HR Solutions Inc.
+tailoring  60 kw  RQ11559 - Project Manager/Leader - Senior @ Source Code
+tailoring  60 kw  construction project manager @ Bird Industrial Management Services
+tailoring  60 kw  Technical Project Manager @ 829 Studios
+tailoring  60 kw  construction project manager @ Hodess
+tailoring  60 kw  RQ11295 - Project Manager/Leader - Senior @ Source Code
+tailoring  60 kw  Project Manager, Technology @ Plan Group
+tailoring  60 kw  Project Manager @ Metrolinx
+tailoring  60 kw  Project Manager, Construction Health and Safety @ Metrolinx
+done: 481 jobs listed, 0 new, 25 tailored, 0 prep, 1 requests
+== main finished in 3s (exit 0)
 cross-profile: 2 profiles, 386 companies, 0 found in more than one profile, 1 companies applied to before
