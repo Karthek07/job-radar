@@ -1,14 +1,26 @@
 {
- "method": "keyword",
- "headline": "Project Coordinator",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Skilled at managing project workflows, priorities, timelines, approvals, and handoffs cross-functionally across development, QA, product, and operations teams, with strong attention to detail and a commitment to quality. Excellent time management and prioritization skills, with the ability to work independently while collaborating effectively with cross-functional teams. Strong judgment and the ability to identify issues and escalate appropriately, while managing stakeholder expectations throughout the process.",
+ "method": "claude",
+ "headline": "CAPM-Certified Project Coordinator | Timelines, Approvals, Stakeholder Communication & Cross-Functional Delivery",
+ "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Manages timelines, priorities, approvals, and handoffs across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Maintains project trackers and status reporting, identifies issues early, and escalates appropriately while managing stakeholder expectations.",
  "skills": [
   "Intake to completion",
+  "timelines",
+  "milestone tracking",
+  "approvals",
+  "handoffs",
+  "Cross-functional alignment",
+  "expectation management",
+  "point of contact for project questions",
+  "Project trackers",
+  "status reporting",
+  "dependency tracking",
+  "Identifying issues",
+  "appropriate escalation",
+  "sound judgment",
   "workflow management",
   "priorities",
-  "timelines",
-  "approvals",
-  "handoffs"
+  "process documentation",
+  "Microsoft Excel"
  ],
  "experience": [
   {
@@ -16,8 +28,8 @@
    "bullets": [
     "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
     "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
+    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
     "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
    ]
   },
@@ -32,7 +44,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Hello JMJ Holdings Ltd hiring team,\n\nI'm applying for the construction project manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help JMJ Holdings Ltd.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
+ "cover_letter": "Dear JMJ Holdings Ltd Hiring Team,\n\nI am writing to apply for the Construction Project Manager position in Paradise, NL. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience coordinating work from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and delivered fortnightly status reports to leadership. When a critical Sprint 4 environment blocker arose, I escalated it with documented business impact and resolved it with zero delivery impact.\n\nI also served as the point of contact for stakeholder questions, managed expectations, and resolved disagreements between teams constructively. I began as an intern in January 2024 and earned a full-time promotion after taking independent ownership of the project board.\n\nI have not worked in construction directly, but my strengths in schedule tracking, stakeholder communication, and issue escalation transfer well to managing project delivery. I would welcome the chance to discuss how I can contribute to JMJ Holdings Ltd.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination core: timelines, approvals, stakeholder management, and escalation backed by CAPM. Biggest gap is no construction industry experience (site management, budgets, contracts, safety), and the role is a full Project Manager level; work authorization isn't in your data, so it was left out of the letter.",
  "keywords_matched": [],
  "keywords_missing": []
 }
