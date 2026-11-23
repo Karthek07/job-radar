@@ -1,24 +1,26 @@
 {
- "method": "claude",
- "headline": "Cybersecurity Analyst | SOC Level 2 | Documentation, Collaboration & Technical Reporting",
- "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, based in North York, ON. Experienced in documenting investigations, prioritizing multiple concurrent tasks against SLAs, and coordinating with internal teams and customers. Has supported junior analysts with technical troubleshooting and escalation procedures, and communicates findings to technical and non-technical stakeholders. Please note: my background is in security operations, not traffic signal design or CAD drafting.",
+ "method": "keyword",
+ "headline": "Blue Team Analyst | Microsoft Sentinel, Defender XDR & KQL",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
-  "Incident Documentation",
-  "Technical Incident Reporting",
-  "Customer-Facing Security Analysis",
-  "Service Delivery Collaboration",
-  "Security Recommendations",
-  "Change Management",
-  "Release Management",
-  "Security Policy Reviews",
-  "Root Cause Analysis",
-  "Remediation Coordination",
-  "ServiceNow",
-  "Incident Triage",
-  "Incident Escalation",
+  "SOC Level 2/Level 3",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "TCP/IP",
   "Security Tool Health Checks",
-  "Python",
-  "PowerShell"
+  "Customer-Facing Security Analysis",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "DNS",
+  "Security Policy Reviews",
+  "Technical Incident Reporting",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "HTTP/HTTPS",
+  "Release Management",
+  "Service Delivery Collaboration"
  ],
  "experience": [
   {
@@ -27,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
     "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
-    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
+    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365."
    ]
   },
   {
@@ -39,16 +41,15 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Demand For HR Hiring Team,\n\nI am writing to express interest in the Traffic Signal Drafting Technologist / Project Administrator role. I want to be upfront: my professional background is in cybersecurity operations rather than traffic signal design or CAD drafting, so I do not have experience with 2D CAD software or electrical engineering drawings.\n\nWhat I can offer is more than 5 years of experience in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously as a SOC Analyst at Infosys. In those roles I documented investigations and remediation in ServiceNow, managed multiple investigations prioritized by severity and SLA requirements, and collaborated with internal teams and customers to coordinate escalations and improvements. I also supported junior analysts with technical troubleshooting and escalation procedures, and I communicated findings to both technical and non-technical stakeholders.\n\nI am based in North York, Ontario. If the project administration and team coordination parts of this role are a fit for my background, I would welcome a conversation about how my skills could contribute.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is the transferable documentation, stakeholder communication, and junior-team mentoring experience. The biggest gap is that the role requires traffic signal design and 2D CAD drafting expertise, which is absent from his background, so this is a poor fit.",
+ "cover_letter": "Hello Demand For HR hiring team,\n\nI'm applying for the Traffic Signal Drafting Technologist / Project Administrator role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in Security Operations Center (SOC) and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Demand For HR.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,24 +1,26 @@
 {
- "method": "claude",
- "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Process Improvement",
- "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incident investigations across internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Skilled at prioritizing work by severity, business impact, and SLA, documenting outcomes in ServiceNow, and communicating findings to technical and non-technical stakeholders. Holds SC-200, CompTIA CySA+, and GIAC GCIH certifications.",
+ "method": "keyword",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
-  "Incident Documentation",
-  "ServiceNow",
-  "Remediation Coordination",
-  "Incident Escalation",
-  "Incident Triage",
-  "Technical Incident Reporting",
-  "Service Delivery Collaboration",
-  "Customer-Facing Security Analysis",
-  "Security Recommendations",
-  "Workflow Automation",
-  "Security Playbook Development",
-  "Change Management",
-  "Release Management",
-  "Root Cause Analysis",
+  "SOC Level 2/Level 3",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "TCP/IP",
   "Security Tool Health Checks",
-  "Security Policy Reviews"
+  "Customer-Facing Security Analysis",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "DNS",
+  "Security Policy Reviews",
+  "Technical Incident Reporting",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "HTTP/HTTPS",
+  "Release Management",
+  "Service Delivery Collaboration"
  ],
  "experience": [
   {
@@ -27,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
-    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
-    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365."
    ]
   },
   {
@@ -39,16 +41,15 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Westburne Hiring Team,\n\nI am writing to apply for the Project Coordinator position at Westburne. I am based in North York, Ontario, and I am drawn to Rexel's scale and its work in the changing energy market.\n\nOver more than five years in security operations, my day-to-day work has been coordinating people, priorities, and deadlines. At CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I work with internal teams and customers to coordinate escalations and remediation, and I document findings, timelines, and actions in ServiceNow. I also prepare reports that explain results to both technical and non-technical stakeholders.\n\nAt Infosys, I worked with SOC, network, cloud, and IAM teams to coordinate responses and document activity. I also helped reduce incident response time by approximately 40% through automation and streamlined workflows, which reflects my focus on process improvement.\n\nI would bring organization, clear communication, and follow-through to your project team. While my background is in cybersecurity rather than electrical distribution, I learn quickly and am keen to apply my coordination skills in a new industry.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your experience coordinating multiple priorities, stakeholders, and documentation under SLAs, plus the 40% response-time improvement. The biggest gap is that you have no formal project coordination experience or electrical distribution industry background, and the posting details were truncated, so check the full requirements. Your master data lists no work authorization, so the",
+ "cover_letter": "Hello Westburne hiring team,\n\nI'm applying for the Project Coordinator role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in Security Operations Center (SOC) and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Westburne.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
  "keywords_matched": [],
  "keywords_missing": []
 }

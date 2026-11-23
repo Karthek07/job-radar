@@ -1,24 +1,26 @@
 {
- "method": "claude",
- "headline": "Cybersecurity Analyst | Incident Management, Risk Reporting & Workflow Automation | SOC Level 2",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple investigations, prioritizing by severity, business impact and SLA, and documenting findings and remediation for technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved SOC efficiency through incident response playbooks, automated workflows and optimized monitoring processes. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "method": "keyword",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
-  "Incident Documentation",
-  "Incident Triage",
-  "Incident Escalation",
-  "Remediation Coordination",
-  "Root Cause Analysis",
-  "ServiceNow",
-  "Technical Incident Reporting",
-  "Security Recommendations",
-  "Service Delivery Collaboration",
-  "Workflow Automation",
-  "Security Playbook Development",
-  "Change Management",
-  "Release Management",
+  "SOC Level 2/Level 3",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "TCP/IP",
+  "Security Tool Health Checks",
+  "Customer-Facing Security Analysis",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "DNS",
   "Security Policy Reviews",
-  "Python",
-  "Customer-Facing Security Analysis"
+  "Technical Incident Reporting",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "HTTP/HTTPS",
+  "Release Management",
+  "Service Delivery Collaboration"
  ],
  "experience": [
   {
@@ -27,9 +29,9 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
-    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
     "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
     "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
    ]
   },
@@ -39,16 +41,15 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear targetjobs UK Hiring Team,\n\nI am writing to apply for the Graduate Project Manager: PM, Controls & Agile placement. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of experience in SOC and Blue Team operations, and I am interested in moving toward project management, controls and risk management.\n\nIn my current role at CI Financial, I manage multiple security investigations at once, prioritizing them by severity, business impact and SLA requirements. I document findings, timelines, root cause analysis and remediation actions in ServiceNow, and I communicate recommendations to both technical and non-technical stakeholders. At Infosys, I worked with SOC, network, cloud and IAM teams to coordinate incident response and document remediation.\n\nI also care about process improvement. I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and I improved SOC efficiency through playbooks and automated workflows. These experiences have given me a disciplined approach to risk, reporting and structured delivery.\n\nI would welcome the opportunity to learn from experienced project managers and contribute to your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: experience prioritizing work by risk and SLA, documenting and reporting to stakeholders, and process improvement with a 40% response time reduction. Biggest gap: this is a UK-based graduate placement requiring British citizenship or dual UK nationality and BPSS checks, and the master data shows no UK work authorization, no project management experience, and a location in Ontario; ",
+ "cover_letter": "Hello targetjobs UK hiring team,\n\nI'm applying for the Graduate Project Manager: PM, Controls & Agile (Hybrid) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in Security Operations Center (SOC) and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help targetjobs UK.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
  "keywords_matched": [],
  "keywords_missing": []
 }
