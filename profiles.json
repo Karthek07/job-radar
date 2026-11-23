@@ -1,13 +1,9 @@
 {
- "profiles": [
-  {
-   "id": "main",
-   "name": "Main"
-  },
-  {
-   "id": "cyber-security",
-   "name": "Cyber security"
-  }
- ],
- "exclusive_companies": false
+  "profiles": [
+    {
+      "id": "main",
+      "name": "Main"
+    }
+  ],
+  "exclusive_companies": false
 }
