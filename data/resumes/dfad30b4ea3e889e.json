@@ -1,51 +1,55 @@
 {
- "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Stakeholder Coordination, Governance & Cross-Functional Delivery",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, product, and operations teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, maintaining trackers covering status, risks, and dependencies, and escalating issues with documented business impact. Experienced in stakeholder expectation management and fortnightly status reporting to product and engineering leadership.",
+ "method": "keyword",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
-  "Intake to completion",
-  "Cross-functional alignment",
-  "expectation management",
-  "status reporting",
-  "dependency tracking",
-  "milestone tracking",
-  "Project trackers",
-  "timelines",
-  "approvals",
-  "handoffs",
-  "appropriate escalation",
-  "process documentation",
-  "workflow management",
-  "Agile/Scrum",
-  "Hybrid Delivery",
-  "Jira",
-  "Microsoft Excel",
-  "Microsoft PowerPoint"
+  "SOC Level 2/Level 3",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Cyber Threat Intelligence",
+  "TCP/IP",
+  "Security Tool Health Checks",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "IOC/IOA Analysis",
+  "DNS",
+  "Security Policy Reviews",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "MITRE ATT&CK",
+  "HTTP/HTTPS",
+  "Release Management"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
+    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello TWC Global hiring team,\n\nI'm applying for the RQ11729 - Project Manager/Leader - Senior role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help TWC Global.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
- "fit_notes": "Strongest match is intake-to-completion coordination, stakeholder reporting, and escalation with documented impact. Biggest gap is seniority: this is a Senior PM role and Karthek has 2+ years of experience with no stated government-sector or enterprise platform experience (work authorization is also not in the data).",
+ "cover_letter": "Hello TWC Global hiring team,\n\nI'm applying for the RQ11729 - Project Manager/Leader - Senior role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help TWC Global.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
  "keywords_matched": [],
  "keywords_missing": []
 }

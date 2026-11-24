@@ -1,51 +1,55 @@
 {
- "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Stakeholder Management",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience taking projects from intake through completion, managing timelines, approvals, handoffs, and priorities across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Maintains project trackers and status reporting covering risks and dependencies, and escalates issues early with documented business impact. Acts as a trusted point of contact for stakeholders and manages expectations throughout delivery. Eager to apply these project delivery fundamentals to land development design projects.",
+ "method": "keyword",
+ "headline": "Threat Hunting & Detection Engineering Specialist | Microsoft Sentinel, KQL, Splunk SPL",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
-  "Intake to completion",
-  "timelines",
-  "milestone tracking",
-  "dependency tracking",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "status reporting",
-  "Project trackers",
-  "approvals",
-  "handoffs",
-  "workflow management",
-  "priorities",
-  "Identifying issues",
-  "appropriate escalation",
-  "process documentation",
-  "Microsoft Excel",
-  "Hybrid Delivery"
+  "SOC Level 2/Level 3",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Cyber Threat Intelligence",
+  "TCP/IP",
+  "Security Tool Health Checks",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "IOC/IOA Analysis",
+  "DNS",
+  "Security Policy Reviews",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "MITRE ATT&CK",
+  "HTTP/HTTPS",
+  "Release Management"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Urbantech Hiring Team,\n\nI am writing to express my interest in the Project Manager (Design) – Land Development role at your Oakville office. I am a CAPM-certified Project Coordinator based in Toronto, Ontario, with over two years of experience taking projects from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, handoffs, and priorities. I maintained trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. When issues arose, I escalated them early with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right teams. I started as an intern, took independent ownership of a project board, and was promoted to a full-time role.\n\nI should be transparent that my background is in software project delivery rather than civil engineering or municipal land development. I hold a Post Graduate Diploma in Project Management and would bring strong coordination discipline, clear communication, and a willingness to learn your technical domain quickly.\n\nThank you for your consideration. I would welcome the chance to speak with you.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is the end-to-end project coordination, stakeholder management, and timeline/approval tracking experience. The biggest gap is the lack of civil engineering, land development, or municipal engineering experience, which the posting emphasizes heavily; work authorization isn't in your data, so it was left out of the cover letter.",
+ "cover_letter": "Hello Urbantech hiring team,\n\nI'm applying for the Project Manager (Design) - Land Development role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Urbantech.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
  "keywords_matched": [],
  "keywords_missing": []
 }

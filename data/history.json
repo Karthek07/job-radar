@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-10-18T22:37:54+00:00",
-  "scanned": 6511,
-  "passed": 211,
-  "listed": 177,
-  "new": 40,
-  "companies": 958,
-  "sources": {
-   "amazon.jobs": 1202,
-   "jobbank": 100,
-   "remotive": 12,
-   "himalayas": 152,
-   "jobicy": 161,
-   "themuse": 120,
-   "adzuna": 562,
-   "remoteok": 99,
-   "weworkremotely": 273,
-   "workingnomads": 46,
-   "greenhouse": 2032,
-   "ashby": 638,
-   "lever": 1103,
-   "smartrecruiters": 11
-  }
- },
- {
   "at": "2026-10-19T04:37:25+00:00",
   "scanned": 6540,
   "passed": 235,
@@ -3514,6 +3490,29 @@
    "greenhouse": 1940,
    "ashby": 540,
    "lever": 985,
+   "smartrecruiters": 11
+  }
+ },
+ {
+  "at": "2026-11-24T23:05:47+00:00",
+  "scanned": 6670,
+  "passed": 218,
+  "listed": 419,
+  "new": 5,
+  "companies": 1127,
+  "sources": {
+   "amazon.jobs": 1172,
+   "jobbank": 281,
+   "remotive": 15,
+   "himalayas": 148,
+   "jobicy": 175,
+   "adzuna": 591,
+   "remoteok": 100,
+   "weworkremotely": 668,
+   "workingnomads": 37,
+   "greenhouse": 1948,
+   "ashby": 541,
+   "lever": 983,
    "smartrecruiters": 11
   }
  }
