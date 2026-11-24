@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Threat Detection, Incident Response & SOC Automation | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, strengthening enterprise security posture through threat detection, incident response, and security process improvement. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved SOC efficiency through incident response playbooks, automated workflows, and optimized security monitoring. Experienced with Microsoft Sentinel, Defender XDR, Splunk ES, and CrowdStrike Falcon, and collaborating with cross-functional teams. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Detection Engineering",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "MITRE ATT&CK",
+  "NIST CSF",
+  "Vulnerability Management",
+  "Security Control Validation",
+  "Security Recommendations",
+  "Technical Incident Reporting",
+  "Python",
+  "ServiceNow"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments to validate security controls.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Deloitte Hiring Team,\n\nI am writing to apply for the Cybersecurity Strategic Initiatives Analyst role at Deloitte Global Technology. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of experience in SOC and Blue Team operations, and I am keen to apply that background to strategic security initiatives.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated and responded to complex incidents, tuned detection rules, and built playbooks and automated workflows. Through SOAR automation and streamlined investigation workflows, I reduced incident response time by approximately 40%. I have also performed security tool health checks, EDR coverage reviews, and security policy assessments, and I regularly prepare incident reports and communicate findings and recommendations to both technical and non-technical stakeholders.\n\nI work comfortably across teams, coordinating with network, cloud, IAM, and customer groups to drive remediation and security improvements. I hold SC-200, CompTIA CySA+, and GCIH certifications, and I am familiar with frameworks including NIST CSF and MITRE ATT&CK.\n\nI would welcome the chance to discuss how my operational security experience can support Deloitte's initiatives.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your SOC process improvement, automation (about 40% faster incident response), and stakeholder reporting experience. The biggest gap is that the role appears strategic/program-focused, and your data shows no project management, roadmap, or governance experience; your work authorization is also not listed in your data, so it was omitted from the cover letter.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

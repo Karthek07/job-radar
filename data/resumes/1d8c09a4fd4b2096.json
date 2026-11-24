@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Triage, Cross-Team Coordination & Escalation | Level 2 SOC",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC operations, triaging and prioritizing incidents by severity, business impact, and SLA requirements. Experienced coordinating escalations and remediation across internal teams and customers, documenting work in ServiceNow, and supporting junior analysts. Improved SOC efficiency through playbooks, automated workflows, and streamlined processes, reducing incident response time by approximately 40%. Looking to apply strong triage, coordination, and workflow improvement skills in a new setting.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "ServiceNow",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Incident Response",
+  "Root Cause Analysis",
+  "Security Recommendations",
+  "Change Management",
+  "Security Policy Reviews",
+  "Security Monitoring"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple investigations at once, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and process improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Supported junior SOC analysts with investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear University Health Network Hiring Team,\n\nI am writing to apply for the Spinal Cord Program Coordinator role at the Lyndhurst Centre Outpatient Clinic. I am based in North York, Ontario, and I want to be transparent: my background is in cybersecurity operations, not clinical care. I believe the coordination skills I have built are relevant to this role.\n\nOver 5+ years in Security Operations Center work, most recently as a Level 2 Cybersecurity Analyst at CI Financial and previously at Infosys, I have triaged incoming cases, prioritized them by severity, business impact, and SLA requirements, and managed several at once. I have coordinated escalations and remediation with internal teams and customers, documented every step in ServiceNow, and supported junior colleagues with escalation procedures.\n\nI also focus on continuous improvement. By streamlining investigation workflows and introducing automation and playbooks, I helped reduce incident response time by approximately 40%. I would bring the same approach to making referral and clinic workflows more efficient.\n\nI understand this position calls for clinical knowledge that I do not have, and I would welcome the chance to discuss how my triage, coordination, and process improvement experience could support your team and the patients you serve.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable triage, prioritization, cross-team escalation coordination, documentation, and workflow improvement from SOC work. The biggest gap is that the role is a clinical coordinator position requiring healthcare, referral management, and likely a clinical credential (e.g., nursing or therapy), none of which appear in your background, so this is a very weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

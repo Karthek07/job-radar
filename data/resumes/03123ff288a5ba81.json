@@ -1,26 +1,24 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC & Incident Response | Cross-Team Coordination, Automation & Stakeholder Reporting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in coordinating work across internal teams and customers to drive incidents and security improvements to resolution. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Skilled at prioritizing multiple investigations by severity, business impact, and SLA, documenting work in ServiceNow, and communicating findings to technical and non-technical stakeholders. Note: no direct program management or SAFe delivery experience; strengths are in coordination, process improvement, and reporting.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Service Delivery Collaboration",
+  "Technical Incident Reporting",
+  "Incident Documentation",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Customer-Facing Security Analysis",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Incident Triage",
+  "Security Orchestration"
  ],
  "experience": [
   {
@@ -29,10 +27,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Managed multiple security investigations, prioritizing work based on severity, business impact, and SLA requirements.",
     "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
-    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
-    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations."
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation."
    ]
   },
   {
@@ -41,15 +39,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Armstrong Fluid Technology hiring team,\n\nI'm applying for the Program Manager, Business Systems (Agile/SAFe Delivery) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Armstrong Fluid Technology.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Armstrong Fluid Technology Hiring Team,\n\nI am writing to express my interest in the Program Manager, Business Systems role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, where coordination across teams, dependency tracking, and clear communication are part of daily work.\n\nIn my current role at CI Financial and previously at Infosys, I have collaborated with internal teams and customers to coordinate escalations, remediation, and improvements, while managing multiple investigations and prioritizing by severity, business impact, and SLA requirements. I documented work in ServiceNow and communicated findings and recommendations to both technical and non-technical stakeholders. I also helped reduce incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nI want to be transparent that my background is in security operations rather than formal program management, and I have not led SAFe delivery or worked directly on PLM or configurator platforms. What I bring is disciplined coordination, process improvement, change and release management familiarity, and a habit of keeping stakeholders aligned. I would welcome the chance to discuss how those strengths could support your business systems initiatives.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-team coordination, SLA-based prioritization, stakeholder reporting, and the ~40% response-time improvement through workflow automation. Biggest gap is that this is a program management role requiring Agile/SAFe delivery, PLM, and configurator platform experience, none of which is in your background.",
  "keywords_matched": [],
  "keywords_missing": []
 }
