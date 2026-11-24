@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Process Improvement",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled at managing multiple investigations, prioritizing work by severity, business impact and SLA requirements, and coordinating across internal teams and customers. Reduced incident response time by approximately 40% through automated workflows and streamlined investigation processes. Experienced in documenting incidents in ServiceNow, preparing reports, and communicating findings to technical and non-technical stakeholders. Looking to apply strong coordination, documentation and communication skills to a project management role.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Root Cause Analysis",
+  "Security Policy Reviews",
+  "Security Tool Health Checks"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve processes, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear SCM Champs Canada Inc Hiring Team,\n\nI am writing to apply for the Non-Technical Project Manager position in Mississauga. I am based in North York, Ontario, and bring over five years of experience coordinating work across teams in fast-moving, deadline-driven environments.\n\nAs a Cybersecurity Analyst at CI Financial and previously a SOC Analyst at Infosys, I managed multiple investigations at once, prioritizing them by severity, business impact, and SLA requirements. I collaborated with internal teams and customers to coordinate escalations and remediation, and documented findings, timelines, and actions in ServiceNow. I also prepared reports and communicated recommendations to both technical and non-technical stakeholders.\n\nMy work also focused on improving processes. Through automated workflows and streamlined investigation processes, I helped reduce incident response time by approximately 40%. I have also supported junior analysts with escalation procedures and troubleshooting.\n\nWhile my background is in security operations rather than formal project management, the planning, coordination, documentation, and communication skills I use daily transfer directly to this role. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is prioritization, cross-team coordination, documentation and stakeholder communication from SOC work. Biggest gap is no formal project management experience or credentials, and the posting gives few details, so confirm the actual duties and that this role suits your career direction.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

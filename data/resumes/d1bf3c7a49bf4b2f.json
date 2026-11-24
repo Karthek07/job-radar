@@ -1,0 +1,55 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Level 2 SOC | Incident Coordination, Prioritization & Stakeholder Reporting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, managing multiple concurrent investigations and prioritizing them by severity, business impact, and SLA requirements. Experienced in coordinating remediation across internal teams and customers, documenting work in ServiceNow, and reporting findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through automation and streamlined workflows. Seeking to apply strong delivery, coordination, and client-communication skills.",
+ "skills": [
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Technical Incident Reporting",
+  "Incident Documentation",
+  "Root Cause Analysis",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Incident Response",
+  "Workflow Automation",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "Vulnerability Management"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple concurrent security investigations, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Triumph Group of Companies Hiring Team,\n\nI am writing to apply for the Senior Project Manager, Roofing position in the Greater Toronto Area. I am based in North York, Ontario. I want to be upfront that my background is in cybersecurity operations rather than roofing or construction, so I am applying with transferable skills and not direct industry experience.\n\nOver 5+ years in SOC and Blue Team roles, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing them by severity, business impact, and SLA requirements. I have coordinated remediation with internal teams and customers, documented timelines and actions in ServiceNow, and communicated findings to technical and non-technical stakeholders. I also helped reduce incident response time by approximately 40% through automation and streamlined workflows.\n\nI understand that your role requires deep command of roofing budgets, contracts, and field coordination, which I have not yet developed. I am a disciplined, communication-focused professional who is comfortable owning outcomes, managing client relationships, and working alongside cross-functional teams.\n\nThank you for considering my application. I would welcome the opportunity to discuss how my experience might be useful to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable delivery skill set: juggling concurrent priorities against SLAs, coordinating remediation with customers and teams, and stakeholder reporting. The biggest gap is that the role requires roofing/construction project management (budgets, contracts, schedules, superintendents) and you have none of it, so this is a very low-probability fit; consider prioritizing cybe",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

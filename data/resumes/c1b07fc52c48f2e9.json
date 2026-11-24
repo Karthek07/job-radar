@@ -1,0 +1,52 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Management, Prioritization & Stakeholder Communication | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations at once, prioritizing by severity, business impact and SLA requirements, and coordinating with internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Experienced in documenting findings in ServiceNow, building playbooks, and communicating to technical and non-technical stakeholders. Note: my background is in cybersecurity, not VFX or landscaping.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Root Cause Analysis",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Precision Luxury Landscaping Inc. hiring team,\n\nI am writing to apply for the VFX Project Manager position in Toronto. I want to be upfront: my professional background is in cybersecurity rather than VFX or landscaping, so I am applying with transferable project and coordination skills rather than industry experience.\n\nOver 5+ years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple investigations at the same time, prioritizing work by severity, business impact, and SLA requirements. I have coordinated with internal teams and customers on escalations and remediation, documented findings and timelines in ServiceNow, and communicated recommendations to both technical and non-technical stakeholders.\n\nI also streamlined workflows and used SOAR automation to reduce incident response time by approximately 40%, which reflects how I approach process improvement and delivery. I am based in North York, Ontario, close to your Toronto location.\n\nIf this role could benefit from someone organized, deadline-driven, and clear in communication, I would welcome a conversation. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable project coordination: prioritizing multiple tasks against SLAs, stakeholder communication, and ServiceNow documentation. The biggest gap is that the role requires VFX/creative production experience, which his master data does not include, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Management, Cross-Team Coordination & Security Operations | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple security investigations by severity, business impact, and SLA requirements. Experienced coordinating incident escalations, remediation, and security improvements with internal teams and customers, and documenting work in ServiceNow. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency through playbooks and optimized monitoring processes. Note: my background is in cybersecurity rather than building automation systems (BAS) project delivery.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Security Tool Health Checks",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Root Cause Analysis",
+  "Vulnerability Management",
+  "Security Control Validation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Mircom Group of Companies Hiring Team,\n\nI am writing to express my interest in the BAS Project Manager position in Vaughan. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations. I want to be upfront that my background is in security operations rather than building automation system project delivery, so I am applying with transferable strengths in managing competing priorities and coordinating work across teams.\n\nIn my current role at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I coordinate escalations and remediation with internal teams and customers, document findings in ServiceNow, and communicate recommendations to both technical and non-technical stakeholders. At Infosys, I worked with SOC, network, cloud, and IAM teams, and helped reduce incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nI am a quick learner who values structured processes, clear documentation, and customer communication, and I would welcome the chance to discuss how these skills could support your project teams and your mission of protecting people and property.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple priorities, customers, and cross-team escalations with clear documentation. The biggest gap is that the role requires BAS/building automation project management experience (controls, scheduling, budgets), which your master data does not show, so this is a stretch application.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
