@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | CERT-Style Incident Response, Threat Hunting & Detection Engineering",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on Level 2 incident investigation, threat detection, threat hunting, and incident response. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to cut false positives. Experienced with CrowdStrike Falcon, Microsoft Defender XDR, Splunk ES, and MITRE ATT&CK. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Threat Hunting",
+  "Threat Detection",
+  "Advanced Security Investigations",
+  "Cyber Threat Intelligence",
+  "MITRE ATT&CK",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "Detection Engineering",
+  "Splunk SOAR",
+  "Python",
+  "Root Cause Analysis",
+  "Incident Escalation",
+  "NIST Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Led investigations of compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Michelin Hiring Team,\n\nI am writing to apply for the Lead CERT Cybersecurity Analyst role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, including Level 2 incident investigation, threat hunting, and incident response.\n\nIn my current role at CI Financial, I investigate compromised accounts, malware, credential theft, and unauthorized access, and I support containment through endpoint isolation, account disabling, password resets, and session revocation. I also support junior analysts with investigations and escalation procedures. Previously at Infosys, I handled Level 2 incidents across enterprise environments using Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender, and used Splunk SOAR, Python, and REST APIs to automate response workflows. Through SOAR automation and streamlined investigation workflows, I reduced incident response time by approximately 40%.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications, and I work comfortably with MITRE ATT&CK, KQL, and SPL to hunt threats and improve detections. I would welcome the chance to bring this experience to Michelin's security team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on incident response, threat hunting, and SOAR automation experience with a GCIH certification. Biggest gap is that the master data shows no formal lead or team-management role (only supporting junior analysts) and no explicit CERT or manufacturing/industrial environment experience.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

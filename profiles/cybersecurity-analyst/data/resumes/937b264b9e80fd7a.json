@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "SOC Level 2 Analyst | Sentinel, Defender XDR, Splunk ES & CrowdStrike | Threat Detection & IR",
+ "summary": "SOC Level 2 Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, investigating and responding to complex incidents across enterprise and customer environments. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for threat detection, hunting, and incident containment. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "SOC Level 2/Level 3",
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "SIEM Rule Tuning",
+  "Splunk SOAR",
+  "Customer-Facing Security Analysis",
+  "Technical Incident Reporting",
+  "ServiceNow",
+  "Detection Engineering",
+  "Endpoint Containment"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear KPMG Hiring Team,\n\nI am excited to apply for the SOC Analyst Level 2 role on your Cyber Managed Services team in Toronto. I am based in North York, Ontario, and bring over five years of experience in SOC and Blue Team operations, including my current Level 2 role at CI Financial.\n\nI investigate and respond to complex security incidents across enterprise and customer environments using Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon. I write KQL and SPL queries for threat hunting and detection tuning, and I have used SOAR automation and streamlined investigation workflows to reduce incident response time by approximately 40%.\n\nI am comfortable working directly with internal teams and customers, coordinating escalations and remediation, and communicating findings clearly to technical and non-technical stakeholders. I also support junior analysts with investigations and escalation procedures. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how my experience can support KPMG's managed security clients.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on L2 SOC work with Sentinel, Splunk ES and CrowdStrike plus customer-facing incident handling. Biggest gap: the posting excerpt is truncated and mentions leadership/team motivation, while his data shows only mentoring of junior analysts, and work authorization isn't in the data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
