@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Stakeholder Reporting | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple concurrent investigations, prioritizing by severity, business impact and SLA, and coordinating work across internal teams and customers. Skilled in documenting findings in ServiceNow, preparing incident reports for technical and non-technical stakeholders, and improving processes through playbooks and automation that reduced incident response time by approximately 40%. Experienced in change and release management, and security policy reviews. Seeking to apply strong coordination, communication and process skills in a PMO Analyst role.",
+ "skills": [
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Change Management",
+  "Release Management",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Incident Escalation",
+  "Incident Triage",
+  "Remediation Coordination",
+  "Security Tool Health Checks",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001",
+  "Workflow Automation",
+  "Security Playbook Development"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations concurrently, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Powerex Hiring Team,\n\nI am writing to apply for the PMO Analyst / Project Manager role. I am based in North York, Ontario, and am interested in the opportunity to support your IT Project Management Office in Vancouver.\n\nOver the past 5+ years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I have documented findings, timelines and remediation actions in ServiceNow, and prepared reports that communicate recommendations clearly to technical and non-technical stakeholders.\n\nI work closely with internal teams and customers to coordinate escalations and improvements, and I have improved operational efficiency through playbooks and automated workflows, contributing to an approximately 40% reduction in incident response time. My background also includes change management, release management and security policy reviews, which I believe translate well to supporting project delivery and procurement coordination.\n\nI am eager to grow into a project management career and would welcome the chance to bring my organization, communication and process-improvement skills to Powerex. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience in prioritization, ServiceNow documentation, stakeholder reporting, and change/release management. The biggest gap is no direct PMO, project coordination, procurement, or PM tooling/certification (e.g., PMP/CAPM) experience, and work authorization for Canada is not in your data so it was not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

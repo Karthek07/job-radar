@@ -1,51 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Scheduling, Risk & Stakeholder Coordination",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, risks, and dependencies, and at serving as the point of contact for stakeholders. Maintains project trackers and status reporting, identifies issues early, and escalates appropriately. Seeking to bring this coordination discipline to Tetra Tech's transportation project teams.",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Incident Response, Documentation & Stakeholder Coordination",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing complex investigations, prioritizing work by severity, business impact and SLA, and coordinating remediation with cross-functional teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced in incident documentation, technical reporting, and communicating findings to technical and non-technical stakeholders. Note: my background is in cybersecurity, not transportation engineering.",
  "skills": [
-  "Intake to completion",
-  "timelines",
-  "milestone tracking",
-  "dependency tracking",
-  "status reporting",
-  "Project trackers",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "Identifying issues",
-  "appropriate escalation",
-  "approvals",
-  "handoffs",
-  "workflow management",
-  "process documentation",
-  "Microsoft Excel",
-  "Microsoft PowerPoint",
-  "Hybrid Delivery"
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "ServiceNow",
+  "Workflow Automation",
+  "Vulnerability Management"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Tetra Tech Hiring Team,\n\nI am writing to express my interest in the Transportation Project Engineer/Manager role on your Northern and Pacific Transportation team. I am a CAPM-certified Project Coordinator based in Toronto, ON, with a Post Graduate Diploma in Project Management, and I am keen to bring my coordination skills to your transportation work.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, and handoffs between multiple teams. I maintained trackers covering status, risks, and dependencies, and I escalated issues early with documented business impact, including resolving a critical environment blocker with zero delivery impact. I also served as the point of contact for stakeholder questions and reported progress to leadership through fortnightly status reports.\n\nI recognize that this role calls for transportation engineering and design experience, which I do not yet have. What I offer is disciplined project coordination, clear stakeholder communication, and a commitment to quality, and I am eager to learn the technical side of highway, resource road, and municipal infrastructure projects.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your cross-functional coordination, stakeholder communication, and tracking of timelines, risks, and dependencies. The biggest gap is that the role needs civil/transportation engineering credentials and experience (highway design, Design-Build, P.Eng.), which your background does not show, so this is a long shot.",
+ "cover_letter": "Dear Tetra Tech Hiring Team,\n\nI am writing to express interest in the Transportation Project Engineer/Manager position. I want to be upfront: my professional background is in cybersecurity rather than civil or transportation engineering, so I do not have direct experience in highway design, Design-Build, or Arctic infrastructure projects.\n\nWhat I can offer is more than 5 years of experience in Security Operations Center and Blue Team work, where I managed multiple concurrent investigations, prioritized them by severity, business impact, and SLA requirements, and coordinated remediation with internal teams and customers. I reduced incident response time by approximately 40% through automation and streamlined workflows, and I am used to documenting findings, timelines, and root causes clearly, then communicating recommendations to both technical and non-technical stakeholders.\n\nI am based in North York, Ontario, Canada. If Tetra Tech has roles where structured project coordination, documentation, and stakeholder communication are valued, particularly in technology or security-related work, I would welcome the chance to discuss how my experience could contribute.\n\nThank you for your time and consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable work in prioritization, stakeholder coordination, and documentation. The biggest gap is that this is a civil/transportation engineering role requiring domain expertise (highway design, P.Eng. credentials, Arctic/mining projects) that Karthek's cybersecurity background does not cover, so this is likely a poor fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

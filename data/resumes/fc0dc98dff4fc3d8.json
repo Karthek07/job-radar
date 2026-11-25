@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Workflow Automation",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating multiple investigations across internal teams and customers. Skilled at prioritizing work by severity, business impact and SLA requirements, documenting findings in ServiceNow, and reporting to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency through playbooks and optimized monitoring processes.",
+ "skills": [
+  "Incident Documentation",
+  "ServiceNow",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Black & McDonald Limited Hiring Team,\n\nI am writing to apply for the Project Coordinator position in the Greater Toronto Area. I am based in North York, Ontario, and bring more than five years of experience coordinating complex work across teams, customers and stakeholders in Security Operations environments.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, I manage multiple investigations at once, prioritizing them by severity, business impact and SLA requirements. I document findings, timelines and remediation actions in ServiceNow, coordinate escalations with internal teams and customers, and prepare reports for both technical and non-technical stakeholders. Previously at Infosys, I worked with SOC, network, cloud and IAM teams to coordinate response and document remediation activities.\n\nI also improve how work gets done: SOAR automation and streamlined investigation workflows helped reduce incident response time by approximately 40%. My background includes change and release management, which supports the organized, deadline-driven coordination this role requires.\n\nI would welcome the chance to bring my coordination, documentation and communication skills to Black & McDonald. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is coordination, prioritization, documentation and stakeholder reporting from SOC work, plus change and release management exposure. The biggest gap is no direct construction, facilities or project coordination experience, and no PM tools or certifications (e.g., PMP/CAPM) in the data; work authorization is not listed in the contact data, so it was not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

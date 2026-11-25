@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response & Automation | SOAR Workflows, Cross-Functional Coordination",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience coordinating complex investigations across internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved SOC efficiency through incident response playbooks, automated workflows, and optimized monitoring processes. Experienced in prioritizing work by severity, business impact and SLA, and communicating findings to technical and non-technical stakeholders. Note: this is a pivot toward program management, built on coordination and process-improvement strengths.",
+ "skills": [
+  "Workflow Automation",
+  "Security Orchestration",
+  "Security Playbook Development",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Security Tool Health Checks",
+  "Customer-Facing Security Analysis",
+  "Linux",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations in parallel, prioritizing by severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Tenstorrent hiring team,\n\nI am writing to apply for the Technical Program Manager, Systems Enablement - AI Systems role in Toronto. I am based in North York, Ontario, and I want to be upfront that my background is in cybersecurity operations rather than formal program management. I believe the coordination and process skills I have built are relevant.\n\nOver 5+ years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact and SLA. I regularly coordinated escalations and remediation across internal teams and customers, and communicated findings to both technical and non-technical stakeholders.\n\nI also focus on making processes more efficient. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%, using Python, PowerShell and REST APIs to automate enrichment and ticketing. I documented work in ServiceNow and updated playbooks to keep teams aligned.\n\nI would welcome the chance to discuss how my cross-team coordination, automation and documentation habits could support your systems enablement efforts. Thank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-team coordination, workflow automation, and the approximately 40% response time reduction. The biggest gap is that the role is hardware/AI systems program management and the master data shows no TPM, semiconductor, or AI infrastructure experience; work authorization is also not in your data, so it was left out of the letter.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
