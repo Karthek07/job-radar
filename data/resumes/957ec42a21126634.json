@@ -1,26 +1,24 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Stakeholder Communication & Workflow Automation",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled at documenting incidents, coordinating remediation across internal teams and customers, and communicating findings to technical and non-technical stakeholders. Improved SOC efficiency through incident response playbooks, automated workflows, and optimized monitoring processes, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced with ServiceNow, change and release management, and cross-functional collaboration. Note: my background is in security operations rather than ERP programs.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Incident Documentation",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Security Recommendations",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Security Tool Health Checks",
+  "Root Cause Analysis",
+  "Incident Response"
  ],
  "experience": [
   {
@@ -30,9 +28,9 @@
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
     "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
     "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud."
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
    ]
   },
   {
@@ -42,14 +40,15 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Sodexo hiring team,\n\nI'm applying for the ERP Project Communication & Change Manager (70309725) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Sodexo.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Sodexo Hiring Team,\n\nI am writing to express my interest in the ERP Project Communication & Change Manager role. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work across teams, customers, and stakeholders in security operations.\n\nAt CI Financial and previously Infosys, I have prepared incident reports and communicated findings and recommendations to both technical and non-technical audiences. I have collaborated with internal teams and customers to coordinate escalations, remediation, and improvements, and documented investigations and outcomes in ServiceNow. I also prioritized multiple investigations based on severity, business impact, and SLA requirements.\n\nMy work has included change and release management, and I have improved efficiency through playbooks and automated workflows, including SOAR automation that reduced incident response time by approximately 40%. These experiences taught me how to keep stakeholders informed and align teams around process changes.\n\nI want to be transparent that my experience is in cybersecurity operations rather than ERP implementations. I would bring strong communication discipline, structured documentation, and a track record of coordinating cross-functional teams, and I am eager to apply these strengths to ERP change and communication work at Sodexo.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your stakeholder communication, ServiceNow documentation, and cross-team coordination experience. The biggest gap is that you have no ERP, formal change management program, or project communications experience, which this role centers on.",
  "keywords_matched": [],
  "keywords_missing": []
 }

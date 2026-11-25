@@ -1,0 +1,55 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Change Management, Documentation & Cross-Team Coordination | SOC & Blue Team",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations at once across engineering, cloud, IAM and customer teams. Experienced in change management, release management, incident documentation in ServiceNow, and security control validation. Improved SOC efficiency through playbooks, automated workflows and optimized monitoring processes, and reduced incident response time by approximately 40% through SOAR automation. Detail-oriented communicator who coordinates remediation and reports clearly to technical and non-technical stakeholders.",
+ "skills": [
+  "Change Management",
+  "Release Management",
+  "Incident Documentation",
+  "ServiceNow",
+  "Security Control Validation",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Vulnerability Management",
+  "ISO 27001",
+  "NIST CSF"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Managed multiple security investigations at once, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments to confirm completeness and accuracy."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear VitalBio Hiring Team,\n\nI am writing to apply for the Engineering Design Release Coordinator contract role in Oakville. I am based in North York, Ontario. My background is in cybersecurity operations rather than medical device engineering, but the core of this role, bringing structure to changes, keeping documentation complete and accurate, and coordinating across teams, closely matches how I work.\n\nOver 5+ years in SOC and Blue Team operations, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I document findings, timelines, root cause analysis and remediation in ServiceNow, and I have experience with change management, release management and security control validation. I regularly work with internal teams and customers to coordinate remediation and communicate clearly with technical and non-technical stakeholders.\n\nI have also improved efficiency through playbooks and automated workflows, reducing incident response time by approximately 40%. I would welcome the chance to bring that discipline and attention to detail to your release and supplier transfer projects.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your change/release management, ServiceNow documentation, and cross-team coordination experience. The biggest gap is no engineering design, drawings, BOM, or regulated medical device experience, which this role centers on.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

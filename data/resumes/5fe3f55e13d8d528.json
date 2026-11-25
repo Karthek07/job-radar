@@ -1,26 +1,24 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Process Improvement & Cross-Functional Collaboration",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incidents across teams, customers, and stakeholders. Reduced incident response time by approximately 40% through automated workflows and streamlined processes, and improved SOC efficiency through playbooks and optimized monitoring. Skilled at prioritizing work by severity, business impact, and SLA, documenting thoroughly in ServiceNow, and communicating clearly with technical and non-technical audiences. Seeking to bring strong operational and coordination skills to program management, while recognizing that my background is in security rather than clinical or dental operations.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "ServiceNow",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Change Management",
+  "Release Management",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Security Tool Health Checks",
+  "Root Cause Analysis",
+  "Security Recommendations"
  ],
  "experience": [
   {
@@ -29,10 +27,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response."
+    "Managed multiple concurrent investigations, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and process improvements.",
+    "Documented incident findings, timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared reports and communicated findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
@@ -41,15 +39,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate response, improve processes, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate enrichment, ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, coordinating with multiple teams through to resolution.",
+    "Monitored and investigated alerts across multiple platforms, escalating and tracking issues through to resolution."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Passion Dental hiring team,\n\nI'm applying for the General Anesthesia Program Manager role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Passion Dental.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Passion Dental hiring team,\n\nI am writing to apply for the General Anesthesia Program Manager role. I am based in North York, Ontario, and I bring more than five years of experience coordinating people, processes, and priorities in fast-moving operational environments.\n\nMy background is in cybersecurity, where I work as a Level 2 SOC Analyst. In that role I manage multiple investigations at once, prioritize them by severity, business impact, and SLA, and coordinate escalations and remediation with internal teams and customers. I document everything carefully in ServiceNow and communicate findings to both technical and non-technical stakeholders. I also reduced incident response time by approximately 40% through automated workflows and streamlined processes, and I enjoy improving how teams work.\n\nI want to be transparent that I do not have clinical or dental program experience. What I can offer is strong organization, dependable follow-through, clear communication, and a habit of building repeatable processes that keep complex work on schedule. I would welcome the chance to learn your GA and sleep dentistry program and contribute to its growth across Ontario.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable coordination, prioritization, documentation, and stakeholder communication experience, plus the approximately 40% response time improvement. The biggest gap is that this is a clinical/dental operations role and he has no healthcare, scheduling, or anesthesia program experience, so this is a significant career pivot.",
  "keywords_matched": [],
  "keywords_missing": []
 }

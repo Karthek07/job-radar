@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC L2 | Threat Detection, Incident Response & Microsoft Sentinel/Splunk",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, focused on security monitoring, threat detection, and incident response. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives, and strengthened endpoint security with CrowdStrike Falcon and Microsoft Defender XDR. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Security Monitoring",
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001",
+  "Root Cause Analysis",
+  "Microsoft Azure",
+  "Log Analysis",
+  "Security Policy Reviews"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access to protect organizational systems and data.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Lotteries and Gaming Saskatchewan Hiring Team,\n\nI am writing to apply for the Cybersecurity Analyst position in Regina. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am keen to help protect an organization whose integrity depends on trusted, secure systems.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated and responded to complex incidents involving compromised accounts, malware, credential theft, and unauthorized access. I use Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon daily for monitoring, threat hunting, and containment. I have tuned detection rules to reduce false positives and used SOAR automation to reduce incident response time by approximately 40%.\n\nI also document findings, root causes, and remediation in ServiceNow and communicate recommendations clearly to both technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how my experience can strengthen your security posture. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on SOC L2 incident response, detection tuning, and SIEM/EDR experience with relevant certifications. Biggest gap is that the posting details are sparse, and the master data lists no work authorization or Saskatchewan/public-sector or gaming-regulatory experience, plus he is based in Ontario so relocation to Regina would need addressing.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
