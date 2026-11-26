@@ -1,26 +1,24 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Investigation, Documentation & Cross-Functional Coordination",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled at investigating complex incidents, handling and analyzing data, and documenting findings for technical and non-technical stakeholders. Experienced coordinating with internal teams and customers, managing multiple investigations against SLA requirements, and preparing incident reports. Reduced incident response time by approximately 40% through automation and streamlined workflows. Note: my background is in cybersecurity rather than epidemiology or academic research.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Log Analysis",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Root Cause Analysis",
+  "Remediation Coordination",
+  "Security Recommendations",
+  "ServiceNow",
+  "Incident Triage",
+  "Workflow Automation",
+  "Python",
+  "Cyber Threat Intelligence",
+  "Cyberattack Trend Analysis",
+  "Security Dashboards"
  ],
  "experience": [
   {
@@ -29,10 +27,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
     "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
     "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
    ]
   },
   {
@@ -42,14 +40,15 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Sunnybrook Health Sciences Centre hiring team,\n\nI'm applying for the Remote Project Coordinator, Bio Sciences & Epidemiology role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Sunnybrook Health Sciences Centre.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Sunnybrook Health Sciences Centre hiring team,\n\nI am writing to express my interest in the Remote Project Coordinator role supporting your avian influenza exposure study. I am based in North York, Ontario, and I want to be upfront that my background is in cybersecurity rather than epidemiology or academic research.\n\nOver 5+ years in SOC and Blue Team operations, most recently at CI Financial and previously at Infosys, I have coordinated with internal teams and customers, managed multiple investigations at once against SLA requirements, and documented findings, timelines and remediation actions in ServiceNow. I have also prepared incident reports and communicated recommendations to both technical and non-technical stakeholders, which is close to the stakeholder coordination and written reporting this role involves. Through SOAR automation and streamlined workflows, I reduced incident response time by approximately 40%.\n\nI do not hold a Master's degree in health or biological sciences, and I have not managed REB submissions or prepared manuscripts. I would bring careful data handling, clear documentation and dependable coordination, and I would be glad to discuss whether those strengths fit your needs.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, documentation and report writing from SOC work. The biggest gap is that the role requires a Master's in health or biological sciences and 2–3 years in academic project work (REB submissions, literature reviews, manuscripts), none of which you have, so this is a weak fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

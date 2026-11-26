@@ -1,51 +1,52 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Workflows, Timelines & Stakeholder Coordination",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, and stakeholder expectations, with strong attention to detail and sound judgment in identifying issues and escalating appropriately. Based in Toronto, ready to bring structured project tracking and clear communication to a design-led team.",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Incident Response, Threat Detection & Investigation",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, investigating and responding to security incidents, managing multiple investigations at once, and coordinating with cross-functional teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Note: my background is in cybersecurity rather than interior design, so I am applying as someone who brings project coordination, stakeholder communication, and detailed documentation discipline from a technical field.",
  "skills": [
-  "Intake to completion",
-  "timelines",
-  "milestone tracking",
-  "approvals",
-  "handoffs",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "Project trackers",
-  "status reporting",
-  "dependency tracking",
-  "workflow management",
-  "priorities",
-  "Identifying issues",
-  "appropriate escalation",
-  "process documentation",
-  "Microsoft Excel",
-  "Microsoft PowerPoint"
+  "Incident Triage",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "ServiceNow",
+  "Workflow Automation",
+  "Root Cause Analysis",
+  "Incident Escalation"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Audax hiring team,\n\nI am writing to apply for the Interior Design Project Lead role. I am a CAPM-certified Project Coordinator based in Toronto, and I would welcome the chance to support Audax's work coordinating projects for the luxury residential market.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing priorities, timelines, approvals, and handoffs between multiple teams. I maintained project trackers covering status, risks, and dependencies, identified issues early, and escalated them appropriately with documented business impact. I also served as the point of contact for stakeholder questions, managing expectations and routing requests to the right people, and reported progress to leadership through fortnightly status reports.\n\nI know your role also calls for interior design expertise, which is not my background. What I can offer is disciplined coordination, attention to detail, and clear communication across the many parties a high-end project involves. I am keen to learn your approach and contribute quickly.\n\nThank you for your consideration. I look forward to speaking with you.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is cross-functional coordination, stakeholder management, and timeline/approval tracking. The biggest gap is the lack of interior design, architecture, or construction experience, which this role likely requires, so it is a stretch application.",
+ "cover_letter": "Dear Audax hiring team,\n\nI am writing to express interest in the Interior Design Project Lead role. I want to be upfront: my professional background is in cybersecurity, not interior design, architecture, or construction. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, most recently at CI Financial and previously at Infosys.\n\nWhat I can offer is the project-coordination discipline that my work demands. I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I have collaborated with internal teams and customers to coordinate escalations and remediation, documented findings and timelines in ServiceNow, and communicated recommendations to both technical and non-technical stakeholders. Through SOAR automation and streamlined workflows, I reduced incident response time by approximately 40%.\n\nI recognize that a role leading luxury interior design projects requires design expertise and industry experience that I do not currently have, and I would understand if that makes me a limited fit. If Audax values strong organization, client communication, and process improvement, I would welcome the chance to talk.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable project coordination, stakeholder communication, and documentation experience from SOC work. The biggest gap is that the role requires interior design, architecture, and construction experience, which is absent from your background, so this is a poor fit and probably not worth prioritizing.",
  "keywords_matched": [],
  "keywords_missing": []
 }

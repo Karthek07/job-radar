@@ -1,51 +1,53 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Schedules, Handoffs, Status Tracking & Stakeholder Communication",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion, keeping timelines, approvals, and handoffs organized across 8 to 12 cross-functional team members over 25+ consecutive cycles. Maintains project trackers and status reporting covering risks and dependencies, and serves as the point of contact for stakeholder questions. Escalates issues early with documented business impact. Based in Toronto, ready to support the Project Manager and field teams.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Communication",
+ "summary": "Cybersecurity Analyst with 5+ years of experience managing multiple investigations from intake to closeout, prioritizing by severity, business impact, and SLA requirements. Skilled at coordinating escalations and remediation among internal teams and customers, and documenting findings, timelines, and actions in ServiceNow. Improved SOC efficiency through playbooks and automated workflows, reducing incident response time by approximately 40%. Brings strong organization, clear reporting, and stakeholder communication, though without direct commercial furniture experience.",
  "skills": [
-  "Intake to completion",
-  "timelines",
-  "handoffs",
-  "approvals",
-  "Cross-functional alignment",
-  "Project trackers",
-  "status reporting",
-  "dependency tracking",
-  "milestone tracking",
-  "point of contact for project questions",
-  "expectation management",
-  "workflow management",
-  "Identifying issues",
-  "appropriate escalation",
-  "process documentation",
-  "Microsoft Excel",
-  "priorities",
-  "Microsoft Teams"
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Change Management",
+  "Release Management",
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Security Policy Reviews"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple projects and security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements, keeping communication clear across all parties.",
+    "Documented findings, timelines, root cause analysis, and remediation actions using ServiceNow to support closeout.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve processes, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate ticketing and response workflows, improving SOC efficiency.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, coordinating with multiple teams through resolution.",
+    "Monitored and investigated alerts across multiple tools and platforms, tracking issues through to resolution."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Verve Offices Inc Hiring Team,\n\nI am writing to apply for the Project Coordinator role for Commercial Furniture & Installations. I am a CAPM-certified Project Coordinator based in Toronto, and I enjoy keeping projects organized from start to finish, which is exactly what this role requires from order through delivery, installation, and closeout.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, and handoffs between teams. I maintained project trackers and reporting documentation covering status, risks, and dependencies, and I escalated issues early with documented business impact. I also acted as the point of contact for stakeholder questions, making sure requests reached the right people, which I see as central to communicating clearly among clients, vendors, installers, and internal teams.\n\nI began at IDENTOS as an intern, compiling weekly Excel status summaries that became the team standard, and I earned a full-time promotion after taking ownership of the project board. I would bring the same reliability and attention to detail to supporting your Project Manager and Field Operations.\n\nI have not yet worked directly with RFQs or project billing, but I am a quick learner and would welcome the chance to build that expertise. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is his intake-to-completion coordination, tracker and status reporting, and stakeholder communication across teams. Biggest gap is no experience in furniture or construction, RFQs, vendor/order tracking, or billing support; work authorization is also not in the data, so it was left out of the letter.",
+ "cover_letter": "Dear Verve Offices Inc Hiring Team,\n\nI am writing to apply for the Project Coordinator role for commercial furniture and installations. I am based in North York, Ontario, and I bring more than five years of experience coordinating work across teams, tracking multiple items at once, and keeping stakeholders informed.\n\nMy background is in cybersecurity operations, where I managed several investigations at the same time, prioritizing by severity, business impact, and SLA requirements. I coordinated escalations and remediation among internal teams and customers, and I documented timelines, findings, and closeout actions in ServiceNow. I also prepared reports for technical and non-technical stakeholders, which built my habit of clear, timely communication.\n\nI improved efficiency through playbooks and automated workflows, helping reduce incident response time by approximately 40%. I would bring the same organization and follow-through to tracking orders, coordinating schedules among clients, vendors, installers, and field teams, and supporting closeout.\n\nI have not worked directly in commercial furniture, but I learn quickly and am keen to apply my coordination skills to your projects. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple tasks, stakeholders, documentation, and closeout-style reporting with SLA discipline. The biggest gap is no direct experience with furniture projects, RFQs, vendor ordering, or project billing, so this is a significant career pivot.",
  "keywords_matched": [],
  "keywords_missing": []
 }

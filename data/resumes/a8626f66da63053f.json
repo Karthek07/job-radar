@@ -1,0 +1,55 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Escalation & Stakeholder Reporting | Toronto-Area",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, managing multiple investigations at once and prioritizing by severity, business impact and SLA requirements. Coordinates remediation and escalations across internal teams and customers, documents work in ServiceNow, and reports findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Seeking to apply this coordination and delivery experience; my background is in cybersecurity, not construction.",
+ "skills": [
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Triage",
+  "Change Management",
+  "Release Management",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "ServiceNow",
+  "Root Cause Analysis",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Vulnerability Management",
+  "Security Control Validation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple concurrent security investigations, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and security improvements.",
+    "Documented findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Unit 11 Inc Hiring Team,\n\nI am writing about the Construction Project Manager position in Toronto. I am based in North York, Ontario. I want to be upfront that my professional background is in cybersecurity rather than construction, so I am applying with transferable coordination and delivery skills and not direct construction project experience.\n\nOver 5+ years in SOC and Blue Team roles, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I coordinated escalations and remediation across internal teams and customers, documented timelines and actions in ServiceNow, and communicated findings and recommendations to technical and non-technical stakeholders. I also supported junior analysts with investigations and escalation procedures.\n\nI have improved how work gets done as well. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%.\n\nIf Unit 11 Inc values structured coordination, clear reporting and dependable follow-through, I would welcome a conversation about whether my experience could be useful to your team. Thank you for your time and consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination side: multi-incident prioritization against SLAs, stakeholder communication, documentation and cross-team escalation. The biggest gap is the lack of any construction, scheduling, budgeting or site management experience, which is likely core to this role, so it is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

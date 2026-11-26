@@ -1,51 +1,52 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Program Coordination, Timelines & Stakeholder Communication",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating work from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, status reporting and stakeholder expectations, and at resolving conflicts constructively. Post Graduate Diploma in Project Management from Algoma University in Mississauga. Note: no construction or renovations experience is included in my background.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled at managing multiple investigations, prioritizing work against SLAs, and coordinating with internal teams and customers. Experienced in documenting incidents, preparing reports for technical and non-technical stakeholders, supporting junior analysts, and improving processes through playbooks and automated workflows, which helped reduce incident response time by approximately 40%. Note: I do not have renovation, construction or trades-college coordinator experience; my background is in security operations.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "timelines",
-  "approvals",
-  "handoffs",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "Project trackers",
-  "status reporting",
-  "process documentation",
-  "milestone tracking",
-  "appropriate escalation",
-  "dependency tracking",
-  "onboarding new team members",
-  "Supporting process improvements",
-  "Microsoft Excel",
-  "Microsoft Teams"
+  "Incident Documentation",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Policy Reviews",
+  "Change Management",
+  "Release Management",
+  "Security Tool Health Checks",
+  "ServiceNow",
+  "Security Recommendations",
+  "Workflow Automation"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Supported and guided junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear CIMT College Hiring Team,\n\nI am writing to apply for the Trades Program Coordinator: Renovations & Cabinetry position in Mississauga. I am a CAPM-certified Project Coordinator based in Toronto, and I completed my Post Graduate Diploma in Project Management at Algoma University in Mississauga.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals and handoffs. I maintained trackers and reporting documentation, acted as the point of contact for stakeholder questions, and reported progress to leadership through fortnightly status reports. When team members disagreed, I worked to resolve the issue constructively and reached agreement within the same cycle.\n\nI want to be upfront that my experience is in project coordination rather than renovations or construction, and I have not worked in a private college setting. What I can offer is organized planning, dependable follow-through, clear communication with stakeholders, and sound judgment in escalating issues appropriately. I would welcome the chance to discuss how these strengths could support your program activities and compliance needs.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your coordination, stakeholder communication and reporting experience plus the Mississauga-based diploma. The biggest gap is the required 5+ years of renovations/construction experience in Ontario, along with private college and faculty supervision or budget experience, so this is a long shot.",
+ "cover_letter": "Dear CIMT College Hiring Team,\n\nI am writing to express my interest in the Trades Program Coordinator position. I am based in North York, Ontario, and I want to be upfront: my background is in cybersecurity operations, not renovations, construction, or private-college program coordination. I am sharing the transferable strengths I would bring and leave it to you to judge whether they fit.\n\nOver 5+ years in SOC and Blue Team roles, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I have coordinated escalations and remediation with internal teams and customers, documented findings in ServiceNow, and prepared reports for both technical and non-technical stakeholders. I have also supported junior analysts and improved workflows through playbooks and automation, reducing incident response time by approximately 40%.\n\nI recognize the role requires hands-on Ontario renovation or construction experience and prior coordinator experience in a private college, which I do not have. If your team is open to considering transferable organizational and communication skills, I would welcome a conversation.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating work across teams, prioritizing against SLAs, documenting, and supporting junior staff. The biggest gap is that the role requires 5+ years of Ontario renovation/construction experience and private-college coordinator experience, which you don't have, so this is a very weak fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,50 +1,56 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Risk & Dependency Tracking, Status Reporting",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Maintains trackers and reporting covering status, risks, and dependencies, and escalates issues appropriately with documented business impact. Experienced in process documentation, stakeholder expectation management, and fortnightly status reporting to leadership, with a strong focus on quality and attention to detail.",
+ "headline": "Cybersecurity Analyst | Incident Response, Security Controls & Documentation | NIST CSF, ISO 27001, PCI DSS",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, supporting security operations in enterprise financial environments. Experienced in incident documentation, root cause analysis, security policy reviews, and security control validation, working with frameworks including NIST CSF, ISO 27001, PCI DSS, and SOC 2. Improved SOC efficiency through incident response playbooks, automated workflows, and optimized monitoring, and reduced incident response time by approximately 40% through SOAR automation. Collaborates with cross-functional teams and communicates findings to technical and non-technical stakeholders.",
  "skills": [
-  "Intake to completion",
-  "Cross-functional alignment",
-  "status reporting",
-  "process documentation",
-  "dependency tracking",
-  "milestone tracking",
-  "Project trackers",
-  "Identifying issues",
-  "appropriate escalation",
-  "sound judgment",
-  "expectation management",
-  "approvals",
-  "workflow management",
-  "Supporting process improvements",
-  "handoffs",
-  "Microsoft Excel",
-  "Hybrid Delivery"
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "NIST CSF",
+  "ISO 27001",
+  "PCI DSS",
+  "SOC 2",
+  "NIST Incident Response",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Security Recommendations",
+  "Change Management",
+  "Vulnerability Management",
+  "Security Tool Health Checks",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "ServiceNow",
+  "Service Delivery Collaboration",
+  "Incident Response"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Tundra Technical Solutions Hiring Team,\n\nI am writing to apply for the Enterprise Compliance Program Implementation Lead contract. I am a CAPM-certified Project Coordinator based in Toronto with 2+ years of project management experience, and I would bring a structured, detail-focused approach to helping establish and embed a new program.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs. I maintained trackers and reporting documentation covering status, risks, and dependencies, and I escalated issues with sound judgment and documented business impact. I also reported progress to product and engineering leadership through fortnightly status reports and served as the point of contact for stakeholder questions.\n\nI am comfortable working independently, managing stakeholder expectations, and keeping documentation clear and current. I have not led a compliance program directly, but I would bring disciplined delivery coordination and a commitment to quality to this work. I would welcome the chance to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your experience with risk and dependency tracking, status reporting to leadership, and cross-functional coordination. The biggest gap is the lack of any compliance, operational risk, or financial services experience, and this role asks for an experienced lead, which is a step above your coordinator level.",
+ "cover_letter": "Dear Tundra Technical Solutions Hiring Team,\n\nI am writing to express my interest in the Enterprise Compliance Program Implementation Lead contract. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, currently at CI Financial and previously at Infosys.\n\nWhile my background is in security operations rather than a dedicated compliance role, I have worked closely with the controls and frameworks that underpin compliance programs. My experience includes security policy reviews, security control validation, and working with NIST CSF, ISO 27001, PCI DSS, and SOC 2. I document incident findings, root cause analysis, and remediation actions in ServiceNow, and I communicate recommendations to both technical and non-technical stakeholders.\n\nI also have a record of improving operational processes. Through SOAR automation and streamlined investigation workflows, I reduced incident response time by approximately 40%, and I have updated playbooks and monitoring processes to make teams more efficient. I enjoy collaborating across SOC, network, cloud, and IAM teams to turn findings into practical improvements.\n\nI would welcome the chance to discuss how my hands-on, control-focused experience could support the establishment of your compliance program.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on experience with security control validation, policy reviews, incident documentation, and frameworks like NIST CSF, ISO 27001, PCI DSS, and SOC 2. The biggest gap is that you have no direct compliance program implementation, operational risk, or Australian regulatory experience, and your work authorization isn't in your data, so it was left out of the cover letter.",
  "keywords_matched": [],
  "keywords_missing": []
 }

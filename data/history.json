@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-10-19T21:02:26+00:00",
-  "scanned": 6599,
-  "passed": 221,
-  "listed": 228,
-  "new": 15,
-  "companies": 1001,
-  "sources": {
-   "amazon.jobs": 1206,
-   "jobbank": 185,
-   "remotive": 12,
-   "himalayas": 153,
-   "jobicy": 150,
-   "themuse": 120,
-   "adzuna": 571,
-   "remoteok": 99,
-   "weworkremotely": 291,
-   "workingnomads": 41,
-   "greenhouse": 2029,
-   "ashby": 627,
-   "lever": 1104,
-   "smartrecruiters": 11
-  }
- },
- {
   "at": "2026-10-20T04:46:59+00:00",
   "scanned": 6669,
   "passed": 254,
@@ -3507,6 +3483,44 @@
    "greenhouse": 1955,
    "ashby": 541,
    "lever": 984,
+   "smartrecruiters": 11
+  }
+ },
+ {
+  "at": "2026-11-26T00:18:53+00:00",
+  "scanned": 6649,
+  "passed": 254,
+  "listed": 444,
+  "new": 27,
+  "companies": 1122,
+  "sources": {
+   "indeed": 5,
+   "linkedin": 7,
+   "jobrapido.com": 2,
+   "simplify": 1,
+   "eluta.ca": 3,
+   "jooble": 1,
+   "talent.com": 6,
+   "jobleads": 13,
+   "bebee": 3,
+   "workday": 1,
+   "learn4good": 2,
+   "edmontonjobsexpertin": 1,
+   "charityvillage": 1,
+   "glassdoor": 1,
+   "adzuna": 590,
+   "recruit.net": 1,
+   "amazon.jobs": 1180,
+   "jobbank": 273,
+   "remotive": 16,
+   "himalayas": 147,
+   "jobicy": 41,
+   "remoteok": 100,
+   "weworkremotely": 726,
+   "workingnomads": 38,
+   "greenhouse": 1956,
+   "ashby": 536,
+   "lever": 987,
    "smartrecruiters": 11
   }
  }
