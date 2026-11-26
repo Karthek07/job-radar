@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, SOAR Automation & Cross-Functional Delivery | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience coordinating complex incidents across internal teams, customers, and stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced in prioritizing work by severity, business impact, and SLA, documenting findings in ServiceNow, and driving remediation, change, and release coordination. Seeking to apply strong coordination, reporting, and process-improvement skills to IT project delivery.",
+ "skills": [
+  "Incident Response",
+  "Remediation Coordination",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001",
+  "Microsoft Azure"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Managed multiple security investigations concurrently, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Salas O'Brien Canada Inc. hiring team,\n\nI am writing to express my interest in the IMIT/ICT Project Manager role in Toronto. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I would like to bring my coordination and delivery skills to your team.\n\nIn my current role at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I have worked closely with internal teams and customers to coordinate escalations and remediation, documented work in ServiceNow, and communicated findings and recommendations to both technical and non-technical stakeholders.\n\nI also improve processes: through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%. My background includes change management, release management, and security policy reviews, and I am comfortable working across IT, cloud, and identity teams.\n\nI recognize that my experience is rooted in security operations rather than formal project management, but I bring disciplined planning, clear reporting, and a strong sense of ownership. I would welcome the chance to discuss how I can contribute to Salas O'Brien's IT initiatives.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: stakeholder coordination, SLA-driven prioritization, ServiceNow documentation, and the ~40% response-time improvement from process automation. Biggest gap: no formal project management experience or credentials (e.g., PMP), and the master data lists no work authorization details.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

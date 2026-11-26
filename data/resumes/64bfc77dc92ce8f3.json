@@ -1,51 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines & Stakeholder Communication",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, priorities, approvals, and handoffs, with strong attention to detail and a commitment to quality. Experienced in tracking status, risks, and dependencies, and escalating issues with sound judgment. Ready to apply this rigor as a Junior Project Manager supporting customer mandates.",
+ "headline": "Cybersecurity Analyst | Incident Investigation, Root Cause Analysis & Technical Reporting | 5+ Years",
+ "summary": "Technical analyst with 5+ years of experience investigating complex incidents, performing root cause analysis, and documenting findings for technical and non-technical stakeholders. Used to managing multiple investigations at once, prioritizing by severity, business impact, and SLA requirements, and coordinating with customers and internal teams through remediation. Brings an inspection-minded, detail-oriented approach through security tool health checks, policy assessments, and control validation. Note: no direct pallet racking or structural engineering experience; transferable strengths are analysis, reporting, and customer-facing delivery.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "timelines",
-  "priorities",
-  "approvals",
-  "handoffs",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "Project trackers",
-  "status reporting",
-  "milestone tracking",
-  "dependency tracking",
-  "Identifying issues",
-  "appropriate escalation",
-  "process documentation",
-  "Microsoft Excel",
-  "Jira"
+  "Root Cause Analysis",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Control Validation",
+  "Security Tool Health Checks",
+  "Security Policy Reviews",
+  "Remediation Coordination",
+  "Incident Triage",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Advanced Security Investigations",
+  "Vulnerability Management"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Damotech Hiring Team,\n\nI am writing to apply for the Junior Project Manager position at your Boisbriand location. I am a CAPM-certified Project Coordinator based in Toronto, ON, with over two years of project management experience, and I was drawn to Damotech's combination of engineering focus and a fast-growing, stimulating environment.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs. I maintained trackers covering status, risks, and dependencies, and I identified issues early and escalated them with documented business impact. I also served as the point of contact for stakeholder questions, which taught me to manage expectations clearly and route requests to the right people.\n\nI began as an intern, took on independent ownership of a project board, and was promoted to a full-time role. That path reflects my attention to detail, reliability, and commitment to quality, all of which matter when completing mandates for customers.\n\nI do not have hands-on experience with pallet racking inspections or load capacity calculations, but I learn quickly and work well under direction. I would welcome the chance to discuss how I can support your engineering team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is his intake-to-completion coordination, tracking, and stakeholder communication experience with CAPM certification. The biggest gap is the technical engineering work (conformity inspections and load capacity calculations for pallet racking), plus likely travel requirements and possible French-language needs, none of which appear in his background.",
+ "cover_letter": "Dear Damotech hiring team,\n\nI am writing to express my interest in the Junior Project Manager position in Boisbriand. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of experience in investigation-driven, detail-focused work, and I am keen to bring that discipline to a new field.\n\nI want to be upfront: my background is in security operations, not pallet racking or load capacity engineering. What I can offer is a rigorous approach to inspection and analysis. In my current role at CI Financial, I document findings, investigation timelines, root cause analysis, and remediation actions, and I prepare reports that communicate recommendations to both technical and non-technical stakeholders. I also perform health checks, coverage reviews, and policy assessments, which rely on the same careful conformity checking your role requires.\n\nI am accustomed to managing multiple investigations at once, prioritizing by severity, business impact, and SLA requirements, and working directly with customers and internal teams to see remediation through. I learn new technical domains quickly and would welcome the chance to build engineering knowledge under your Engineer Director.\n\nThank you for your consideration. I would welcome a conversation about how I can contribute to Damotech.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your documentation, root cause analysis, and customer-facing reporting experience; the biggest gap is that this role needs pallet racking inspection and load capacity calculation, which typically requires an engineering background you don't have, so it is a weak fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Reporting & Cross-Team Delivery | 5+ Years",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, coordinating complex incidents across multiple teams, customers and stakeholders. Experienced in prioritizing work by severity, business impact and SLA requirements, documenting findings and root causes in ServiceNow, and reporting to technical and non-technical audiences. Reduced incident response time by approximately 40% through automation and streamlined workflows. Seeking to bring structured coordination, documentation and delivery discipline to a project-focused role. My background is in cybersecurity, not construction.",
+ "skills": [
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Incident Response",
+  "Root Cause Analysis",
+  "Change Management",
+  "Release Management",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "Vulnerability Management",
+  "ServiceNow",
+  "Security Tool Health Checks",
+  "Workflow Automation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple concurrent security investigations, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate enrichment, ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Plexcon Construction Inc. hiring team,\n\nI am writing to apply for the Senior Project Manager position in Richmond Hill. I am based in North York, Ontario, close to your office. I want to be upfront that my background is in cybersecurity, not construction. I do not have construction project management experience, and I understand this role calls for it.\n\nWhat I can offer is more than five years of coordinating complex work under pressure. As a Level 2 SOC Analyst at CI Financial and Infosys, I managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I worked with internal teams and customers to coordinate escalations and remediation. I documented findings, timelines and root causes in ServiceNow, and I reported to both technical and non-technical stakeholders. Automation and streamlined workflows also helped reduce incident response time by approximately 40%.\n\nIf Plexcon is open to considering transferable skills in coordination, documentation, stakeholder communication and process improvement, I would welcome the chance to discuss how I could contribute. Thank you for your time and consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable coordination, SLA-based prioritization, documentation and stakeholder reporting from SOC work. The biggest gap is that this senior role needs construction project management experience (budgets, site management, trades, contracts), which Karthek's master data does not include, so this is a low-probability application.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

@@ -1,0 +1,52 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Process Improvement",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incidents across technical teams and customers. Skilled at prioritizing multiple investigations by severity, business impact and SLA requirements, and documenting findings and recommendations for technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Note: my background is in security operations rather than formal project management.",
+ "skills": [
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Incident Triage",
+  "Security Policy Reviews"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations in parallel, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear TRU Hiring Team,\n\nI am writing to express my interest in the Project Manager position at TRU. I am based in North York, Ontario, and would be able to work in a hybrid arrangement in Toronto. I am being upfront that my background is in cybersecurity operations rather than formal project management, but I believe the coordination skills I have built transfer well.\n\nOver 5+ years in SOC and Blue Team roles, most recently as a Cybersecurity Analyst at CI Financial, I have managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I have worked with internal teams and customers to coordinate escalations, remediation and improvements, and I have communicated findings and recommendations to both technical and non-technical stakeholders. I documented work thoroughly in ServiceNow.\n\nAt Infosys and CI Financial I also improved processes, including SOAR automation and streamlined workflows that reduced incident response time by approximately 40%. I am eager to bring this discipline, communication and delivery focus to enterprise clients at TRU.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, SLA-driven prioritization and process improvement (the roughly 40% response-time reduction). The biggest gap is that you have no project management experience, digital agency or e-commerce background, or PM credentials such as PMP, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

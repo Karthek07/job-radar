@@ -1,50 +1,56 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Agile/Scrum & Hybrid Delivery | Toronto",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across development, QA, product, and operations teams. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, handoffs, and status reporting to leadership. Strong at identifying issues, tracking dependencies, and escalating appropriately while managing stakeholder expectations. Based in Toronto and comfortable in hybrid delivery environments.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Reporting & Process Improvement | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple concurrent investigations prioritized by severity, business impact, and SLA requirements. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced coordinating escalations and remediation across internal teams and customers, documenting work in ServiceNow, and communicating findings to technical and non-technical stakeholders. Strong in change management, playbook development, and process improvement.",
  "skills": [
-  "Intake to completion",
-  "Cross-functional alignment",
-  "timelines",
-  "milestone tracking",
-  "dependency tracking",
-  "status reporting",
-  "Project trackers",
-  "expectation management",
-  "Identifying issues",
-  "appropriate escalation",
-  "approvals",
-  "handoffs",
-  "Agile/Scrum",
-  "Hybrid Delivery",
-  "Jira",
-  "Microsoft Excel",
-  "Microsoft PowerPoint"
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Incident Triage",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001",
+  "Security Tool Health Checks"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations concurrently, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Hitachi Hiring Team,\n\nI am excited to apply for the Associate Project Manager role at Hitachi Rail in Toronto. I am a CAPM-certified Project Coordinator based in Toronto with over two years of project management experience, and I would welcome the chance to support Hitachi Rail's delivery work in a hybrid setting.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports. When issues arose, I escalated them appropriately with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI began at IDENTOS as an intern, took on independent ownership of a project board, and was promoted to a full-time role. I bring strong attention to detail, sound judgment, and a collaborative approach to managing stakeholder expectations.\n\nThank you for your consideration. I would be glad to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: hands-on cross-functional coordination, status reporting, and risk/dependency tracking, plus CAPM certification. Biggest gap: no rail, large-scale, or engineering-program experience, and the posting's full requirements (cut off) may emphasize formal PM scope or budget ownership not in your data; work authorization is also not listed in your data.",
+ "cover_letter": "Dear Hitachi Hiring Team,\n\nI am writing to apply for the Associate Project Manager role at Hitachi Rail in Toronto. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work across teams in security operations.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, and previously at Infosys, I managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I coordinated escalations and remediation with internal teams and customers, documented timelines and outcomes in ServiceNow, and reported findings and recommendations to both technical and non-technical stakeholders.\n\nI also focus on improving how work gets done. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%. I have updated playbooks, supported change and release management practices, and mentored junior analysts through investigations and escalation procedures.\n\nI recognize that my background is in cybersecurity rather than formal project management, but the skills of planning, prioritization, stakeholder communication, and delivery under deadlines transfer directly. I would welcome the chance to bring them to Hitachi Rail's digital transformation work.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple priorities, stakeholder communication, and the approximately 40% response-time improvement through workflow streamlining. Biggest gap is that you have no formal project management experience, PMP/CAPM certification, or rail/transport industry background, and the master data doesn't state your work authorization.",
  "keywords_matched": [],
  "keywords_missing": []
 }

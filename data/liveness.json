@@ -7,8 +7,8 @@
  },
  "430ba2134f0f3dc6": {
   "state": "unknown",
-  "reason": "couldn't open the link",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3fecd9e421a79a94": {
@@ -98,7 +98,7 @@
  "25504153a603757f": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ae39fd94af507d66": {
@@ -116,7 +116,7 @@
  "28198520b806da25": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "21002d241fc692a7": {
@@ -133,8 +133,8 @@
  },
  "66b0671cae8a0a3a": {
   "state": "unknown",
-  "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "65044a5edeac45e9": {
@@ -158,7 +158,7 @@
  "a425dac3e2d8b620": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "304a1615da366cb1": {
@@ -194,7 +194,7 @@
  "0f5cbfb320f9d608": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3b8850252bdff112": {
@@ -212,7 +212,7 @@
  "0bf679e98267615f": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3bfd8d316fc99116": {
@@ -236,7 +236,7 @@
  "e5c79318bd893a32": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "2a741e9b784ed96f": {
@@ -254,7 +254,7 @@
  "171e621be5cd9359": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "8dd4179d7e38e7fd": {
@@ -266,7 +266,7 @@
  "c97fab18e7879d5b": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "313e1969c30688fb": {
@@ -308,7 +308,7 @@
  "95dd3faa297642c2": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "f00eb8e8c3a9c563": {
@@ -362,7 +362,7 @@
  "2e06c95f2a37f1f2": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "1a089d1002db5d63": {
@@ -458,7 +458,7 @@
  "aa4ed1c903addef8": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "aa133444a8410457": {
@@ -515,12 +515,6 @@
   "at": "2026-10-28T21:06:59.561688+00:00",
   "v": 3
  },
- "48ce4f503fa97ec2": {
-  "state": "open",
-  "reason": "",
-  "at": "2026-10-27T05:06:14.617109+00:00",
-  "v": 3
- },
  "7ae41fdc3bc7f34b": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
@@ -554,25 +548,19 @@
  "64bfc77dc92ce8f3": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "84d5f40b3291a4b0": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "10d2bb352cfeab76": {
   "state": "open",
   "reason": "",
   "at": "2026-11-24T23:10:07.263707+00:00",
-  "v": 3
- },
- "995829dfcbf12873": {
-  "state": "unknown",
-  "reason": "couldn't open the link",
-  "at": "2026-10-27T05:06:14.617109+00:00",
   "v": 3
  },
  "2ae37e46e93a76c2": {
@@ -605,12 +593,6 @@
   "at": "2026-10-27T14:34:47.805105+00:00",
   "v": 3
  },
- "b6a6b34941e660ae": {
-  "state": "closed",
-  "reason": "the page answers 410",
-  "at": "2026-10-27T05:06:14.617109+00:00",
-  "v": 3
- },
  "21f8d1b7ff5e55a7": {
   "state": "open",
   "reason": "",
@@ -620,7 +602,7 @@
  "b2a1a022bb426a18": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "d4523e13e1b8f010": {
@@ -638,13 +620,13 @@
  "5638a3e74b48a81c": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "068b35837a4ac65a": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "0f8905bb41de4327": {
@@ -728,7 +710,7 @@
  "44d453a35610f422": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "8d7b2e3c741ce4f5": {
@@ -764,7 +746,7 @@
  "2d67178d59ed7d77": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "35144cf15b29da0d": {
@@ -788,7 +770,7 @@
  "d14480d03c10a20e": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "06f7fc3fe575263a": {
@@ -848,7 +830,7 @@
  "99c380dc2700ad3d": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "8af67ac84ca574ab": {
@@ -860,7 +842,7 @@
  "d41a2297af86f7f6": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "455b50282311a2f4": {
@@ -939,12 +921,6 @@
   "state": "closed",
   "reason": "the page answers 404",
   "at": "2026-10-27T20:46:08.137968+00:00",
-  "v": 3
- },
- "c2556670583f355d": {
-  "state": "closed",
-  "reason": "the page answers 404",
-  "at": "2026-10-27T05:06:14.617109+00:00",
   "v": 3
  },
  "4fca0ec8b302e35d": {
@@ -1052,7 +1028,7 @@
  "5369d4dee816edb8": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "561a73d93c918910": {
@@ -1065,12 +1041,6 @@
   "state": "unknown",
   "reason": "HTTP 403",
   "at": "2026-11-07T06:01:19.239684+00:00",
-  "v": 3
- },
- "194646c37a068fad": {
-  "state": "closed",
-  "reason": "the page answers 404",
-  "at": "2026-10-27T05:06:14.617109+00:00",
   "v": 3
  },
  "89d3d8e8bf1ab647": {
@@ -1112,7 +1082,7 @@
  "fc0dc98dff4fc3d8": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "40d1b789cd654dc5": {
@@ -1124,7 +1094,7 @@
  "88ef8042c46485e3": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "9c41b20ca4d55c34": {
@@ -1277,12 +1247,6 @@
   "at": "2026-10-27T20:46:08.137968+00:00",
   "v": 3
  },
- "d49ef1e9c3a483da": {
-  "state": "unknown",
-  "reason": "no apply link on the job board's page",
-  "at": "2026-10-27T05:06:14.617109+00:00",
-  "v": 3
- },
  "5bf1a93de118a9fe": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
@@ -1340,7 +1304,7 @@
  "baa187710ca3d23a": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "86aebf3244c3118e": {
@@ -1470,9 +1434,9 @@
   "v": 3
  },
  "1cac99d31a10b9cb": {
-  "state": "unknown",
-  "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "state": "closed",
+  "reason": "the page answers 404",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "54b158b99f61221e": {
@@ -1532,7 +1496,7 @@
  "51283704ffac36c1": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-10-29T15:18:31.959697+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "829ab0b5f809130a": {
@@ -1592,7 +1556,7 @@
  "044fa774a618933e": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3fa193b42803615f": {
@@ -1603,8 +1567,8 @@
  },
  "935a926e1a0e774d": {
   "state": "unknown",
-  "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-03T11:58:48.686487+00:00",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "d6c69e957ad4786f": {
@@ -1688,7 +1652,7 @@
  "f10e40839d55c72e": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ed08a7cb6bbae5e9": {
@@ -1904,7 +1868,7 @@
  "75e0c5f1f8487b91": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "60996f8b1105a9cf": {
@@ -2156,7 +2120,7 @@
  "0f557a0815064fe3": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "cfa7ee44a07028bd": {
@@ -2347,8 +2311,8 @@
  },
  "3a2669f99917597b": {
   "state": "unknown",
-  "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "038ebf254bb2b9a9": {
@@ -2876,13 +2840,13 @@
  "19547f05ce1828e6": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "84833d63bbb032ec": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "dd4d62fed403a384": {
@@ -3092,7 +3056,7 @@
  "091874bf0d9247a2": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "960ccd194a73a7ec": {
@@ -3104,7 +3068,7 @@
  "e8e026be2323aec7": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "b7aa8697389eb8c5": {
@@ -3224,7 +3188,7 @@
  "36d97c69336b1c84": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "2a58f250f1d22883": {
@@ -3284,7 +3248,7 @@
  "0e31cf685835a02b": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "745a2666ee061f31": {
@@ -3720,9 +3684,9 @@
   "v": 3
  },
  "e777441c55f75fd0": {
-  "state": "unknown",
-  "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "state": "closed",
+  "reason": "the page answers 404",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "0d6b233d7aad4ae2": {
@@ -3926,7 +3890,7 @@
  "e7f1e72b8c170566": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "75d08a1c71790a07": {
@@ -3956,7 +3920,7 @@
  "6c519f73195976a4": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "f2d48e2c91a303b9": {
@@ -3974,13 +3938,13 @@
  "fa879fd52006f5d2": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "2881a218df5a6d3b": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "fb3734887c7a649d": {
@@ -4190,7 +4154,7 @@
  "457cc59db3001d5e": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "61b0bdb12f5c3cba": {
@@ -4244,7 +4208,7 @@
  "a75fe4a216a3fea2": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "9e54097f5a67ff08": {
@@ -4292,7 +4256,7 @@
  "f2cd824587e8664c": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "9c8e6000403af472": {
@@ -4304,7 +4268,7 @@
  "2d9a5bb125b3ab3a": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "f54d1ca0698a8572": {
@@ -4382,7 +4346,7 @@
  "d2044d2a961238f0": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "247d46cb42bfa4cd": {
@@ -4526,7 +4490,7 @@
  "e17db67456411880": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "6c18c228d5036b56": {
@@ -4628,7 +4592,7 @@
  "acf08b90ad810dde": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "9b05700e670988a2": {
@@ -4778,7 +4742,7 @@
  "86392383db125428": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "86d3a4412991e015": {
@@ -4832,7 +4796,7 @@
  "6b3b19137c4bfb59": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "a8fecedb9d5e110e": {
@@ -4844,7 +4808,7 @@
  "6081a3773cba1c68": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "224d4880c08cd2e0": {
@@ -4952,13 +4916,13 @@
  "5fe3f55e13d8d528": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "994dfa634d43786e": {
-  "state": "unknown",
-  "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "state": "closed",
+  "reason": "the page answers 404",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "05bc937e4ab8b70b": {
@@ -5018,7 +4982,7 @@
  "4470dc55a37ec15c": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "18475908db9dfaf9": {
@@ -5042,19 +5006,19 @@
  "b2c81e3ce2e3c415": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "1203f68e79fb6bc8": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3aca98b906ed2bf6": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "c1214410182695e4": {
@@ -5090,7 +5054,7 @@
  "b897ab4dac3f484b": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-23T23:31:46.683587+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "e627f8fb9a77faf6": {
@@ -5114,13 +5078,13 @@
  "c346ae731212d248": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "dfad30b4ea3e889e": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "00945c070c7a1cfe": {
@@ -5144,19 +5108,19 @@
  "d7a7b076b4ab168d": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "38f876802f409e18": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "4e931257a05f5bdf": {
-  "state": "unknown",
-  "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "state": "closed",
+  "reason": "the page answers 404",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "c1461aedad2352db": {
@@ -5168,13 +5132,13 @@
  "78181cfcf8f9a900": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "b3f61e246906a5bb": {
   "state": "open",
   "reason": "",
-  "at": "2026-11-24T23:10:07.263707+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "0cb197a075f99a6d": {
@@ -5210,7 +5174,7 @@
  "9481e958c8fdd70b": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "a1289c9059e126bf": {
@@ -5222,7 +5186,7 @@
  "594fc2f7b5bb7b9c": {
   "state": "open",
   "reason": "",
-  "at": "2026-11-24T23:10:07.263707+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "47ce13ba6c9b00a4": {
@@ -5234,7 +5198,7 @@
  "cf16720e7f9b3e0f": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "537db896784cbf97": {
@@ -5252,7 +5216,7 @@
  "0a9a2d075ad12d87": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-25T14:22:49.466996+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "1b7604bc86515acf": {
@@ -5276,19 +5240,19 @@
  "8630ba709740151a": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-25T14:22:49.466996+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "752d5ae3db78ca5c": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-25T14:22:49.466996+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3b71b544b0bf15bc": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-25T14:22:49.466996+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "a09c89f223635261": {
@@ -5300,67 +5264,67 @@
  "2265d36fbf508890": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ed23d2f294ac90bd": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "390f5cb3a74f7ed9": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "dfc672d1278d1e5e": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ac1398e111b1671f": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3584bdef7ea78427": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "1af8e3105832ce4d": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "314c0a63928c1ce3": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "1b037aca28f776bc": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "22add6456039cf9c": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "5f3f8d7baac3c4a6": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "5298448e4b9cfaf4": {
@@ -5378,13 +5342,13 @@
  "a9512938c1a63063": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-23T23:31:46.683587+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "8207834a42df9353": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-23T23:31:46.683587+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "890d2e1971d971f9": {
@@ -5396,43 +5360,43 @@
  "b8bcd2a2e49ee391": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "77beaeaefe90a4ad": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ea47e2db8134ec7d": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "c3a66b532b2336e1": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "6561139214d61f8f": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "31751737fe067331": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "d8f42013698b657e": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "8a56e19929abe69d": {
@@ -5444,43 +5408,43 @@
  "5261a1c7e8f52cbf": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ee8599999be72a14": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "54df4718e91bb0a6": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "0392586f54ba814e": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "7462c3ee2deae247": {
   "state": "unknown",
   "reason": "HTTP 401",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "105ead5dcacd6e66": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "da68ba2b4df97181": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "9e4e280ba808ec10": {
@@ -5498,7 +5462,7 @@
  "6ccaa0207e5601b8": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "59b5517d682fe1a1": {
@@ -7064,25 +7028,25 @@
  "1d8c09a4fd4b2096": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "350b5ea28cf31fc0": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "9182ebdad44bd2ac": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "0eb93fd6072b3f60": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ab628b9988d81b84": {
@@ -7106,43 +7070,43 @@
  "fa4afb717e8f9803": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "25df874a6d027505": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "d0614dbd7ac69e67": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "d1bf3c7a49bf4b2f": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "6b02e387db46de19": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "e6170dd02869c85a": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "e52ab21ac0e7c289": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "aa6f951d49616c6c": {
@@ -7190,13 +7154,13 @@
  "da51e97abf3c0519": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "37745ee485c7f92c": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "074d578f9e2b7d67": {
@@ -7208,55 +7172,55 @@
  "aaf8de3b17bcd21e": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "2d54ffc53a28dbb2": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "9d31120b5208528e": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3d1838cdd8927065": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "7e759aa9f7daa0da": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "acf9d148da66d1f0": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "662baf1edf22d26c": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "05e5661313eed6fe": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "5e91b571b250f0d9": {
   "state": "unknown",
-  "reason": "HTTP 503",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "3b573c84e6ad3be6": {
@@ -7322,25 +7286,145 @@
  "5715e838331016e5": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "c19baae513497792": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "ec6c5f6529af3d77": {
   "state": "unknown",
   "reason": "the job board didn't pass us on to the employer",
-  "at": "2026-11-26T00:23:24.530057+00:00",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  },
  "5db6131f569bb9db": {
   "state": "unknown",
   "reason": "no apply link on the job board's page",
   "at": "2026-11-26T00:23:24.530057+00:00",
+  "v": 3
+ },
+ "d8aa0592f34b316d": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "fec8e4509ab21eb6": {
+  "state": "open",
+  "reason": "",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "81db9bc76bee6828": {
+  "state": "open",
+  "reason": "",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "e933d0288afdbb09": {
+  "state": "open",
+  "reason": "",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "b27f4cc26b8aed75": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "6726018fca842f8c": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "d63cf9678ac8d0e5": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "a35640c7df2c3eb1": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "083b66571eab8435": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "7b7b265342111ada": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "ebfc972a01f50b43": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "a9b90dfbbb5c8c64": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "44d371df3e814a6d": {
+  "state": "open",
+  "reason": "",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "de9a149622adf962": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "3d992c5d0ef36478": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "62bd2d265f77d4c6": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "182e04365b557de5": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "95edd2a3382da7b4": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "fc5b732a06a516b8": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-11-26T13:56:29.897356+00:00",
+  "v": 3
+ },
+ "f8b683a487c4f3de": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-11-26T13:56:29.897356+00:00",
   "v": 3
  }
 }

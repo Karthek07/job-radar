@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Process Automation & Stakeholder Reporting | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple investigations against severity, business impact and SLA requirements. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency with playbooks and optimized monitoring processes. Experienced collaborating with cross-functional teams and customers, documenting work in ServiceNow, and communicating findings to technical and non-technical stakeholders. Note: background is in cybersecurity operations rather than finance transformation project management.",
+ "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Security Orchestration",
+  "Python",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Customer-Facing Security Analysis",
+  "NIST CSF",
+  "ISO 27001",
+  "SOC 2"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations concurrently, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Magna International, Inc hiring team,\n\nI am writing to express my interest in the Project Manager, Finance Transformation role in Aurora. I am based in North York, Ontario, and I bring 5+ years of experience in Security Operations Center and Blue Team work, where coordination, prioritization and clear communication are central to the job.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I collaborate with internal teams and customers to coordinate escalations and remediation, document findings in ServiceNow, and communicate recommendations to both technical and non-technical stakeholders. At Infosys, I worked across SOC, network, cloud and IAM teams, and helped reduce incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n\nI want to be transparent that my background is in cybersecurity operations rather than finance transformation. However, my experience with workflow automation, process improvement, change and release management, and cross-functional coordination are strengths I would bring to a transformation environment. I would welcome the chance to discuss how I can contribute to Magna's team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your cross-team coordination, SLA-driven prioritization, stakeholder reporting and the roughly 40% response-time reduction through automation. The biggest gap is that you have no finance transformation, ERP or formal project management experience, so this is a stretch role.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
