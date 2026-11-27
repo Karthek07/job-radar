@@ -1,0 +1,52 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Cross-Team Collaboration & Mentoring | North York, ON",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, bringing strong communication, documentation and cross-team coordination skills. Experienced in supporting junior analysts with investigations, technical troubleshooting and escalation procedures, and in communicating findings to technical and non-technical stakeholders. Skilled at managing multiple priorities against SLAs and collaborating with internal teams and customers. Note: my background is in cybersecurity rather than youth programming, and I am seeking to apply my mentoring and coordination strengths in a community setting.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Security Policy Reviews",
+  "Change Management",
+  "ServiceNow",
+  "Root Cause Analysis",
+  "Security Monitoring",
+  "Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Albion Neighbourhood Services hiring team,\n\nI am writing to apply for the Youth Program Coordinator position with BGC Albion. I am based in North York, Ontario, close to your Etobicoke program sites, and I am interested in contributing to a community organization serving youth.\n\nMy professional background is in cybersecurity, where I have spent more than five years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys. I want to be transparent that I have not worked directly in youth programming. What I can offer are skills that transfer well to coordinating a team: I support and mentor junior analysts through investigations, troubleshooting and escalation procedures, I manage multiple priorities against firm deadlines, and I communicate clearly with both technical and non-technical stakeholders.\n\nI am also comfortable documenting work carefully, coordinating across teams and responding calmly when issues arise, all of which matter when supervising staff, students and volunteers across program sites.\n\nI would welcome the chance to discuss how my coordination and mentoring experience could support your youth programs. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his experience mentoring junior analysts, communicating with stakeholders and coordinating across teams. The biggest gap is the lack of any youth work, program delivery or volunteer supervision experience, and work authorization is not listed in his data, so it was not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

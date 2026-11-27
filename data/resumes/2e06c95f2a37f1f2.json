@@ -1,50 +1,56 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Risk & Issue Escalation, Stakeholder Reporting",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Maintains project trackers covering status, risks, and dependencies, and escalates issues early with documented business impact. Manages stakeholder expectations and reports progress to leadership, with strong attention to detail and a commitment to quality. Based in Toronto, ON.",
+ "headline": "Cybersecurity Analyst | Incident Response, Root Cause Analysis & Remediation Coordination",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, investigating complex incidents from triage through root cause analysis, containment, and remediation. Experienced in managing multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. Skilled at documenting findings and communicating recommendations to technical and non-technical stakeholders and customers. Familiar with compliance frameworks including ISO 27001, NIST CSF, PCI DSS, and SOC 2. Note: my background is in cybersecurity, not environmental engineering or geoscience.",
  "skills": [
-  "Intake to completion",
-  "Cross-functional alignment",
-  "timelines",
-  "milestone tracking",
-  "Project trackers",
-  "status reporting",
-  "dependency tracking",
-  "Identifying issues",
-  "appropriate escalation",
-  "sound judgment",
-  "expectation management",
-  "point of contact for project questions",
-  "workflow management",
-  "approvals",
-  "handoffs",
-  "process documentation",
-  "Supporting process improvements"
+  "Root Cause Analysis",
+  "Remediation Coordination",
+  "Incident Response",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Security Recommendations",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Security Policy Reviews",
+  "Vulnerability Management",
+  "ISO 27001",
+  "NIST CSF",
+  "PCI DSS",
+  "SOC 2",
+  "ServiceNow",
+  "Incident Triage",
+  "Security Control Validation"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Jacobs hiring team,\n\nI'm applying for the Associate Environmental Engineer/Geologist/Project Manager role. CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion.\n\nI'm currently Project Coordinator at IDENTOS Inc., and I'd welcome a conversation about how I can help Jacobs.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti@gmail.com",
- "fit_notes": "Strongest match is the project coordination, tracking, escalation and stakeholder reporting experience. The biggest gap is that the role calls for a P.Eng., P.Geo., or Qualified Person under O. Reg. 406/19 plus environmental characterization and remediation experience, none of which is in your background. Work authorization is not in your data, so it was left out of the letter; add it if relevant.",
+ "cover_letter": "Hello Jacobs hiring team,\n\nI'm applying for the Associate Environmental Engineer/Geologist/Project Manager role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Jacobs.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match is the transferable project-style work: prioritizing multiple investigations, root cause analysis, remediation coordination, documentation, and stakeholder communication. The biggest gap is decisive: the role requires P.Eng./P.Geo./QP status under O. Reg. 406/19 and environmental remediation experience, which Karthek does not have, so this is a very poor fit and likely not worth ap",
  "keywords_matched": [],
  "keywords_missing": []
 }

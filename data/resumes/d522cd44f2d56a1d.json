@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Process Improvement",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incidents across internal teams and customers. Skilled at managing multiple investigations at once, prioritizing by business impact and SLA, and documenting findings in ServiceNow. Reduced incident response time by approximately 40% through automated workflows and streamlined processes. Experienced communicating recommendations to technical and non-technical stakeholders. Based in North York, ON, seeking to bring strong coordination and organizational skills to a project coordination role.",
+ "skills": [
+  "Incident Documentation",
+  "ServiceNow",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Security Tool Health Checks"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve processes, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate ticketing and response workflows, improving team efficiency.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, working with multiple teams through to resolution.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Silver Hotel Group hiring team,\n\nI am writing to apply for the Project Coordinator position in Toronto. I am based in North York, Ontario, and I was drawn to Silver Hotel Group's people-first culture and focus on integrity.\n\nOver 5+ years in security operations, my day-to-day work has been coordination: managing multiple investigations at once, prioritizing by business impact and SLA requirements, and keeping internal teams and customers aligned through escalation and remediation. At Infosys and now at CI Financial, I documented every incident thoroughly in ServiceNow and communicated findings and recommendations to both technical and non-technical stakeholders.\n\nI also like making processes better. Through automated workflows and streamlined investigation steps, I helped reduce incident response time by approximately 40%. I have supported junior analysts and worked with network, cloud, and IAM teams, so I am comfortable building trust across departments.\n\nI have not worked in hospitality, but I bring strong organization, clear communication, and a steady approach to competing deadlines. I would welcome the chance to discuss how I can support your projects and your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple priorities, stakeholder communication, and documentation in ServiceNow. The biggest gap is no direct project coordination title or hospitality industry experience, and the posting was truncated so other requirements are unverified; work authorization is not in your data, so it was omitted from the letter.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

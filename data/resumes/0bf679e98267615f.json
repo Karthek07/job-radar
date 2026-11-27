@@ -1,51 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Timelines, Stakeholder Communication & Cross-Functional Delivery",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion. Coordinated a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing timelines, approvals, and handoffs while acting as the point of contact for stakeholder questions. Maintains project trackers and status reporting, identifies issues early, and escalates appropriately with sound judgment. Seeking to grow into project leadership with strong client and stakeholder communication.",
+ "headline": "Cybersecurity Analyst | Incident Investigation, Root Cause Analysis & Stakeholder Reporting | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing complex investigations from triage through root cause analysis and remediation. Skilled at prioritizing multiple concurrent investigations by severity, business impact, and SLA requirements, and at coordinating with internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Note: my background is in cybersecurity, not building science, so my strengths are in investigation, reporting, and delivery coordination.",
  "skills": [
-  "Intake to completion",
-  "timelines",
-  "milestone tracking",
-  "Project trackers",
-  "status reporting",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "approvals",
-  "handoffs",
-  "dependency tracking",
-  "Identifying issues",
-  "appropriate escalation",
-  "sound judgment",
-  "process documentation",
-  "workflow management",
-  "Microsoft Excel",
-  "Hybrid Delivery"
+  "Incident Response",
+  "Root Cause Analysis",
+  "Remediation Coordination",
+  "Incident Triage",
+  "Incident Escalation",
+  "Advanced Security Investigations",
+  "Technical Incident Reporting",
+  "Incident Documentation",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Security Policy Reviews",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Vulnerability Management"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Trace Consulting Group Hiring Team,\n\nI am writing to apply for the Senior Project Manager - Building Science position in Woodbridge. I am a CAPM-certified Project Coordinator with over two years of project management experience, and I am drawn to a role that combines planning, delivery oversight, and strong client relationships.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. I managed timelines, priorities, approvals, and handoffs, maintained project trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. As the point of contact for stakeholder questions, I managed expectations and made sure requests reached the right teams. When issues arose, I escalated them early with documented business impact, including resolving a critical environment blocker with zero delivery impact.\n\nI should be transparent that my background is in software project delivery rather than building science or building envelope work. I am confident that my discipline in planning, stakeholder communication, and issue management transfers well, and I am eager to learn the technical side of the field. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is stakeholder management, timeline and status tracking, and escalation experience from IDENTOS. The biggest gap is the lack of building science or building envelope technical experience and the seniority expected for a Senior PM and technical lead role.",
+ "cover_letter": "Dear Trace Consulting Group hiring team,\n\nI am writing to express my interest in the Senior Project Manager – Building Science role. I want to be upfront: my professional background is in cybersecurity, not building science, building envelope, or restoration engineering. I am based in North York, Ontario, and I am applying because the delivery side of this role overlaps with work I do every day.\n\nOver 5+ years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple concurrent investigations, prioritizing by severity, business impact, and SLA requirements. I have coordinated escalations and remediation with internal teams and customers, documented findings and root cause analysis in ServiceNow, and communicated recommendations to technical and non-technical stakeholders. I also reduced incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nI understand that this position requires deep technical expertise in building science that I do not have, and I would not want to misrepresent that. If you are open to candidates with strong investigation, reporting, and client coordination skills, I would welcome a conversation.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the project-delivery-adjacent experience: prioritizing concurrent investigations, client coordination, root cause analysis, and stakeholder reporting. The biggest gap is that the role requires building science/envelope engineering expertise and likely a P.Eng or similar background, which you don't have, so this is a poor fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

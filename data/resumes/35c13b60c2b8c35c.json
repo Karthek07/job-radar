@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Process Improvement",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incidents from triage through remediation across enterprise and customer environments. Strong client and people skills: collaborates with internal teams, customers, and technical and non-technical stakeholders to manage priorities, SLAs, and clear reporting. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced with ServiceNow documentation, change and release management, and security frameworks such as NIST CSF, ISO 27001, PCI DSS and SOC 2.",
+ "skills": [
+  "Incident Response",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Technical Incident Reporting",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Incident Documentation",
+  "Security Policy Reviews",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "NIST CSF",
+  "ISO 27001",
+  "PCI DSS",
+  "SOC 2",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations in parallel, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Mindlance Hiring Team,\n\nI am writing to express my interest in the Project Management role in Montréal. I am based in North York, Ontario, Canada. I bring more than five years of experience coordinating complex work across teams, customers, and stakeholders in security operations, and I would welcome the chance to apply those skills to project coordination.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I work directly with internal teams and customers to coordinate escalations and remediation, and I communicate findings and recommendations to both technical and non-technical stakeholders. I document timelines, root cause analysis, and actions in ServiceNow.\n\nAt Infosys, I worked with SOC, network, cloud, and IAM teams and helped reduce incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. I am also familiar with change and release management and frameworks such as NIST CSF, ISO 27001, PCI DSS, and SOC 2.\n\nI would appreciate the opportunity to discuss how my coordination, client-facing, and process-improvement experience could support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the client-facing coordination, prioritization, stakeholder reporting, and process-improvement experience from SOC work. The biggest gap is that the role is project management and the master data shows no formal project management experience, PMP, or benefits/insurance domain knowledge.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

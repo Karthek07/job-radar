@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response & Cross-Functional Delivery | SOC, SOAR Automation, ServiceNow",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating incident response, remediation and security improvements across business, technical and customer teams in enterprise environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced prioritizing multiple investigations by severity, business impact and SLA, documenting work in ServiceNow, and communicating findings to technical and non-technical stakeholders. Note: my background is security operations rather than formal project management.",
+ "skills": [
+  "Incident Response",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Vulnerability Management",
+  "Security Control Validation",
+  "NIST CSF",
+  "ISO 27001",
+  "PCI DSS",
+  "Workflow Automation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations end to end, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Axelon Services Corporation Hiring Team,\n\nI am writing to express my interest in the Senior Project Manager contract role with your global financial client in Mississauga. I am based in North York, ON, and I want to be upfront that my background is in cybersecurity operations rather than formal project management.\n\nOver 5+ years in SOC and Blue Team roles, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have coordinated incident response and remediation across business, technical and customer teams. I manage multiple investigations at once, prioritizing by severity, business impact and SLA requirements, and I document findings, timelines and root cause analysis in ServiceNow. I have also reduced incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nI regularly communicate findings and recommendations to technical and non-technical stakeholders, which I understand is central to delivering Finance and Risk use cases with SMEs. I would bring structured delivery, clear reporting and a security and risk mindset to your team.\n\nThank you for your consideration. I would welcome the opportunity to discuss how my experience could support your needs.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, SLA-driven prioritization and ServiceNow documentation in financial-sector environments. The biggest gap is that this is a Senior Project Manager role and the master data shows no formal project management experience, PMP, or Finance/Risk use-case delivery, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

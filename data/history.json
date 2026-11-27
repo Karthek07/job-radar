@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-10-20T13:33:15+00:00",
-  "scanned": 6633,
-  "passed": 234,
-  "listed": 273,
-  "new": 35,
-  "companies": 1027,
-  "sources": {
-   "amazon.jobs": 1206,
-   "jobbank": 224,
-   "remotive": 10,
-   "himalayas": 154,
-   "jobicy": 152,
-   "themuse": 120,
-   "adzuna": 566,
-   "remoteok": 99,
-   "weworkremotely": 293,
-   "workingnomads": 44,
-   "greenhouse": 2021,
-   "ashby": 626,
-   "lever": 1107,
-   "smartrecruiters": 11
-  }
- },
- {
   "at": "2026-10-20T19:59:38+00:00",
   "scanned": 6694,
   "passed": 244,
@@ -3506,6 +3482,44 @@
    "greenhouse": 1961,
    "ashby": 541,
    "lever": 988,
+   "smartrecruiters": 11
+  }
+ },
+ {
+  "at": "2026-11-27T00:33:52+00:00",
+  "scanned": 6722,
+  "passed": 274,
+  "listed": 446,
+  "new": 42,
+  "companies": 1159,
+  "sources": {
+   "indeed": 4,
+   "jobleads": 15,
+   "linkedin": 8,
+   "hitachicareers-hitac": 1,
+   "talent.com": 6,
+   "workopolis": 2,
+   "thebriefed": 1,
+   "eluta.ca": 1,
+   "jooble": 3,
+   "bebee": 2,
+   "jobrapido.com": 1,
+   "glassdoor": 1,
+   "workablejobs": 1,
+   "jobgether": 1,
+   "remoterocketship": 1,
+   "amazon.jobs": 1184,
+   "jobbank": 291,
+   "remotive": 16,
+   "himalayas": 147,
+   "jobicy": 45,
+   "adzuna": 577,
+   "remoteok": 100,
+   "weworkremotely": 776,
+   "workingnomads": 37,
+   "greenhouse": 1961,
+   "ashby": 540,
+   "lever": 989,
    "smartrecruiters": 11
   }
  }

@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Reporting | 5+ Years SOC",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incidents, managing competing priorities, and communicating findings to technical and non-technical stakeholders. Experienced in documenting investigations, preparing incident reports, and liaising with internal teams and customers on escalations and remediation. Reduced incident response time by approximately 40% through automated workflows and streamlined processes. Seeks to bring strong coordination, reporting, and issue-resolution skills to a division leadership support role.",
+ "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Security Recommendations",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Incident Triage",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Root Cause Analysis",
+  "NIST CSF"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Collaborated with internal teams and customers to coordinate issue escalations, resolution, and improvements.",
+    "Prepared reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Managed multiple investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented findings, timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate response, improve processes, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate enrichment, ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex incidents involving compromised accounts, credential theft, malware infections, and unauthorized access across Windows, Linux, and cloud environments.",
+    "Monitored and investigated alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify and escalate potential issues."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear City of Toronto Hiring Team,\n\nI am writing to apply for the Program Coordinator role in the Office of the Division Head. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work, resolving issues, and communicating with stakeholders in fast-moving operational settings.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, and previously at Infosys, I managed multiple investigations at once, prioritizing them by severity, business impact, and SLA requirements. I documented findings, timelines, and remediation actions in ServiceNow, prepared reports, and presented recommendations to both technical and non-technical stakeholders. I regularly collaborated with internal teams and customers to coordinate escalations and follow-through.\n\nI also improved operational efficiency, reducing incident response time by approximately 40% through automation and streamlined workflows. I would bring the same discipline in coordination, reporting, and process improvement to support the Division Head and the division's daily activities.\n\nI would welcome the chance to discuss how my background can support your team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his experience with stakeholder communication, prioritization, reporting, and cross-team coordination. The biggest gap is that he has no direct executive-office, program coordination, or municipal government experience, and the resume is technical cybersecurity-focused.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

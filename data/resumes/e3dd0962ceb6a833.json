@@ -1,0 +1,52 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Cross-Team Collaboration, Training Support & Technical Communication",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, including supporting junior analysts, collaborating with internal teams and customers, and communicating technical findings to technical and non-technical stakeholders. Improved SOC efficiency through incident response playbooks, automated workflows, and optimized monitoring processes, and reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Experienced in documenting procedures and coordinating multi-team escalations. Seeking to bring structured process development, coordination, and communication strengths to education program work, though my background is in cybersecurity rather than paramedic education.",
+ "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Incident Escalation",
+  "Incident Triage",
+  "Remediation Coordination",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Change Management",
+  "Release Management",
+  "ServiceNow"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Lakeridge Health Corporation Hiring Team,\n\nI am writing to express my interest in the Paramedic Education Facilitator & Program Coordinator role. I am based in North York, Ontario. I should be upfront that my background is in cybersecurity, not paramedic education or clinical care, so I am applying with transferable strengths rather than direct sector experience.\n\nOver 5+ years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have coordinated work across multiple teams and customers, supported junior analysts with investigations and escalation procedures, and communicated findings and recommendations to both technical and non-technical stakeholders. I have also documented incidents and processes in ServiceNow and developed playbooks and automated workflows that reduced incident response time by approximately 40%.\n\nThese experiences have built my skills in coordination, clear communication, training support, and continuous process improvement, which I believe would help in coordinating education delivery across many services and sites. I would welcome the chance to discuss how I could contribute to the Central East Prehospital Care Program.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is mentoring junior analysts, stakeholder communication, and cross-team coordination. The biggest gap is that the role requires paramedic/clinical education credentials and curriculum experience, which are not in your background, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
