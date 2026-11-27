@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Prioritization & Stakeholder Communication | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple concurrent investigations, prioritizing by severity, business impact and SLA, and coordinating remediation across internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Skilled in documenting incidents in ServiceNow, preparing reports for technical and non-technical stakeholders, and improving SOC efficiency through playbooks and workflow automation. Note: no direct field services or telecom project management experience.",
+ "skills": [
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Incident Triage",
+  "Root Cause Analysis",
+  "Security Tool Health Checks",
+  "Vulnerability Management",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations concurrently, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Hello Bell hiring team,\n\nI'm applying for the Project Manager, Field Services role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Bell.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match is your experience prioritizing multiple incidents against SLAs, coordinating with customers and teams, and reporting to stakeholders, plus the 40% response time improvement. Biggest gap is the lack of any field services, telecom, or formal project management experience (e.g., PMP, budgets, vendor or technician scheduling), so this is a stretch application.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

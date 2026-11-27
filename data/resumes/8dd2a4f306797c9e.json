@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Cross-Team Coordination & Process Improvement | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations at once and prioritizing by severity, business impact, and SLA requirements. Experienced coordinating with internal teams and customers on escalations and remediation, documenting work in ServiceNow, and reporting to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through automation and streamlined workflows. Note: no direct construction or retail project management experience.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Vulnerability Management"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear COBS Bread Hiring Team,\n\nI am writing to express my interest in the Project Manager (12-18 Month Contract) role on your Growth team in Toronto. I am based in North York, Ontario, and I want to be upfront that my background is in cybersecurity rather than retail construction, so I would be bringing transferable strengths rather than direct industry experience.\n\nOver 5+ years in SOC and Blue Team operations, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing work by severity, business impact, and SLA requirements. I have coordinated with internal teams and customers on escalations and remediation, documented findings and timelines in ServiceNow, and communicated recommendations to both technical and non-technical stakeholders. I also helped reduce incident response time by approximately 40% through automation and streamlined workflows, which reflects my focus on organized, repeatable processes.\n\nI am a collaborative, detail-oriented person who is comfortable keeping many moving pieces on track and clearly reporting status. I would welcome the chance to discuss how these skills could support your bakery network growth.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience juggling multiple priorities, coordinating cross-functional teams, and documenting and reporting to stakeholders. The biggest gap is that you have no construction, retail build-out, budgeting, or contractor/vendor management experience, so this is a long-shot application; also, work authorization is not in your data, so confirm before submitting.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

@@ -1,0 +1,55 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Reporting & Process Automation | SOC L2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple investigations at once, prioritizing by severity, business impact and SLA requirements. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Skilled at coordinating escalations and remediation across internal teams and customers, documenting work in ServiceNow, and communicating findings to technical and non-technical stakeholders. Seeking to bring structured delivery and cross-functional collaboration to a project management role.",
+ "skills": [
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Vulnerability Management",
+  "Security Control Validation",
+  "Root Cause Analysis",
+  "Incident Triage"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Mohawk Medbuy Hiring Team,\n\nI am writing to apply for the Strategic Sourcing Project Manager position. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work across teams, though my background is in cybersecurity operations rather than procurement.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, I manage multiple investigations at the same time, prioritizing by severity, business impact and SLA requirements. I coordinate escalations and remediation with internal teams and customers, document findings and timelines in ServiceNow, and report results and recommendations to both technical and non-technical stakeholders. At Infosys, I worked with SOC, network, cloud and IAM teams, and used SOAR automation and streamlined workflows to reduce incident response time by approximately 40%.\n\nThese experiences taught me to organize priorities, keep stakeholders informed, document clearly and improve processes. I would like to apply them to supporting Mohawk Medbuy's healthcare members and the sourcing projects that serve them. I understand I would be building domain knowledge in contracting and procurement, and I am keen to do so.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the cross-team coordination, SLA-driven prioritization, documentation and stakeholder reporting, plus the 40% response-time improvement from process automation. The biggest gap is the lack of any procurement, strategic sourcing, contracting or formal project management experience (and no PMP or similar), and work authorization was not in the data, so it is not mentioned in the l",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

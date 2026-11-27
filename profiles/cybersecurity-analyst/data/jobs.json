@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-27T00:44:43+00:00",
- "count": 118,
- "new_this_run": 13,
+ "updated": "2026-11-27T13:58:20+00:00",
+ "count": 123,
+ "new_this_run": 6,
  "profile_hash": "b2da77c51fda",
  "jobs": [
   {
@@ -125,6 +125,46 @@
    "applied_before": []
   },
   {
+   "id": "01168fa13ebc5125",
+   "title": "Cybersecurity Analyst",
+   "company": "Hitachi Rail",
+   "location": "Toronto, Ontario, Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.adzuna.ca/details/5980598117?utm_medium=api&utm_source=f5c1f59c",
+   "apply_url": "https://www.adzuna.ca/details/5980598117?utm_medium=api&utm_source=f5c1f59c",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-11-27T05:54:48+00:00",
+   "first_seen": "2026-11-27T13:58:20+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 72,
+   "reasons": [
+    "12 km from North York",
+    "Posted in the last 3 days",
+    "Title matches your search"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "Job Responsibility: About UsA career at Hitachi Rail will help create a legacy. With operations in every corner of the world, our work goes to the cutting-edge of digital transformation and technology. From the multi-cultural strength of our global organisation to the sustainable and innovative ways we work to bring people together, there's something for everyone to get stuck into. And that's where you come in.Toronto, Ontario, Canada (Hybrid)We are looking for a Cybersecurity Analyst to join o…",
+   "resume_pdf": "data/resumes/01168fa13ebc5125.pdf",
+   "resume_docx": "data/resumes/01168fa13ebc5125.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Incident Response & SIEM/EDR Operations",
+   "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience in Level 2 incident investigation, threat detection, threat hunting, and incident response. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, with experience investigating phishing, malware, and compromised accounts across endpoint, identity, cloud, and network telemetry. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved alert accuracy by tuning Sentinel and Splunk correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+   "cover_letter": "Dear Hitachi Rail Hiring Team,\n\nI am writing to apply for the Cybersecurity Analyst position in Toronto. I am based in North York, Ontario, and I bring more than five years of hands-on SOC and Blue Team experience in threat detection, investigation, and incident response.\n\nIn my current role at CI Financial, I work as a Level 2 SOC Analyst using Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon. I investigate compromised accounts, malware, and phishing by correlating endpoint, identity, email, cloud, and network logs, and I support containment through endpoint isolation, account disabling, and session revocation. Previously at Infosys, I managed Level 2 incidents and used Splunk SOAR, Python, and PowerShell to automate enrichment and response workflows. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%.\n\nI also tune detection rules, run proactive threat hunts aligned to MITRE ATT&CK, and work closely with network, cloud, and IAM teams. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to bring this experience to Hitachi Rail's security team and discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+   "keywords_missing": [],
+   "keywords_matched": [],
+   "tailor_method": "claude",
+   "profile_hash": "b2da77c51fda",
+   "fit_notes": "Strongest match is the hands-on SOC Level 2 work with SIEM/EDR tooling, incident response, and automation. The biggest gap is that the posting excerpt is truncated and no rail, OT/ICS, or industrial security experience appears in the master data, so confirm the full requirements.",
+   "company_key": "hitachi",
+   "company_owner": "main",
+   "also_in": [
+    "main"
+   ],
+   "applied_before": []
+  },
+  {
    "id": "4d649ab6c15d4830",
    "title": "SOC Analyst",
    "company": "Arctiq",
@@ -181,6 +221,43 @@
    "applied_before": []
   },
   {
+   "id": "5e8f7d163d4ed8d4",
+   "title": "Senior Information Security Analyst (SOC)",
+   "company": "TD Bank",
+   "location": "Toronto, Ontario, Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.adzuna.ca/details/5979371432?utm_medium=api&utm_source=f5c1f59c",
+   "apply_url": "https://www.adzuna.ca/details/5979371432?utm_medium=api&utm_source=f5c1f59c",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-11-26T04:38:37+00:00",
+   "first_seen": "2026-11-26T14:00:05+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 68,
+   "reasons": [
+    "12 km from North York",
+    "Posted in the last 3 days"
+   ],
+   "matched": [],
+   "salary": "$81,600 – $115,200",
+   "description": "Office Focused Toronto, Ontario Full time R_1523261 Work Location: Toronto, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time …",
+   "resume_pdf": "data/resumes/5e8f7d163d4ed8d4.pdf",
+   "resume_docx": "data/resumes/5e8f7d163d4ed8d4.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Incident Response & Threat Hunting",
+   "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on Level 2 incident investigation, threat detection, threat hunting, and incident response. Hands-on with Splunk Enterprise Security, Microsoft Sentinel, Defender XDR, and CrowdStrike Falcon. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Sentinel and Splunk correlation rules to reduce false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+   "cover_letter": "Dear TD Bank Hiring Team,\n\nI am excited to apply for the Senior Information Security Analyst (SOC) role in Toronto. I am based in North York, Ontario, and bring more than five years of experience in Security Operations Center and Blue Team work, including Level 2 incident investigation, threat detection, threat hunting, and incident response.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated complex incidents involving compromised accounts, malware, credential theft, and phishing using Splunk Enterprise Security, Microsoft Sentinel, Defender XDR, and CrowdStrike Falcon. I developed KQL and SPL queries for threat hunting, tuned correlation rules to reduce false positives, and used SOAR automation to reduce incident response time by approximately 40%.\n\nI also document findings and root cause analysis in ServiceNow, coordinate containment and remediation with cross-functional teams, and support junior analysts with investigations and escalations. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to bring this experience to TD's security operations and strengthen detection and response across the bank. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+   "keywords_missing": [],
+   "keywords_matched": [],
+   "tailor_method": "claude",
+   "profile_hash": "b2da77c51fda",
+   "fit_notes": "Strongest match is hands-on Level 2 SOC work with Splunk ES, Sentinel, and CrowdStrike plus SOAR automation and relevant certifications. Biggest gap is that the posting excerpt gives no detailed requirements, and the master data has no financial-sector-specific compliance or senior-level team lead experience beyond mentoring juniors; work authorization isn't in the data, so it was not stated.",
+   "company_key": "td bank",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "32a0fe61160ad514",
    "title": "Senior Security Analyst, Cybersecurity Governance & Compliance (GRC)",
    "company": "Metrolinx",
@@ -193,7 +270,7 @@
    "also_on": [],
    "posted": "2026-11-26T05:02:08+00:00",
    "first_seen": "2026-11-26T14:00:05+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 68,
    "reasons": [
     "13 km from North York",
@@ -288,7 +365,7 @@
    "also_on": [],
    "posted": "2026-10-31T08:18:36+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -327,7 +404,7 @@
    "also_on": [],
    "posted": "2026-11-04T20:13:53+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -364,7 +441,7 @@
    "also_on": [],
    "posted": "2026-11-07T05:07:21+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -398,12 +475,10 @@
    "url": "https://www.adzuna.ca/details/5963171866?utm_medium=api&utm_source=f5c1f59c",
    "apply_url": "https://www.adzuna.ca/details/5963171866?utm_medium=api&utm_source=f5c1f59c",
    "source": "adzuna",
-   "also_on": [
-    "careerbeacon"
-   ],
+   "also_on": [],
    "posted": "2026-11-12T08:27:15+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -411,7 +486,7 @@
    ],
    "matched": [],
    "salary": "",
-   "description": "Job Description: Cyber Security Operations Center (SOC) Analyst responsible for monitoring, investigating, and responding to security incidents while supporting threat intelligence, risk management, security governance, and operational cybersecurity initiatives.\nLocation: Toronto, ON - Hybrid (2-3 Days WFO)\nContract Duration: 6-12 Month Contract\n\nKey Responsibilities\n• Monitor, analyze, investigate, and respond to security incidents in accordance with established incident response frameworks.\n• Perform real-time monitoring and analysis of alerts generated by SIEM, EDR, DLP, and other security platforms.\n• Investigate security events, threats, vulnerabilities, and suspicious activities across enterprise environments.\n• Deploy, manage, and maintain information security controls and cybersecurity technologies.\n• Collect and analyze security metrics to support information security dashboards and reporting.\n• Participate in information security governance, compliance, and operational security activities.\n• Monitor third-party threat intelligence feeds, forums, and security advisories for emerging threats and vulnerabilities.\n• Produce threat intelligence reports to support operational and strategic security planning.\n• Analyze incident trends to identify systemic security risks and recommend mitigation strategies.\n• Conduct information security risk assessments and maintain risk registers.\n• Coordinate remediation activities for audit findings and identified control deficiencies.\n• Act as a security advisor to business and technology teams on cybersecurity risks and controls.\n• Collaborate with security teams, infrastructure teams, and stakeholders to improve the organization's security posture.\n\nCore Qualifications\n• Undergraduate degree or College Diploma in a related field.\n• 5+ years of cybersecurity, SOC, or information security experience.\n• Experience managing, supporting, or deploying cybersecurity and IT infrastructure technologies.\n• Relevant cybersecurity certifications are preferred.\n• Strong experience with:\n• Security Operations Center (SOC)\n• Security Incident Response\n• Threat Intelligence\n• Vulnerability Management\n• Cloud Security\n• Strong knowledge of:\n• Firewalls\n• Anti-Virus Solutions\n• Content Filtering Technologies\n• SIEM Platforms\n• Security Orchestration & Automation\n• Experience working with:\n• SIEM\n• EDR\n• DLP\n• Threat Detection Tools\n• Strong understanding of security monitoring, alert triage, and incident investigation processes.\n• Experience conducting information security risk assessments.\n• Strong analytical, troubleshooting, investigation, and problem-solving skills.\n• Excellent written and verbal communication skills.\n\nPreferred Qualifications\n• Industry certifications such as CISSP, CISM, CEH, GSEC, Security+, or equivalent.\n• Experience working within enterprise Security Operations Centers.\n• Experience supporting cloud security monitoring and incident response.\n• Knowledge of security governance, compliance, and audit frameworks.\n• Experience with security automation and orchestration platforms.\n• Familiarity with threat hunting and advanced threat detection techniques.\n\nKey Skills\n• Security Operations Center (SOC)\n• SIEM\n• EDR\n• DLP\n• Incident Response\n• Threat Intelligence\n• Vulnerability Management\n• Cloud Security\n• Security Monitoring\n• Threat Hunting\n• Security Governance\n• Risk Assessments\n• Risk Management\n• Firewalls\n• Anti-Virus\n• Security Automation\n• Security Orchestration\n• Audit & Compliance\n• Threat Analysis\n• Cybersecurity",
+   "description": "Job Description Job Description Job Description: Cyber Security Operations Center (SOC) Analyst responsible for monitoring, investigating, and responding to security incidents while supporting threat intelligence, risk management, security governance, and operational cybersecurity initiatives. Location: Toronto, ON - Hybrid (2-3 Days WFO) Contract Duration: 6-12 Month Contract \\n Key Responsibilities Monitor, analyze, investigate, and respond to security incidents in accordance with established…",
    "resume_pdf": "data/resumes/72c20e436d2818f5.pdf",
    "resume_docx": "data/resumes/72c20e436d2818f5.docx",
    "headline": "SOC Level 2 Analyst | SIEM, EDR & Incident Response | Threat Intelligence, Threat Hunting & Cloud Security",
@@ -451,7 +526,7 @@
    "also_on": [],
    "posted": "2026-11-14T08:28:34+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 66,
    "reasons": [
     "14 km from North York",
@@ -570,7 +645,7 @@
    "id": "e1baaf510d695151",
    "title": "Future Opportunity - SOC Analyst, Senior",
    "company": "Long View Systems",
-   "location": "Calgary, Calgary region, Canada",
+   "location": "Canada",
    "country": "CA",
    "remote": false,
    "url": "https://www.adzuna.ca/details/5973926150?utm_medium=api&utm_source=f5c1f59c",
@@ -579,10 +654,10 @@
    "also_on": [],
    "posted": "2026-11-21T04:53:09+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 65,
    "reasons": [
-    "Elsewhere in Canada",
+    "2689 km from North York",
     "Title matches your search"
    ],
    "matched": [],
@@ -616,7 +691,7 @@
    "also_on": [],
    "posted": "2026-11-21T04:58:16+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 65,
    "reasons": [
     "2689 km from North York",
@@ -653,7 +728,7 @@
    "also_on": [],
    "posted": "2026-11-26T00:33:49+00:00",
    "first_seen": "2026-11-26T14:00:05+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 64,
    "reasons": [
     "Remote, North America / anywhere",
@@ -704,7 +779,7 @@
    "also_on": [],
    "posted": "2026-11-19T05:07:10+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 62,
    "reasons": [
     "3338 km from North York",
@@ -831,6 +906,49 @@
    "applied_before": []
   },
   {
+   "id": "41d02caada65b62f",
+   "title": "Cyber Defender (SOC Analyst)",
+   "company": "Ontinue",
+   "location": "Remote – Canada",
+   "country": "CA",
+   "remote": true,
+   "url": "https://himalayas.app/companies/ontinue/jobs/cyber-defender-soc-analyst-2495252764?utm_source=api",
+   "apply_url": "https://himalayas.app/companies/ontinue/jobs/cyber-defender-soc-analyst-2495252764?utm_source=api",
+   "source": "himalayas",
+   "also_on": [],
+   "posted": "2026-11-27T12:41:31+00:00",
+   "first_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 60,
+   "reasons": [
+    "Remote in Canada",
+    "Posted in the last 3 days",
+    "Title matches your search",
+    "Matches: cyber defense center"
+   ],
+   "matched": [
+    "cyber defense center"
+   ],
+   "salary": "",
+   "description": "As a leading provider of AI-powered extended managed detection and response (MXDR) services, Ontinue is on a mission to be the most trusted, 24/7, always-on security partner that empowers customers to embrace the future by using AI to operate more strategically, at scale, and with less risk. We believe that the combination of AI and human expertise is essential for delivering effective managed security that is tailored to a customer’s unique environment, operational constraints, and risks.\n Our MXDR service combines powerful proprietary AI with a one-of-a-kind collaboration model to continuously build a deep understanding of our customers’ environments, informing how we prevent, detect, and respond to threats. Our unrivaled Microsoft expertise allows customers to achieve these outcomes with the Microsoft Security tools they already own. The result is highly localized managed protection that empowers security teams to be faster, smarter, and more cost efficient than ever before.\n Continuous protection. Always-on prevention Services. Nonstop SecOps. That’s Ontinue .\n Your mission:\n At Ontinue , we’re building an environment where you can thrive. We encourage collaboration and cross-functional learning. We’re more than just a steppingstone on your resume. We’re a company where you can thrive and grow.\n As a Associate Cyber Defender, you are at the forefront of our defenses, being first to react and respond to new threats. You work on the full stack for detection and response, ranging from identity over endpoint to the network, including cloud. Your curiosity drives you to constantly learn and grow from responding to a variety of attacks. Your diligence and attention to detail enable you to spot attacks accurately and deliver topmost quality. \n Next to direct operations work, you contribute to projects interfacing with other internal teams as well as customers to constantly move our service forward. \n Must haves:\n To be successful in this role you will bring the following:\n\n• Detect and respond to threats in our Cyber Defense Center (SOC) by performing end-to-end investigations\n\n• Assist with the development and implementation of internal processes\n\n• Collaborate with different CDC teams to drive continuous improvement and automation\n\n• Remain curious and keep growing your skills and capabilities\n\n• Willingness to work in a Follow the Sun support model and on-call (including off-hours and bank/public holidays) as part of a Global Cyber Defense Center team\n\n Your Qualifications:\n\n• University degree in Information Security, Computer Science, or equivalent professional experience\n\n• Experience with security tools like EDR and SIEM\n\n• Reliable character, self-starter, hungry to do more, good communication and interpersonal skills\n\n• Knowledge of a Microsoft Security Stacks would be an asset\n\n• Relevant security certifications is a plus\n\n• Strong interest in information security. Solid understanding across the full security spectrum. In-depth knowledge in at least one of the following areas: Identity, Endpoint, Network or Cloud\n\n• Relevant industry certifications - Microsoft SC-200, BTL1, BTL2, CCDL1, CCDL2, GIAC etc.\n\n What we offer:\n We have been recognized as an outstanding place to work! On top of a competitive salary, we also offer an enhanced benefit package, flexible ‘me days’, annual subscription to headspace and volunteer days.\n Come as you are! We search for amazing people of diverse backgrounds, experiences, abilities, and perspectives. Ontinue welcomes and encourages diversity in the workplace regardless of race, gender, religion, age, sexual orientation, disability, or veteran status.\n Next Steps:\n If you have the skills and experience required and feel that Ontinue is a place you can belong, we would love to get to know you better!\n Learn more: . \n Originally posted on Himalayas",
+   "resume_pdf": "data/resumes/41d02caada65b62f.pdf",
+   "resume_docx": "data/resumes/41d02caada65b62f.docx",
+   "headline": "SOC Level 2 Cyber Defender | Microsoft Sentinel, Defender XDR, CrowdStrike & Splunk | Identity, Endpoint, Cloud",
+   "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, performing end-to-end Level 2 investigations across identity, endpoint, network, and cloud. Hands-on with Microsoft Sentinel, Microsoft Defender XDR, CrowdStrike Falcon, and Splunk Enterprise Security, with KQL and SPL for detection and threat hunting. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+   "cover_letter": "Dear Ontinue Hiring Team,\n\nI am excited to apply for the Cyber Defender (SOC Analyst) role. Based in North York, ON, Canada, I bring 5+ years of SOC and Blue Team experience, including Level 2 incident investigation across identity, endpoint, network, and cloud, which matches the full-stack detection and response focus of your Cyber Defense Center.\n\nOntinue's Microsoft-centric approach aligns closely with my background. At CI Financial I work daily in Microsoft Sentinel and Defender XDR, writing KQL, tuning analytics rules, and investigating alerts across Defender for Endpoint, Identity, Office 365, and Cloud. Previously at Infosys, I used Splunk Enterprise Security and CrowdStrike Falcon for investigations and threat hunting, and used SOAR automation to reduce incident response time by approximately 40%.\n\nI value continuous improvement and automation, and I enjoy collaborating across teams to refine detections and playbooks. I also support junior analysts with investigations and escalation procedures. I hold SC-200, CompTIA CySA+, and GCIH certifications, which align with the credentials you list.\n\nI would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+   "keywords_missing": [],
+   "keywords_matched": [
+    "cyber defense center"
+   ],
+   "tailor_method": "claude",
+   "profile_hash": "b2da77c51fda",
+   "fit_notes": "Strongest match is deep Microsoft Sentinel/Defender XDR experience plus SC-200 and GCIH, directly aligned with Ontinue's Microsoft-based MXDR service. Biggest gap: the role is described as associate-level and requires Follow the Sun on-call work, and the master data doesn't confirm his availability or work authorization for Canada.",
+   "company_key": "ontinue",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "e74bf6e23b9a4605",
    "title": "Analyste SOC / SOC Analyst",
    "company": "Skiffra",
@@ -843,7 +961,7 @@
    "also_on": [],
    "posted": "2026-11-21T05:10:39+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 59,
    "reasons": [
     "504 km from North York",
@@ -880,7 +998,7 @@
    "also_on": [],
    "posted": "2026-11-22T05:05:43+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 59,
    "reasons": [
     "3338 km from North York",
@@ -917,7 +1035,7 @@
    "also_on": [],
    "posted": "2026-10-29T05:28:25+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 58,
    "reasons": [
     "504 km from North York",
@@ -936,47 +1054,6 @@
    "tailor_method": "keyword",
    "profile_hash": "b2da77c51fda",
    "company_key": "onepoint",
-   "company_owner": "cybersecurity-analyst",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "ae595945dd18447f",
-   "title": "Cybersecurity Incident Response Senior Analyst / Analyste sénior en réponse aux incidents de cybersé",
-   "company": "Nöord Technologies Corporation",
-   "location": "Montréal, Québec, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/5977219605?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/5977219605?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-11-24T09:13:49+00:00",
-   "first_seen": "2026-11-24T19:38:23+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
-   "score": 58,
-   "reasons": [
-    "504 km from North York",
-    "Posted in the last 3 days",
-    "Matches: incident response"
-   ],
-   "matched": [
-    "incident response"
-   ],
-   "salary": "$1 – $1",
-   "description": "Job Description Job Description The French version of this job posting is below. / La version française de cette offre se trouve plus bas. \\n At Nöord Technologies, we empower top-tier financial institutions with exceptional talent in banking and capital markets. For the needs of one of our prestigious clients, a major banking actor in Montreal currently experiencing strong growth, we are actively seeking a Cybersecurity Incident Response Senior Analyst. \\n About the role \\n The Cybersecurity I…",
-   "resume_pdf": "data/resumes/ae595945dd18447f.pdf",
-   "resume_docx": "data/resumes/ae595945dd18447f.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
-   "cover_letter": "Hello Nöord Technologies Corporation hiring team,\n\nI'm applying for the Cybersecurity Incident Response Senior Analyst / Analyste sénior en réponse aux incidents de cybersé role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Nöord Technologies Corporation.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "incident response"
-   ],
-   "tailor_method": "keyword",
-   "profile_hash": "b2da77c51fda",
-   "company_key": "n ord",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
    "applied_before": []
@@ -1111,7 +1188,7 @@
    "also_on": [],
    "posted": "2026-11-25T13:56:04+00:00",
    "first_seen": "2026-11-25T14:26:33+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 58,
    "reasons": [
     "501 km from North York",
@@ -1139,42 +1216,6 @@
    "also_in": [
     "main"
    ],
-   "applied_before": []
-  },
-  {
-   "id": "5e8f7d163d4ed8d4",
-   "title": "Senior Information Security Analyst (SOC)",
-   "company": "TD Bank",
-   "location": "Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/5979389825?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/5979389825?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-11-26T04:56:02+00:00",
-   "first_seen": "2026-11-26T14:00:05+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
-   "score": 58,
-   "reasons": [
-    "2689 km from North York",
-    "Posted in the last 3 days"
-   ],
-   "matched": [],
-   "salary": "$81,600 – $115,200",
-   "description": "Work Location: Toronto, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actuall…",
-   "resume_pdf": "data/resumes/5e8f7d163d4ed8d4.pdf",
-   "resume_docx": "data/resumes/5e8f7d163d4ed8d4.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
-   "cover_letter": "Hello TD Bank hiring team,\n\nI'm applying for the Senior Information Security Analyst (SOC) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help TD Bank.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [],
-   "tailor_method": "keyword",
-   "profile_hash": "b2da77c51fda",
-   "company_key": "td bank",
-   "company_owner": "cybersecurity-analyst",
-   "also_in": [],
    "applied_before": []
   },
   {
@@ -1240,7 +1281,7 @@
    "also_on": [],
    "posted": "2026-10-30T05:36:16+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 56,
    "reasons": [
     "2029 km from North York",
@@ -1286,7 +1327,7 @@
    "also_on": [],
    "posted": "2026-10-31T08:19:28+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 56,
    "reasons": [
     "504 km from North York",
@@ -1329,7 +1370,7 @@
    "also_on": [],
    "posted": "2026-11-12T04:47:26+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 56,
    "reasons": [
     "2689 km from North York",
@@ -1365,7 +1406,7 @@
    "also_on": [],
    "posted": "2026-11-12T08:56:30+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 56,
    "reasons": [
     "Elsewhere in Canada",
@@ -1401,7 +1442,7 @@
    "also_on": [],
    "posted": "2026-11-18T09:03:58+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 56,
    "reasons": [
     "3347 km from North York",
@@ -1425,6 +1466,46 @@
    "applied_before": []
   },
   {
+   "id": "ae595945dd18447f",
+   "title": "Cybersecurity Incident Response Senior Analyst / Analyste sénior en réponse aux incidents de cybersé",
+   "company": "Nöord Technologies Corporation",
+   "location": "Montréal, Québec, Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.adzuna.ca/details/5977219605?utm_medium=api&utm_source=f5c1f59c",
+   "apply_url": "https://www.adzuna.ca/details/5977219605?utm_medium=api&utm_source=f5c1f59c",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-11-24T09:13:49+00:00",
+   "first_seen": "2026-11-24T19:38:23+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 55,
+   "reasons": [
+    "504 km from North York",
+    "Matches: incident response"
+   ],
+   "matched": [
+    "incident response"
+   ],
+   "salary": "$1 – $1",
+   "description": "Job Description Job Description The French version of this job posting is below. / La version française de cette offre se trouve plus bas. \\n At Nöord Technologies, we empower top-tier financial institutions with exceptional talent in banking and capital markets. For the needs of one of our prestigious clients, a major banking actor in Montreal currently experiencing strong growth, we are actively seeking a Cybersecurity Incident Response Senior Analyst. \\n About the role \\n The Cybersecurity I…",
+   "resume_pdf": "data/resumes/ae595945dd18447f.pdf",
+   "resume_docx": "data/resumes/ae595945dd18447f.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+   "cover_letter": "Hello Nöord Technologies Corporation hiring team,\n\nI'm applying for the Cybersecurity Incident Response Senior Analyst / Analyste sénior en réponse aux incidents de cybersé role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Nöord Technologies Corporation.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+   "keywords_missing": [],
+   "keywords_matched": [
+    "incident response"
+   ],
+   "tailor_method": "keyword",
+   "profile_hash": "b2da77c51fda",
+   "company_key": "n ord",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "9edb4232a3fec3f5",
    "title": "Lead Incident Response Analyst",
    "company": "DeepSeas",
@@ -1437,7 +1518,7 @@
    "also_on": [],
    "posted": "2026-11-16T17:02:48+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 52,
    "reasons": [
     "Remote, North America / anywhere",
@@ -1487,13 +1568,13 @@
    "location": "US",
    "country": "NA",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5969439960?se=Ful-6fvp8RGTV_HKVFOxpA&utm_medium=api&utm_source=f5c1f59c&v=16C53BDBFF910CAD4F464A28AF8696F0C462BE03",
-   "apply_url": "https://www.adzuna.com/land/ad/5969439960?se=Ful-6fvp8RGTV_HKVFOxpA&utm_medium=api&utm_source=f5c1f59c&v=16C53BDBFF910CAD4F464A28AF8696F0C462BE03",
+   "url": "https://www.adzuna.com/land/ad/5969439960?se=AjJqyGrq8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=f5c1f59c&v=16C53BDBFF910CAD4F464A28AF8696F0C462BE03",
+   "apply_url": "https://www.adzuna.com/land/ad/5969439960?se=AjJqyGrq8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=f5c1f59c&v=16C53BDBFF910CAD4F464A28AF8696F0C462BE03",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-11-17T18:12:06+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 52,
    "reasons": [
     "Remote, North America / anywhere"
@@ -1734,55 +1815,19 @@
    "applied_before": []
   },
   {
-   "id": "222668eed12b176e",
-   "title": "financial analyst",
-   "company": "Scott Mission",
-   "location": "Etobicoke (ON), Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50807253",
-   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50807253",
-   "source": "jobbank",
-   "also_on": [],
-   "posted": "2026-11-26T04:00:00+00:00",
-   "first_seen": "2026-11-27T00:44:43+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
-   "score": 52,
-   "reasons": [
-    "13 km from North York",
-    "Posted in the last 3 days"
-   ],
-   "matched": [],
-   "salary": "",
-   "description": "Job number: 10336721660\n Location: Etobicoke (ON) \n Employer: Scott Mission\n Salary: $75,000.00 annually",
-   "resume_pdf": "data/resumes/222668eed12b176e.pdf",
-   "resume_docx": "data/resumes/222668eed12b176e.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
-   "cover_letter": "Hello Scott Mission hiring team,\n\nI'm applying for the financial analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Scott Mission.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [],
-   "tailor_method": "keyword",
-   "profile_hash": "b2da77c51fda",
-   "company_key": "scott mission",
-   "company_owner": "cybersecurity-analyst",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
    "id": "aa4eb932913616f9",
    "title": "big data analyst",
    "company": "RxFood",
    "location": "Toronto (ON), Canada",
    "country": "CA",
    "remote": false,
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50808616",
-   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50808616",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50812859",
+   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50812859",
    "source": "jobbank",
    "also_on": [],
-   "posted": "2026-11-26T07:00:00+00:00",
+   "posted": "2026-11-25T19:00:00+00:00",
    "first_seen": "2026-11-27T00:44:43+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 52,
    "reasons": [
     "11 km from North York",
@@ -1806,6 +1851,78 @@
    "applied_before": []
   },
   {
+   "id": "222668eed12b176e",
+   "title": "financial analyst",
+   "company": "Scott Mission",
+   "location": "Etobicoke (ON), Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50807253",
+   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50807253",
+   "source": "jobbank",
+   "also_on": [],
+   "posted": "2026-11-26T04:00:00+00:00",
+   "first_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 52,
+   "reasons": [
+    "13 km from North York",
+    "Posted in the last 3 days"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "Job number: 10336721660\n Location: Etobicoke (ON) \n Employer: Scott Mission\n Salary: $75,000.00 annually",
+   "resume_pdf": "data/resumes/222668eed12b176e.pdf",
+   "resume_docx": "data/resumes/222668eed12b176e.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+   "cover_letter": "Hello Scott Mission hiring team,\n\nI'm applying for the financial analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Scott Mission.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+   "keywords_missing": [],
+   "keywords_matched": [],
+   "tailor_method": "keyword",
+   "profile_hash": "b2da77c51fda",
+   "company_key": "scott mission",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
+   "id": "e009caae0932d354",
+   "title": "Info Security Analyst II - 26-28256",
+   "company": "US Tech Solutions",
+   "location": "Toronto, Ontario, Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.adzuna.ca/details/5979371571?utm_medium=api&utm_source=f5c1f59c",
+   "apply_url": "https://www.adzuna.ca/details/5979371571?utm_medium=api&utm_source=f5c1f59c",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-11-26T04:39:15+00:00",
+   "first_seen": "2026-11-27T13:58:20+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 52,
+   "reasons": [
+    "12 km from North York",
+    "Posted in the last 3 days"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "$47.49 per Hour Toronto, ON Contract Work Model: Hybrid - Toronto, ON (2 days in office) Duration: 9 Months Contract (With Possible Extension/Conversion) Position Overview We are seeking a cybersecurity professional with hands-on experience administering enterprise Security Information and Event Management (SIEM) platforms. This role supports a security logging and monitoring initiative focused on platform integration, administration, optimization, and reporting. The successful candidate will…",
+   "resume_pdf": "data/resumes/e009caae0932d354.pdf",
+   "resume_docx": "data/resumes/e009caae0932d354.docx",
+   "headline": "Security Operations Analyst | Splunk ES, CrowdStrike Falcon & SOAR Automation",
+   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+   "cover_letter": "Hello US Tech Solutions hiring team,\n\nI'm applying for the Info Security Analyst II - 26-28256 role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help US Tech Solutions.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+   "keywords_missing": [],
+   "keywords_matched": [],
+   "tailor_method": "keyword",
+   "profile_hash": "b2da77c51fda",
+   "company_key": "tech solutions",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "97b2b21e681b3200",
    "title": "market research analyst",
    "company": "Melbourne Property Management Inc.",
@@ -1818,7 +1935,7 @@
    "also_on": [],
    "posted": "2026-11-26T12:35:00+00:00",
    "first_seen": "2026-11-27T00:44:43+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 52,
    "reasons": [
     "0 km from North York",
@@ -1837,48 +1954,6 @@
    "tailor_method": "keyword",
    "profile_hash": "b2da77c51fda",
    "company_key": "melbourne property management",
-   "company_owner": "cybersecurity-analyst",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "41d02caada65b62f",
-   "title": "Cyber Defender (SOC Analyst)",
-   "company": "Ontinue",
-   "location": "Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.jobleads.com/ca/job/cyber-defender-soc-analyst--canada--ea3aa2715ab1e0891433b002318c65489",
-   "apply_url": "https://www.jobleads.com/ca/job/cyber-defender-soc-analyst--canada--ea3aa2715ab1e0891433b002318c65489",
-   "source": "jobleads",
-   "also_on": [],
-   "posted": "2026-11-25T00:00:00+00:00",
-   "first_seen": "2026-11-27T00:44:43+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
-   "score": 50,
-   "reasons": [
-    "2689 km from North York",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Matches: cyber defense center"
-   ],
-   "matched": [
-    "cyber defense center"
-   ],
-   "salary": "",
-   "description": "As a leading provider of AI-powered extended managed detection and response (MXDR) services, Ontinue is on a mission to be the most trusted, 24/7, always-on security partner that empowers customers to embrace the future by using AI to operate more strategically, at scale, and with less risk. We believe that the combination of AI and human expertise is essential for delivering effective managed security that is tailored to a customer’s unique environment, operational constraints, and risks.\n\nOur MXDR service combines powerful proprietary AI with a one-of-a-kind collaboration model to continuously build a deep understanding of our customers’ environments, informing how we prevent, detect, and respond to threats. Our unrivaled Microsoft expertise allows customers to achieve these outcomes with the Microsoft Security tools they already own. The result is highly localized managed protection that empowers security teams to be faster, smarter, and more cost efficient than ever before.\n\nContinuous protection. Always-on prevention Services.Nonstop SecOps. That’s Ontinue.\n\nYourmission:\n\nAt Ontinue, we’re building an environment where you can thrive. We encourage collaboration and cross-functional learning. We’re more than just a steppingstone on your resume. We’re a company where you can thrive and grow.\n\nAs a Associate Cyber Defender, you are at the forefront of our defenses, being first to react and respond to new threats. You work on the full stack for detection and response, ranging from identity over endpoint to the network, including cloud. Your curiosity drives you to constantly learn and grow from responding to a variety of attacks. Your diligence and attention to detail enable you to spot attacks accurately and deliver topmost quality.\n\nNext to direct operations work, you contribute to projects interfacing with other internal teams as well as customers to constantly move our service forward.\n\nMust haves:\n\nTo be successful in this role you will bring the following:\n\n• Detect and respond to threats in our Cyber Defense Center (SOC) by performing end-to-end investigations\n\n• Assist with the development and implementation of internal processes\n\n• Collaborate with different CDC teams to drive continuous improvement and automation\n\n• Remain curious and keep growing your skills and capabilities\n\n• Willingness to work in a Follow the Sun support model and on-call (including off-hours and bank/public holidays) as part of a Global Cyber Defense Center team\n\nYour Qualifications:\n\n• University degree in Information Security, Computer Science, or equivalent professional experience\n\n• Experience with security tools like EDR and SIEM\n\n• Reliable character, self-starter, hungry to do more, good communication and interpersonal skills\n\n• Knowledge of a Microsoft Security Stacks would be an asset\n\n• Relevant security certifications is a plus\n\n• Strong interest in information security. Solid understanding across the full security spectrum. In-depth knowledge in at least one of the following areas: Identity, Endpoint, Network or Cloud\n\n• Relevant industry certifications - Microsoft SC-200, BTL1, BTL2, CCDL1, CCDL2, GIAC etc.\n\nWhat we offer:\n\nWe have been recognized as an outstanding place to work! On top of a competitive salary, we also offer an enhanced benefit package, flexible ‘me days’, annual subscription to headspace and volunteer days.\n\nCome as you are!\n\nWe search for amazing people of diverse backgrounds, experiences, abilities, and perspectives. Ontinue welcomes and encourages diversity in the workplace regardless of race, gender, religion, age, sexual orientation, disability, or veteran status.",
-   "resume_pdf": "data/resumes/41d02caada65b62f.pdf",
-   "resume_docx": "data/resumes/41d02caada65b62f.docx",
-   "headline": "Blue Team Analyst | Microsoft Sentinel, Defender XDR & KQL Detection Engineering",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
-   "cover_letter": "Hello Ontinue hiring team,\n\nI'm applying for the Cyber Defender (SOC Analyst) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Ontinue.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "cyber defense center"
-   ],
-   "tailor_method": "keyword",
-   "profile_hash": "b2da77c51fda",
-   "company_key": "ontinue",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
    "applied_before": []
@@ -1939,7 +2014,7 @@
    "also_on": [],
    "posted": "2026-11-19T16:43:03+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -2035,7 +2110,7 @@
    "also_on": [],
    "posted": "2026-11-21T05:09:48+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 49,
    "reasons": [
     "Elsewhere in Canada"
@@ -2182,13 +2257,13 @@
    "location": "Williams, Tulsa County, USA",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5952934561?se=Ful-6fvp8RGTV_HKVFOxpA&utm_medium=api&utm_source=f5c1f59c&v=4DC1F16A6D0C0D4D0127EB791A45DF9B0DE076BA",
-   "apply_url": "https://www.adzuna.com/land/ad/5952934561?se=Ful-6fvp8RGTV_HKVFOxpA&utm_medium=api&utm_source=f5c1f59c&v=4DC1F16A6D0C0D4D0127EB791A45DF9B0DE076BA",
+   "url": "https://www.adzuna.com/land/ad/5952934561?se=AjJqyGrq8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=f5c1f59c&v=4DC1F16A6D0C0D4D0127EB791A45DF9B0DE076BA",
+   "apply_url": "https://www.adzuna.com/land/ad/5952934561?se=AjJqyGrq8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=f5c1f59c&v=4DC1F16A6D0C0D4D0127EB791A45DF9B0DE076BA",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-11-04T08:10:35+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -2246,7 +2321,7 @@
    "also_on": [],
    "posted": "2026-10-30T05:32:10+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 46,
    "reasons": [
     "36 km from North York"
@@ -2272,7 +2347,7 @@
    "also_on": [],
    "posted": "2026-11-09T08:40:07+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 46,
    "reasons": [
     "504 km from North York"
@@ -2298,7 +2373,7 @@
    "also_on": [],
    "posted": "2026-11-18T04:56:47+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 46,
    "reasons": [
     "Remote in Canada"
@@ -2324,7 +2399,7 @@
    "also_on": [],
    "posted": "2026-11-25T12:20:30+00:00",
    "first_seen": "2026-11-26T14:00:05+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 46,
    "reasons": [
     "Remote in Canada",
@@ -2333,7 +2408,7 @@
    ],
    "matched": [],
    "salary": "",
-   "description": "Zimperium is seeking a high-energy, self-motivated Regional Account Manager, to drive revenue in assigned territory through new logo and upsell/cross sell opportunities with existing customers.Â  \n\n Â  \n\n Reporting to the RVP - America Sales, the Regional Account Manager acts as a key liaison between Zimperiumâs business development and support teams. This role works closely with management and operations to guide customers through onboarding and delivery, promote product offerings, and help align feature development with Zimperiumâs strategic goals. \n\n Â  \n\n The Regional Account Manager must collaborate effectively across time zones with internal teams and select customers. The ideal candidate brings a passion in cybersecurity, a strong background in managing complex cross-functional integrations, and knowledge of software development across various platforms and devices. Success in this role requires building strong relationships with account leads and internal stakeholders, including product, technology, business, and executive leadership. \n\n Â  \n\n Location Preference: Applicants located in Canada \n\n Â  \n\n Key Responsibilities \n\n â¢ Â Â Â Â Â  Develop an understanding of all Zimperium products and features. \n\n â¢ Â Â Â Â Â  Plan, develop and report account metrics through software dashboards and other tooling. \n\n â¢ Â Â Â Â Â  Maniacal focus on pipeline generation (solidified process around identifying / prospecting stakeholders in target accounts. \n\n â¢ Â Â Â Â Â  Provide monthly updates to management outlining a standard set of performance metrics for each Account using software tools. \n\n â¢ Â Â Â Â Â  Represent the client perspective in internal strategy meetings , ensuring customer impact is considered during product planning and updates. \n\n â¢ Â Â Â Â Â  Act as a point of escalation for complex issues that require coordination across multiple departments or external vendors. \n\n â¢ Â Â Â Â Â  Support documentation and knowledge-sharing efforts by creating or updating client-specific onboarding guides, FAQs, and how-to content in collaboration with the support team. \n\n â¢ Â Â Â Â Â  Cultivate strong, positive relationships with customers and partners. \n\n â¢ Â Â Â Â Â  Identify opportunities for growing an Account with additional products and fulfill business processes to deliver them. \n\n â¢ Â Â Â Â Â  Provide LOEs and SOWs as needed per account. \n\n â¢ Â Â Â Â Â  Identify pain points in the customer experience and work to resolve issues at the account level. \n\n â¢ Â Â Â Â Â  Providing actionable recommendations to internal business, product, and technology teams. \n\n â¢ Â Â Â Â Â  Work closely with operations, sales, and business development teams to summarize. \n\n Â  \n\n Requirements and Qualifications \n\n â¢ Â Â Â Â Â  5+ years of account-based management in the SaaS or related technologies space. \n\n â¢ Â Â Â Â Â  Strong relationships at security focused VARs within the region. \n\n â¢ Â Â Â Â Â  Strong verbal and written communication, time management, organizational as well as presentation skills. \n\n â¢ Â Â Â Â Â  Comfort with a fluid, fast-paced environment. \n\n â¢ Â Â Â Â Â  Passion for problem solving with a roll-up-your sleeves demeanor. \n\n â¢ Â Â Â Â Â  Atlassian suite experience using Jira, Confluence, and others \n\n â¢ Â Â Â Â Â  The ability to create technical and operational documentation (SOWs, LOEs, technical workflows) for both technical and non-technical audiences is a plus. \n\n â¢ Â Â Â Â Â  Proficient in the understanding of MEDDPICC and impeccable SFDC hygiene. \n ZimperiumÂ® is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex including sexual orientation and gender identity, national origin, disability, protected veteran status, or any other characteristic protected by applicable federal, state, or local law. \n\nPlease mention the word **SHINY** and tag RMTcyLjIwNi4xNzkuMjQ0 when applying to show you read the job post completely (#RMTcyLjIwNi4xNzkuMjQ0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "Zimperium is seeking a high-energy, self-motivated Regional Account Manager, to drive revenue in assigned territory through new logo and upsell/cross sell opportunities with existing customers.Â  \n\n Â  \n\n Reporting to the RVP - America Sales, the Regional Account Manager acts as a key liaison between Zimperiumâs business development and support teams. This role works closely with management and operations to guide customers through onboarding and delivery, promote product offerings, and help align feature development with Zimperiumâs strategic goals. \n\n Â  \n\n The Regional Account Manager must collaborate effectively across time zones with internal teams and select customers. The ideal candidate brings a passion in cybersecurity, a strong background in managing complex cross-functional integrations, and knowledge of software development across various platforms and devices. Success in this role requires building strong relationships with account leads and internal stakeholders, including product, technology, business, and executive leadership. \n\n Â  \n\n Location Preference: Applicants located in Canada \n\n Â  \n\n Key Responsibilities \n\n â¢ Â Â Â Â Â  Develop an understanding of all Zimperium products and features. \n\n â¢ Â Â Â Â Â  Plan, develop and report account metrics through software dashboards and other tooling. \n\n â¢ Â Â Â Â Â  Maniacal focus on pipeline generation (solidified process around identifying / prospecting stakeholders in target accounts. \n\n â¢ Â Â Â Â Â  Provide monthly updates to management outlining a standard set of performance metrics for each Account using software tools. \n\n â¢ Â Â Â Â Â  Represent the client perspective in internal strategy meetings , ensuring customer impact is considered during product planning and updates. \n\n â¢ Â Â Â Â Â  Act as a point of escalation for complex issues that require coordination across multiple departments or external vendors. \n\n â¢ Â Â Â Â Â  Support documentation and knowledge-sharing efforts by creating or updating client-specific onboarding guides, FAQs, and how-to content in collaboration with the support team. \n\n â¢ Â Â Â Â Â  Cultivate strong, positive relationships with customers and partners. \n\n â¢ Â Â Â Â Â  Identify opportunities for growing an Account with additional products and fulfill business processes to deliver them. \n\n â¢ Â Â Â Â Â  Provide LOEs and SOWs as needed per account. \n\n â¢ Â Â Â Â Â  Identify pain points in the customer experience and work to resolve issues at the account level. \n\n â¢ Â Â Â Â Â  Providing actionable recommendations to internal business, product, and technology teams. \n\n â¢ Â Â Â Â Â  Work closely with operations, sales, and business development teams to summarize. \n\n Â  \n\n Requirements and Qualifications \n\n â¢ Â Â Â Â Â  5+ years of account-based management in the SaaS or related technologies space. \n\n â¢ Â Â Â Â Â  Strong relationships at security focused VARs within the region. \n\n â¢ Â Â Â Â Â  Strong verbal and written communication, time management, organizational as well as presentation skills. \n\n â¢ Â Â Â Â Â  Comfort with a fluid, fast-paced environment. \n\n â¢ Â Â Â Â Â  Passion for problem solving with a roll-up-your sleeves demeanor. \n\n â¢ Â Â Â Â Â  Atlassian suite experience using Jira, Confluence, and others \n\n â¢ Â Â Â Â Â  The ability to create technical and operational documentation (SOWs, LOEs, technical workflows) for both technical and non-technical audiences is a plus. \n\n â¢ Â Â Â Â Â  Proficient in the understanding of MEDDPICC and impeccable SFDC hygiene. \n ZimperiumÂ® is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex including sexual orientation and gender identity, national origin, disability, protected veteran status, or any other characteristic protected by applicable federal, state, or local law. \n\nPlease mention the word **SHINY** and tag RMjAuMTE5Ljg3LjEwOA== when applying to show you read the job post completely (#RMjAuMTE5Ljg3LjEwOA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "company_key": "zimperium",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
@@ -2352,7 +2427,7 @@
    "also_on": [],
    "posted": "2026-11-22T05:06:11+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 45,
    "reasons": [
     "Elsewhere in Canada"
@@ -2378,7 +2453,7 @@
    "also_on": [],
    "posted": "2026-11-08T13:27:35+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 44,
    "reasons": [
     "2689 km from North York",
@@ -2388,33 +2463,6 @@
    "salary": "$190,000 – $237,000",
    "description": "About Tailscale Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV…",
    "company_key": "tailscale",
-   "company_owner": "cybersecurity-analyst",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "c3c19473872f6e6f",
-   "title": "SOC Analyst- Public Trust",
-   "company": "Yakshna Solutions, Inc.",
-   "location": "US",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5972868681?se=kI8-6_vp8RGFzs5ooebOAQ&utm_medium=api&utm_source=f5c1f59c&v=745FC09998A97BF71BECB857B4FBA98A1103CC7E",
-   "apply_url": "https://www.adzuna.com/land/ad/5972868681?se=kI8-6_vp8RGFzs5ooebOAQ&utm_medium=api&utm_source=f5c1f59c&v=745FC09998A97BF71BECB857B4FBA98A1103CC7E",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-11-20T08:00:40+00:00",
-   "first_seen": "2026-11-26T14:00:05+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
-   "score": 44,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Title matches your search"
-   ],
-   "matched": [],
-   "salary": "$100,378 – $100,378",
-   "description": "Job Title: SOC Analyst Location: Washington, DC (Remote) Status: Full-time Clearance: Public Trust Yakshna Solutions, Inc., (YSI) is a CMMI Level 3 assessed, ISO 9001, 20000:1, 27001 certified, woman-owned small business enterprises, headquartered in Herndon, Virginia, USA. YSI provides professional IT solutions and services to business corporations and government organizations. YSI is committed to serving its business communities as a leading IT vendor providing innovative, quality, and cost-e…",
-   "company_key": "yakshna",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
    "applied_before": []
@@ -2432,7 +2480,7 @@
    "also_on": [],
    "posted": "2026-11-20T21:41:24+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -2459,7 +2507,7 @@
    "also_on": [],
    "posted": "2026-11-20T21:41:24+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -2486,7 +2534,7 @@
    "also_on": [],
    "posted": "2026-11-21T06:13:29+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -2513,7 +2561,7 @@
    "also_on": [],
    "posted": "2026-11-24T21:02:33+00:00",
    "first_seen": "2026-11-24T23:11:02+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 44,
    "reasons": [
     "Remote in Canada",
@@ -2579,7 +2627,7 @@
    "also_on": [],
    "posted": "2026-11-25T19:50:20+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 44,
    "reasons": [
     "Remote in Canada",
@@ -2640,7 +2688,7 @@
    "also_on": [],
    "posted": "2026-11-19T17:33:40+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -2711,7 +2759,7 @@
    "also_on": [],
    "posted": "2026-11-22T04:25:48+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 43,
    "reasons": [
     "Remote in Canada",
@@ -2740,7 +2788,7 @@
    "also_on": [],
    "posted": "2026-11-08T08:27:31+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 42,
    "reasons": [
     "Elsewhere in Canada"
@@ -2766,7 +2814,7 @@
    "also_on": [],
    "posted": "2026-11-08T08:27:31+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 42,
    "reasons": [
     "Elsewhere in Canada"
@@ -3137,35 +3185,6 @@
    "applied_before": []
   },
   {
-   "id": "666983d42408ce54",
-   "title": "business analyst, informatics",
-   "company": "City of Calgary",
-   "location": "Calgary (AB), Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50805586",
-   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50805586",
-   "source": "jobbank",
-   "also_on": [],
-   "posted": "2026-11-24T19:00:00+00:00",
-   "first_seen": "2026-11-26T14:00:05+00:00",
-   "last_seen": "2026-11-26T14:00:05+00:00",
-   "score": 42,
-   "reasons": [
-    "2700 km from North York",
-    "Posted in the last 3 days"
-   ],
-   "matched": [],
-   "salary": "",
-   "description": "Job number: 4106772\n Location: Calgary (AB) \n Employer: City of Calgary\n Salary: $52.14 to $52.14 hourly",
-   "company_key": "city",
-   "company_owner": "main",
-   "also_in": [
-    "main"
-   ],
-   "applied_before": []
-  },
-  {
    "id": "d8b8b931a986ca08",
    "title": "Staff Analyst, GTM",
    "company": "ClickUp",
@@ -3178,7 +3197,7 @@
    "also_on": [],
    "posted": "2026-11-25T03:20:39+00:00",
    "first_seen": "2026-11-25T14:26:33+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 42,
    "reasons": [
     "Remote in Canada",
@@ -3292,7 +3311,7 @@
    "also_on": [],
    "posted": "2026-11-25T10:54:00+00:00",
    "first_seen": "2026-11-26T00:29:21+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 42,
    "reasons": [
     "490 km from North York",
@@ -3319,7 +3338,7 @@
    "also_on": [],
    "posted": "2026-11-25T13:00:00+00:00",
    "first_seen": "2026-11-26T00:29:21+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 42,
    "reasons": [
     "517 km from North York",
@@ -3331,6 +3350,35 @@
    "company_key": "cristalrh",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
+   "applied_before": []
+  },
+  {
+   "id": "97e93565bdf0d2df",
+   "title": "analyst-accountant",
+   "company": "City of Calgary",
+   "location": "Calgary (AB), Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50811551",
+   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50811551",
+   "source": "jobbank",
+   "also_on": [],
+   "posted": "2026-11-25T19:00:00+00:00",
+   "first_seen": "2026-11-27T13:58:20+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 42,
+   "reasons": [
+    "2700 km from North York",
+    "Posted in the last 3 days"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "Job number: 4110529\n Location: Calgary (AB) \n Employer: City of Calgary\n Salary: $52.14 to $52.14 hourly",
+   "company_key": "city",
+   "company_owner": "main",
+   "also_in": [
+    "main"
+   ],
    "applied_before": []
   },
   {
@@ -3365,6 +3413,36 @@
    "applied_before": []
   },
   {
+   "id": "0d6b1669bf5ad6a9",
+   "title": "Senior Energy Markets Analyst, PJM",
+   "company": "Voltus",
+   "location": "Remote – US Only",
+   "country": "NA",
+   "remote": true,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181",
+   "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181",
+   "source": "remoteok",
+   "also_on": [],
+   "posted": "2026-11-26T10:20:16+00:00",
+   "first_seen": "2026-11-27T13:58:20+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 42,
+   "reasons": [
+    "Remote, North America / anywhere",
+    "Posted in the last 3 days",
+    "Matches: python"
+   ],
+   "matched": [
+    "python"
+   ],
+   "salary": "$98,000 – $120,000",
+   "description": "Voltus runs demand response programs across North American wholesale markets and utilities. As the Senior Energy Markets Analyst for PJM, you will own our PJM utility programs end to end. You will run one established utility program and help launch a second, newer one. You will also support Product and Partnerships in sizing and designing the next set of PJM utility programs, where much of our future revenue and margin sits.\n\n This is a high-autonomy role. You will manage your own work, with your manager setting priorities and reviewing results rather than directing day-to-day tasks. For each program you own, you will be the go-to expert inside Voltus and the main contact for the utility.\n What you will do\n\n Run our PJM utility programs end to end: registrations, nominations, dispatch, performance calculations and settlements.\n\n Help launch a new program and identify the next ones with Product and Partnerships.\n\n Advise Product and Partnerships on program design, opportunity sizing and utility proposals. You will not draft formal regulatory filings.\n\n Explain program rules in plain language to Sales, customers and Dispatch Ops, and write to utilities and PJM on registration and settlement issues.\n\n Support PJM - ELRP (Load Management) registrations starting in 2028.\n\n Guide and review the work of co-op and junior analysts. This role has no direct reports.\n\n What success looks like\n\n Within 60 days, you know the established program well enough to run it without the team's involvement.\n\n Registrations, nominations, tests, events and quarterly settlements are on time and accurate, and your manager reviews rather than does.\n\n New program registrations are submitted on time with no missed deadlines, and enrolled MW is at or near target.\n\n Baseline and performance methodology is agreed with Engineering and Product before the first dispatch.\n\n A written playbook for the new program exists that someone else could pick up.\n\n Product, Partnerships, Dispatch Ops and utility contacts come to you directly.\n\n Your analysis has informed a program design discussion with Product and Partnerships.\n\n What you bring\n\n Required\n\n 3 to 5 years of hands-on energy markets experience in demand response or a closely related area (registrations, performance calculations, settlements), in any ISO or utility program.\n\n Advanced Excel or Google Sheets: trackers, baseline-versus-metered-load calculations, and settlement reconciliations that others can audit.\n\n Basic SQL: read-only queries with joins, aggregations and filters to pull site, interval and dispatch data.\n\n Basic Python, with familiarity with Pandas, to process interval data across many sites and automate repetitive registration and settlement prep.\n\n Clear written communication, including plain-language explanations of program rules and professional correspondence with utilities and ISOs.\n\n Ownership: you make judgment calls on ambiguous program rules, know when to escalate, and build process where none exists.\n\n Availability during core Eastern hours and during test and event windows. PJM, the utilities and all program deadlines run on Eastern time.\n\n Preferred\n\n PJM experience, in this order of relevance: DR programs (ELRP, utility DR programs in PJM states); settlements and performance calculations; capacity market basics (PLCs, nominations, delivery year calendar); wholesale market operations.\n\n Strong DR candidates from ERCOT, NYISO or MISO are encouraged to apply.Â \n\n Please note that at this time, we do not sponsor visas or transfers for new hires. Voltus teammates need to be authorized to work from their home location (in the US or Canada, unless otherwise indicated on the role description).\n\n Additionally, while Voltus is an all-remote workplace, we have limitations on where employees are able to work for regulatory and security reasons. We expect that Voltans are working primarily from their home country. Working while traveling to other countries must be approved as per our Global Remote Travel Policy.\n\n At Voltus, we are proud to be an equal opportunity employer because we recognize that a diverse organization begins with a diverse candidate pool. This means we do not tolerate discrimination of any kind and are committed to providing equal employment opportunities regardless of your gender identity, race, nationality, religion, age, sexual orientation, veteran status, disability status, or marital status.\n\nPlease mention the word **SUPPLE** and tag RMjAuMTE5Ljg3LjEwOA== when applying to show you read the job post completely (#RMjAuMTE5Ljg3LjEwOA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "company_key": "voltus",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "fbbe2287dc933259",
    "title": "systems security analyst",
    "company": "City of Kelowna",
@@ -3377,7 +3455,7 @@
    "also_on": [],
    "posted": "2026-11-26T12:00:00+00:00",
    "first_seen": "2026-11-27T00:44:43+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 42,
    "reasons": [
     "3083 km from North York",
@@ -3406,7 +3484,7 @@
    "also_on": [],
    "posted": "2026-11-26T12:00:00+00:00",
    "first_seen": "2026-11-27T00:44:43+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 42,
    "reasons": [
     "3318 km from North York",
@@ -3433,7 +3511,7 @@
    "also_on": [],
    "posted": "2026-11-05T19:32:17+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3460,13 +3538,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5970817861?se=kI8-6_vp8RGFzs5ooebOAQ&utm_medium=api&utm_source=f5c1f59c&v=0AC91292D9BB41B77BB102DDBBE0D3C6EBDCC78D",
-   "apply_url": "https://www.adzuna.com/land/ad/5970817861?se=kI8-6_vp8RGFzs5ooebOAQ&utm_medium=api&utm_source=f5c1f59c&v=0AC91292D9BB41B77BB102DDBBE0D3C6EBDCC78D",
+   "url": "https://www.adzuna.com/land/ad/5970817861?se=yLUjymrq8RGPKfIUkWfQjg&utm_medium=api&utm_source=f5c1f59c&v=0AC91292D9BB41B77BB102DDBBE0D3C6EBDCC78D",
+   "apply_url": "https://www.adzuna.com/land/ad/5970817861?se=yLUjymrq8RGPKfIUkWfQjg&utm_medium=api&utm_source=f5c1f59c&v=0AC91292D9BB41B77BB102DDBBE0D3C6EBDCC78D",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-11-18T18:11:24+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3476,6 +3554,33 @@
    "salary": "$114,009 – $114,009",
    "description": "SOC Tier 1 Analyst REMOTE Clearance — Eligible for Public Trust. HUD background screening and approval are required before work begins. Work Hours — 12-hour shifts on a three-days-on, three-days-off rotation. Shift windows are 7 a.m. to 7 p.m., 2 p.m. to 2 a.m., or 7 p.m. to 7 a.m. Weekend coverage is required. Required Experience At least 2 years of SIEM or security analyst experience and 1 year in federal IT environments . Hands-on proficiency with Splunk and CrowdStrike NG SIEM , including w…",
    "company_key": "delviom",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
+   "id": "c3c19473872f6e6f",
+   "title": "SOC Analyst- Public Trust",
+   "company": "Yakshna Solutions, Inc.",
+   "location": "US",
+   "country": "US",
+   "remote": true,
+   "url": "https://www.adzuna.com/land/ad/5972868681?se=yLUjymrq8RGPKfIUkWfQjg&utm_medium=api&utm_source=f5c1f59c&v=745FC09998A97BF71BECB857B4FBA98A1103CC7E",
+   "apply_url": "https://www.adzuna.com/land/ad/5972868681?se=yLUjymrq8RGPKfIUkWfQjg&utm_medium=api&utm_source=f5c1f59c&v=745FC09998A97BF71BECB857B4FBA98A1103CC7E",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-11-20T08:00:40+00:00",
+   "first_seen": "2026-11-26T14:00:05+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 41,
+   "reasons": [
+    "US remote – may be for US residents only",
+    "Title matches your search"
+   ],
+   "matched": [],
+   "salary": "$100,378 – $100,378",
+   "description": "Job Title: SOC Analyst Location: Washington, DC (Remote) Status: Full-time Clearance: Public Trust Yakshna Solutions, Inc., (YSI) is a CMMI Level 3 assessed, ISO 9001, 20000:1, 27001 certified, woman-owned small business enterprises, headquartered in Herndon, Virginia, USA. YSI provides professional IT solutions and services to business corporations and government organizations. YSI is committed to serving its business communities as a leading IT vendor providing innovative, quality, and cost-e…",
+   "company_key": "yakshna",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
    "applied_before": []
@@ -3493,7 +3598,7 @@
    "also_on": [],
    "posted": "2026-11-22T04:26:30+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 41,
    "reasons": [
     "Remote in Canada"
@@ -3521,7 +3626,7 @@
    ],
    "posted": "2026-11-23T06:01:51+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 40,
    "reasons": [
     "Remote, North America / anywhere"
@@ -3577,7 +3682,7 @@
    "also_on": [],
    "posted": "2026-11-19T17:17:32+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3595,6 +3700,33 @@
    "salary": "",
    "description": "This is a remote position.\n\n Our client is looking for a SOC Analyst to join their IT department and oversee security operations across their endpoints, cloud systems, and identity infrastructure. They are a prominent full-service legal practice that has recently been recognized among the top employers in their region for workplace excellence and continued organizational growth. Reporting to the IT Director, this hands-on operator will serve as the central point of contact for cybersecurity, collaborating closely with a Managed Security Service Provider (MSSP) and internal IT personnel to validate alerts, contain threats, drive tickets to closure, and strengthen security policies and controls. \n\n Responsibilities \n\n• Monitor, triage, and respond to security alerts generated by the MSSP, XDR platforms (including SentinelOne and Windows Defender), and additional security tools across endpoints, identity, and cloud systems. \n\n• Quickly validate security detections by distinguishing between false positives and true positives, assessing the scope of impact, and thoroughly documenting all supporting evidence. \n\n• Take full end-to-end ownership of security tickets by categorizing, prioritizing, escalating as needed, and driving issues to complete closure with clear timelines and detailed notes. \n\n• Coordinate threat containment measures with the internal IT team—such as isolating endpoints, executing account actions, and blocking malicious indicators—in alignment with established incident response procedures and severity guidelines. \n\n• Strengthen security configurations within Microsoft 365 and endpoint detection and response (EDR) environments. \n\n• Analyze trends across alerts and security incidents to recommend and implement approved policy and control adjustments that mitigate risk and reduce recurring alert noise, including tuning detection logic, tightening access controls, and updating security standards. \n\n• Maintain, refine, and update SOC playbooks and incident response documentation as new threat patterns emerge. \n\n• Prepare concise, decision-ready weekly and monthly security reports for the IT Director covering incident summaries (events, impact, and remediation), alert volumes and categories, response times, closure quality, control gaps, and recommended fixes. \n\n• Support ongoing continuous improvement initiatives focused on endpoint telemetry, security monitoring, and incident response workflows. \n\n Requirements \n\n Requirements \n\n• 2+ years of hands-on professional experience in a SOC analyst, security monitoring, or incident response role. \n\n• Demonstrated experience triaging security alerts and managing tickets from initial detection through final resolution rather than solely monitoring dashboards. \n\n• Hands-on experience with Microsoft Defender, Microsoft Sentinel, and/or SentinelOne, alongside Microsoft 365 security administration. \n\n• Solid knowledge of SIEM, EDR, firewall, and network security technologies. \n\n• Practical understanding of endpoint detection and response (EDR) concepts and common cyberattack patterns. \n\n• Exceptional written documentation habits with the proven ability to construct clear, defensible incident timelines and comprehensive remediation notes. \n\n• Strong verbal and written English proficiency to communicate security risks in plain language to IT leadership and non-technical stakeholders. \n\n• Active cybersecurity certification (or earned within the last 3 years) from at least one of the following: CompTIA Security+, CompTIA CySA+, Microsoft SC-200 (Security Operations Analyst), GIAC (entry to mid-level options), or an equivalent recognized security credential. \n\n Qualifications \n\n• Direct hands-on experience with SentinelOne alert triage and incident response workflows. \n\n• Prior experience collaborating alongside an MSSP, managing alert escalations, and fulfilling evidence requests. \n\n• Background working within a law firm, financial institution, or professional services environment where strict confidentiality and chain-of-custody discipline are critical. \n\n• Experience drafting, reviewing, or updating cybersecurity policies and standards based on lessons learned from security incidents. \n\n• Familiarity with scripting or automation tools, such as PowerShell or Python, to accelerate alert triage and evidence collection. \n\n Benefits \n\n Benefits \n\n• Full-time, 100% remote position. \n\n• Consistent working schedule from 9:00 AM to 6:00 PM Eastern Time, with approximately one hour of flexibility in either direction.\n\n• Opportunity for long-term stability with potential to transition to a direct hire role in the future. \n\n Originally posted on Himalayas",
    "company_key": "wow remote teams",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
+   "id": "181d3a5248d4c75f",
+   "title": "Future Opportunity - SOC Analyst, Junior",
+   "company": "Long View Systems",
+   "location": "Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.adzuna.ca/details/5973929903?utm_medium=api&utm_source=f5c1f59c",
+   "apply_url": "https://www.adzuna.ca/details/5973929903?utm_medium=api&utm_source=f5c1f59c",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-11-21T04:54:49+00:00",
+   "first_seen": "2026-11-27T13:58:20+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 39,
+   "reasons": [
+    "2689 km from North York",
+    "Title matches your search"
+   ],
+   "matched": [],
+   "salary": "$52,900 – $69,431",
+   "description": "Long View. A career that helps you get more out of life. A Long View career helps you get more out of life. We don’t just say it, we prove it. Every day. We’re proud of our reputation as one of North America’s most dynamic IT providers — and we’re even prouder of our culture that allows our people to live life to its fullest. At Long View, we create an environment of collaboration and support, of innovation and enthusiasm, of inclusion and belonging. As a member of the Long View team, you’ll se…",
+   "company_key": "long view",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
    "applied_before": []
@@ -3639,7 +3771,7 @@
    "also_on": [],
    "posted": "2026-11-25T18:27:22+00:00",
    "first_seen": "2026-11-26T00:29:21+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3673,7 +3805,7 @@
    "also_on": [],
    "posted": "2026-11-12T19:15:55+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 38,
    "reasons": [
     "Remote in Canada"
@@ -3701,7 +3833,7 @@
    "also_on": [],
    "posted": "2026-11-20T18:49:02+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 38,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3762,7 +3894,7 @@
    "also_on": [],
    "posted": "2026-11-23T18:32:35+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 37,
    "reasons": [
     "Remote, North America / anywhere"
@@ -3790,7 +3922,7 @@
    "also_on": [],
    "posted": "2026-11-08T08:27:31+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 36,
    "reasons": [
     "Elsewhere in Canada"
@@ -3816,7 +3948,7 @@
    "also_on": [],
    "posted": "2026-11-08T08:27:31+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 36,
    "reasons": [
     "Elsewhere in Canada"
@@ -3842,7 +3974,7 @@
    "also_on": [],
    "posted": "2026-11-17T04:57:10+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 36,
    "reasons": [
     "504 km from North York"
@@ -3868,7 +4000,7 @@
    "also_on": [],
    "posted": "2026-11-19T04:56:49+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 36,
    "reasons": [
     "504 km from North York"
@@ -3896,7 +4028,7 @@
    ],
    "posted": "2026-11-19T17:08:50+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 36,
    "reasons": [
     "Remote in Canada",
@@ -3926,7 +4058,7 @@
    "also_on": [],
    "posted": "2026-11-25T06:01:41+00:00",
    "first_seen": "2026-11-25T14:26:33+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 36,
    "reasons": [
     "Remote, North America / anywhere",
@@ -3939,6 +4071,36 @@
    "salary": "",
    "description": "Headquarters: Türkiye, Remote\n\n About Sezzle: \n\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!\n\n About the Role: \n\nWe are seeking a talented and motivated  Shopper Risk Fraud Operations analyst who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. As part of optimizing the online shopping experience, Sezzle constantly monitors users and transactions for abusive or fraudulent behavior. Our Fraud Operations team reviews suspicious activity flagged by Sezzle’s fraud detection system or escalated from Customer Support agents. Fraud Operations Analysts will block users deemed fraudulent or risky, and clear false positive flags from our automated systems and support agents. We monitor for new trends in fraudulent behavior and continuously evolve our policies and procedures to stay one step ahead. We are looking for a teammate who can work one of the shifts listed below full-time:\n\n This will be a non-exempt/hourly position. Due to the requirements of the position, only English resumes will be accepted. \n\n Compensation: \n\nFor this Fraud Operations Analyst the compensation range is  $1,500 - $2,000  USD GROSS per month as a contractor. This range is designed to reflect the skills, experience, and value brought to the team, ensuring competitive and fair pay within the industry.\n\n What You'll Do: \n\n• Monitor real-time transactions and other customer behaviors flagged for fraud and abuse for manual review.\n\n• Investigate individual transactions using internal policies and review methodologies to determine if the transactions are fraudulent or not.\n\n• Understand our systems and tools; investigate account patterns through data analysis.\n\n• Research fraud and user behavior to contribute to machine learning models, rules and other detection systems.\n\n• Collaborate with analysts, operations specialists, data scientists and engineering to improve our fraud prevention mechanisms, processes and tools.\n\n• Learn and maintain strong domain knowledge of the world of fraud including prevention techniques and technologies.\n\n• Maintain or exceed established service level agreements (SLAs) for timely resolution of queued cases to minimize potential losses.\n\n• Handle escalations from internal and external stakeholders in a professional and efficient manner.\n\n What We Look For: \n\n• Bachelor's degree from an accredited institution\n\n• Minimum 1 year of experience in investigating and resolving fraud incidents\n\n• Experienced in analyzing data and comfortable making impactful decisions in a fast-paced and sometimes ambiguous environment\n\n• Attention to detail and ability to multitask\n\n• Excellent problem-solving and analytical skills\n\n• Strong business judgment and communication skills\n\n• Ability to self-start and work with minimal supervision after training\n\n• Able to work through holidays\n\n• Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.\n\n Preferred Qualifications \n\n• Minimum 1 year of experience in investigating and resolving fraud incidents\n\n• Work experience in fintech, payments, lending, banking, or financial institutions is a plus\n\n• Degree in statistics, math, finance, economics, or related quantitative discipline; graduate degree a plus\n\n• Experience in using database query language (e.g. SQL, etc), and data processing and analytics tools such as Python / R / SAS is a plus\n\n• Ideal candidate will be available to start within two weeks following an offer\n\n About You: \n\n• You have relentlessly high standards  - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.\n\n• You’re not bound by convention  - your success—and much of the fun—lies in developing new ways to do things\n\n• You need action  - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.\n\n• You earn trust  - you listen attentively, speak candidly, and treat others respectfully.\n\n• You have backbone; disagree, then commit  - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.\n\n• You deliver results  - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.\n\n What Makes Working at Sezzle Awesome: \n\nAt Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators. We believe in surrounding ourselves with only the best and the brightest individuals. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.\n\n#Li-remote #Full-Time\n\n To apply: https://weworkremotely.com/remote-jobs/sezzle-fraud-operations-analyst-turkey",
    "company_key": "sezzle",
+   "company_owner": "cybersecurity-analyst",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
+   "id": "5cda300b31f582de",
+   "title": "Enterprise Risk Management Analyst",
+   "company": "Coinbase",
+   "location": "Remote – Anywhere in the World",
+   "country": "NA",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-enterprise-risk-management-analyst",
+   "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-enterprise-risk-management-analyst",
+   "source": "weworkremotely",
+   "also_on": [],
+   "posted": "2026-11-27T06:01:27+00:00",
+   "first_seen": "2026-11-27T13:58:20+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
+   "score": 36,
+   "reasons": [
+    "Remote, North America / anywhere",
+    "Posted in the last 3 days",
+    "Matches: python"
+   ],
+   "matched": [
+    "python"
+   ],
+   "salary": "",
+   "description": "Headquarters: Remote - Luxembourg\n\n Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions\n\n Coinbase's Enterprise Risk Management team helps the company identify, understand, and manage risks that could affect our strategy, operations, and customers. As an Enterprise Risk Management Analyst, you'll sit at the intersection of risk, data, and strategy, supporting core ERM activities while using data and technology to make them more insightful and scalable. You'll analyze risk information, identify emerging risk patterns and signals, improve GRC data quality, support risk tooling and automation, and translate analysis into clear insights that help leaders make better risk-informed decisions.\n\n What you'll do:\n\n• Analyze large, complex, and sometimes unstructured datasets to identify trends, anomalies, correlations, concentrations, and emerging enterprise risk signals.\n\n• Build repeatable analytical methodologies, dashboards, metrics, and visualizations that improve how Coinbase understands and monitors enterprise risk.\n\n• Connect information across risk assessments, incidents, KRIs, audit findings, regulatory developments, business performance, and external signals to develop an integrated view of risk.\n\n• Investigate changes in risk indicators, challenge assumptions, identify underlying drivers, and distinguish meaningful signals from noise.\n\n• Automate recurring analysis, data preparation, and reporting using SQL, Python, AI, and other available technologies.\n\n• Partner across Finance, Legal, Compliance, Security, Operations, Strategy, and regional teams to understand evolving risks and translate complex analytical findings into concise, executive-ready narratives and recommendations.\n\n Required Skills and Experience:\n\n• 1-4 years of experience in risk analytics, data analytics, business intelligence, financial analysis, or a related analytics discipline, with demonstrated ability to extract, clean, join, and analyze complex datasets.\n\n• Proficiency in SQL and working experience with Python or comparable analytical tools for data manipulation and analysis.\n\n• Demonstrated ability to move from an ambiguous business question to a structured analytical approach and actionable conclusion, including independently investigating unexpected results.\n\n• Ability to translate analytical findings into clear risk insights for leadership and cross-functional stakeholders, connecting how findings relate to enterprise-wide risk, opportunities, or decisions.\n\n• Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\n Position ID: P78268\n\n #LI-Remote\n\n Pay Transparency Notice: The target annual base salary for this position can range as detailed below. Total compensation may also include equity and bonus eligibility and benefits (including medical, dental, and vision).\n\n Annual base salary range (excluding equity and bonus):\n €77.330 — €81.400 EUR \n\n• Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\n• Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. \n\n• US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. \n\n• Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . \n\n• Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .\n\n To apply: https://weworkremotely.com/remote-jobs/coinbase-enterprise-risk-management-analyst",
+   "company_key": "coinbase",
    "company_owner": "cybersecurity-analyst",
    "also_in": [],
    "applied_before": []
@@ -4008,7 +4170,7 @@
    "also_on": [],
    "posted": "2026-11-23T03:25:27+00:00",
    "first_seen": "2026-11-24T00:17:07+00:00",
-   "last_seen": "2026-11-27T00:44:43+00:00",
+   "last_seen": "2026-11-27T13:58:20+00:00",
    "score": 35,
    "reasons": [
     "US remote, mentions Canada"

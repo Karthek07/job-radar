@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Management, Automation & Cross-Functional Coordination | SOC L2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple concurrent investigations, prioritizing by severity, business impact and SLA, and coordinating escalations and remediation across internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Skilled in documenting incidents, producing reports for technical and non-technical stakeholders, and improving operations through playbooks and process optimization. Note: security-focused background rather than formal engineering project management.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Security Orchestration",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Vulnerability Management",
+  "Python",
+  "Security Tool Health Checks"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations in parallel, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Myant Shared Service Corp. hiring team,\n\nI am writing to express my interest in the Technical Project Manager (Engineering) role at Myant. Your mission of moving healthcare from reactive to preventive care, powered by connected textiles and continuous monitoring technology, is compelling, and I would like to contribute my coordination and delivery skills to it.\n\nI am a Cybersecurity Analyst based in North York, Ontario, with 5+ years in SOC and Blue Team operations. In my current role at CI Financial and previously at Infosys, I managed multiple concurrent investigations, prioritized them by severity, business impact and SLA, and coordinated escalations and remediation across internal teams and customers. I documented findings, timelines and root cause analysis in ServiceNow and communicated recommendations to both technical and non-technical stakeholders.\n\nI also improve how teams work: SOAR automation and streamlined investigation workflows helped reduce incident response time by approximately 40%, and I have supported release and change management practices and mentored junior analysts.\n\nI recognize my background is in security operations rather than formal engineering project management, but the cross-functional coordination, structured process thinking and clear reporting are directly transferable. I would welcome the chance to discuss how I can support your engineering teams.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-functional coordination, prioritization under SLAs, documentation and the ~40% workflow efficiency gain. Biggest gap is no hardware/textiles/R&D engineering project management experience or PM credentials (e.g., PMP), and work authorization isn't in the master data so it was not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

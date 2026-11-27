@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response & Investigation Lead | Stakeholder Reporting & Remediation Coordination",
+ "summary": "Cybersecurity Analyst with 5+ years of experience managing complex Level 2 SOC investigations across enterprise and customer environments. Skilled at prioritizing multiple incidents by severity, business impact and SLA requirements, coordinating remediation with internal teams and customers, and communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Note: my background is in cybersecurity, not environmental consulting, so my strengths are project coordination, documentation and delivery discipline.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations in parallel, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Arcadis Hiring Team,\n\nI am writing to express my interest in the Environmental Project Manager position in Oakville. I am based in North York, Ontario, and I want to be upfront that my professional background is in cybersecurity rather than environmental consulting.\n\nOver 5+ years in Security Operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple complex investigations at once, prioritizing them by severity, business impact and SLA requirements. I have coordinated remediation with internal teams and customers, documented findings and root cause analysis in ServiceNow, and communicated recommendations to both technical and non-technical stakeholders. I also reduced incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nThese skills in prioritization, client communication, documentation and delivery coordination are transferable to project management. I understand that this role calls for environmental sector experience that I do not currently have, and I would be keen to discuss whether my coordination and delivery strengths could fit a project support or coordination capacity at Arcadis.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is multi-incident prioritization, stakeholder and customer communication, and documentation discipline. The biggest gap is that the role needs environmental consulting and project management experience, which his master data does not show, so this is a poor fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
