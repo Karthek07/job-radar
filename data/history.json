@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-10-20T23:10:31+00:00",
-  "scanned": 6715,
-  "passed": 249,
-  "listed": 293,
-  "new": 7,
-  "companies": 1088,
-  "sources": {
-   "amazon.jobs": 1206,
-   "jobbank": 307,
-   "remotive": 10,
-   "himalayas": 153,
-   "jobicy": 170,
-   "themuse": 120,
-   "adzuna": 561,
-   "remoteok": 99,
-   "weworkremotely": 295,
-   "workingnomads": 44,
-   "greenhouse": 2019,
-   "ashby": 632,
-   "lever": 1088,
-   "smartrecruiters": 11
-  }
- },
- {
   "at": "2026-10-21T04:43:04+00:00",
   "scanned": 6776,
   "passed": 286,
@@ -3519,6 +3495,48 @@
    "greenhouse": 1950,
    "ashby": 540,
    "lever": 987,
+   "smartrecruiters": 11
+  }
+ },
+ {
+  "at": "2026-11-28T00:01:58+00:00",
+  "scanned": 6894,
+  "passed": 288,
+  "listed": 480,
+  "new": 49,
+  "companies": 1217,
+  "sources": {
+   "dayforcehcm.com": 1,
+   "indeed": 7,
+   "linkedin": 14,
+   "jobleads": 13,
+   "talent.com": 3,
+   "jobrapido.com": 2,
+   "workday": 2,
+   "workopolis": 2,
+   "bebee": 3,
+   "careerbeacon": 1,
+   "ziprecruiter": 1,
+   "thebriefed": 1,
+   "jooble": 2,
+   "calgaryjobsexpertini": 1,
+   "learn4good": 1,
+   "charityvillage": 1,
+   "glassdoor": 1,
+   "workablejobs": 1,
+   "jobgether": 1,
+   "amazon.jobs": 1184,
+   "jobbank": 276,
+   "remotive": 17,
+   "himalayas": 147,
+   "jobicy": 174,
+   "adzuna": 578,
+   "remoteok": 100,
+   "weworkremotely": 838,
+   "workingnomads": 37,
+   "greenhouse": 1944,
+   "ashby": 545,
+   "lever": 985,
    "smartrecruiters": 11
   }
  }

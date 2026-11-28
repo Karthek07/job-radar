@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Workflow Automation",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex investigations from triage through remediation across multiple teams and customers. Manages concurrent workloads by prioritizing on severity, business impact, and SLA requirements, and documents work and communicates findings to technical and non-technical stakeholders using ServiceNow. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency through playbooks and process optimization. Note: background is in cybersecurity operations rather than VFX production.",
+ "skills": [
+  "Incident Triage",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Root Cause Analysis",
+  "Security Recommendations",
+  "Security Orchestration",
+  "Python"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple concurrent investigations, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Supported junior SOC analysts with investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Managed and investigated complex incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Iconic Iron Inc. hiring team,\n\nI am writing to express my interest in the VFX Project Manager position in Newmarket. I live in North York, Ontario, so the location is convenient for me. I want to be upfront: my background is in cybersecurity operations, not VFX production. I am applying because the coordination side of project management is the core of my daily work.\n\nOver 5+ years in SOC and Blue Team roles, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I coordinate with internal teams and customers on escalations and remediation, document timelines and outcomes in ServiceNow, and report findings and recommendations to technical and non-technical stakeholders. I have also supported junior analysts with troubleshooting and escalation procedures.\n\nI like making processes more efficient. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%.\n\nI recognize that I would need to learn VFX pipelines, tools, and terminology, and I am a quick, disciplined learner. If you are open to a candidate with strong coordination, scheduling, and communication skills from another field, I would welcome a conversation.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable coordination work: juggling concurrent priorities against SLAs, stakeholder and customer communication, documentation, and the roughly 40% response-time improvement through workflow automation. The biggest gap is that there is no VFX, animation, or creative production experience, nor any formal project management credential or budget and schedule ownership, so t",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

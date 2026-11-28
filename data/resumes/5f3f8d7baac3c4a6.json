@@ -1,26 +1,24 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response & Cross-Team Coordination | SOC Level 2 | Sentinel, Splunk",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple complex incident investigations at once and prioritizing by severity, business impact, and SLA requirements. Experienced as a customer-facing point of contact, coordinating escalations and remediation with internal teams and customers, and communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and supports junior analysts. Note: no formal project management or construction/material handling experience.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Customer-Facing Security Analysis",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "Incident Documentation",
+  "ServiceNow",
+  "Root Cause Analysis",
+  "Workflow Automation",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Vulnerability Management"
  ],
  "experience": [
   {
@@ -29,10 +27,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Managed multiple security investigations at once, prioritizing incidents based on severity, business impact, and SLA requirements.",
     "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
+    "Supported and mentored junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
@@ -43,13 +41,14 @@
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Vanderlande Industries hiring team,\n\nI'm applying for the Senior Project Manager role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Vanderlande Industries.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Vanderlande Industries hiring team,\n\nI am writing to express my interest in the Senior Project Manager role in Toronto. I am based in North York, Ontario, and I want to be upfront: my background is in cybersecurity operations rather than construction or material handling project management. I believe some of what I do transfers to this role.\n\nOver 5+ years in SOC and Blue Team operations, most recently at CI Financial and previously at Infosys, I have managed multiple complex investigations at the same time, prioritizing by severity, business impact, and SLA requirements. I have served as a point of contact for customers and internal teams, coordinating escalations, remediation, and security improvements, and I have communicated findings to both technical and non-technical stakeholders. I also support junior analysts with investigations and escalation procedures.\n\nI have improved delivery efficiency too: SOAR automation and streamlined workflows helped reduce incident response time by approximately 40%. I document work carefully, using ServiceNow for timelines, root cause analysis, and remediation actions.\n\nI would welcome a conversation about whether my coordination, prioritization, and stakeholder communication skills could be useful to your team, even though this would be a change of field.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, prioritization under SLAs, and mentoring junior staff. The biggest gap is that the role requires construction/material handling project management, budget and contract experience, and subcontractor management, none of which is in your background, so this is a weak fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

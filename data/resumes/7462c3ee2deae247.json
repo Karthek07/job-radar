@@ -1,55 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Status Reporting & Stakeholder Alignment",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, priorities, approvals, and handoffs, maintaining project trackers and status reporting, and flagging issues early with appropriate escalation. Proficient in Microsoft Excel, PowerPoint, and Jira, with a detail-oriented, calm approach to managing competing priorities and keeping teams aligned.",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Workflow Automation",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations at once while prioritizing by severity, business impact, and SLA requirements. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced documenting work in ServiceNow, building playbooks, coordinating escalations across internal teams and customers, and communicating findings to technical and non-technical stakeholders. Looking to apply strong organization, follow-through, and process-improvement skills to project management.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "timelines",
-  "priorities",
-  "approvals",
-  "handoffs",
-  "Cross-functional alignment",
-  "Project trackers",
-  "status reporting",
-  "milestone tracking",
-  "dependency tracking",
-  "Identifying issues",
-  "appropriate escalation",
-  "expectation management",
-  "process documentation",
-  "Microsoft Excel",
-  "Microsoft PowerPoint",
-  "Jira"
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Change Management",
+  "Release Management",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Security Recommendations",
+  "Python"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements, keeping stakeholders aligned on next steps.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Edelman Hiring Team,\n\nI am excited to apply for the Junior Project Manager role at Edelman. I am a CAPM-certified Project Coordinator based in Toronto, and I am drawn to your team's focus on process-driven, flawless execution that helps creative, strategy and account teams deliver great work.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, priorities, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to leadership through fortnightly status reports. When issues surfaced, I flagged them early and escalated with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nI began at IDENTOS as an intern, took independent ownership of the project board from Q3 2024, and was promoted to a full-time role in January 2025. That path reflects the curiosity, accountability, and drive to keep work moving forward that you describe. I am proficient in Microsoft Excel and PowerPoint, and comfortable learning new project management tools.\n\nI would welcome the chance to support your senior project managers and grow within your team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your hands-on cross-functional coordination, tracking, status reporting and escalation experience, plus Excel/PowerPoint proficiency. Biggest gaps are agency/PR experience, financial skills (SOWs, budgets, burn, forecasting), Smartsheet, and the posting's 3-4 years of experience versus your 2+ years; the cover letter does not mention work authorization because none is in your da",
- "keywords_matched": [
-  "priorities",
-  "timelines",
-  "approvals"
- ],
+ "cover_letter": "Dear Edelman Hiring Team,\n\nI am writing to apply for the Junior Project Manager role at Edelman. I am based in North York, Ontario, and I am excited by the chance to bring my organization, follow-through, and process focus to your integrated project management team.\n\nOver the past 5+ years in security operations, I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I have coordinated escalations and remediation with internal teams and customers, documented timelines and outcomes in ServiceNow, and communicated findings to technical and non-technical stakeholders. I also helped reduce incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and I have updated playbooks to improve how teams operate.\n\nI work calmly under pressure, keep details straight, and follow up consistently so teams stay aligned. I recognize that I would be moving from cybersecurity into agency project management, and I am eager to learn scoping, budgeting, forecasting, and Smartsheet from your senior team while applying the discipline I have built.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is multi-incident prioritization, stakeholder communication, documentation, and workflow automation with a measurable 40% response-time gain. Biggest gap is no direct project management, agency/PR, budgeting, SOW, or Smartsheet experience, so this is a career-change application.",
+ "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,0 +1,57 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Playbooks & Release/Change Management | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating incident response, escalation and remediation across cross-functional teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved SOC efficiency through incident response playbooks, automated workflows and optimized monitoring processes. Experienced in documenting findings, prioritizing work against SLAs and communicating to technical and non-technical stakeholders.",
+ "skills": [
+  "Incident Response",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Change Management",
+  "Release Management",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Policy Reviews",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "ServiceNow",
+  "NIST CSF",
+  "ISO 27001",
+  "Vulnerability Management",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Innosystech Inc Hiring Team,\n\nI am writing to express my interest in the Program Manager - Intermediate role in Toronto. I am based in North York, Ontario, and I want to be upfront that my background is in cybersecurity operations rather than formal program management, so I am applying with the coordination, documentation and process strengths I have built over 5+ years.\n\nAs a Level 2 SOC Analyst at CI Financial and previously at Infosys, I managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I coordinated escalations and remediation with internal teams and customers, documented timelines, root cause analysis and actions in ServiceNow, and reported findings to technical and non-technical stakeholders.\n\nI also improved processes: SOAR automation and streamlined investigation workflows reduced incident response time by approximately 40%, and I contributed to incident response playbooks and automated workflows. My experience with change management, release management and frameworks such as NIST CSF and ISO 27001 supports structured, documented delivery.\n\nI would welcome the chance to discuss how my coordination and documentation skills could support your programs. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-team coordination, stakeholder reporting, documentation and process improvement (40% faster response via automation). Biggest gap is direct program/project management experience (business cases, charters, integrated plans, Agile/Waterfall SDLC), which the master data does not show; work authorization is also not in the data.",
+ "keywords_matched": [
+  "release management"
+ ],
+ "keywords_missing": []
+}

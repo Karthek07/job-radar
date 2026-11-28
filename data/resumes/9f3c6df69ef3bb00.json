@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Incident Response | Azure, Sentinel & Defender XDR | Canada",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, supporting complex cyber security initiatives across enterprise and customer environments. Experienced in Azure-based security tooling (Microsoft Sentinel, Logic Apps, Defender XDR), prioritizing multiple investigations by severity, business impact and SLA, and coordinating escalations and remediation with internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and communicates findings through incident reports and recommendations to technical and non-technical stakeholders. Seeking to apply this delivery coordination and reporting background to governance-focused work.",
+ "skills": [
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Microsoft Azure",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "Microsoft Sentinel",
+  "NIST CSF",
+  "ISO 27001",
+  "Security Dashboards"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear S.i. Systems Hiring Team,\n\nI am writing to apply for the Senior Project Manager role with your public sector client. I am based in North York, Ontario, Canada, and I want to be upfront that my background is in cybersecurity operations rather than formal project management, so I am applying with a clear view of where I fit.\n\nOver 5+ years in SOC and Blue Team operations, most recently as a Level 2 Cybersecurity Analyst at CI Financial and previously at Infosys, I have worked on cyber security initiatives that depend on coordination across teams. I managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements, coordinated escalations and remediation with internal teams and customers, and documented findings, timelines and root cause analysis in ServiceNow. I also prepared incident reports and recommendations for technical and non-technical stakeholders, and I have worked with Azure tooling including Microsoft Sentinel and Logic Apps. SOAR automation I supported helped reduce incident response time by approximately 40%.\n\nI would welcome a conversation about whether my cyber security and Azure experience, along with my reporting and escalation skills, could support your program governance work.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is Azure and cyber security domain experience plus escalation, prioritization and stakeholder reporting. The biggest gap is the 10+ years of program/project management, governance experience and PMP, none of which appear in your data, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
