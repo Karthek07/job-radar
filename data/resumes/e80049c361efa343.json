@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Documentation | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex work across internal teams and customers. Skilled at managing multiple investigations at once, prioritizing by severity, business impact and SLA requirements, and documenting findings and timelines in ServiceNow. Reduced incident response time by approximately 40% through streamlined workflows and automation. Clear communicator who reports to both technical and non-technical stakeholders. Seeking to bring strong organizational and coordination skills to project support, while recognizing my background is in cybersecurity rather than capital construction.",
+ "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Security Tool Health Checks",
+  "Vulnerability Management",
+  "Workflow Automation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Sinai Health Hiring Team,\n\nI am writing to apply for the Project Coordinator role in Capital Redevelopment. I am based in North York, Ontario, and I am excited by the chance to support a healthcare organization whose work matters to the community.\n\nMy background is in cybersecurity operations rather than capital construction, but the core of my work is coordination. As a Level 2 SOC Analyst with 5+ years of experience, I manage multiple investigations at once, prioritize them by severity, business impact and SLA requirements, and keep clear records of findings, timelines and remediation actions in ServiceNow. I work daily with internal teams and customers to coordinate escalations and follow-through, and I report findings to both technical and non-technical stakeholders.\n\nI also improve how work gets done. Through streamlined investigation workflows and automation, I helped reduce incident response time by approximately 40%. I bring the same organization, time management and interpersonal focus to supporting Project Managers.\n\nI would welcome the opportunity to discuss how my coordination, documentation and communication skills could support the Capital Redevelopment team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination, multi-task prioritization, documentation and stakeholder communication in the SOC work. The biggest gap is the lack of any project coordination, construction, capital planning or healthcare experience, so this is a significant career pivot.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

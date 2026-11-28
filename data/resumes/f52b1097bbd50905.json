@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Incident Response | Documentation, Reporting & Cross-Team Collaboration",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations against severity, business impact and SLA requirements. Experienced in documenting findings, root cause analysis and remediation in ServiceNow, and in communicating results to technical and non-technical stakeholders. Improved SOC efficiency through playbooks, automated workflows and optimized monitoring, and reduced incident response time by approximately 40% through SOAR automation. Note: my background is in cybersecurity rather than project accounting.",
+ "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Remediation Coordination",
+  "Incident Triage",
+  "Incident Escalation",
+  "Root Cause Analysis",
+  "Security Dashboards",
+  "Workflow Automation",
+  "Security Recommendations",
+  "Vulnerability Management",
+  "ISO 27001",
+  "SOC 2"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented findings, timelines, root cause analysis, and remediation actions in ServiceNow.",
+    "Prepared reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex incidents involving compromised accounts, credential theft, malware infections, and unauthorized access across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Sourcedesk Global Inc Hiring Team,\n\nI am writing to express my interest in the Project Accountant position. I am based in North York, Ontario, and I want to be upfront that my professional background is in cybersecurity rather than construction accounting. I am applying because the role's emphasis on organized documentation, coordination with project teams, and reliable reporting matches strengths I have built over five years.\n\nAt CI Financial and previously Infosys, I managed multiple investigations at once, prioritizing them by business impact and SLA requirements. I documented findings, timelines, and remediation actions in ServiceNow, and I prepared reports that explained results and recommendations to both technical and non-technical stakeholders. I also worked closely with internal teams and customers to coordinate escalations and follow-through.\n\nI have improved processes through playbooks and automated workflows, and I reduced incident response time by approximately 40% through SOAR automation. I would bring the same attention to detail, process discipline, and collaborative approach to supporting your Controller and project managers.\n\nI recognize that I would need to build experience in construction accounting, and I would welcome the chance to discuss whether my skills could be useful to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the documentation, reporting, prioritization, and cross-team coordination experience. The biggest gap is that the master data shows no accounting, construction, job costing, or finance experience, so this is a poor fit for a Project Accountant role.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
