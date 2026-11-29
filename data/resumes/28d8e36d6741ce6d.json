@@ -1,0 +1,55 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Automation & Cross-Functional Delivery | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience coordinating complex incident response across internal teams and customers. Experienced in prioritizing multiple investigations by severity, business impact and SLA, documenting work in ServiceNow, and supporting junior analysts. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved SOC efficiency through playbooks and optimized monitoring processes. Note: no formal Scrum Master or Project Manager title; strengths are delivery coordination, stakeholder communication and process improvement.",
+ "skills": [
+  "Incident Escalation",
+  "Incident Triage",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Security Orchestration",
+  "Root Cause Analysis",
+  "Security Recommendations",
+  "Incident Response",
+  "NIST CSF"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Capco Hiring Team,\n\nI am writing to express my interest in the Project Manager / Scrum Master (Principal Consultant) role in Toronto. I am based in North York, Ontario, and want to be upfront that my background is in cybersecurity operations rather than a formal Scrum Master or Project Manager position.\n\nOver 5+ years in SOC and Blue Team roles, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have coordinated complex incident response across internal teams and customers, prioritized multiple concurrent investigations by severity, business impact and SLA, and documented findings and timelines in ServiceNow. I have communicated recommendations to both technical and non-technical stakeholders and supported junior analysts through escalation procedures.\n\nI also care about bringing structure and momentum to teams. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%, and I have improved SOC efficiency through playbooks and optimized monitoring processes.\n\nI would welcome the chance to discuss how my delivery coordination, stakeholder communication and process improvement experience could contribute to Capco's technology environment.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, SLA-based prioritization and the 40% response-time improvement through workflow automation. The biggest gap is that you have no Scrum Master/Project Manager experience, Agile certifications (e.g., CSM, PSM) or squad-level Agile delivery, so this is a significant stretch role; work authorization is not in your data, so it was not mentioned.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

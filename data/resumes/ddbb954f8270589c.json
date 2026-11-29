@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Workflow Automation, Process Improvement & Cross-Functional Collaboration",
+ "summary": "Technology professional with 5+ years in SOC operations, with hands-on experience automating workflows, documenting processes and coordinating cross-functional teams through complex, multi-stakeholder work. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved efficiency through playbooks and optimized monitoring processes. Experienced with ServiceNow, REST API integrations, change management and release management, and in communicating findings to technical and non-technical stakeholders. Looking to apply these automation, process and coordination skills to a systems-driven transformation environment.",
+ "skills": [
+  "Workflow Automation",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "REST APIs",
+  "Python",
+  "PowerShell",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Playbook Development",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Remediation Coordination",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation and process improvements.",
+    "Automated incident enrichment, alert notifications, ticket creation and response workflows using Python, PowerShell and REST APIs.",
+    "Improved operations through process tuning, playbook updates and automation.",
+    "Prepared reports and communicated findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell and REST APIs to automate enrichment, ticketing and response workflows, improving operational efficiency.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate response, improve processes and document work and remediation activities using ServiceNow.",
+    "Investigated complex incidents across Windows, Linux and cloud environments, coordinating remediation and root cause analysis.",
+    "Monitored and investigated alerts across multiple enterprise platforms, including Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear The Redpath Group hiring team,\n\nI am writing to apply for the Payroll & HR Transition Project Lead role. I am a cybersecurity analyst based in North York, Ontario, with 5+ years of experience in SOC operations. I should be upfront that my background is in security rather than payroll, HR or benefits administration, so I am not presenting myself as a payroll subject matter expert.\n\nWhat I can offer is experience that carries over to a systems-driven transformation. At Infosys and now CI Financial, I automated workflows using Python, PowerShell and REST APIs, and used SOAR to reduce incident response time by approximately 40%. I have documented processes and investigations in ServiceNow, coordinated remediation across SOC, network, cloud and IAM teams, and communicated findings to technical and non-technical stakeholders. I am also familiar with change management and release management practices.\n\nI would be glad to bring these integration, automation, process improvement and coordination skills to Redpath's Oracle Fusion ERP/HCM rollout and Global Shared Services expansion, and I am keen to learn the payroll and HR domain. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable experience in workflow automation, API integrations, ServiceNow documentation and cross-team coordination, including the roughly 40% response-time reduction. The biggest gap is that there is no payroll, HR, benefits, Oracle Fusion or shared services transition experience, so this is a significant domain stretch.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
