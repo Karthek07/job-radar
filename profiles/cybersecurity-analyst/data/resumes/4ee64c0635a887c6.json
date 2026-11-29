@@ -1,0 +1,64 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC L2 | Threat Detection, Incident Response & Threat Hunting | Sentinel, Splunk",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, covering threat detection, triage, incident response and threat hunting across enterprise and customer environments. Hands-on with Microsoft Sentinel, Splunk Enterprise Security, QRadar, CrowdStrike Falcon and Defender XDR, plus email security and identity-based investigations. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Writes KQL and SPL detection logic, maps activity to MITRE ATT&CK, and communicates findings to technical and non-technical stakeholders. Holds SC-200, CompTIA CySA+ and GCIH.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Threat Detection",
+  "Threat Hunting",
+  "Cyber Threat Intelligence",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "IBM QRadar",
+  "KQL",
+  "SPL",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "MITRE ATT&CK",
+  "IOC/IOA Analysis",
+  "Python",
+  "Splunk SOAR",
+  "Identity Threat Detection",
+  "Customer-Facing Security Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear TALTEK | Talent in Technology hiring team,\n\nI am applying for the Senior Cybersecurity Analyst position. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of experience in SOC and Blue Team operations, currently working at Level 2 at CI Financial and previously at Infosys.\n\nThe role's mix of frontline CyberOps and business-facing liaison matches my background. I triage and investigate incidents using Microsoft Sentinel, Splunk Enterprise Security, QRadar, CrowdStrike Falcon and Defender XDR, including phishing and BEC cases with Proofpoint and Abnormal Security, and identity-based threats such as compromised accounts and suspicious sign-ins. I have reduced incident response time by approximately 40% through SOAR automation, and I write KQL and SPL queries and Python automation to improve detection and workflows.\n\nI work directly with internal teams and customers on escalations and remediation, and I report findings to technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+ and GCIH certifications.\n\nI would welcome the chance to discuss how I can support your client's CyberOps team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: SOC/SIEM triage, incident response, email security and identity detections with KQL/SPL/Python, plus customer-facing work. Biggest gaps: no external attack surface management, dark web monitoring or digital risk protection experience, no stated bilingual (French) ability or work authorization in the data, and no listed GCIA/GCFA/CISSP-type certifications beyond GCIH.",
+ "keywords_matched": [
+  "incident response",
+  "threat detection",
+  "mitre att&ck",
+  "log analysis",
+  "spl",
+  "kql",
+  "python"
+ ],
+ "keywords_missing": []
+}

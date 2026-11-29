@@ -1,26 +1,23 @@
 {
- "method": "keyword",
- "headline": "Threat Hunting & Detection Engineering Specialist | Microsoft Sentinel, KQL, Splunk SPL",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Process Improvement, Stakeholder Communication & Documentation",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, translating complex technical findings into clear communication for technical and non-technical stakeholders. Improved SOC efficiency through incident response playbooks, automated workflows, and streamlined processes, reducing incident response time by approximately 40%. Experienced in documenting procedures, coordinating across internal teams and customers, and supporting junior analysts through process and tooling changes. Looking to bring structured communication and process discipline to change management.",
  "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
   "Change Management",
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Release Management",
+  "ServiceNow",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS"
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Security Tool Health Checks",
+  "Security Orchestration"
  ],
  "experience": [
   {
@@ -29,10 +26,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
-    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365."
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
@@ -42,14 +39,15 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Stantec hiring team,\n\nI'm applying for the Change Management Specialist, Project Delivery role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Stantec.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Stantec Hiring Team,\n\nI am writing to apply for the Change Management Specialist, Project Delivery role. I am based in North York, Ontario, and I bring more than five years of experience in Security Operations, where clear communication, documented processes, and smooth adoption of new tools are part of daily work.\n\nAt CI Financial and previously at Infosys, I prepared incident reports and communicated findings and recommendations to both technical and non-technical stakeholders. I collaborated with internal teams and customers to coordinate escalations and improvements, and I documented investigations and remediation in ServiceNow. I also improved SOC efficiency through incident response playbooks, automated workflows, and streamlined processes, helping reduce incident response time by approximately 40%.\n\nI have supported junior analysts through procedures and troubleshooting, and I have updated playbooks as tools and practices evolved. I would bring that same structured, people-focused approach to planning and communicating changes to project management tools, processes, and practices for the Project Delivery Office.\n\nI have not held a dedicated change management title, and I am eager to apply my transferable skills in a new setting. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your stakeholder communication, documentation, playbook/process improvement and the roughly 40% response-time reduction. The biggest gap is that this is a non-security role requiring direct change management and project management tooling experience, which your master data does not show.",
  "keywords_matched": [
   "change management"
  ],

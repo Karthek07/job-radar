@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Reporting & Stakeholder Communication | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience managing multiple investigations against severity, business impact, and SLA requirements. Skilled at coordinating escalations and remediation across internal teams and customers, documenting work in ServiceNow, and reporting findings to technical and non-technical stakeholders. Improved SOC efficiency through playbooks, automated workflows, and streamlined processes, reducing incident response time by approximately 40%. Seeking to apply strong coordination, documentation, and governance discipline to project control work.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Incident Escalation",
+  "Remediation Coordination",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Security Tool Health Checks",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Root Cause Analysis",
+  "Incident Triage",
+  "NIST CSF",
+  "ISO 27001"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations in parallel, prioritizing work based on severity, business impact, and SLA requirements.",
     "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
-    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
-    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response."
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Alquemy hiring team,\n\nI'm applying for the Junior Project Manager / Project Control Officer (PCO) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Alquemy.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Alquemy Hiring Team,\n\nI am writing to apply for the Junior Project Manager / Project Control Officer role. I am based in North York, ON, Canada. My background is in cybersecurity operations rather than formal project management, but the daily work of a Level 2 SOC analyst relies on many of the same disciplines: coordination, prioritization, documentation, and clear reporting.\n\nOver 5+ years in SOC and Blue Team roles, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I have coordinated escalations and remediation with internal teams and customers, documented findings and timelines in ServiceNow, and prepared reports for both technical and non-technical stakeholders. I also helped improve SOC efficiency through playbooks and automated workflows, contributing to an approximately 40% reduction in incident response time.\n\nI would welcome the chance to bring this organized, detail-oriented approach to governance, reporting, and project control support across your transformation initiative's business and technology workstreams. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his experience coordinating multiple workstreams, SLA-based prioritization, ServiceNow documentation, and stakeholder reporting. The biggest gap is no direct project management or PCO experience, tools (e.g., MS Project, PMP/PMI certification), or formal governance and budget tracking.",
  "keywords_matched": [],
  "keywords_missing": []
 }

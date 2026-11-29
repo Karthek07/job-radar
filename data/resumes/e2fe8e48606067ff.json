@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, SOAR Automation & Cross-Team Coordination | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience managing complex security investigations from triage through remediation and root cause analysis. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced prioritizing multiple incidents by severity, business impact, and SLA, coordinating with internal teams and customers, and communicating findings to technical and non-technical stakeholders. Skilled with Microsoft Sentinel, Splunk, CrowdStrike Falcon, and ServiceNow documentation.",
+ "skills": [
+  "Incident Response",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Technical Incident Reporting",
+  "Incident Documentation",
+  "ServiceNow",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear ZOOK Hiring Team,\n\nI am writing to express my interest in the Technical Project Manager position in Burlington. I am based in North York, Ontario, and bring over five years of experience in Security Operations, where coordinating people, priorities, and technical work under deadlines is part of daily practice.\n\nAt CI Financial, I manage multiple security investigations at once, prioritizing by severity, business impact, and SLA requirements. I work with internal teams and customers to coordinate escalations, remediation, and improvements, and I document findings, timelines, and root cause analysis in ServiceNow. I also prepare reports and communicate recommendations to both technical and non-technical stakeholders.\n\nAt Infosys, I used SOAR automation and streamlined investigation workflows to reduce incident response time by approximately 40%, and I collaborated with SOC, network, cloud, and IAM teams to deliver coordinated responses.\n\nI should be transparent that my background is in cybersecurity rather than formal project management, but the skills I have built in stakeholder communication, prioritization, process improvement, and technical documentation transfer directly. I would welcome the chance to discuss how I can contribute to ZOOK.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his experience with prioritization, SLA-driven delivery, stakeholder communication, ServiceNow documentation, and the roughly 40% response-time reduction through workflow automation. Biggest gap is the lack of formal project management experience or credentials (e.g., PMP), and the posting gives little detail, so the role may be well outside his cybersecurity focus; work authori",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
