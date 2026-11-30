@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Communication & Workflow Automation",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incidents from intake to resolution across internal teams and customers. Skilled at prioritizing multiple investigations by severity, business impact, and SLA requirements, and documenting work clearly in ServiceNow. Reduced incident response time by approximately 40% through automated workflows and streamlined processes. Seeking to bring strong process discipline, quality focus, and client communication to a print project coordination role.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Customer-Facing Security Analysis",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Change Management",
+  "Release Management",
+  "Security Tool Health Checks",
+  "Security Policy Reviews",
+  "Root Cause Analysis",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented findings, timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, working through each issue from analysis to remediation.",
+    "Monitored and investigated alerts across multiple platforms to identify issues and keep operations running smoothly."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Imaged Advertising Creations Hiring Team,\n\nI am writing to apply for the Print Project Coordinator role in Toronto. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex work between customers and internal teams, which is the heart of this position.\n\nMy background is in cybersecurity operations, so I want to be upfront that I have not worked in print production. What I do offer is a disciplined approach to workflow, quality, and customer communication. At CI Financial and Infosys, I managed multiple investigations at once, prioritizing by business impact and SLA requirements, and documented every step in ServiceNow so teams and customers always knew the status. I reduced incident response time by approximately 40% by streamlining workflows and automating repetitive steps.\n\nI am comfortable acting as the liaison between customers and technical teams, explaining findings and next steps clearly to both technical and non-technical stakeholders. I am detail-oriented, consistent, and focused on getting things right the first time, which supports the colour, file setup, and quality consistency you are looking for.\n\nI would welcome the chance to discuss how my coordination and process skills can help your department run efficiently and keep clients satisfied.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his experience coordinating customers and internal teams, prioritizing multiple items against SLAs, and documenting work; the biggest gap is no print production, colour management, or file prepress experience, and the master data has no work authorization details to mention.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

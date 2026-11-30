@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled at managing multiple investigations at once, prioritizing by severity, business impact and SLA requirements, and coordinating work across internal teams and customers. Experienced in documenting incident findings and timelines in ServiceNow, preparing reports for technical and non-technical stakeholders, and building playbooks and automated workflows that reduced incident response time by approximately 40%. Note: my background is in cybersecurity rather than civil construction, and I bring strong coordination, documentation and reporting discipline to project-driven environments.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Root Cause Analysis",
+  "Security Tool Health Checks"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Maple Reinders Hiring Team,\n\nI am writing to apply for the Project Coordinator position in your Civil Division. I am based in North York, Ontario, and I am excited by the opportunity to support water and wastewater projects out of your Mississauga head office.\n\nI should be upfront that my professional background is in cybersecurity, not civil construction. Over 5+ years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have built strengths that carry over well to project coordination. I manage multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I document findings, timelines and remediation actions in ServiceNow, and I prepare reports that technical and non-technical stakeholders can act on. I also work closely with internal teams and customers to coordinate escalations and follow-through, and I have reduced incident response time by approximately 40% through streamlined workflows and automation.\n\nI am a quick learner who values organization, clear communication and dependable follow-through, and I would welcome the chance to learn the construction side of the work while contributing strong coordination and documentation skills to your team.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience in coordination, SLA-driven prioritization, documentation and stakeholder reporting. The biggest gap is the lack of any civil construction, water/wastewater, or project coordination experience (plus likely requirements such as contract administration or construction software), so this is a long shot; I did not state work authorization since it isn't in your data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

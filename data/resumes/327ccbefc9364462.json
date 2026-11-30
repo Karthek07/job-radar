@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Risk Prioritization & Cross-Team Coordination | SOC L2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple complex investigations against severity, business impact, and SLA deadlines. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency through playbooks and optimized monitoring processes. Skilled at coordinating escalations and remediation with internal teams and customers, and reporting findings to technical and non-technical stakeholders. Note: my background is cybersecurity, not tunnel or construction project management.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Incident Documentation",
+  "ServiceNow",
+  "Security Policy Reviews",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear EBC Inc. hiring team,\n\nI am writing regarding the Senior Project Manager - Tunnel & Underground role in Mississauga. I want to be upfront: my background is in cybersecurity, not tunnel or heavy civil construction, so I am not a direct match for the technical side of this position.\n\nWhat I can offer is a record of managing complex, time-sensitive work under strict deadlines. As a Level 2 SOC Analyst at CI Financial and previously at Infosys, I have spent over 5 years managing multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I coordinate escalations and remediation across internal teams and customers, document findings thoroughly, and report to both technical and non-technical stakeholders. I also reduced incident response time by approximately 40% through automation and streamlined workflows.\n\nI am based in North York, Ontario. If EBC has roles where risk management, coordination, process improvement, or security and IT operations support large infrastructure projects, I would welcome the chance to talk. Thank you for your time and consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable coordination, SLA-driven prioritization, and stakeholder reporting experience; the biggest gap is that this is a construction/tunnel project management role requiring civil infrastructure experience, which Karthek's resume does not show, so it is a poor fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
