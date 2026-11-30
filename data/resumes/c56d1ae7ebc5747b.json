@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Lifecycle Ownership, Stakeholder Coordination & Process Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in owning complex incidents from intake to resolution and acting as a single point of accountability. Skilled at prioritizing multiple investigations against SLAs, coordinating cross-functional teams and customers, and documenting work in ServiceNow. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency through playbooks and optimized processes.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Incident Documentation",
+  "ServiceNow",
+  "Customer-Facing Security Analysis",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Automated Incident Response",
+  "Security Tool Health Checks"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations end to end, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve processes, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear TransPerfect Hiring Team,\n\nI am writing to apply for the Project Manager position in Toronto. I am based in North York, Ontario, and I bring more than five years of experience owning complex work from intake through resolution, which is the single point of accountability your role requires.\n\nAs a Cybersecurity Analyst at CI Financial and previously at Infosys, I managed multiple investigations at once, prioritizing them by severity, business impact, and SLA requirements. I coordinated escalations and remediation with internal teams and customers, documented every step in ServiceNow, and communicated findings to both technical and non-technical stakeholders. That discipline around clear instructions, documentation, and follow-through transfers directly to managing translation projects from start to finish.\n\nI also focus on improving process efficiency. By automating workflows and streamlining investigation steps, I helped reduce incident response time by approximately 40%. I enjoy working across teams, keeping stakeholders informed, and making sure deadlines are met.\n\nI would welcome the chance to discuss how my experience in coordination, prioritization, and customer-facing communication can support TransPerfect's clients. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his experience managing multiple SLA-driven incidents, customer coordination, and ServiceNow documentation. The biggest gap is no direct project management, translation/localization, or French-language experience, and the master data does not state work authorization.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

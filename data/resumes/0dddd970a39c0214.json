@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Stakeholder Coordination & Process Improvement | SOC L2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple concurrent investigations, prioritizing by severity, business impact and SLA requirements, and coordinating cross-functional teams and customers through escalation and remediation. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Skilled in incident documentation, technical reporting and communicating findings to technical and non-technical stakeholders. Seeking to bring this delivery discipline to project management, though without direct data centre power delivery experience.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Change Management",
+  "Release Management",
+  "Vulnerability Management",
+  "Security Control Validation",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "Security Policy Reviews"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations concurrently, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear WSP Canada Hiring Team,\n\nI am writing to express my interest in the Project Manager, Power Delivery (Data Centres) role in Toronto. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I would like to explore how my delivery and coordination skills could transfer to project management.\n\nIn my current role at CI Financial, I manage multiple security investigations at once, prioritizing work by severity, business impact, and SLA requirements. I coordinate escalations and remediation with internal teams and customers, and I communicate findings to both technical and non-technical stakeholders. At Infosys, I worked with SOC, network, cloud, and IAM teams, and helped reduce incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nI want to be transparent that I do not have direct experience in data centre power delivery, electrical engineering, or construction project management. What I can offer is disciplined documentation, stakeholder communication, structured prioritization, and a record of improving processes in high-pressure environments, plus familiarity with change and release management.\n\nThank you for your consideration. I would welcome the chance to discuss how I could contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is stakeholder coordination, SLA-based prioritization and process improvement from SOC work. The biggest gap is that this is a Senior Project Manager role in data centre power delivery, and he has no project management, electrical, or construction experience, so it is a long shot.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

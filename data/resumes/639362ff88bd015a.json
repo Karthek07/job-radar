@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Incident Response | Multi-Team Coordination & Stakeholder Reporting",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple concurrent investigations prioritized by severity, business impact, and SLA requirements. Experienced coordinating incident escalations, remediation, and security improvements across internal teams and customers, and communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency through playbooks and optimized monitoring processes. Note: this is a security operations background rather than hotel capital project management.",
+ "skills": [
+  "Incident Response",
+  "Incident Escalation",
+  "Incident Triage",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Technical Incident Reporting",
+  "Incident Documentation",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "ServiceNow",
+  "Vulnerability Management"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear InnVest Hiring Team,\n\nI am writing to express my interest in the Senior Project Manager fixed-term contract role. I am based in North York, Ontario, close to your Toronto office. I want to be upfront: my background is in cybersecurity operations rather than hotel asset management or capital projects, so I am applying with transferable strengths in coordination, prioritization, and stakeholder communication.\n\nOver 5+ years in SOC and Blue Team roles, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple concurrent investigations, prioritizing work by severity, business impact, and SLA requirements. I have coordinated escalations and remediation across internal teams and customers, documented findings and root cause analysis in ServiceNow, and communicated recommendations to both technical and non-technical stakeholders.\n\nI also improved SOC efficiency through playbooks and automated workflows, helping reduce incident response time by approximately 40%. I bring structured planning, clear reporting, and cross-functional collaboration to complex, deadline-driven work.\n\nI would welcome the chance to discuss whether these skills could support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-team coordination, SLA-driven prioritization and stakeholder reporting; the biggest gap is that the role is a hotel capital projects/construction PM position requiring project management experience (e.g., PMP, budgets, contractors) that is not in your background, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

@@ -1,0 +1,52 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration | 5+ Yrs SOC",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled in prioritizing multiple investigations against SLAs, documenting findings, and coordinating work across internal teams and customers. Experienced in supporting junior analysts, preparing reports for technical and non-technical stakeholders, and improving processes through playbooks and optimized workflows. Reduced incident response time by approximately 40% through automation and streamlined workflows. Note: no direct experience in construction, renovations, or college program administration.",
+ "skills": [
+  "Incident Escalation",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Incident Triage",
+  "Remediation Coordination",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "ServiceNow"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported and guided junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear CIMT College Hiring Team,\n\nI am writing to express my interest in the Trades Program Coordinator position. I am based in North York, Ontario, and I want to be transparent: my background is in cybersecurity operations, not construction, renovations, or college program administration, so I do not meet the posting's industry requirements.\n\nWhat I can offer is more than 5 years of experience coordinating complex work across teams. In my current role as a Cybersecurity Analyst at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I coordinate escalations and remediation with internal teams and customers, document findings in ServiceNow, and communicate results to technical and non-technical stakeholders. I also support junior analysts with investigations and escalation procedures.\n\nAt Infosys, I worked with network, cloud, and IAM teams and helped streamline workflows, contributing to an approximately 40% reduction in incident response time through automation and improved processes.\n\nIf CIMT College is open to candidates with strong coordination, documentation, and team-support skills, I would welcome a conversation about whether my experience could be useful.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple priorities, documenting work, and supporting junior team members. The biggest gap is the required 5+ years of renovations/construction experience in Ontario and prior private college coordinator experience, which you do not have, so this is a poor fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

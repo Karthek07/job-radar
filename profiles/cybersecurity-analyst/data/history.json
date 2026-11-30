@@ -416,5 +416,38 @@
    "lever": 985,
    "smartrecruiters": 11
   }
+ },
+ {
+  "at": "2026-11-30T08:24:26+00:00",
+  "scanned": 5601,
+  "passed": 104,
+  "listed": 125,
+  "new": 5,
+  "companies": 654,
+  "sources": {
+   "indeed": 2,
+   "linkedin": 8,
+   "jobleads": 6,
+   "ziprecruiter": 1,
+   "clicksjobs": 1,
+   "learn4good": 1,
+   "theelitejob": 1,
+   "recruit.net": 1,
+   "bebee": 1,
+   "talent.com": 1,
+   "amazon.jobs": 618,
+   "jobbank": 30,
+   "remotive": 16,
+   "himalayas": 40,
+   "jobicy": 140,
+   "adzuna": 84,
+   "remoteok": 100,
+   "weworkremotely": 1026,
+   "workingnomads": 36,
+   "greenhouse": 1951,
+   "ashby": 542,
+   "lever": 984,
+   "smartrecruiters": 11
+  }
  }
 ]
