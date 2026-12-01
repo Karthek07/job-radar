@@ -1,26 +1,24 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Threat Detection & Cross-Team Collaboration | 5+ Yrs SOC",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in protecting enterprise environments through incident response, threat detection, and coordinated containment. Skilled at documenting incidents, communicating findings to technical and non-technical stakeholders, and supporting junior analysts with investigations and escalation procedures. Improved SOC efficiency through incident response playbooks and streamlined workflows, reducing incident response time by approximately 40%. Brings a security-focused, safety-minded approach to protecting people and assets, though my background is in cybersecurity rather than public safety programs.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
-  "Security Policy Reviews",
+  "Incident Response",
+  "Incident Escalation",
+  "Incident Triage",
   "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Security Policy Reviews",
+  "Security Playbook Development",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Workflow Automation",
+  "ServiceNow",
+  "NIST Incident Response"
  ],
  "experience": [
   {
@@ -29,10 +27,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
     "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
    ]
   },
   {
@@ -42,14 +40,15 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Kativik Regional Government hiring team,\n\nI'm applying for the Cadet Program Coordinator role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Kativik Regional Government.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Kativik Regional Government Hiring Team,\n\nI am writing to apply for the Cadet Program Coordinator position. I am a cybersecurity analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, where protecting people and organizations from harm has been the core of my work.\n\nIn my current role at CI Financial and previously at Infosys, I have coordinated incident response, documented findings, and communicated recommendations to both technical and non-technical stakeholders. I have also supported junior analysts with investigations, troubleshooting, and escalation procedures, which has taught me how to help newer team members build practical skills. Through incident response playbooks and streamlined workflows, I helped reduce incident response time by approximately 40%.\n\nI recognize that this role centers on public safety and community-based training, and my experience is in cybersecurity rather than policing or cadet programs. I would bring structured program thinking, clear communication, and a commitment to collaboration across teams. I would welcome the chance to discuss how these strengths could support safety in the communities you serve.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience mentoring junior analysts, coordinating incident response, and communicating with stakeholders. The biggest gap is that this is a public safety program role requiring training-program development, community engagement, and likely language or regional experience, none of which appear in your background.",
  "keywords_matched": [],
  "keywords_missing": []
 }

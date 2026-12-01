@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Documentation, Stakeholder Reporting & Cross-Team Coordination",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, with a record of clear documentation, stakeholder communication, and cross-functional collaboration. Prepares incident reports and communicates findings and recommendations to technical and non-technical audiences. Supports junior analysts with investigations, troubleshooting, and escalation procedures. Improved SOC efficiency through playbooks and workflow automation, and reduced incident response time by approximately 40%.",
+ "skills": [
+  "Technical Incident Reporting",
+  "Incident Documentation",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Security Recommendations",
+  "ServiceNow",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Security Policy Reviews",
+  "Change Management",
+  "Release Management",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Security Tool Health Checks",
+  "Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear BrightPath Kids Canada Hiring Team,\n\nI am writing to apply for the Adult Education Program Officer position in Toronto. I am based in North York, Ontario. My background is in cybersecurity rather than education, so I want to be upfront about that. I believe the coordination, documentation, and communication skills I have built are relevant to a program officer role.\n\nOver 5+ years in Security Operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have coordinated work across internal teams and customers. I have documented investigations and remediation actions in ServiceNow, and I have prepared reports that explain findings and recommendations to both technical and non-technical stakeholders. I have also supported junior analysts with investigations, troubleshooting, and escalation procedures, which has given me experience guiding colleagues through unfamiliar processes.\n\nI also improve how teams work. Through playbooks and workflow automation, I helped reduce incident response time by approximately 40%. I bring the same organized, process-minded approach to managing multiple priorities against deadlines.\n\nI would welcome the chance to discuss how my skills could support your programs and your team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable coordination, documentation, stakeholder reporting, and junior-analyst support experience. The biggest gap is that the role is adult education program administration at a childcare employer, and he has no education, curriculum, or program-management experience in his data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

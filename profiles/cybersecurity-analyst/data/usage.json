@@ -13,5 +13,20 @@
   "cover_letters": 70,
   "searches": 18,
   "updated": "2026-11-30T21:33:24+00:00"
+ },
+ "2026-12": {
+  "ai_resumes": 1,
+  "keyword_resumes": 1,
+  "edits": 0,
+  "prep_sheets": 0,
+  "ai_calls": 1,
+  "input_tokens": 2,
+  "output_tokens": 1631,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 7690,
+  "cost_usd": 0.0471,
+  "cover_letters": 2,
+  "searches": 1,
+  "updated": "2026-12-01T01:27:53+00:00"
  }
 }

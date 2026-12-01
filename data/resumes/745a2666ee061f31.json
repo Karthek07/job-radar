@@ -1,51 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Stakeholder Communication, Mentoring",
- "summary": "CAPM-certified Project Coordinator with 2+ years of experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, handoffs, and stakeholder expectations, and at identifying issues and escalating with sound judgment. Experienced in onboarding and supporting team members, and reporting progress to leadership. Seeking to grow toward project leadership; no building engineering or restoration experience yet.",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, based in North York, ON. Skilled at managing multiple investigations, prioritizing by severity and business impact, and communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Note: my background is in cybersecurity, not building engineering, so I am sharing it as transferable experience in project coordination, stakeholder communication and process improvement.",
  "skills": [
-  "Intake to completion",
-  "workflow management",
-  "timelines",
-  "milestone tracking",
-  "dependency tracking",
-  "Cross-functional alignment",
-  "expectation management",
-  "point of contact for project questions",
-  "status reporting",
-  "Project trackers",
-  "Identifying issues",
-  "appropriate escalation",
-  "sound judgment",
-  "onboarding new team members",
-  "process documentation",
-  "Supporting process improvements",
-  "Microsoft Excel",
-  "Microsoft PowerPoint"
+  "Incident Response",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "Vulnerability Management",
+  "ServiceNow",
+  "Workflow Automation",
+  "ISO 27001"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Fuze HR Solutions Inc. hiring team,\n\nI am writing to express my interest in the Project Principal – Building Engineering role. I am a CAPM-certified Project Coordinator based in Toronto, ON, and I want to be upfront that my background is in coordinating technical project delivery rather than building engineering or restoration, so this would be a significant step up for me.\n\nAt IDENTOS Inc., I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, escalated issues with documented business impact, and reported progress to leadership through fortnightly status reports. I also acted as the point of contact for stakeholder questions and helped resolve disagreements between teams constructively.\n\nI began as an intern, took independent ownership of a project board, and was promoted to a full-time role. I am eager to keep growing into project leadership, including supporting and onboarding team members. I would welcome the chance to discuss whether my coordination strengths could be useful to your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is cross-functional project delivery from intake to completion with stakeholder reporting; the biggest gap is that this is a senior role requiring building engineering/restoration technical expertise, licensure, and business development experience, none of which are in your background.",
+ "cover_letter": "Dear Fuze HR Solutions Inc. hiring team,\n\nI am writing regarding the Project Principal – Building Engineering position. I want to be upfront: my background is in cybersecurity operations rather than building engineering, so I do not meet the technical engineering requirements of this role. I am based in North York, Ontario, and I am applying because I would like you to consider the transferable strengths I have built over 5+ years in SOC and Blue Team work.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, and previously at Infosys, I managed multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I coordinated remediation with internal teams and customers, documented findings and root cause analysis in ServiceNow, and communicated recommendations to both technical and non-technical stakeholders. I also supported junior analysts, and I reduced incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nIf your team values client-facing coordination, structured delivery and process improvement, I would welcome a conversation, and I understand if the engineering licensure and experience requirements point to a different candidate.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable skills in stakeholder communication, prioritization and client coordination; the biggest gap is that this is a senior building engineering role requiring engineering credentials and project leadership experience that Karthek does not have, so it is a very poor fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }
