@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Incident Response, Investigation & Stakeholder Reporting",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations against severity, business impact, and SLA requirements. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Experienced coordinating with internal teams and customers on remediation, documenting root cause analysis, and communicating findings to technical and non-technical stakeholders. Note: my background is in cybersecurity, not environmental consulting.",
+ "skills": [
+  "Incident Response",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Change Management",
+  "Security Policy Reviews",
+  "Vulnerability Management",
+  "ServiceNow",
+  "NIST CSF",
+  "ISO 27001",
+  "Security Playbook Development",
+  "Workflow Automation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear WSP Canada Hiring Team,\n\nI am writing to express my interest in the Senior Environmental Project Manager role in Calgary. I want to be transparent: my background is in cybersecurity rather than environmental consulting, so I am not a direct match for the technical environmental requirements of this position.\n\nWhat I can offer is more than five years of experience in SOC and Blue Team operations, where I have managed multiple investigations at once, prioritizing work by severity, business impact, and SLA requirements. I have coordinated remediation with internal teams and customers, documented root cause analysis and timelines, and communicated findings and recommendations to both technical and non-technical stakeholders. I also reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n\nI am based in North York, ON, Canada. If WSP has opportunities where these skills in coordination, risk-focused analysis, documentation, and client communication are valued, I would welcome the chance to talk. I would also be glad to be considered for any security or technology-focused roles within WSP.\n\nThank you for your time and consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the transferable project coordination, stakeholder communication, and SLA-driven prioritization from SOC work. The biggest gap is that the role requires environmental consulting and project management experience that is not in your background, so this is a poor fit and likely not worth prioritizing.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

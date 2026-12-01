@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Management, Stakeholder Coordination & Process Improvement | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations at once and prioritizing by severity, business impact, and SLA requirements. Reduced incident response time by approximately 40% through automation and streamlined workflows. Experienced coordinating remediation with internal teams and customers, documenting work in ServiceNow, and reporting to technical and non-technical stakeholders. Note: my background is in cybersecurity operations, not construction project management.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Root Cause Analysis",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Vulnerability Management"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Broadstreet Properties LTD hiring team,\n\nI am writing to express my interest in the Project Manager, Construction position in Winnipeg. I want to be upfront: my professional background is in cybersecurity operations rather than construction, so I am not presenting myself as a construction specialist. I do bring transferable strengths in coordination, prioritization, and documentation that may be relevant.\n\nOver 5+ years in SOC and Blue Team roles, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing work by severity, business impact, and SLA requirements. I have coordinated remediation with internal teams and customers, documented findings and timelines in ServiceNow, and communicated recommendations to both technical and non-technical stakeholders. I also reduced incident response time by approximately 40% through automation and streamlined workflows.\n\nI am based in North York, Ontario, Canada. If your team values structured coordination, clear reporting, and process improvement, I would welcome a conversation about whether my experience could fit, or whether another opening would suit me better.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable skills in multi-task prioritization, stakeholder coordination, and documentation. The biggest gap is that the role requires construction project management experience, which is not in your background, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

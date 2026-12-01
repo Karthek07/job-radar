@@ -1,50 +1,54 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Timelines, Stakeholder Communication",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across cross-functional teams of 8 to 12 over 25+ consecutive cycles. Strong planning, organization, and time management, with proven skill tracking timelines, dependencies, and risks, escalating issues with sound judgment, and serving as point of contact for stakeholders. Methodical, detail-oriented, and collaborative. No direct clinical or oncology trial experience yet, but a solid project management foundation.",
+ "headline": "Cybersecurity Analyst | Cross-Team Coordination, Stakeholder Reporting & Customer-Facing Delivery",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, coordinating complex investigations from triage through remediation across internal teams and customers. Experienced in prioritizing multiple concurrent workstreams against severity, business impact and SLA requirements, and in communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through automated workflows and streamlined processes. Also experienced in documentation, playbook development and change management. Based in North York, ON, Canada.",
  "skills": [
-  "Intake to completion",
-  "Cross-functional alignment",
-  "timelines",
-  "milestone tracking",
-  "dependency tracking",
-  "status reporting",
-  "Project trackers",
-  "expectation management",
-  "point of contact for project questions",
-  "appropriate escalation",
-  "Identifying issues",
-  "sound judgment",
-  "workflow management",
-  "approvals",
-  "handoffs",
-  "process documentation",
-  "Microsoft Excel"
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Incident Triage",
+  "Incident Escalation",
+  "Root Cause Analysis",
+  "Change Management",
+  "Release Management",
+  "Security Recommendations",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "ServiceNow"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple concurrent investigations, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Lifelancer Hiring Team,\n\nI am writing to apply for the Associate Project Manager - Oncology role with Worldwide Clinical Trials. I am a CAPM-certified Project Coordinator based in Toronto, ON, with 2+ years of project management experience coordinating work from intake through completion.\n\nAt IDENTOS Inc., I coordinated projects across a cross-functional team of 8 to 12 over 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained trackers covering status, risks, and dependencies, reported progress to leadership through fortnightly status reports, and served as the point of contact for stakeholder questions. When issues arose, I escalated appropriately with documented business impact, including resolving a critical Sprint 4 environment blocker with zero delivery impact.\n\nThe posting emphasizes planning, organization, communication, and professional liaison with stakeholders, which are the strengths I have built in my current work. I should be transparent that my experience is in technology project delivery rather than clinical trials or oncology, but I bring a methodical approach, strong attention to quality, and a commitment to learning quickly.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is cross-functional coordination, tracking, stakeholder communication, and CAPM certification. Biggest gap is the required 3+ years of clinical/pharma experience and oncology study experience, which you lack, so this is a long shot; also no life science degree and no work authorization info on file.",
+ "cover_letter": "Dear Lifelancer Hiring Team,\n\nI am writing to express my interest in the Associate Project Manager - Oncology role at Worldwide Clinical Trials. I am based in North York, Ontario, Canada. I want to be upfront that my background is in cybersecurity, not clinical research, and I do not have oncology or clinical trial experience. I am sharing the project coordination strengths I would bring.\n\nOver 5+ years in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys, I have managed multiple concurrent investigations, prioritized them against severity, business impact and SLA requirements, and coordinated escalations and remediation with internal teams and customers. I document work thoroughly, prepare reports for technical and non-technical stakeholders, and have reduced incident response time by approximately 40% through streamlined workflows and automation.\n\nI understand this position requires clinical pharmaceutical experience and oncology study knowledge, which I would need to build. If the team considers candidates with strong organizational, communication and client-facing skills who are eager to learn the domain, I would welcome a conversation.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable coordination: prioritizing concurrent workstreams, customer-facing communication, stakeholder reporting and documentation. The biggest gap is that the role requires 3+ years of clinical pharma/CRO experience and oncology study experience, and he has none, so this is a poor fit.",
  "keywords_matched": [],
  "keywords_missing": []
 }

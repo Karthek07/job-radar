@@ -1,51 +1,56 @@
 {
  "method": "claude",
- "headline": "CAPM-Certified Project Coordinator | Cross-Functional Delivery, Risk & Stakeholder Management",
- "summary": "CAPM-certified Project Coordinator with 2+ years of project management experience coordinating projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles. Skilled at managing timelines, approvals, risks, dependencies, and stakeholder expectations, with sound judgment and appropriate escalation. Experienced in status reporting to leadership and resolving cross-team conflicts constructively. Seeking to grow toward senior project management.",
+ "headline": "Cybersecurity Analyst | Incident Response & Investigation Lead | Stakeholder & Customer Coordination",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple security investigations at once and prioritizing by severity, business impact, and SLA requirements. Experienced coordinating incident escalations, remediation, and security improvements with internal teams and customers, and communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Supports junior analysts and improves SOC efficiency through playbooks and process optimization.",
  "skills": [
-  "Intake to completion",
-  "timelines",
-  "milestone tracking",
-  "status reporting",
-  "expectation management",
-  "Cross-functional alignment",
-  "dependency tracking",
-  "appropriate escalation",
-  "sound judgment",
-  "Project trackers",
-  "workflow management",
-  "approvals",
-  "point of contact for project questions",
-  "process documentation",
-  "Hybrid Delivery",
-  "Agile/Scrum",
-  "Microsoft Excel",
-  "Jira"
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Customer-Facing Security Analysis",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Incident Documentation",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "NIST Incident Response"
  ],
  "experience": [
   {
-   "id": "identosinc",
+   "id": "cifinancial",
    "bullets": [
-    "Coordinated projects from intake through completion across a cross-functional team of 8 to 12 across 25+ consecutive cycles, managing workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams.",
-    "Maintained project trackers and reporting documentation covering status, risks, and dependencies; identified issues early and escalated appropriately with sound judgment and documented business impact — including resolving a critical Sprint 4 environment blocker with zero delivery impact.",
-    "Tracked and reported project progress metrics to product and engineering leadership through fortnightly status reports, while facilitating communication across cross-functional teams and stakeholders.",
-    "Acted as the point of contact for stakeholder questions, managing stakeholder expectations and ensuring requests were routed to the right teams.",
-    "Fostered a collaborative team environment and resolved conflicts constructively. When development and QA disagreed on story readiness, facilitated a focused review of acceptance criteria and reached agreement within the same cycle."
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported and guided junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
-   "id": "identosinc1",
+   "id": "infosys",
    "bullets": [
-    "Supported project coordination by taking structured meeting notes and maintaining Jira board hygiene under senior coordinator supervision.",
-    "Compiled weekly Excel status summaries tracking open items and progress, later adopted as the team standard.",
-    "Assumed independent project board ownership from Q3 2024, resulting in confirmed full-time promotion effective January 2025.",
-    "Followed up on blocked Jira items independently from May 2024 onwards, improving response time on stalled items before formally taking ownership of the board."
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Associated Engineering hiring team,\n\nI am writing to express my interest in the Senior Project Manager position in your Vancouver office. I am a CAPM-certified Project Coordinator based in Toronto, with over two years of project management experience at IDENTOS Inc., where I coordinated projects from intake through completion across a cross-functional team of 8 to 12 over 25+ consecutive cycles.\n\nIn that role I managed workflows, priorities, timelines, approvals, and handoffs between development, QA, and product teams. I maintained project trackers covering status, risks, and dependencies, and reported progress to product and engineering leadership through fortnightly status reports. When a critical Sprint 4 environment blocker emerged, I escalated it with documented business impact and it was resolved with zero delivery impact. I also helped development and QA reach agreement on story readiness within the same cycle.\n\nI would be candid that my experience is at the coordinator level rather than senior level, but I bring strong judgment, attention to detail, and a record of managing stakeholder expectations. I am eager to learn from your team and grow in a collaborative, employee-owned environment.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your cross-functional coordination, risk/dependency tracking, and stakeholder reporting. The biggest gap is seniority: the role is Senior PM at $130-190K with likely engineering/infrastructure project and client-lead expectations, while you have 2+ years at coordinator level and no stated engineering-sector or budget experience.",
+ "cover_letter": "Dear Associated Engineering hiring team,\n\nI am writing to express my interest in the Senior Project Manager position in your Vancouver office. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of experience in SOC and Blue Team operations, and I want to be upfront that my background is in security operations rather than engineering project management.\n\nIn my current role at CI Financial, I manage multiple security investigations at once, prioritizing by severity, business impact, and SLA requirements. I coordinate escalations and remediation with internal teams and customers, and I communicate findings and recommendations to technical and non-technical stakeholders. I also document work thoroughly in ServiceNow and support junior analysts.\n\nAt Infosys, I worked across SOC, network, cloud, and IAM teams and used SOAR automation and streamlined workflows to reduce incident response time by approximately 40%. These experiences built my skills in prioritization, cross-team coordination, process improvement, and clear reporting, which I would like to apply to delivering projects.\n\nI would welcome the chance to discuss how my coordination and communication strengths could contribute to your team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is multi-priority coordination, stakeholder/customer communication, and process improvement from SOC work. The biggest gap is that the role is an engineering Senior Project Manager, and the master data shows no project management experience, engineering domain background, budgeting, or PMP credential.",
  "keywords_matched": [],
  "keywords_missing": []
 }
