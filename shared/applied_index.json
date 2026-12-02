@@ -1,31 +1,8 @@
 {
- "updated": "2026-12-02T14:04:56+00:00",
+ "updated": "2026-12-02T17:18:24+00:00",
  "profiles": {
   "main": "Main",
   "cybersecurity-analyst": "Cybersecurity Analyst"
  },
- "companies": {
-  "act": [
-   {
-    "title": "L3 SOC Analyst / Incident Responder",
-    "company": "act digital",
-    "profile": "cybersecurity-analyst",
-    "date": "2026-12-01",
-    "status": "applied",
-    "job_id": "39f82930a1769d44",
-    "source": "app"
-   }
-  ],
-  "arctiq": [
-   {
-    "title": "SOC Analyst",
-    "company": "Arctiq",
-    "profile": "cybersecurity-analyst",
-    "date": "2026-12-01",
-    "status": "applied",
-    "job_id": "4d649ab6c15d4830",
-    "source": "app"
-   }
-  ]
- }
+ "companies": {}
 }
