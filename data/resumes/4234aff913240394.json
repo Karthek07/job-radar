@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Stakeholder Communication | SOC Level 2",
+ "summary": "Detail-oriented Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple investigations at once, prioritizing work against severity and SLA requirements, and coordinating with internal teams and customers. Skilled at documenting findings, preparing reports, and communicating recommendations to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through automated workflows and streamlined processes. Seeking to bring strong coordination, organization, and reporting skills to a project coordination role, recognizing that my background is in cybersecurity rather than drainage or civil engineering.",
+ "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "ServiceNow",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Root Cause Analysis",
+  "Workflow Automation",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Vulnerability Management",
+  "Security Playbook Development"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents across Windows, Linux, and cloud environments, working through to remediation.",
+    "Monitored and investigated security alerts across multiple platforms to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Arcadis Hiring Team,\n\nI am writing to apply for the Project Coordinator, Drainage position in Toronto. I am based in North York, Ontario. My background is in cybersecurity rather than drainage or civil engineering, but the coordination, documentation, and communication skills this role requires are central to my daily work.\n\nOver 5+ years in Security Operations roles, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing them by severity, business impact, and SLA requirements. I document findings, timelines, and remediation actions in ServiceNow, prepare reports, and communicate recommendations to both technical and non-technical stakeholders. I regularly coordinate with internal teams and customers to move work through escalation and remediation.\n\nI also improve processes: through automation and streamlined workflows, I helped reduce incident response time by approximately 40%. I would bring that same organized, detail-focused approach to keeping project tasks, schedules, and deliverables on track for your drainage team.\n\nI am eager to learn the drainage and engineering side of the work and would welcome the chance to discuss how I can contribute to Arcadis.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the coordination, multi-task prioritization, documentation, and stakeholder reporting experience. The biggest gap is no drainage, civil engineering, or project management experience or related credentials (e.g., PMP), and the cover letter does not state work authorization because none is in the master data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

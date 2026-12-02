@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "Senior SOC Analyst | Incident Response, Threat Hunting & SIEM/EDR Triage | Sentinel, Splunk ES, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on Level 2 incident investigation, triage, containment, and response across SIEM, phishing, and threat intelligence alerts. Hands-on with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender XDR. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved alert accuracy by tuning correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Advanced Security Investigations",
+  "Threat Hunting",
+  "Cyber Threat Intelligence",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Splunk SOAR",
+  "MITRE ATT&CK",
+  "KQL",
+  "SPL",
+  "Automated Incident Response",
+  "Root Cause Analysis",
+  "ServiceNow",
+  "NIST Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Querentia Hiring Team,\n\nI am excited to apply for the Senior Cybersecurity Incident Response Analyst role on your client's global CSIRT. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, working at Level 2 on incident triage, investigation, containment, and response.\n\nThe role centers on monitoring and triaging alerts from SIEM, phishing, and threat intelligence platforms. At Infosys and now CI Financial, I have investigated alerts in Splunk, Microsoft Sentinel, CrowdStrike Falcon, and Microsoft Defender XDR, and handled phishing and BEC cases using Proofpoint and Abnormal Security. I have supported containment through endpoint isolation, account disabling, password resets, and session revocation, and documented findings and root cause analysis in ServiceNow.\n\nI also care about making response faster. Through SOAR automation and streamlined investigation workflows, I reduced incident response time by approximately 40%. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can contribute to your client's follow-the-sun CSIRT.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on L2 incident response, phishing investigation, and SIEM/EDR triage backed by GCIH and a 40% response-time reduction. Biggest gaps: no DLP platform experience listed, and the master data has no work authorization or Montreal relocation details, so confirm onsite/relocation and eligibility.",
+ "keywords_matched": [
+  "security monitoring",
+  "incident response"
+ ],
+ "keywords_missing": []
+}

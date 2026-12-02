@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Release & Change Management, Incident Coordination, ServiceNow | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, with experience in release management, change management, and coordinating work across technical teams. Skilled at prioritizing multiple investigations by severity, business impact, and SLA requirements, and documenting work in ServiceNow. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved SOC efficiency through playbooks and optimized processes. Communicates findings and recommendations clearly to technical and non-technical stakeholders.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
+  "Release Management",
+  "Change Management",
+  "ServiceNow",
+  "Service Delivery Collaboration",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Remediation Coordination",
+  "Incident Escalation",
   "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Security Control Validation",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Vulnerability Management",
+  "Incident Response",
+  "NIST CSF",
+  "ISO 27001",
+  "Customer-Facing Security Analysis"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response."
+    "Managed multiple security investigations in parallel, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Sobeys hiring team,\n\nI'm applying for the Release Planning Lead ( 10 months contract ) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Sobeys.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Sobeys Hiring Team,\n\nI am writing to apply for the Release Planning Lead contract role. I am based in North York, Ontario, and I bring more than five years of experience in Security Operations Center and Blue Team work, where coordination, prioritization, and clear documentation are part of the daily job.\n\nMy skills list includes release management and change management, and I regularly coordinate work across internal teams and customers. At CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements, and I document findings, timelines, and remediation actions in ServiceNow. At Infosys, I collaborated with SOC, network, cloud, and IAM teams and used SOAR automation to streamline workflows, contributing to an approximately 40% reduction in incident response time.\n\nI also perform security tool health checks and policy reviews, and I prepare reports that explain findings and recommendations to both technical and non-technical stakeholders. I would bring that same structured, collaborative approach to planning and communicating releases and environment schedules at Sobeys.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your ServiceNow documentation, change/release management skills, SLA-driven prioritization, and cross-team coordination. Biggest gap is that you have no direct experience owning an environment portfolio or release calendar, and the role is IT release planning rather than security; the posting text was also truncated, so check the full description.",
  "keywords_matched": [],
  "keywords_missing": []
 }

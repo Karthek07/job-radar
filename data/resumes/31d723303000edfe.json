@@ -1,26 +1,22 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Cross-Team Collaboration, Mentoring & Stakeholder Communication | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, with a track record of collaborating with cross-functional teams, supporting junior analysts, and communicating findings clearly to technical and non-technical stakeholders. Experienced in prioritizing multiple demands, documenting work, and improving processes through playbooks and streamlined workflows, including a ~40% reduction in incident response time. Seeking to bring strong coordination, mentoring, and communication skills to a community-focused role. Note: my background is in cybersecurity rather than youth programming.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Change Management",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "ServiceNow",
+  "Root Cause Analysis"
  ],
  "experience": [
   {
@@ -29,10 +25,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
     "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud."
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements."
    ]
   },
   {
@@ -41,15 +37,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Albion Neighbourhood Services hiring team,\n\nI'm applying for the Youth Development & Program Coordinator role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Albion Neighbourhood Services.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Albion Neighbourhood Services hiring team,\n\nI am writing to express my interest in the Youth Development & Program Coordinator position at BGC Albion. I am based in North York, Ontario, close to your Etobicoke sites. I want to be transparent that my professional background is in cybersecurity, not youth programming, but I believe several of my skills transfer to this role.\n\nOver 5+ years in Security Operations, I have coordinated work across teams and customers, managed multiple competing priorities against deadlines, and documented my work carefully. At CI Financial, I support junior analysts with investigations, troubleshooting, and escalation procedures, which has taught me how to guide and develop less experienced colleagues. I also communicate findings and recommendations to both technical and non-technical stakeholders, and I have improved team processes through playbooks and streamlined workflows.\n\nI am motivated by the opportunity to apply these coordination, mentoring, and communication skills in a community setting that supports young people. I would welcome the chance to discuss how I can contribute to your team and to learn from your experience in youth development.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is mentoring junior analysts, stakeholder communication, and coordinating across teams. The biggest gap is no youth work, program coordination, or supervision of youth workers and volunteers experience in the master data, so this is a significant career change application.",
  "keywords_matched": [],
  "keywords_missing": []
 }

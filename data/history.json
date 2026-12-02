@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-10-23T19:57:33+00:00",
-  "scanned": 6349,
-  "passed": 114,
-  "listed": 442,
-  "new": 9,
-  "companies": 922,
-  "sources": {
-   "amazon.jobs": 1212,
-   "jobbank": 319,
-   "remotive": 9,
-   "himalayas": 153,
-   "jobicy": 164,
-   "themuse": 120,
-   "adzuna": 179,
-   "remoteok": 99,
-   "weworkremotely": 303,
-   "workingnomads": 41,
-   "greenhouse": 2003,
-   "ashby": 655,
-   "lever": 1081,
-   "smartrecruiters": 11
-  }
- },
- {
   "at": "2026-10-23T23:07:49+00:00",
   "scanned": 6721,
   "passed": 239,
@@ -3531,6 +3507,48 @@
    "greenhouse": 1934,
    "ashby": 541,
    "lever": 982,
+   "smartrecruiters": 11
+  }
+ },
+ {
+  "at": "2026-12-02T13:51:06+00:00",
+  "scanned": 7122,
+  "passed": 258,
+  "listed": 405,
+  "new": 56,
+  "companies": 1236,
+  "sources": {
+   "indeed": 8,
+   "hiringcafe": 1,
+   "linkedin": 8,
+   "jobleads": 11,
+   "eluta.ca": 3,
+   "careerbeacon": 1,
+   "simplyhired": 1,
+   "aecon": 1,
+   "adzuna": 570,
+   "workopolis": 2,
+   "talent.com": 5,
+   "jobrapido.com": 2,
+   "learn4good": 5,
+   "ziprecruiter": 2,
+   "stantecjobs": 1,
+   "rbccareers": 1,
+   "bmocareer": 1,
+   "calgaryjobsexpertini": 1,
+   "bebee": 2,
+   "recruit.net": 1,
+   "amazon.jobs": 1170,
+   "jobbank": 299,
+   "remotive": 16,
+   "himalayas": 148,
+   "jobicy": 171,
+   "remoteok": 100,
+   "weworkremotely": 1086,
+   "workingnomads": 38,
+   "greenhouse": 1934,
+   "ashby": 539,
+   "lever": 983,
    "smartrecruiters": 11
   }
  }

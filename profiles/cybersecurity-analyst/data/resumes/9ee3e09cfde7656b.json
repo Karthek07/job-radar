@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Reporting, Risk Communication & Security Governance Support",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, skilled at turning complex security investigations into clear incident reports and recommendations for technical and non-technical stakeholders. Experienced documenting root cause analysis and remediation in ServiceNow, performing security policy reviews and control validation, and working with frameworks including NIST CSF, ISO 27001, PCI DSS and SOC 2. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "skills": [
+  "Technical Incident Reporting",
+  "Incident Documentation",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "NIST CSF",
+  "ISO 27001",
+  "PCI DSS",
+  "SOC 2",
+  "NIST Incident Response",
+  "Root Cause Analysis",
+  "Remediation Coordination",
+  "Security Recommendations",
+  "Security Dashboards",
+  "ServiceNow",
+  "Vulnerability Management",
+  "Change Management",
+  "Incident Response",
+  "Service Delivery Collaboration"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Querentia hiring team,\n\nI am writing to apply for the Cybersecurity Governance & Reporting Analyst role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am interested in moving toward governance and reporting work in a regulated financial services environment.\n\nAt CI Financial, I prepare incident reports and communicate security findings and recommendations to both technical and non-technical stakeholders. I document investigation timelines, root cause analysis and remediation actions in ServiceNow, and I perform security tool health checks, log source validation and security policy assessments. I also collaborate with internal teams and customers to coordinate remediation and security improvements.\n\nAt Infosys, I worked with SOC, network, cloud and IAM teams, and helped reduce incident response time by approximately 40% through SOAR automation and streamlined workflows. I am familiar with NIST CSF, ISO 27001, PCI DSS and SOC 2, and hold SC-200, CompTIA CySA+ and GCIH certifications.\n\nI would welcome the chance to discuss how my operational security background can support your governance forums and risk committee reporting.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: stakeholder-ready incident reporting, ServiceNow documentation, and policy/control review experience in a financial services setting. Biggest gap: no direct experience preparing executive governance or risk committee materials, and the posting's work authorization for Quebec isn't confirmed in the data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

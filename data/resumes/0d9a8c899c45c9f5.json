@@ -1,0 +1,52 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration | 5+ Years",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, skilled at managing multiple investigations at once, prioritizing by severity, business impact and SLA requirements, and coordinating work across internal teams and customers. Experienced in documenting findings, timelines and remediation actions in ServiceNow and communicating clearly with technical and non-technical stakeholders. Reduced incident response time by approximately 40% through automated workflows and streamlined processes. Note: my background is in cybersecurity rather than construction or millwork.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Security Recommendations",
+  "Workflow Automation",
+  "Root Cause Analysis",
+  "Security Policy Reviews"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented findings, timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared reports and communicated findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate enrichment, lookups, ticketing, and workflows, improving SOC efficiency.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, working through multiple teams to reach resolution.",
+    "Monitored and investigated alerts across multiple platforms, tracking issues through to resolution."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear European Millwork & Cabinets Hiring Team,\n\nI am writing to apply for the Construction Project Coordinator position in Calgary. I want to be upfront: my professional background is in cybersecurity, not construction or millwork, so I am applying as someone who brings strong coordination skills rather than industry experience.\n\nOver 5+ years in Security Operations roles, most recently at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritized them by severity, business impact and SLA requirements, and coordinated escalations and remediation with internal teams and customers. I documented findings, timelines and actions in ServiceNow and communicated recommendations to both technical and non-technical stakeholders. I also helped reduce incident response time by approximately 40% through automation and streamlined workflows.\n\nI am organized, detail-oriented and comfortable keeping many moving pieces on track, and I would be eager to learn the construction and cabinetry side of the business. I am currently based in North York, Ontario, and would be glad to discuss relocation and timing.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the multi-task prioritization, stakeholder coordination and ServiceNow documentation experience; the biggest gap is no construction, millwork, or project coordination background, and the role is in Calgary while you are in North York, so this is a weak fit.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
