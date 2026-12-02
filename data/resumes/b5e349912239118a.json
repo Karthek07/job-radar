@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Automation (Python, PowerShell, REST APIs) & Change/Release Management | SOC & Blue Team",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, bringing a disciplined, process-driven approach to incident workflows, change management and release management. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Python, PowerShell, and REST APIs. Experienced in security tool health checks, log source validation, and ServiceNow documentation, with a track record of collaborating across cross-functional teams and customers to deliver reliable, well-documented outcomes.",
+ "skills": [
+  "Release Management",
+  "Change Management",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Security Tool Health Checks",
+  "ServiceNow",
+  "Incident Documentation",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "Security Playbook Development",
+  "Linux",
+  "Windows Server",
+  "Microsoft Azure",
+  "AWS",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Veeva Systems Hiring Team,\n\nI am writing to apply for the Associate Release Engineer role in Toronto. I am based in North York, Ontario, and I am drawn to Veeva's mission of helping life sciences companies bring therapies to patients faster, and to values like Customer Success and Speed.\n\nI bring more than five years of experience in SOC and Blue Team operations at CI Financial and Infosys. My work has centered on reliable, well-documented processes: I have automated incident enrichment, ticket creation, and response workflows using Python, PowerShell, and REST APIs, and I helped reduce incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n\nI have also performed security tool health checks, log source validation, and policy assessments, and I document findings, root causes, and remediation in ServiceNow. My background includes Windows Server, Linux, Azure, and AWS environments, and I regularly coordinate with internal teams and customers on escalations and remediation.\n\nI recognize that release engineering is a new focus for me, and I would bring strong automation skills, attention to detail, and a willingness to learn quickly. I would welcome the chance to contribute to your release processes.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your Python/PowerShell/REST API automation and the roughly 40% response-time reduction, plus tool health checks and ServiceNow documentation. Biggest gap is that your data shows no direct software release engineering, CI/CD, or SaaS deployment experience, and no work authorization details are listed, so the cover letter omits them.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

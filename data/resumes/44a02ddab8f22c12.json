@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Prioritization & Stakeholder Reporting | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple concurrent investigations, prioritizing by severity, business impact and SLA requirements, and coordinating work across internal teams and customers. Skilled in ServiceNow documentation, incident reporting, and communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Seeking to bring strong coordination, tracking and reporting discipline to a project coordination role.",
+ "skills": [
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Customer-Facing Security Analysis",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Workflow Automation",
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Vulnerability Management"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations in parallel, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear US Tech Solutions, Inc. hiring team,\n\nI am writing to apply for the Project Coordinator position supporting the provincial healthcare Clinical Information Solution initiative. I am based in North York, Ontario, and bring over five years of experience in SOC and Blue Team operations, where coordination, prioritization and clear reporting are part of daily work.\n\nIn my current role at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I document findings, timelines and remediation actions in ServiceNow, and I coordinate escalations and remediation with internal teams and customers. I also prepare reports that communicate findings and recommendations to both technical and non-technical stakeholders. At Infosys, I worked across SOC, network, cloud and IAM teams, and helped reduce incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nI should be transparent that my background is in cybersecurity rather than formal project scheduling. However, my experience with change and release management, cross-team coordination, and disciplined tracking would let me contribute quickly and learn your scheduling tools and methods. I would welcome the opportunity to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple workstreams, prioritizing against SLAs, and documenting and reporting to stakeholders in ServiceNow. The biggest gap is that you have no project scheduling, MS Project/Primavera, or healthcare CIS experience, so this is a stretch role from cybersecurity.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

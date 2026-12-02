@@ -1,0 +1,58 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Release & Change Management, Incident Response | Sentinel, ServiceNow, SOAR",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, with exposure to release management, change management, and security control validation in enterprise environments. Experienced documenting incidents and coordinating remediation with cross-functional teams and customers using ServiceNow. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved SOC efficiency through playbooks and optimized monitoring processes. Able to communicate findings clearly to technical and non-technical stakeholders.",
+ "skills": [
+  "Release Management",
+  "Change Management",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Security Control Validation",
+  "Security Tool Health Checks",
+  "Security Policy Reviews",
+  "Vulnerability Management",
+  "Incident Response",
+  "Remediation Coordination",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Python",
+  "PowerShell",
+  "NIST CSF",
+  "ISO 27001"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear GTT, LLC Hiring Team,\n\nI am writing to apply for the Transformation Release Management Consultant role in Toronto. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, currently at CI Financial and previously at Infosys.\n\nWhile my background is in security operations rather than core banking delivery, my work touches release management, change management, and security control validation. I document incidents, root cause analysis, and remediation actions in ServiceNow, and I coordinate escalations and remediation with internal teams and customers. I have also performed security tool health checks, log source validation, and policy assessments, which require careful, process-driven execution.\n\nThrough SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%. I am comfortable communicating findings to both technical and non-technical stakeholders, and I work well in regulated, high-stakes environments.\n\nI am available for a hybrid arrangement in Toronto and would welcome the chance to discuss how I can support your client's modernization program.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your ServiceNow, change/release management exposure, and stakeholder coordination in regulated environments. The biggest gap is the lack of direct core banking modernization or formal release management consulting experience, and work authorization is not in your data so it was not stated.",
+ "keywords_matched": [
+  "release management"
+ ],
+ "keywords_missing": []
+}
