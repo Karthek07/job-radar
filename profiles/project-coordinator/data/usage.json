@@ -1,0 +1,47 @@
+{
+ "2026-10": {
+  "ai_resumes": 560,
+  "keyword_resumes": 806,
+  "edits": 0,
+  "prep_sheets": 1,
+  "ai_calls": 562,
+  "input_tokens": 1124,
+  "output_tokens": 696049,
+  "cache_read_tokens": 800466,
+  "cache_write_tokens": 672140,
+  "cost_usd": 9.7314,
+  "cover_letters": 1366,
+  "searches": 55,
+  "updated": "2026-10-31T23:22:04+00:00"
+ },
+ "2026-11": {
+  "ai_resumes": 1200,
+  "keyword_resumes": 1006,
+  "edits": 0,
+  "prep_sheets": 0,
+  "ai_calls": 1202,
+  "input_tokens": 2404,
+  "output_tokens": 1596303,
+  "cache_read_tokens": 2650541,
+  "cache_write_tokens": 1485803,
+  "cost_usd": 22.1773,
+  "cover_letters": 2206,
+  "searches": 88,
+  "updated": "2026-11-30T21:25:29+00:00"
+ },
+ "2026-12": {
+  "ai_resumes": 120,
+  "keyword_resumes": 130,
+  "edits": 0,
+  "prep_sheets": 0,
+  "ai_calls": 121,
+  "input_tokens": 242,
+  "output_tokens": 183499,
+  "cache_read_tokens": 572303,
+  "cache_write_tokens": 166429,
+  "cost_usd": 2.5591,
+  "cover_letters": 250,
+  "searches": 10,
+  "updated": "2026-12-03T19:46:07+00:00"
+ }
+}

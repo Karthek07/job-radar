@@ -1,0 +1,435 @@
+{
+ "contact": {
+  "name": "Karthek Cholleti",
+  "display_name": "KARTHEK CHOLLETI",
+  "location": "North York, ON, Canada",
+  "phone": "+1 437 443 9696",
+  "email": "karthekcholleti1@gmail.com",
+  "linkedin": "",
+  "work_authorization": ""
+ },
+ "headlines": {
+  "main": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
+  "alt1": "Threat Hunting & Detection Engineering Specialist | Microsoft Sentinel, KQL, Splunk SPL",
+  "alt2": "SOC Analyst | EDR/XDR & SOAR Automation | CrowdStrike Falcon, Microsoft Defender XDR"
+ },
+ "summary_base": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "summary_facts": [
+  "Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows",
+  "Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy",
+  "Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment",
+  "Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats",
+  "Improved SOC efficiency through incident response playbooks, automated workflows, and optimized security monitoring processes",
+  "5+ years of experience in SOC and Blue Team operations"
+ ],
+ "skills": {
+  "Security Operations & Blue Team": [
+   "SOC Level 2/Level 3",
+   "Cyber Defense Center (CDC)",
+   "Security Monitoring",
+   "Incident Response",
+   "Incident Triage",
+   "Incident Escalation",
+   "Advanced Security Investigations",
+   "Threat Detection",
+   "Threat Hunting",
+   "Detection Engineering",
+   "Root Cause Analysis",
+   "Remediation Coordination"
+  ],
+  "SIEM, SOAR & Automation": [
+   "Splunk Enterprise Security",
+   "Microsoft Sentinel",
+   "IBM QRadar",
+   "LogRhythm",
+   "Security Event Correlation",
+   "Log Analysis",
+   "SPL",
+   "KQL",
+   "SIEM Rule Tuning",
+   "Security Dashboards",
+   "Splunk SOAR",
+   "Security Orchestration",
+   "Automated Incident Response",
+   "Python",
+   "PowerShell",
+   "REST APIs",
+   "Security Playbook Development",
+   "Workflow Automation"
+  ],
+  "EDR/XDR & Endpoint Security": [
+   "CrowdStrike Falcon",
+   "Microsoft Defender XDR",
+   "Microsoft Defender for Endpoint",
+   "SentinelOne",
+   "Endpoint Investigation",
+   "Malware Analysis",
+   "Endpoint Containment"
+  ],
+  "Threat Intelligence & Hunting": [
+   "Cyber Threat Intelligence",
+   "IOC/IOA Analysis",
+   "MITRE ATT&CK",
+   "Threat Intelligence Feeds",
+   "Behavioral Analytics",
+   "Proactive Threat Hunting",
+   "Event-Driven Threat Hunting",
+   "Cyberattack Trend Analysis"
+  ],
+  "Network, Cloud & Identity Security": [
+   "TCP/IP",
+   "DNS",
+   "HTTP/HTTPS",
+   "TLS",
+   "Firewalls",
+   "IDS/IPS",
+   "VPN",
+   "Proxy Logs",
+   "Network Traffic Analysis",
+   "Windows Server",
+   "Linux",
+   "Active Directory",
+   "Microsoft Azure",
+   "AWS",
+   "Microsoft Entra ID",
+   "Conditional Access",
+   "Cloud Security Monitoring",
+   "IAM",
+   "Identity Threat Detection"
+  ],
+  "Operations Management & Frameworks": [
+   "Security Tool Health Checks",
+   "Security Policy Reviews",
+   "Release Management",
+   "Change Management",
+   "Vulnerability Management",
+   "Security Control Validation",
+   "ServiceNow",
+   "Incident Documentation",
+   "NIST CSF",
+   "NIST Incident Response",
+   "ISO 27001",
+   "PCI DSS",
+   "SOC 2",
+   "Customer-Facing Security Analysis",
+   "Technical Incident Reporting",
+   "Service Delivery Collaboration",
+   "Security Recommendations"
+  ]
+ },
+ "experience": [
+  {
+   "id": "cifinancial",
+   "company": "CI Financial",
+   "location": "",
+   "title": "Cybersecurity Analyst",
+   "start": "01/2026",
+   "end": "Present",
+   "core": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation."
+   ],
+   "flex": [
+    {
+     "text": "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+     "tags": [
+      "sentinel",
+      "defender-xdr",
+      "incident-response",
+      "threat-detection"
+     ]
+    },
+    {
+     "text": "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
+     "tags": [
+      "defender",
+      "alert-investigation",
+      "endpoint",
+      "identity",
+      "cloud"
+     ]
+    },
+    {
+     "text": "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+     "tags": [
+      "sentinel",
+      "detection-engineering",
+      "threat-detection",
+      "dashboards"
+     ]
+    },
+    {
+     "text": "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+     "tags": [
+      "splunk",
+      "crowdstrike",
+      "log-analysis",
+      "threat-hunting",
+      "incident-response"
+     ]
+    },
+    {
+     "text": "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365.",
+     "tags": [
+      "phishing",
+      "email-security",
+      "proofpoint",
+      "defender"
+     ]
+    },
+    {
+     "text": "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+     "tags": [
+      "threat-hunting",
+      "mitre-attack",
+      "sentinel",
+      "crowdstrike"
+     ]
+    },
+    {
+     "text": "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+     "tags": [
+      "automation",
+      "soar",
+      "sentinel",
+      "azure"
+     ]
+    },
+    {
+     "text": "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+     "tags": [
+      "automation",
+      "python",
+      "powershell",
+      "rest-api",
+      "soar"
+     ]
+    },
+    {
+     "text": "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+     "tags": [
+      "incident-response",
+      "compromised-accounts",
+      "malware",
+      "identity"
+     ]
+    },
+    {
+     "text": "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+     "tags": [
+      "sentinel",
+      "detection-engineering",
+      "log-ingestion",
+      "monitoring"
+     ]
+    },
+    {
+     "text": "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+     "tags": [
+      "endpoint",
+      "crowdstrike",
+      "defender",
+      "malware",
+      "containment"
+     ]
+    },
+    {
+     "text": "Analyzed threat intelligence feeds, malicious IPs, domains, and IOCs to identify emerging threats and improve detection capabilities.",
+     "tags": [
+      "threat-intelligence",
+      "ioc",
+      "threat-detection"
+     ]
+    },
+    {
+     "text": "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+     "tags": [
+      "cloud",
+      "azure",
+      "aws",
+      "identity"
+     ]
+    },
+    {
+     "text": "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+     "tags": [
+      "containment",
+      "incident-response",
+      "endpoint",
+      "identity"
+     ]
+    },
+    {
+     "text": "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+     "tags": [
+      "incident-triage",
+      "prioritization",
+      "sla"
+     ]
+    },
+    {
+     "text": "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+     "tags": [
+      "documentation",
+      "servicenow",
+      "root-cause-analysis"
+     ]
+    },
+    {
+     "text": "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+     "tags": [
+      "collaboration",
+      "escalation",
+      "remediation",
+      "customer-facing"
+     ]
+    },
+    {
+     "text": "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+     "tags": [
+      "detection-engineering",
+      "alert-tuning",
+      "automation",
+      "playbooks"
+     ]
+    },
+    {
+     "text": "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+     "tags": [
+      "health-checks",
+      "log-sources",
+      "edr",
+      "policy"
+     ]
+    },
+    {
+     "text": "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+     "tags": [
+      "mentoring",
+      "escalation",
+      "soc"
+     ]
+    },
+    {
+     "text": "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+     "tags": [
+      "reporting",
+      "communication",
+      "stakeholders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infosys",
+   "company": "Infosys",
+   "location": "",
+   "title": "Soc Analyst",
+   "start": "08/2021",
+   "end": "01/2026",
+   "core": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment."
+   ],
+   "flex": [
+    {
+     "text": "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+     "tags": [
+      "siem",
+      "splunk",
+      "sentinel",
+      "qradar",
+      "crowdstrike",
+      "monitoring"
+     ]
+    },
+    {
+     "text": "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+     "tags": [
+      "phishing",
+      "bec",
+      "email-security",
+      "proofpoint"
+     ]
+    },
+    {
+     "text": "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+     "tags": [
+      "threat-hunting",
+      "splunk",
+      "sentinel",
+      "mitre-attack",
+      "crowdstrike"
+     ]
+    },
+    {
+     "text": "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+     "tags": [
+      "incident-response",
+      "compromised-accounts",
+      "malware",
+      "data-exfiltration",
+      "cloud"
+     ]
+    },
+    {
+     "text": "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+     "tags": [
+      "soar",
+      "automation",
+      "python",
+      "powershell",
+      "rest-api"
+     ]
+    },
+    {
+     "text": "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+     "tags": [
+      "network-security",
+      "firewall",
+      "dns",
+      "ids-ips",
+      "threat-intelligence"
+     ]
+    },
+    {
+     "text": "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+     "tags": [
+      "collaboration",
+      "detection-engineering",
+      "servicenow",
+      "documentation"
+     ]
+    }
+   ]
+  }
+ ],
+ "projects": [],
+ "certifications": [
+  "Microsoft Certified: Security Operations Analyst Associate (SC-200)",
+  "CompTIA Cybersecurity Analyst (CySA+)",
+  "GIAC Certified Incident Handler (GCIH)"
+ ],
+ "education": [
+  {
+   "credential": "Bachelor of Computer Applications",
+   "school": "Hindustan Institute of Technology And Science - Chennai, India",
+   "dates": "05/2022"
+  }
+ ],
+ "application_answers": {
+  "full_name": "Karthek Cholleti",
+  "email": "karthekcholleti1@gmail.com",
+  "phone": "+1 437 443 9696",
+  "city": "North York, ON",
+  "linkedin": "",
+  "years_experience": "5+"
+ },
+ "_readme": "Master resume data. Core bullets, companies, titles, dates, education and certifications are never changed by tailoring; only headlines, summary, skill order and optional (flex) bullets are chosen per job.",
+ "_imported": {
+  "method": "ai",
+  "file": "resume.docx"
+ }
+}

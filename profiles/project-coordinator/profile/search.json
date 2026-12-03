@@ -1,30 +1,17 @@
 {
   "_readme": "What the engine searches for. Filled in from your resume the first time; change it any time in Search preferences.",
   "queries": [
-    "Incident Response Analyst / Security Incident Responder",
-    "SOC Analyst L2 / Senior SOC Analyst",
-    "Threat Analyst / Threat Detection Analyst",
-    "Security Operations Analyst",
-    "Cyber Threat Analyst",
-    "Cybersecurity Analyst/ Detection Engineer / Threat Detection Engineer",
-    "Security Engineer, Security Operations",
-    "Microsoft Sentinel Engineer / SIEM Engineer",
-    "Threat Intelligence Analyst / Security Engineer, Threat Intelligence",
-    "Security Automation Engineer / SOAR Engineer"
+    "Project Coordinator",
+    "Associate Project Manager",
+    "Junior Project Manager",
+    "Agile Project Coordinator",
+    "Program Coordinator",
+    "Release Coordinator",
+    "PMO Coordinator",
+    "Project Administrator"
   ],
   "title_terms": {
-    "required": [
-      "soc",
-      "security operations",
-      "incident response",
-      "threat detection",
-      "threat hunting",
-      "detection engineer",
-      "cyber defense",
-      "cybersecurity analyst",
-      "security analyst",
-      "siem"
-    ],
+    "required": [],
     "weighted": {},
     "seniority": {
       "senior": 6,
@@ -56,8 +43,8 @@
     "mode": "country",
     "search_locations": [
       {
-        "place": "North York, ON, Canada",
-        "radius_km": 100
+        "place": "Toronto, ON",
+        "radius_km": 50
       }
     ],
     "home_city_terms": [],
@@ -68,11 +55,11 @@
     "amazon_jobs": true
   },
   "min_salary_cad": 0,
-  "max_age_days": 30,
+  "max_age_days": 50,
   "keep_days": 45,
   "min_score_to_save": 35,
   "min_score_to_tailor": 50,
-  "min_score_for_ai": 60,
+  "min_score_for_ai": 35,
   "max_ai_per_day": 40,
   "max_tailor_per_run": 25,
   "claude_model": "claude-sonnet-5-5",
@@ -88,6 +75,6 @@
     "hide_agencies": true,
     "hide_no_company": true,
     "hide_lmia": true,
-    "stale_days": 10
+    "stale_days": 50
   }
 }
