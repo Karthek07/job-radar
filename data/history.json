@@ -735,5 +735,24 @@
    "lever": 986,
    "smartrecruiters": 11
   }
+ },
+ {
+  "at": "2026-12-03T19:58:32+00:00",
+  "scanned": 3251,
+  "passed": 155,
+  "listed": 181,
+  "new": 26,
+  "companies": 957,
+  "sources": {
+   "amazon.jobs": 988,
+   "jobbank": 201,
+   "remotive": 15,
+   "himalayas": 156,
+   "jobicy": 206,
+   "adzuna": 372,
+   "remoteok": 100,
+   "weworkremotely": 1174,
+   "workingnomads": 39
+  }
  }
 ]
