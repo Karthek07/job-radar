@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Operations Analyst | SOC Level 2 | Incident Response, Threat Detection & Reporting",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, supporting security monitoring, incident investigation, ticket management, and stakeholder reporting. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Hands-on with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, with experience improving detection accuracy by tuning correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Security Monitoring",
+  "Incident Response",
+  "Incident Triage",
+  "Threat Detection",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "MITRE ATT&CK",
+  "Cyber Threat Intelligence",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Vulnerability Management",
+  "Remediation Coordination",
+  "Security Recommendations",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow for ticket management and reporting.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear CYNET SYSTEMS Hiring Team,\n\nI am writing to apply for the Senior Cyber Security Operations Analyst role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and I am well suited to a position centered on operational coordination, ticket management, monitoring, and reporting.\n\nIn my current role at CI Financial, I investigate and respond to complex incidents, prioritize work by severity, business impact, and SLA requirements, and document findings, root cause analysis, and remediation in ServiceNow. I regularly communicate findings and recommendations to both technical and non-technical stakeholders and coordinate escalations with internal teams and customers.\n\nAt Infosys, I used Splunk SOAR, Python, and REST APIs to automate enrichment and ticketing, and I reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. I also tuned detection rules to reduce false positives.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications. I would welcome the chance to bring this operational discipline and security experience to your client's team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your SOC operations, ServiceNow ticketing, stakeholder reporting, and process-improvement experience. The biggest gap is that your data shows no experience with vulnerability disclosure/bug bounty programs (YesWeHack) or honeypot/deception technology, and work authorization isn't stated in your data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

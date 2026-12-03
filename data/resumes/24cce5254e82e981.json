@@ -1,26 +1,24 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | Level 2 SOC & Blue Team | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, coordinating complex incidents across internal teams and customers. Skilled at managing multiple investigations at once, prioritizing by severity, business impact and SLA requirements, and documenting findings in ServiceNow. Reduced incident response time by approximately 40% through automated workflows and streamlined processes. Experienced communicating status, risks and recommendations to technical and non-technical stakeholders. Note: my background is in cybersecurity, not construction.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "Cyber Threat Intelligence",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "IOC/IOA Analysis",
-  "DNS",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Incident Documentation",
+  "ServiceNow",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
   "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "MITRE ATT&CK",
-  "HTTP/HTTPS",
-  "Release Management"
+  "Security Tool Health Checks",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Root Cause Analysis",
+  "Security Recommendations"
  ],
  "experience": [
   {
@@ -29,10 +27,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
-    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365."
+    "Managed multiple investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Documented findings, timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders."
    ]
   },
   {
@@ -41,15 +39,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, and documented investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate ticketing and response workflows, improving SOC efficiency.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, coordinating containment, remediation, and root cause analysis.",
+    "Monitored and investigated security alerts across multiple platforms, escalating and tracking issues through to resolution."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Ventana Construction Corporation hiring team,\n\nI'm applying for the Project Coordinator - Kelowna role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Strengthened endpoint security using CrowdStrike Falcon and Microsoft Defender XDR for advanced threat detection and incident containment.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Ventana Construction Corporation.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Ventana Construction Corporation hiring team,\n\nI am writing to apply for the Project Coordinator role in Kelowna. I am a Cybersecurity Analyst based in North York, Ontario, with over five years of experience coordinating work across teams, managing competing priorities, and keeping thorough records. I want to be upfront that my background is in security operations rather than construction, and I am keen to bring my coordination skills into a new industry.\n\nIn my current role at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I document timelines, root causes, and remediation actions in ServiceNow, and I work with internal teams and customers to move issues to resolution. At Infosys, I worked with network, cloud, and IAM teams and helped reduce incident response time by approximately 40% through automation and streamlined workflows.\n\nI communicate clearly with both technical and non-technical stakeholders, and I am comfortable supporting managers by keeping details organized and on schedule. I would welcome the chance to discuss how these skills could support your Project Managers and Superintendents.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is transferable coordination: multi-task prioritization, ServiceNow documentation, stakeholder communication and cross-team collaboration. Biggest gap is no construction, project administration, cost control or on-site experience, and he is based in Ontario while the role is in Kelowna; work authorization is not in the master data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

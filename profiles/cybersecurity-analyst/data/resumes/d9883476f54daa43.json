@@ -1,0 +1,73 @@
+{
+ "method": "claude",
+ "headline": "Security Operations Analyst | CrowdStrike Falcon, Sentinel & Splunk | Threat Hunting & SOAR Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating complex incidents across endpoint, identity, cloud, email, and network environments. Hands-on with CrowdStrike Falcon, Microsoft Defender XDR, Microsoft Sentinel, and Splunk ES, building KQL and SPL hunting queries and tuning correlation rules to reduce false positives. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows using Python, PowerShell, REST APIs, and ServiceNow. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "Threat Hunting",
+  "Detection Engineering",
+  "MITRE ATT&CK",
+  "Incident Response",
+  "Splunk SOAR",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "ServiceNow",
+  "Microsoft Entra ID",
+  "SIEM Rule Tuning",
+  "NIST CSF"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify telemetry gaps and improve security visibility.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Davis Wright Tremaine LLP Hiring Team,\n\nI am excited to apply for the Security Operations Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience, currently working as a Level 2 SOC Analyst at CI Financial, a financial services environment, after more than four years at Infosys.\n\nYour posting emphasizes independent investigation, threat hunting, detection engineering, and automation. I have used CrowdStrike Falcon, Microsoft Defender XDR, Microsoft Sentinel, and Splunk Enterprise Security daily, writing KQL and SPL queries to hunt for threats and tuning correlation rules to reduce false positives. I have also automated enrichment, ticketing, and response workflows with Python, PowerShell, REST APIs, SOAR, and ServiceNow, and reduced incident response time by approximately 40%.\n\nI correlate endpoint, identity, email, cloud, and network telemetry to determine scope, coordinate containment, and document root cause in ServiceNow. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can help strengthen DWT's security operations. I have not included work authorization details here and am happy to discuss them directly.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on CrowdStrike, Sentinel/Defender, KQL/SPL hunting, and Python/PowerShell/REST/ServiceNow automation in a financial environment. Biggest gaps: no U.S. location or work authorization listed (role is U.S.-based), and no stated Sigma/YARA, Purview, Security Copilot, or Charlotte AI experience.",
+ "keywords_matched": [
+  "security monitoring",
+  "incident response",
+  "threat hunting",
+  "detection engineering",
+  "mitre att&ck",
+  "behavioral analytics",
+  "proactive threat hunting",
+  "kql",
+  "python",
+  "powershell",
+  "rest apis",
+  "crowdstrike falcon",
+  "nist csf",
+  "iso 27001",
+  "vulnerability management",
+  "servicenow"
+ ],
+ "keywords_missing": []
+}

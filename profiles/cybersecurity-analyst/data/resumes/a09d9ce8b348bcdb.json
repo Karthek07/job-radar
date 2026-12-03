@@ -1,0 +1,64 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC L2 Incident Response, Threat Hunting | Splunk, CrowdStrike, SOAR | GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigation, threat hunting, and response across enterprise and customer environments. Hands-on with Splunk Enterprise Security, CrowdStrike Falcon, Microsoft Sentinel, and Defender XDR, with Python, PowerShell, and REST API automation that helped reduce incident response time by approximately 40%. Experienced building incident response playbooks, investigating cloud threats in Azure and AWS, and explaining findings to technical and non-technical stakeholders. Holds GCIH, CompTIA CySA+, and SC-200 certifications.",
+ "skills": [
+  "Incident Response",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Threat Hunting",
+  "Cyber Threat Intelligence",
+  "Splunk SOAR",
+  "Python",
+  "PowerShell",
+  "Security Playbook Development",
+  "Malware Analysis",
+  "MITRE ATT&CK",
+  "Microsoft Sentinel",
+  "TCP/IP",
+  "Microsoft Azure",
+  "AWS",
+  "Root Cause Analysis",
+  "Endpoint Containment",
+  "Linux"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access, and led incident response through containment and remediation.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow, and prepared incident reports for technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear ServiceNow Security Organization hiring team,\n\nI am applying for the Staff Incident Response Engineer role. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of SOC and Blue Team experience, currently working as a Level 2 SOC Analyst at CI Financial and previously at Infosys.\n\nThe responsibilities in your posting match my daily work: investigating compromised accounts, malware, and credential theft, correlating endpoint, identity, email, cloud, and network logs, and tracking incidents through containment and remediation. I work extensively in Splunk Enterprise Security and CrowdStrike Falcon, and I use Python, PowerShell, REST APIs, and SOAR playbooks to automate enrichment and response. That automation work, together with streamlined investigation workflows, reduced incident response time by approximately 40%.\n\nI have also documented root cause analysis and remediation in ServiceNow, updated playbooks, investigated Azure and AWS alerts, and explained findings to technical and non-technical stakeholders. I hold GCIH, CompTIA CySA+, and SC-200 certifications.\n\nI am open to rotational and after-hours coverage. I would welcome the chance to discuss how I can support ServiceNow's incident response team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: Splunk, CrowdStrike, SOAR/Python automation, hands-on incident response and GCIH. Biggest gaps: the 7-10+ year experience ask (you have 5+), memory/host forensics, vulnerability scanners (Qualys/Nessus), and the Canadian work authorization needed for Reliability Status, which isn't in your data, so confirm it before applying.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting",
+  "python",
+  "tcp/ip",
+  "linux",
+  "aws",
+  "servicenow"
+ ],
+ "keywords_missing": []
+}

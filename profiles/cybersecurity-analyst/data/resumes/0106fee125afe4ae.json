@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Senior SOC Analyst | Detection & Response | Sentinel, Splunk ES, CrowdStrike Falcon & SOAR",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, threat hunting, and incident response. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules to cut false positives, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Hands-on with Microsoft Defender XDR, CrowdStrike Falcon, KQL, SPL, and MITRE ATT&CK. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Detection Engineering",
+  "Threat Hunting",
+  "Threat Detection",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Splunk SOAR",
+  "Automated Incident Response",
+  "Python",
+  "PowerShell",
+  "MITRE ATT&CK",
+  "Cyber Threat Intelligence",
+  "Microsoft Azure"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC detection and response operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Financeit Hiring Team,\n\nI am excited to apply for the Senior Security Operations Analyst, Detection & Response role at Financeit. As a Cybersecurity Analyst based in North York, Ontario, I bring over five years of SOC and Blue Team experience, and I am drawn to a company where security work directly supports a growing financing platform.\n\nIn my current role at CI Financial and previously at Infosys, I have handled Level 2 incident investigations, built and tuned detections in Microsoft Sentinel and Splunk Enterprise Security, and run proactive threat hunts using KQL, SPL, CrowdStrike Falcon, and MITRE ATT&CK. Tuning correlation rules has reduced false positives and improved alert accuracy, and SOAR automation helped reduce incident response time by approximately 40%.\n\nI also use Python, PowerShell, and REST APIs to automate enrichment and response workflows, and I document findings and communicate recommendations clearly to technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can strengthen Financeit's detection and response capabilities.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on detection engineering, threat hunting, and SOAR automation experience with Sentinel, Splunk, and CrowdStrike. The biggest gap is that the posting excerpt was truncated, so confirm any required tools or seniority expectations (e.g., fintech/PCI context, leading others) and note your master data lists no work authorization to mention.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

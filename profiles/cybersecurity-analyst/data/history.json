@@ -640,5 +640,29 @@
    "lever": 987,
    "smartrecruiters": 11
   }
+ },
+ {
+  "at": "2026-12-03T18:33:15+00:00",
+  "scanned": 6348,
+  "passed": 48,
+  "listed": 87,
+  "new": 31,
+  "companies": 958,
+  "sources": {
+   "amazon.jobs": 826,
+   "jobbank": 311,
+   "remotive": 15,
+   "himalayas": 147,
+   "jobicy": 204,
+   "adzuna": 50,
+   "remoteok": 100,
+   "weworkremotely": 1170,
+   "workingnomads": 39,
+   "workday": 7,
+   "greenhouse": 1965,
+   "ashby": 516,
+   "lever": 987,
+   "smartrecruiters": 11
+  }
  }
 ]

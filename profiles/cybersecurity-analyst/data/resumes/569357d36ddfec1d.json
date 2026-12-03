@@ -1,0 +1,55 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC L2 | CrowdStrike Falcon, Defender XDR, Sentinel & Splunk ES | Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, specializing in EDR/XDR investigations with CrowdStrike Falcon and Microsoft Defender XDR. Strengthened endpoint security through advanced threat detection and incident containment, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced with Microsoft Sentinel, Splunk Enterprise Security, KQL and SPL for monitoring, threat hunting and alert tuning. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "skills": [
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Microsoft Defender for Endpoint",
+  "SentinelOne",
+  "Endpoint Investigation",
+  "Endpoint Containment",
+  "Malware Analysis",
+  "Incident Response",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "Incident Triage",
+  "ServiceNow",
+  "Splunk SOAR"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear CDW Hiring Team,\n\nI am excited to apply for the Security Operations Analyst role in Mississauga. I am based in North York, Ontario, and bring more than five years of SOC and Blue Team experience, with a strong focus on EDR and XDR investigations using CrowdStrike Falcon and Microsoft Defender XDR.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated and responded to Level 2 security incidents, including malware infections, compromised accounts and credential theft. I have performed endpoint investigations and containment, such as endpoint isolation, account disabling and session revocation, and I prioritize investigations against severity and SLA requirements, which fits CDW's emphasis on service levels and customer service excellence.\n\nI also work extensively with Microsoft Sentinel and Splunk Enterprise Security, using KQL and SPL for threat hunting and alert tuning. Through SOAR automation and streamlined workflows, I reduced incident response time by approximately 40%. I hold SC-200, CompTIA CySA+ and GCIH certifications.\n\nI would welcome the chance to discuss how I can contribute to CDW's managed security services team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on CrowdStrike Falcon and Defender XDR endpoint investigation and containment experience. The biggest gap is seniority: the role is first-level managed services support, so you may be overqualified, and your work authorization isn't in the master data, so it was left out of the letter.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
