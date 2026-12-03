@@ -1,7 +1,7 @@
 == Main (main) in .
-fetched 7105 raw postings
+fetched 7108 raw postings
 235 passed filters, 178 unique
-closed check: 1 links checked, 17 closed postings removed
+closed check: 0 links checked, 17 closed postings removed
 tailoring  52 kw  construction project coordinator @ O'Brien Bros
 tailoring  52 kw  Project Coordinator @ V2Soft
 tailoring  50 kw  VFX project manager @ Boom Construction Ltd.
@@ -27,12 +27,37 @@ tailoring  50 kw  Senior Security Project Manager (Vulnerability Remediation) @ 
 tailoring  50 kw  Hydrogeologist/Geoenvironmental Engineer, Project Manager @ Tatham Engineering
 tailoring  50 kw  PMO Manager Lead @ Thales
 tailoring  50 kw  Product Manager – Treasury Program @ iA Financial Group
-done: 420 jobs listed, 1 new, 25 tailored, 0 prep, 0 requests
-== main finished in 309s (exit 0)
+done: 420 jobs listed, 0 new, 25 tailored, 0 prep, 0 requests
+== main finished in 267s (exit 0)
 == Cybersecurity Analyst (cybersecurity-analyst) in profiles/cybersecurity-analyst
-fetched 6345 raw postings
-48 passed filters, 37 unique
-closed check: 0 links checked, 0 closed postings removed
-done: 87 jobs listed, 0 new, 0 tailored, 0 prep, 0 requests
-== cybersecurity-analyst finished in 312s (exit 0)
-cross-profile: 2 profiles, 398 companies, 5 found in more than one profile, 1 companies applied to before
+fetched 6552 raw postings
+172 passed filters, 97 unique
+closed check: 67 links checked, 0 closed postings removed
+tailoring  74 AI  Senior Incident Response Analyst @ Check Point Software Technologies
+tailoring  72 AI  Senior Security Operations Specialist @ CDW
+tailoring  72 kw  Senior Security Engineer @ Qorsa
+tailoring  70 kw  Staff Security Engineer, AI-Driven Detection & Response @ Fullscript
+tailoring  70 kw  Senior Cybersecurity Incident Response Analyst @ CYNET SYSTEMS
+tailoring  69 kw  Security Engineer, Threat Intelligence @ 1Password
+tailoring  68 kw  Principal Incident Response Forensics Analyst @ Arctic Wolf
+tailoring  68 kw  Senior Incident Response Forensic Analyst @ Arctic Wolf
+tailoring  68 kw  Security Operations Engineer @ Alpaca
+tailoring  66 kw  Sr. Security Operations Manager @ Carrot
+tailoring  66 kw  Cloud Security Engineer @ Themis Solutions
+tailoring  66 kw  Ads Threat Intelligence @ Google Canada
+tailoring  64 kw  Gaming Threat Intelligence Analyst @ Epic Games
+tailoring  64 kw  Senior Security Engineer, Detection and Response @ Marqeta
+tailoring  64 kw  Cybersecurity Incident Response Senior Analyst / Analyste sénior en réponse aux incidents de cybersé @ Nöord Technologies Corporation
+tailoring  63 kw  Senior SOC Analyst @ PDI Technologies
+tailoring  62 kw  Sr SOC Analyst @ BeyondTrust
+tailoring  62 kw  Detection Engineer, Falcon Complete (Remote, CAN) @ Crowdstrike
+tailoring  62 kw  Application Security Engineer @ VGS
+tailoring  62 kw  Senior Threat Analyst @ Sophos
+tailoring  61 kw  Manager, Threat Intelligence @ PDI Technologies
+tailoring  61 kw  Principal Product Security Engineer, AI & Automation @ Dayforce
+tailoring  60 kw  Detection Engineer II @ Instacart
+tailoring  60 kw  Application Security Engineer II @ Thumbtack
+tailoring  60 kw  Staff Cloud Security Engineer @ Jane
+done: 155 jobs listed, 70 new, 25 tailored, 0 prep, 0 requests
+== cybersecurity-analyst finished in 380s (exit 0)
+cross-profile: 2 profiles, 447 companies, 9 found in more than one profile, 1 companies applied to before
