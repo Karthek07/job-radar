@@ -1,25 +1,25 @@
 {
  "method": "claude",
- "headline": "SOC Level 2 Cybersecurity Analyst | Incident Response, Threat Hunting & Detection | Sentinel, CrowdStrike, Defender",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on Level 2 incident investigation, containment, and threat hunting across endpoint, network, and cloud environments. Skilled with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Defender XDR, mapping detections to MITRE ATT&CK. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning correlation rules to cut false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "SOC Level 2 Cybersecurity Analyst | Incident Response, Threat Hunting & MITRE ATT&CK Detection",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on Level 2 incident investigation, containment, and threat hunting. Correlates endpoint, identity, email, cloud, and network logs across Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender to build timelines and determine scope. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning correlation rules and cutting false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
-  "SOC Level 2/Level 3",
   "Incident Response",
+  "Advanced Security Investigations",
   "Threat Hunting",
   "MITRE ATT&CK",
   "Microsoft Sentinel",
   "Splunk Enterprise Security",
   "CrowdStrike Falcon",
-  "Microsoft Defender XDR",
   "Microsoft Defender for Endpoint",
-  "Security Event Correlation",
   "Log Analysis",
   "Cyber Threat Intelligence",
-  "SIEM Rule Tuning",
   "Endpoint Containment",
   "TCP/IP",
   "DNS",
+  "Firewalls",
   "Active Directory",
+  "SIEM Rule Tuning",
+  "Security Playbook Development",
   "ServiceNow"
  ],
  "experience": [
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Correlated endpoint, identity, email, cloud, and network logs to build incident timelines, determine scope, and recommend remediation.",
+    "Correlated endpoint, identity, email, cloud, and network logs to build investigation timelines, identify threats, determine incident scope, and recommend remediation.",
     "Executed incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
-    "Managed the incident lifecycle across multiple security investigations, prioritizing and categorizing incidents based on severity, business impact, and SLA requirements.",
-    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+    "Managed the incident lifecycle across multiple security investigations, prioritizing by severity, business impact, and SLA requirements.",
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation."
    ]
   },
   {
@@ -41,16 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
     "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, provide feedback for detection rule tuning, reduce false positives, and document investigations and remediation activities using ServiceNow."
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear OLG Hiring Team,\n\nI am writing to apply for the Senior Cybersecurity Specialist - SOC Level 2 contract role. I am based in North York, Ontario, and have more than five years of experience in SOC and Blue Team operations, currently as a Cybersecurity Analyst at CI Financial and previously as a SOC Analyst at Infosys.\n\nThe responsibilities you describe match my daily work: investigating escalated alerts, correlating data across SIEM, EDR, identity, and network logs to build timelines, and carrying out containment steps such as host isolation, account disabling, and access restrictions. I work hands-on with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender, and I map detections and hunts to MITRE ATT&CK. I have also tuned correlation rules to reduce false positives and used SOAR automation to reduce incident response time by approximately 40%.\n\nI document investigations, root cause analysis, and remediation in ServiceNow, and I communicate findings clearly to technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+, and GCIH certifications, and a Bachelor of Computer Applications.\n\nI would welcome the chance to contribute to OLG's SOC and to discuss how my experience fits your team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: hands-on L2 SOC work with Sentinel, CrowdStrike, Defender, containment, and GCIH certification. Biggest gaps: no stated work authorization in your data, no Trend Vision One/NDR experience listed, and the AGCO gaming registration is required after offer.",
+ "cover_letter": "Dear OLG Hiring Team,\n\nI am applying for the Senior Cybersecurity Specialist - SOC Level 2 contract role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I currently work as a Level 2 SOC Analyst at CI Financial.\n\nYour posting emphasizes correlating data across SIEM, EDR, and network sources to build timelines, executing containment, and managing the incident lifecycle. That is the core of my daily work. I investigate escalated incidents using Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender. I contain threats through endpoint isolation, account disabling, and session revocation, and I document findings and root cause in ServiceNow.\n\nI also contribute to detection improvement. I have tuned correlation rules to reduce false positives, written KQL and SPL hunting queries mapped to MITRE ATT&CK, and helped reduce incident response time by approximately 40% through SOAR automation and playbook improvements. I hold SC-200, CompTIA CySA+, and GCIH certifications, and I am comfortable writing clear reports for technical and non-technical stakeholders.\n\nI would welcome the chance to bring this experience to OLG's SOC team. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on L2 SOC work with Defender, CrowdStrike, and SIEM correlation, plus GCIH and SC-200 certifications. Biggest gaps: no Trend Vision One, NDR, or ITIL experience in your data, and the posting's application deadline (Nov 30, 2026) has already passed, so confirm the role is still open before applying.",
  "keywords_matched": [
   "incident response",
   "threat detection",

@@ -1,12 +1,11 @@
 {
  "method": "claude",
- "headline": "Senior SOC Analyst | Threat Detection, Incident Response & Threat Hunting | Sentinel, Splunk, CrowdStrike",
- "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, performing Level 2 incident investigation, threat detection, threat hunting, and incident response across enterprise and customer environments. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, using KQL and SPL to investigate threats and tune detections. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "Senior SOC Analyst | Sentinel, Defender XDR, Splunk ES & CrowdStrike | Threat Hunting & IR",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, delivering Level 2 incident investigation, threat detection, threat hunting, and incident response for enterprise and customer environments. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved alert accuracy by tuning Sentinel and Splunk correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Incident Response",
   "Threat Hunting",
   "Threat Detection",
-  "Advanced Security Investigations",
   "Microsoft Sentinel",
   "Splunk Enterprise Security",
   "CrowdStrike Falcon",
@@ -15,12 +14,13 @@
   "SPL",
   "MITRE ATT&CK",
   "Splunk SOAR",
-  "SIEM Rule Tuning",
   "Detection Engineering",
-  "Incident Escalation",
-  "Endpoint Investigation",
-  "Cyber Threat Intelligence",
-  "ServiceNow"
+  "SIEM Rule Tuning",
+  "Advanced Security Investigations",
+  "Python",
+  "Microsoft Azure",
+  "ServiceNow",
+  "Customer-Facing Security Analysis"
  ],
  "experience": [
   {
@@ -31,7 +31,7 @@
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
     "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
     "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
     "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
@@ -41,16 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Long View Systems hiring team,\n\nI am writing to express my interest in the Senior SOC Analyst future opportunity at Long View Systems. I am a Cybersecurity Analyst based in North York, Ontario, with over five years of experience in SOC and Blue Team operations, including Level 2 incident investigation, threat detection, threat hunting, and incident response.\n\nIn my current role at CI Financial, I investigate and respond to complex security incidents across enterprise and customer environments using Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon. I write KQL and SPL queries, tune analytics rules, and support junior analysts with investigations and escalations. At Infosys, I handled Level 2 incidents, conducted proactive threat hunting aligned to MITRE ATT&CK, and used Splunk SOAR, Python, and PowerShell to automate response workflows, which helped reduce incident response time by approximately 40%.\n\nI am comfortable working directly with customers and cross-functional teams, documenting findings in ServiceNow, and communicating recommendations clearly. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can contribute to Long View's security operations team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: Level 2 SOC experience with Sentinel, Splunk ES, and CrowdStrike plus customer-facing incident work and automation. Biggest gap: the posting text was truncated, so specific requirements are unknown, and work authorization for Canada isn't in the master data and Calgary relocation is not addressed (he is based in North York).",
+ "cover_letter": "Dear Long View Systems Hiring Team,\n\nI am writing to express my interest in the Senior SOC Analyst future opportunity at Long View Systems. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of experience in SOC and Blue Team operations, including Level 2 incident investigation, threat detection, threat hunting, and incident response across enterprise and customer environments.\n\nI work daily with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, writing KQL and SPL queries to hunt threats and tune detections. By improving SOAR automation and investigation workflows, I helped reduce incident response time by approximately 40%. I am comfortable working directly with customers and internal teams to coordinate escalations and remediation, documenting findings in ServiceNow, and supporting junior analysts with investigations and escalation procedures.\n\nI hold the SC-200, CompTIA CySA+, and GCIH certifications, and I would welcome the chance to bring my hands-on experience to Long View's security services team and clients. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your Level 2 SOC experience with Sentinel, Defender XDR, Splunk ES, and CrowdStrike, plus customer-facing work and SC-200/GCIH certs. Biggest gap: the posting excerpt was truncated, so specific requirements (e.g., managed-services/MSSP experience, work authorization) are unconfirmed and none is stated in your data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

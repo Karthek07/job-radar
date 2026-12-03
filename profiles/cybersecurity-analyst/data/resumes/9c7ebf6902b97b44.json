@@ -1,26 +1,26 @@
 {
  "method": "claude",
- "headline": "SOC Analyst | Alert Triage, Incident Response & SIEM (Sentinel, Splunk ES) | Python & PowerShell",
- "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, triaging and investigating security alerts, escalating threats, and coordinating incident response and remediation. Hands-on with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender XDR, including SIEM rule tuning to reduce false positives. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Python, PowerShell, and REST APIs. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "SOC Analyst | Incident Response, SIEM Monitoring & Alert Triage | Splunk, Sentinel, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience in security alert monitoring, triage, incident response, and escalation. Hands-on with Splunk Enterprise Security, Microsoft Sentinel, and CrowdStrike Falcon, including tuning correlation rules to reduce false positives and improve alert accuracy. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, using Python and PowerShell scripting. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Incident Triage",
   "Incident Response",
-  "Incident Escalation",
   "Security Monitoring",
+  "Incident Escalation",
   "Splunk Enterprise Security",
   "Microsoft Sentinel",
-  "SIEM Rule Tuning",
   "Log Analysis",
+  "SIEM Rule Tuning",
+  "CrowdStrike Falcon",
   "Endpoint Investigation",
   "Malware Analysis",
   "Python",
   "PowerShell",
-  "CrowdStrike Falcon",
-  "Microsoft Defender XDR",
-  "Threat Hunting",
+  "Threat Detection",
   "Incident Documentation",
-  "Root Cause Analysis",
-  "Security Tool Health Checks"
+  "Security Tool Health Checks",
+  "MITRE ATT&CK",
+  "Workflow Automation"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow, and tracked remediation through escalation as appropriate.",
-    "Supported incident response and containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
-    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
-    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
    ]
   },
   {
@@ -49,8 +49,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Dear Paymentus Hiring Team,\n\nI am excited to apply for the SOC Analyst role at Paymentus. I am based in North York, Ontario, close to your Richmond Hill office, and I bring more than five years of hands-on SOC and Blue Team experience.\n\nYour posting emphasizes alert triage, incident response, and workflow improvement, which is the core of my work. At CI Financial and previously at Infosys, I have reviewed and triaged security alerts, investigated compromised accounts, malware, and unauthorized access, supported containment such as account disabling and session revocation, and documented findings and remediation in ServiceNow. I work daily with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender XDR, and I have tuned SIEM rules to cut false positives.\n\nI also use Python, PowerShell, and REST APIs to automate enrichment and response, and my SOAR automation and streamlined workflows reduced incident response time by approximately 40%. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to bring this experience to your security team and to keep improving your processes and procedures. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: hands-on alert triage, incident response, SIEM work, and Python/PowerShell scripting, well above the 1-year requirement. Biggest gap: no CISSP and no explicitly listed digital forensics or security appliance installation/upgrade experience; work authorization is not in the master data, so it was not stated.",
+ "cover_letter": "Dear Paymentus Hiring Team,\n\nI am writing to apply for the SOC Analyst position in Richmond Hill. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I would welcome the chance to support Paymentus' day-to-day threat monitoring and analysis.\n\nIn my current role at CI Financial and previously at Infosys, I have triaged and investigated security alerts, determined scope, coordinated remediation, and escalated incidents when needed. I have investigated compromised accounts and unauthorized access, and supported containment through endpoint isolation, account disabling, password resets, and session revocation. I work daily with Splunk Enterprise Security, Microsoft Sentinel, and CrowdStrike Falcon, and I have tuned correlation rules to reduce false positives.\n\nI also use Python, PowerShell, and REST APIs to automate enrichment and response workflows; SOAR automation and streamlined workflows helped reduce incident response time by approximately 40%. I document investigations and root cause analysis in ServiceNow and have performed security tool health checks. I hold SC-200, CompTIA CySA+, and GCIH certifications, along with a Bachelor of Computer Applications.\n\nThank you for your consideration. I would be glad to discuss how I can contribute to your security team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on alert triage, incident response, SIEM work, and Python/PowerShell scripting, all well beyond the 1-year requirement. Biggest gaps: no CISSP and no explicitly listed digital forensics experience or security appliance installation/upgrade work; work authorization isn't in your data, so it was not stated.",
  "keywords_matched": [
   "incident response",
   "python",

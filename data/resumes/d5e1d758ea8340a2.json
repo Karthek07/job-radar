@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Management, Automation & Cross-Functional Delivery | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations against severity, business impact and SLA requirements. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced collaborating with internal teams, IT and customers, documenting work in ServiceNow, and communicating findings to technical and non-technical stakeholders. Improved SOC efficiency through playbooks, automated workflows and optimized monitoring processes.",
+ "skills": [
+  "Incident Triage",
+  "Incident Escalation",
+  "Incident Documentation",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Customer-Facing Security Analysis",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Security Recommendations",
+  "Security Policy Reviews",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Security Tool Health Checks"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Airbus Atlantique Canada Inc. hiring team,\n\nI am writing to express my interest in the Project Manager Agile IT position. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am keen to bring my delivery, coordination and process-improvement skills to your tools and processes team.\n\nIn my current role at CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I collaborate with internal teams and customers to coordinate escalations and remediation, and I communicate findings and recommendations to both technical and non-technical stakeholders. At Infosys, I worked with SOC, network, cloud and IAM teams and documented work in ServiceNow. I also helped reduce incident response time by approximately 40% through SOAR automation and streamlined workflows.\n\nI am aware my background is in cybersecurity rather than formal project management, and I would value the chance to apply my structured, cross-functional approach to digital projects. I would welcome the opportunity to discuss how I can contribute to Airbus Atlantique Canada.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his cross-team coordination, SLA-driven prioritization, stakeholder communication and the roughly 40% response-time improvement through workflow automation. The biggest gap is no formal project management experience (RACI, budgets, user training, Agile delivery) and no PM-related degree; his degree is a BCA, and the posting's French/Quebec context and work authorization are unad",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

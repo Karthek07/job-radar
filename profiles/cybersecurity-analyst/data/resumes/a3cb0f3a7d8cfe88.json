@@ -1,7 +1,7 @@
 {
  "method": "claude",
  "headline": "Cybersecurity Analyst | SOC Level 2 | Incident Response, Threat Hunting & Playbook Development",
- "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience leading Level 2 incident investigations, containment, and root cause analysis across enterprise environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved SOC efficiency through incident response playbooks and automated workflows. Experienced supporting junior analysts and collaborating with cross-functional teams, using Microsoft Sentinel, Splunk ES, and CrowdStrike Falcon. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience leading Level 2 incident investigations, containment, and root cause analysis across enterprise environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved SOC efficiency through incident response playbooks and automated workflows. Experienced in supporting junior analysts, coordinating escalations, and documenting findings for technical and non-technical stakeholders. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Incident Response",
   "Advanced Security Investigations",
@@ -11,16 +11,15 @@
   "Root Cause Analysis",
   "Threat Hunting",
   "MITRE ATT&CK",
-  "Microsoft Sentinel",
   "Splunk Enterprise Security",
+  "Microsoft Sentinel",
   "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
   "Splunk SOAR",
   "Endpoint Containment",
   "NIST Incident Response",
-  "NIST CSF",
-  "Detection Engineering",
-  "Malware Analysis",
-  "Technical Incident Reporting"
+  "Technical Incident Reporting",
+  "Security Policy Reviews"
  ],
  "experience": [
   {
@@ -43,14 +42,14 @@
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear TD Hiring Team,\n\nI am applying for the Lead Cybersecurity Incident Response Analyst (SOC) role. I am based in North York, Ontario, and I bring more than five years of SOC and Blue Team experience focused on Level 2 incident investigation, containment, and response.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated compromised accounts, malware, credential theft, and unauthorized access across enterprise environments, using Microsoft Sentinel, Splunk Enterprise Security, and CrowdStrike Falcon. I have coordinated containment through endpoint isolation, account disabling, and session revocation, and documented root cause analysis and remediation in ServiceNow.\n\nYour emphasis on mentoring and playbooks matches my experience. I support junior SOC analysts with investigations and escalation procedures, and I have improved SOC operations through playbook updates and automation. SOAR automation and streamlined workflows helped reduce incident response time by approximately 40%.\n\nI hold the SC-200, CompTIA CySA+, and GCIH certifications. I would welcome the chance to discuss how I can help guide TD's incident response efforts and strengthen enterprise threat defense.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: hands-on Level 2 incident response, playbook and automation work, and mentoring of junior analysts, plus the GCIH certification. Biggest gap: no stated forensics experience, formal lead title, or regulatory compliance/governance ownership, and work authorization is not in your data, so it was left out of the letter.",
+ "cover_letter": "Dear TD Hiring Team,\n\nI am writing to apply for the Lead Cybersecurity Incident Response Analyst (SOC) role. Based in North York, Ontario, I bring more than five years of SOC and Blue Team experience, with a focus on Level 2 incident investigation, containment, and response.\n\nIn my current role at CI Financial, I investigate complex incidents across endpoint, identity, email, and cloud sources, support junior SOC analysts with investigations and escalation procedures, and communicate findings to technical and non-technical stakeholders. Previously at Infosys, I managed Level 2 incidents end to end, from triage through containment, remediation, and root cause analysis.\n\nI am drawn to this role's emphasis on mentoring and playbook development. I have improved SOC operations through playbook updates, alert tuning, and automation, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. I work daily with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Defender XDR, and I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can help guide TD's response efforts and strengthen enterprise threat defense.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on Level 2 incident response, playbook and SOAR work, and mentoring of junior analysts. Biggest gap is no explicit forensics or regulatory compliance/governance leadership experience, and no formal team lead title; work authorization isn't in your data, so it was left out of the cover letter.",
  "keywords_matched": [
   "incident response"
  ],

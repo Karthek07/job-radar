@@ -1,14 +1,14 @@
 {
  "method": "claude",
- "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Hunting, Incident Response & Detection Tuning (SIEM, EDR, SOAR)",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 investigations, containment and remediation across enterprise and customer environments. Hands-on with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon and Defender XDR, using KQL and SPL for threat hunting and detection tuning mapped to MITRE ATT&CK. Reduced incident response time by approximately 40% through SOAR automation and improved alert accuracy by tuning correlation rules to cut false positives. Experienced supporting junior analysts and communicating findings to customers and stakeholders. Holds SC-200, CySA+ and GCIH.",
+ "headline": "L3-Ready SOC Analyst | SIEM, EDR & SOAR | Threat Hunting, Incident Response & Detection Tuning",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, handling Level 2 escalations, advanced incident investigation, containment and remediation across enterprise and customer environments. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, using KQL and SPL for threat hunting and detection tuning that reduced false positives. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Incident Response",
   "Threat Hunting",
   "Detection Engineering",
   "SIEM Rule Tuning",
-  "Microsoft Sentinel",
   "Splunk Enterprise Security",
+  "Microsoft Sentinel",
   "CrowdStrike Falcon",
   "Microsoft Defender XDR",
   "KQL",
@@ -17,10 +17,10 @@
   "Splunk SOAR",
   "Malware Analysis",
   "Network Traffic Analysis",
-  "Security Event Correlation",
-  "Endpoint Containment",
-  "Root Cause Analysis",
-  "Python"
+  "Advanced Security Investigations",
+  "Security Playbook Development",
+  "DNS",
+  "Endpoint Containment"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures, providing guidance on complex cases.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
     "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
-    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation."
    ]
   },
   {
@@ -50,7 +50,7 @@
  ],
  "projects": [],
  "cover_letter": "Hello Integrity360 hiring team,\n\nI'm applying for the L3 SOC Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Integrity360.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
- "fit_notes": "Strongest match: hands-on SIEM/EDR/SOAR work with KQL/SPL, detection tuning and incident response, backed by GCIH and SC-200. Biggest gaps: no stated L3 title, DLP, packet capture analysis or Sigma experience, and no work authorization listed in the data (confirm Canadian status and Calgary relocation).",
+ "fit_notes": "Strongest match is hands-on Sentinel/Splunk/CrowdStrike investigation, detection tuning and SOAR automation with GCIH/SC-200. Biggest gaps are no listed DLP, NIDS tooling, Sigma, or packet capture analysis experience, plus no formal L3 title; work authorization for Canada isn't in the data, so it was not stated.",
  "keywords_matched": [
   "security monitoring",
   "incident response",

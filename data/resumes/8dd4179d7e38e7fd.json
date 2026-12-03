@@ -1,0 +1,54 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, managing multiple investigations at once while prioritizing by severity, business impact, and SLA requirements. Experienced coordinating escalations and remediation with internal teams and customers, documenting findings in ServiceNow, and reporting to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Looking to bring strong coordination, documentation, and communication skills to a project coordinator role.",
+ "skills": [
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "ServiceNow",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Recommendations",
+  "Root Cause Analysis",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Vulnerability Management"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing work based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Englobe Corp. hiring team,\n\nI am writing to express my interest in the Construction Project Coordinator position in Moncton, NB. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of experience in SOC and Blue Team operations, where coordination, documentation, and clear communication are central to the work.\n\nIn my current role at CI Financial and previously at Infosys, I have managed multiple investigations at once, prioritizing by severity, business impact, and SLA requirements. I have coordinated escalations and remediation with internal teams and customers, documented findings and timelines in ServiceNow, and prepared reports for both technical and non-technical stakeholders. I also helped reduce incident response time by approximately 40% through automation and streamlined workflows.\n\nI recognize that my background is in cybersecurity rather than construction, and I would be keen to learn the industry's processes, terminology, and project requirements. I bring strong organizational discipline, attention to detail, and a collaborative approach that I believe transfer well to coordinating project activities and teams.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can contribute to Englobe.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating multiple priorities, documenting work, and communicating with stakeholders and customers. The biggest gap is no construction, engineering, or project coordination experience, and the posting gives little detail, so this is a significant career pivot; work authorization and relocation to Moncton are also not stated in your data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

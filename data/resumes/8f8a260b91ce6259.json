@@ -1,0 +1,52 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Stakeholder Collaboration & Workflow Automation | SOC L2",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience coordinating complex work across internal teams, customers, and stakeholders from start to finish. Skilled at managing multiple priorities against SLA requirements, documenting work in ServiceNow, and communicating clearly with technical and non-technical audiences. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Seeking to apply strong coordination, process, and reporting skills to a project coordination role, though my background is in cybersecurity rather than sales operations.",
+ "skills": [
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Customer-Facing Security Analysis",
+  "Service Delivery Collaboration",
+  "Change Management",
+  "Release Management",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Workflow Automation",
+  "Automated Incident Response",
+  "Python",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple investigations and projects at once, prioritizing by severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate escalations, remediation, and improvements through to completion.",
+    "Prepared incident reports and communicated findings and recommendations to technical and non-technical stakeholders.",
+    "Documented findings, timelines, root cause analysis, and remediation actions in ServiceNow to keep work tracked and transparent."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex incidents across Windows, Linux, and cloud environments, coordinating triage, containment, and remediation with multiple teams.",
+    "Monitored and investigated security alerts across multiple platforms, escalating and tracking issues through resolution."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Schneider Electric Hiring Team,\n\nI am writing to apply for the Sales Execution Project Coordinator role on the Canadian Secure Power C&SP team. I am based in North York, Ontario, and I bring over five years of experience coordinating work across teams, customers, and stakeholders in fast-moving, SLA-driven environments.\n\nIn my current role as a Cybersecurity Analyst at CI Financial, and previously at Infosys, I managed multiple investigations at once, prioritizing by business impact and SLA requirements. I collaborated with internal teams and customers to coordinate escalations and remediation, documented every step in ServiceNow, and prepared reports for both technical and non-technical stakeholders. I also reduced incident response time by approximately 40% through workflow automation and streamlined processes.\n\nI recognize my background is in cybersecurity rather than sales operations or supply chain, and I would be building knowledge of order management, logistics, and invoicing processes. What I offer is strong organization, clear communication, process improvement, and follow-through across many stakeholders.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can support your sales team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cross-team coordination, SLA-driven prioritization, ServiceNow documentation, and stakeholder reporting. Biggest gap is no direct sales operations, order-to-delivery, logistics, or invoicing experience (and no SAP/ERP experience listed), so this is a significant career pivot.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

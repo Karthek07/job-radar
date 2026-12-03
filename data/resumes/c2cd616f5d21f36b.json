@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, SOAR Automation & Cross-Team Delivery | ServiceNow, Azure",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, experienced in managing multiple investigations against SLA requirements and coordinating remediation across internal teams and customers. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved SOC efficiency through playbooks, automated workflows, and optimized monitoring processes, with Azure and AWS cloud monitoring experience. Skilled in ServiceNow documentation, release and change management, and clear reporting of progress and risks to technical and non-technical stakeholders.",
+ "skills": [
+  "Release Management",
+  "Change Management",
+  "ServiceNow",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "Workflow Automation",
+  "Security Orchestration",
+  "Security Playbook Development",
+  "Microsoft Azure",
+  "AWS",
+  "Python",
+  "REST APIs",
+  "Security Tool Health Checks",
+  "Security Policy Reviews",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Prepared incident reports and communicated security findings, risks, and recommendations to technical and non-technical stakeholders.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear EllisDon Corporation Hiring Team,\n\nI am writing to apply for the Agile Software Program Manager role. I am based in North York, Ontario, and I bring more than five years of experience coordinating complex, time-sensitive work across technical teams in SOC and Blue Team operations. I am not a traditional program manager, so I want to be upfront about that, but several parts of my background overlap with what you describe.\n\nAt CI Financial, I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements, and I coordinate escalations and remediation with internal teams and customers. I document findings in ServiceNow and report progress and risks to technical and non-technical stakeholders. At Infosys, I used SOAR, Python, and REST APIs to automate workflows, and our streamlined processes reduced incident response time by approximately 40%.\n\nI have also worked with release and change management practices, and I have monitored Azure and AWS environments, which gives me a practical view of cloud usage and operational risk. I am eager to apply this delivery discipline, and an interest in improving workflows through automation, to your software engineering teams.\n\nThank you for your consideration. I would welcome the chance to talk.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience coordinating prioritized work against SLAs, stakeholder reporting, ServiceNow documentation, and workflow automation. The biggest gap is that you have no listed Scrum, Jira/Confluence administration, budget tracking, or quarterly planning experience, so this is a significant career pivot.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

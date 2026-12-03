@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Investigation Coordination & Stakeholder Reporting | SOC L2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, coordinating complex security incidents from triage through containment, remediation and root cause analysis. Experienced managing multiple concurrent investigations prioritized by severity, business impact and SLA requirements, and communicating findings to technical and non-technical stakeholders. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Skilled in documentation, playbooks and cross-functional collaboration to strengthen enterprise security posture.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Service Delivery Collaboration",
+  "Customer-Facing Security Analysis",
+  "NIST Incident Response",
+  "ISO 27001",
+  "Security Recommendations"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations concurrently, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Amicis Global hiring team,\n\nI am writing to express my interest in the Project Manager/Leader Senior position with your client OPS in Toronto. I am based in North York, Ontario, and the hybrid schedule of two days a week onsite works for me.\n\nMy background is in cybersecurity operations rather than formal project management, but much of my work involves the same disciplines: tracking multiple complex efforts at once, prioritizing by severity, business impact and SLA requirements, and keeping stakeholders informed. At CI Financial, I manage concurrent security investigations, coordinate escalations and remediation with internal teams and customers, and prepare incident reports for technical and non-technical audiences. At Infosys, I spent over four years coordinating incident response across SOC, network, cloud and IAM teams, documenting work in ServiceNow.\n\nI also helped reduce incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and I have experience with change and release management and incident playbooks.\n\nI would welcome the chance to discuss how my coordination, documentation and communication experience could support this project. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is incident coordination, prioritization, stakeholder reporting and documentation experience, plus change/release management exposure. The biggest gap is that he has no formal project management experience (schedules, budgets, PMP) and the master data does not state work authorization or an existing OPP-L2 clearance, which this role requires.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

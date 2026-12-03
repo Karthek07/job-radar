@@ -1,26 +1,26 @@
 {
  "method": "claude",
- "headline": "SOC Level 2 Analyst & Incident Responder | Threat Hunting, Splunk, CrowdStrike Falcon, Sentinel & SOAR",
- "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, leading Level 2 incident investigation, containment and response across enterprise and customer environments. Hands-on with Splunk Enterprise Security, IBM QRadar, Microsoft Sentinel, CrowdStrike Falcon and Defender XDR, with proactive threat hunting built on MITRE ATT&CK, KQL and SPL. Reduced incident response time by approximately 40% through SOAR automation and Python/PowerShell workflows, and improved detection accuracy by tuning correlation rules to reduce false positives. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Incident Response, Threat Hunting & Detection Engineering",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience leading Level 2 incident investigation, containment, and root cause analysis across enterprise environments. Hands-on with Splunk Enterprise Security, IBM QRadar, Microsoft Sentinel, CrowdStrike Falcon, and Defender XDR, with Python and PowerShell automation. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning correlation rules to cut false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Incident Response",
+  "Advanced Security Investigations",
   "Threat Hunting",
+  "Threat Detection",
   "Splunk Enterprise Security",
   "IBM QRadar",
   "Microsoft Sentinel",
   "CrowdStrike Falcon",
-  "Microsoft Defender XDR",
   "MITRE ATT&CK",
+  "Malware Analysis",
+  "SIEM Rule Tuning",
   "Python",
   "PowerShell",
-  "SIEM Rule Tuning",
-  "Malware Analysis",
   "Network Traffic Analysis",
   "IDS/IPS",
   "Firewalls",
-  "Splunk SOAR",
   "Security Playbook Development",
-  "NIST Incident Response"
+  "Root Cause Analysis"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
-    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation to contain threats.",
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation to support incident containment.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
     "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
-    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
@@ -49,8 +49,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Dear act digital Hiring Team,\n\nI am writing to apply for the L3 SOC Analyst / Incident Responder role in Montreal. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of SOC and Blue Team experience, currently working at Level 2 investigating and responding to complex incidents across enterprise and customer environments.\n\nThe posting's emphasis on incident response, threat hunting and detection improvement matches my background. I have investigated compromised accounts, malware, credential theft and unauthorized access using Splunk Enterprise Security, IBM QRadar, Microsoft Sentinel, CrowdStrike Falcon and Defender XDR, and I coordinate containment actions such as endpoint isolation, account disabling and session revocation. I hunt proactively with SPL, KQL and MITRE ATT&CK, and I have tuned correlation rules to reduce false positives.\n\nUsing SOAR, Python and PowerShell automation, I helped reduce incident response time by approximately 40%. I also document root cause analysis and remediation in ServiceNow, report to technical and non-technical stakeholders, and support junior analysts with investigations and escalations. I hold SC-200, CompTIA CySA+ and GCIH certifications.\n\nI would welcome the chance to discuss how I can contribute to your Cyber Defense practice and your clients.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: 5+ years of SOC work with Splunk, QRadar, CrowdStrike, Python/PowerShell automation and GCIH-backed incident response. Biggest gap: your titles are Level 2 rather than L3, and the master data shows limited deep forensics and NDR experience; work authorization for Quebec isn't stated in your data.",
+ "cover_letter": "Dear act digital hiring team,\n\nI am writing to apply for the L3 SOC Analyst / Incident Responder role in Montreal. I am a Cybersecurity Analyst based in North York, Ontario, with over five years of SOC and Blue Team experience, currently working Level 2 incident investigations at CI Financial and previously at Infosys.\n\nYour posting emphasizes incident response, threat hunting, and continuous improvement of detection. I have investigated compromised accounts, credential theft, malware infections, and potential data exfiltration, supporting containment through endpoint isolation, account disabling, and session revocation. I work daily with Splunk Enterprise Security, IBM QRadar, Microsoft Sentinel, CrowdStrike Falcon, and Defender XDR, and I hunt threats using SPL, KQL, and MITRE ATT&CK.\n\nI have also automated enrichment and response workflows with Python, PowerShell, and REST APIs, helping reduce incident response time by approximately 40%. I tune correlation rules to cut false positives, document root cause analysis, and support junior analysts with investigations and escalations. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can contribute to act digital's Cyber Defense work.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: 5+ years of SOC work with Splunk, QRadar, EDR, Python/PowerShell automation, and threat hunting, plus GCIH. Biggest gap: titles are L2 rather than L3, there is limited documented deep forensics or NDR experience, and work authorization for Quebec isn't stated in your data.",
  "keywords_matched": [
   "incident response",
   "threat detection",

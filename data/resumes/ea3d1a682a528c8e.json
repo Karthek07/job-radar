@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Coordination, Documentation & Cross-Team Collaboration | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, managing multiple investigations at once while prioritizing by severity, business impact and SLA requirements. Experienced coordinating escalations and remediation with internal teams and customers, documenting work in ServiceNow, and reporting to technical and non-technical stakeholders. Improved SOC efficiency through playbooks and automated workflows, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.",
+ "skills": [
+  "Incident Documentation",
+  "Remediation Coordination",
+  "Incident Escalation",
+  "Incident Triage",
+  "Technical Incident Reporting",
+  "Service Delivery Collaboration",
+  "ServiceNow",
+  "Change Management",
+  "Release Management",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "Customer-Facing Security Analysis",
+  "Root Cause Analysis",
+  "Security Recommendations",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Vulnerability Management",
+  "NIST CSF"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations at once, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Black & McDonald Limited Hiring Team,\n\nI am writing to apply for the Project Coordinator (Nuclear) position in Pickering. I am based in North York, Ontario, and I bring more than five years of experience in Security Operations Center work, where coordination, documentation and clear communication are central to the job.\n\nAt CI Financial I manage multiple investigations at once, prioritizing by severity, business impact and SLA requirements. I coordinate escalations and remediation with internal teams and customers, document findings and timelines in ServiceNow, and prepare reports for both technical and non-technical stakeholders. At Infosys, I worked with SOC, network, cloud and IAM teams to coordinate response and document remediation activities. I also reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n\nI am honest that my background is in cybersecurity rather than nuclear modification projects or construction project delivery. What I can offer is disciplined tracking of work, structured documentation, change and release management exposure, and comfort working across teams under deadlines. I would welcome the chance to learn your project environment and contribute to your Power Generation team.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your experience with multi-stream prioritization, stakeholder coordination, ServiceNow documentation and change/release management. The biggest gap is that you have no nuclear, construction or project coordination experience (scheduling, cost control, contractor management), so this is a significant career pivot and the posting likely requires that background.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

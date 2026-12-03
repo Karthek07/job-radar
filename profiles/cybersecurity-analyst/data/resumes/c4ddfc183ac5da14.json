@@ -1,0 +1,68 @@
+{
+ "method": "claude",
+ "headline": "SOC Analyst | SIEM Monitoring, Phishing & Malware Investigation, EDR Triage | Splunk, QRadar, Sentinel",
+ "summary": "SOC Analyst with 5+ years of experience in Security Operations Center and Blue Team operations, monitoring and triaging alerts in Splunk Enterprise Security, Microsoft Sentinel, and IBM QRadar. Experienced investigating phishing, malware, compromised accounts, and unauthorized access using EDR tools including CrowdStrike Falcon and Microsoft Defender, with log analysis across Windows, Linux, firewall, DNS, and proxy data mapped to MITRE ATT&CK. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Security Monitoring",
+  "Incident Triage",
+  "Incident Escalation",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "IBM QRadar",
+  "Log Analysis",
+  "CrowdStrike Falcon",
+  "Microsoft Defender for Endpoint",
+  "MITRE ATT&CK",
+  "IOC/IOA Analysis",
+  "TCP/IP",
+  "DNS",
+  "Firewalls",
+  "IDS/IPS",
+  "VPN",
+  "Windows Server",
+  "Linux"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Spait Infotech Hiring Team,\n\nI am writing to apply for the SOC Analyst position. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and your focus on SIEM monitoring, alert triage, and incident investigation closely matches my background.\n\nAt Infosys and now CI Financial, I have monitored and investigated alerts using Splunk Enterprise Security, Microsoft Sentinel, and IBM QRadar, and used CrowdStrike Falcon and Microsoft Defender for Endpoint for endpoint investigations and containment. I have investigated phishing, business email compromise, malware, compromised accounts, and unauthorized access, analyzing Windows, Linux, firewall, DNS, and proxy logs to identify IOCs and malicious network activity, with findings mapped to MITRE ATT&CK.\n\nI am comfortable escalating critical incidents, documenting investigations and root cause in ServiceNow, and writing clear incident reports for technical and non-technical audiences. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nThank you for your consideration. I would welcome the chance to discuss how I can support your security monitoring team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on SIEM (Splunk, QRadar, Sentinel), EDR, phishing/malware investigation and log analysis closely mirror the posting. Biggest gap: the role is entry-level L1 and he is L2-level, so overqualification may be a concern; DHCP, ransomware, and DDoS are not explicitly in his data, and work authorization isn't listed in his contact info.",
+ "keywords_matched": [
+  "security monitoring",
+  "incident response",
+  "mitre att&ck",
+  "microsoft sentinel",
+  "ibm qradar",
+  "log analysis",
+  "tcp/ip",
+  "dns",
+  "firewalls",
+  "vpn",
+  "linux"
+ ],
+ "keywords_missing": []
+}
