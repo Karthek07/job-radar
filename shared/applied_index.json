@@ -1,8 +1,20 @@
 {
- "updated": "2026-12-03T18:42:43+00:00",
+ "updated": "2026-12-03T19:01:22+00:00",
  "profiles": {
   "main": "Main",
   "cybersecurity-analyst": "Cybersecurity Analyst"
  },
- "companies": {}
+ "companies": {
+  "alphasense": [
+   {
+    "title": "Security Operations Analyst II",
+    "company": "AlphaSense",
+    "profile": "cybersecurity-analyst",
+    "date": "2026-12-03",
+    "status": "applied",
+    "job_id": "445473f54ee0089a",
+    "source": "app"
+   }
+  ]
+ }
 }
