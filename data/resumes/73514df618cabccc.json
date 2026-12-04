@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Security Operations Analyst | Splunk ES, CrowdStrike Falcon & SOAR Automation",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Security Engineer | Detection Engineering, SOAR Automation & Cloud Security | Sentinel, Splunk, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, building and tuning detections and automation that protect sensitive client data. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved alert accuracy by optimizing Microsoft Sentinel and Splunk correlation rules. Hands-on with Microsoft Azure and AWS security monitoring, Python, PowerShell and REST APIs, plus CrowdStrike Falcon and Defender XDR. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
  "skills": [
-  "SOC Level 2/Level 3",
+  "Detection Engineering",
+  "Microsoft Sentinel",
   "Splunk Enterprise Security",
   "CrowdStrike Falcon",
-  "TCP/IP",
-  "MITRE ATT&CK",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
   "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "HTTP/HTTPS",
-  "NIST Incident Response",
-  "Release Management"
+  "Incident Response",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Microsoft Azure",
+  "AWS",
+  "Cloud Security Monitoring",
+  "Automated Incident Response",
+  "SIEM Rule Tuning",
+  "KQL",
+  "SPL",
+  "Threat Hunting",
+  "Vulnerability Management"
  ],
  "experience": [
   {
@@ -29,9 +29,9 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
     "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility."
    ]
   },
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello TitanFile Inc. hiring team,\n\nI'm applying for the Security Engineer role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help TitanFile Inc..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear TitanFile Inc. hiring team,\n\nI am excited to apply for the Security Engineer role at TitanFile. Your mission of making secure client communication simple for teams handling sensitive litigation, insurance and regulatory data is the kind of work I want to protect. I am based in North York, Ontario, close to your Toronto team.\n\nI bring 5+ years in SOC and Blue Team operations, most recently as a Level 2 Cybersecurity Analyst at CI Financial and previously at Infosys. I have built and tuned Microsoft Sentinel analytics rules and Splunk correlation searches, which reduced false positives and improved alert accuracy. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%, using Python, PowerShell and REST APIs to automate enrichment, ticketing and response.\n\nI have also investigated cloud security alerts across Microsoft Azure and AWS, and used CrowdStrike Falcon and Defender XDR for endpoint detection and containment. I hold SC-200, CompTIA CySA+ and GCIH certifications.\n\nI would welcome the chance to discuss how my detection engineering and automation experience can strengthen TitanFile's security posture.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is detection engineering, SOAR automation with Python/REST APIs, and Azure/AWS alert investigation. Biggest gap is likely hands-on product or application security engineering (secure SDLC, code review, infrastructure hardening), which the master data doesn't show; work authorization is also not stated in your data, so it was left out of the letter.",
  "keywords_matched": [],
  "keywords_missing": []
 }

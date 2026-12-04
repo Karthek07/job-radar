@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Cybersecurity Incident Response Analyst | SOC L2 | Triage, Containment & Threat Detection",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, specializing in Level 2 incident investigation, triage, containment, and response across enterprise environments. Monitors and investigates alerts from SIEM, phishing, and endpoint platforms including Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Defender XDR. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
-  "Security Monitoring",
   "Incident Response",
   "Incident Triage",
-  "SOC Level 2/Level 3",
+  "Incident Escalation",
+  "Security Monitoring",
+  "Advanced Security Investigations",
+  "Threat Detection",
+  "Threat Hunting",
+  "Cyber Threat Intelligence",
   "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "TCP/IP",
-  "MITRE ATT&CK",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
   "Microsoft Sentinel",
+  "CrowdStrike Falcon",
   "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Policy Reviews",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "HTTP/HTTPS"
+  "Endpoint Containment",
+  "MITRE ATT&CK",
+  "NIST Incident Response",
+  "Root Cause Analysis",
+  "ServiceNow",
+  "Splunk SOAR"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Supported incident containment and recovery through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Managed multiple security investigations and incident triage, prioritizing incidents based on severity, business impact, and SLA requirements.",
     "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365.",
-    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
-    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation."
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
    ]
   },
   {
@@ -43,13 +43,14 @@
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
     "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello CYNET SYSTEMS hiring team,\n\nI'm applying for the Senior Cybersecurity Incident Response Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help CYNET SYSTEMS.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear CYNET SYSTEMS Hiring Team,\n\nI am applying for the Senior Cybersecurity Incident Response Analyst role. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of SOC and Blue Team experience, currently working as a Level 2 SOC Analyst at CI Financial and previously at Infosys.\n\nYour posting emphasizes continuous monitoring, alert triage, containment, and recovery. In my work I monitor and investigate alerts across Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Microsoft Defender XDR, including phishing and email threats using Proofpoint, Abnormal Security, and Defender for Office 365. I support containment through endpoint isolation, account disabling, password resets, and session revocation, and I document timelines, root cause analysis, and remediation in ServiceNow.\n\nI have also reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. I hold SC-200, CompTIA CySA+, and GCIH certifications, and I enjoy collaborating with cross-functional teams and supporting junior analysts.\n\nI would welcome the chance to discuss how I can support your global monitoring and response efforts.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on L2 incident triage, containment, and phishing investigation with SIEM/EDR tools plus GCIH. Biggest gaps: no DLP experience listed, no stated follow-the-sun experience, and work authorization for Canada is not in the data; the role is also Montréal-based while you are in North York, and the posting's hourly rate may be below your level.",
  "keywords_matched": [
   "security monitoring",
   "incident response",

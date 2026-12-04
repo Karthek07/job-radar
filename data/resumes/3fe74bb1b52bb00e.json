@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Detection & Response Analyst | Sentinel, Splunk ES, SOAR Automation, KQL/SPL Detection Engineering",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, incident response, and automation. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Builds KQL and SPL hunting queries mapped to MITRE ATT&CK and automates enrichment and ticketing with Python, PowerShell, and REST APIs. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
-  "Security Monitoring",
-  "Incident Response",
-  "Threat Detection",
   "Detection Engineering",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
   "MITRE ATT&CK",
+  "Incident Response",
+  "Splunk SOAR",
   "Python",
+  "PowerShell",
+  "REST APIs",
+  "Security Playbook Development",
   "Workflow Automation",
   "AWS",
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
   "CrowdStrike Falcon",
-  "TCP/IP",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF"
+  "Threat Hunting",
+  "Cyber Threat Intelligence"
  ],
  "experience": [
   {
@@ -30,9 +30,9 @@
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
     "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
-    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud."
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations."
    ]
   },
   {
@@ -42,14 +42,15 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Fullscript hiring team,\n\nI'm applying for the Staff Security Engineer, AI-Driven Detection & Response role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Fullscript.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Fullscript Hiring Team,\n\nI am writing to apply for the Staff Security Engineer, AI-Driven Detection & Response role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience centered on detection engineering, incident response, and automation.\n\nAt CI Financial and Infosys, I have created and tuned Microsoft Sentinel and Splunk detections, building KQL and SPL queries mapped to MITRE ATT&CK. Optimizing correlation rules reduced false positives and improved alert accuracy, and SOAR automation reduced incident response time by approximately 40%. I have automated enrichment, alerting, and ticket creation with Python, PowerShell, and REST APIs, which matches your goal of moving investigations from alert to resolution with minimal manual work.\n\nI have led Level 2 investigations from triage through containment and root cause analysis, investigated cloud alerts across Azure and AWS, maintained response playbooks, and supported junior analysts. I also communicate findings to technical and non-technical stakeholders. I hold GCIH, SC-200, and CompTIA CySA+ certifications.\n\nI have not yet worked directly on AI-specific threat detection or Terraform-managed controls, but I am eager to apply my detection and automation background to these areas. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on detection tuning, SOAR/Python automation with the ~40% response-time reduction, and the GCIH certification. Biggest gaps are the 8+ years requirement (he has 5+), Staff-level strategy ownership, and no documented experience with AI/LLM security workflows, Terraform detection-as-code, or Sigma.",
  "keywords_matched": [
   "security monitoring",
   "incident response",

@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Security Operations Analyst | Splunk ES, CrowdStrike Falcon & SOAR Automation",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Security Operations Analyst | IAM & Identity Threat Detection, Python/PowerShell/REST API Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, bringing hands-on experience in identity threat detection, security automation, and incident response relevant to securing privileged access platforms. Automated incident enrichment, ticketing, and response workflows with Python, PowerShell, REST APIs, and SOAR playbooks, reducing incident response time by approximately 40%. Investigated compromised accounts, credential theft, and unauthorized access across Azure, AWS, and Windows/Linux environments, and ran security tool health checks to improve reliability. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "TCP/IP",
-  "MITRE ATT&CK",
+  "Identity Threat Detection",
+  "IAM",
+  "Microsoft Entra ID",
+  "Conditional Access",
+  "Active Directory",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "Security Playbook Development",
+  "Microsoft Azure",
+  "AWS",
+  "Windows Server",
+  "Linux",
   "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "HTTP/HTTPS",
-  "NIST Incident Response",
-  "Release Management"
+  "Incident Response"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
-    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response."
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Supported incident containment through account disabling, password resets, session revocation, access restrictions, and endpoint isolation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments to support platform reliability."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Manulife hiring team,\n\nI'm applying for the Senior CyberArk Security Engineer role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Manulife.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Manulife Hiring Team,\n\nI am writing to apply for the Senior CyberArk Security Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and I am keen to move toward hands-on security engineering for privileged access.\n\nIn my work at CI Financial and Infosys, I have investigated compromised accounts, credential theft, suspicious sign-ins, and unauthorized access, and I have supported containment through account disabling, password resets, and session revocation. I have worked closely with IAM teams and across Azure, AWS, Windows, and Linux environments.\n\nAutomation is a core strength. I have used Python, PowerShell, REST APIs, and SOAR playbooks to automate enrichment, ticketing, and response workflows, and my automation and streamlined workflows helped reduce incident response time by approximately 40%. I have also performed security tool health checks and log source validation to improve reliability.\n\nI have not yet held a dedicated CyberArk engineering role, but my identity-focused investigations, automation experience, and certifications (SC-200, CompTIA CySA+, GCIH) give me a strong foundation, and I learn platforms quickly. I would welcome the chance to discuss how I can contribute to your PAM Engineering team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your Python/PowerShell/REST API automation and identity-compromise investigation experience with IAM teams. The biggest gap is that your master data shows no CyberArk or PAM platform engineering experience, so expect that to be the main screening concern.",
  "keywords_matched": [],
  "keywords_missing": []
 }

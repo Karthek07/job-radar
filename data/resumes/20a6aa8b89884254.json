@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Incident Response & Sentinel/Splunk/CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience protecting enterprise environments through security monitoring, threat detection, and incident response. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon to strengthen security posture and support the confidentiality, integrity, and availability of systems. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved alert accuracy by tuning correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Security Monitoring",
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Microsoft Defender for Endpoint",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "Vulnerability Management",
+  "NIST CSF",
+  "ISO 27001",
+  "Security Policy Reviews",
+  "Security Tool Health Checks",
+  "ServiceNow"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Halton Healthcare Hiring Team,\n\nI am writing to apply for the Cybersecurity Analyst position in Oakville. Based in North York, Ontario, I bring more than five years of SOC and Blue Team experience, and I am drawn to a role that protects the confidentiality, integrity, and availability of the systems clinicians and patients rely on.\n\nIn my current role at CI Financial, I work as a Level 2 SOC Analyst using Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon to monitor, investigate, and contain incidents. I also perform security tool health checks, log source validation, EDR coverage reviews, and security policy assessments, which align with the planning, implementation, and support of security technologies described in your posting. At Infosys, I used SOAR automation and streamlined investigation workflows to reduce incident response time by approximately 40%, and I tuned correlation rules to cut false positives.\n\nI document findings in ServiceNow and communicate recommendations clearly to technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can support Halton Healthcare's cybersecurity program.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on SOC Level 2 work with Sentinel, Defender, Splunk, and CrowdStrike plus tool health checks and policy reviews. Biggest gap is likely program-level work such as cybersecurity program development, healthcare experience, and possibly leadership of the program, none of which are in your data; also work authorization isn't listed, so it was not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Threat Hunting, Detection Engineering & Python/REST API Security Automation",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, bringing an attacker-aware view of threats from investigating compromised accounts, malware, credential theft, and lateral movement. Developed KQL and SPL queries for threat hunting mapped to MITRE ATT&CK, and tuned Microsoft Sentinel and Splunk correlation rules to reduce false positives. Reduced incident response time by approximately 40% through SOAR automation using Python, PowerShell, and REST APIs. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Threat Hunting",
+  "Detection Engineering",
+  "MITRE ATT&CK",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "Malware Analysis",
+  "Cloud Security Monitoring",
+  "Microsoft Azure",
+  "AWS",
+  "Incident Response",
+  "Workflow Automation",
+  "Identity Threat Detection",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Jobgether hiring team,\n\nI am writing to apply for the Product and Offensive Security Engineer role. I am based in North York, Ontario, Canada, and I am excited by the chance to help build and scale a security practice within a technology-driven financial services environment.\n\nI have 5+ years of experience in SOC and Blue Team operations, most recently as a Cybersecurity Analyst at CI Financial and previously at Infosys. My work has centered on understanding how attackers operate: I have investigated compromised accounts, credential theft, malware, lateral movement, and potential data exfiltration, and run proactive threat hunts using KQL, SPL, and MITRE ATT&CK.\n\nI also bring automation experience that fits your interest in AI and engineering-driven security. Using Python, PowerShell, REST APIs, and SOAR playbooks, I automated incident enrichment and response workflows, and my team reduced incident response time by approximately 40%. I have investigated cloud security alerts across Azure and AWS, and I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the opportunity to bring my detection and investigation background to your offensive and product security work. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the attacker-behavior investigation, threat hunting, and Python/REST API automation experience plus cloud alert work. Biggest gap is hands-on offensive security (pentesting, red teaming), application security, and AI engineering, none of which appear in the master data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
