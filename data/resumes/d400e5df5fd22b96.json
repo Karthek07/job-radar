@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Detection Engineer | SIEM Detection Engineering, Threat Hunting & CrowdStrike Falcon | KQL, SPL, Python",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on building high-fidelity detections and intelligence-driven threat hunting. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives, and developed KQL and SPL queries to identify suspicious activity and emerging threats. Hands-on with CrowdStrike Falcon, Sentinel, Splunk ES, QRadar and LogRhythm, with Python, PowerShell and REST API automation that helped reduce incident response time by approximately 40%. Holds GCIH, SC-200 and CompTIA CySA+.",
  "skills": [
-  "Threat Hunting",
   "Detection Engineering",
-  "LogRhythm",
-  "SPL",
-  "Python",
-  "Workflow Automation",
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "TCP/IP",
+  "Threat Hunting",
+  "Cyber Threat Intelligence",
   "MITRE ATT&CK",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
   "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Policy Reviews"
+  "Splunk Enterprise Security",
+  "IBM QRadar",
+  "LogRhythm",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Log Analysis",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "CrowdStrike Falcon",
+  "Security Event Correlation",
+  "Security Playbook Development"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
     "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK."
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK to inform detections.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Collaborated with SOC, network, cloud, and IAM teams to improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Crowdstrike hiring team,\n\nI'm applying for the Detection Engineer, Falcon Complete (Remote, CAN) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Crowdstrike.\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear CrowdStrike Hiring Team,\n\nI am writing to apply for the Detection Engineer role on the Falcon Complete team. I am based in North York, Ontario, Canada. I bring 5+ years of SOC and Blue Team experience, with a growing focus on detection engineering and intelligence-driven threat hunting.\n\nIn my current role at CI Financial, I create and tune Microsoft Sentinel analytics rules and hunting queries, review log ingestion and detection rules to close monitoring gaps, and use CrowdStrike Falcon for endpoint investigations and threat hunting. At Infosys, I developed SPL and KQL hunts mapped to MITRE ATT&CK and worked with SOC, network, cloud and IAM teams to tune detections and reduce false positives. I have also automated enrichment and response workflows with Python, PowerShell and REST APIs, and SOAR automation helped reduce incident response time by approximately 40%.\n\nI hold GCIH, SC-200 and CompTIA CySA+ certifications, and I have worked across Sentinel, Splunk ES, QRadar and LogRhythm. I enjoy analyzing large datasets, turning threat intelligence into actionable detections, and documenting processes so others can operate efficiently.\n\nI would welcome the chance to contribute to the Falcon Complete mission and to discuss how my background fits your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: SIEM detection tuning and threat hunting experience across Sentinel, Splunk and CrowdStrike, plus Python scripting and the GCIH certification. Biggest gap: no documented experience with CrowdStrike NG-SIEM (LogScale) query language, detections-as-code/CI/CD, or LLM-assisted tooling, and work authorization for Canada is not stated in the data.",
  "keywords_matched": [
   "threat hunting",
   "detection engineering",
