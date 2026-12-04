@@ -1,26 +1,26 @@
 {
  "method": "claude",
- "headline": "Cybersecurity Analyst | SIEM: Splunk ES & Microsoft Sentinel | KQL, SPL, Detection Engineering | SC-200",
- "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience on enterprise SIEM platforms, including Microsoft Sentinel and Splunk Enterprise Security. Improved threat detection by optimizing Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy, and built KQL and SPL queries, dashboards and workbooks. Experienced reviewing Sentinel data connectors and log ingestion to close monitoring gaps, and documenting and communicating findings to technical and non-technical stakeholders. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "Cybersecurity Engineer | SIEM, Microsoft Sentinel & Splunk ES | KQL/SPL Detection Engineering & SOAR",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, specializing in SIEM monitoring, detection engineering, and incident response. Hands-on with Microsoft Sentinel, Splunk Enterprise Security, and IBM QRadar, optimizing correlation rules to reduce false positives and improve alert accuracy. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Microsoft Sentinel",
   "Splunk Enterprise Security",
+  "IBM QRadar",
+  "LogRhythm",
   "KQL",
   "SPL",
-  "Log Analysis",
-  "Security Event Correlation",
   "SIEM Rule Tuning",
-  "Security Dashboards",
+  "Security Event Correlation",
+  "Log Analysis",
   "Detection Engineering",
-  "Security Tool Health Checks",
-  "IBM QRadar",
+  "Security Dashboards",
   "Splunk SOAR",
   "Python",
+  "PowerShell",
   "REST APIs",
-  "Microsoft Azure",
-  "AWS",
-  "Incident Documentation",
-  "Technical Incident Reporting"
+  "Threat Hunting",
+  "MITRE ATT&CK",
+  "Incident Response"
  ],
  "experience": [
   {
@@ -30,9 +30,9 @@
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
     "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
-    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
     "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
-    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
    ]
   },
   {
@@ -44,15 +44,13 @@
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
     "Collaborated with SOC, network, cloud, and IAM teams to improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear GTT, LLC Hiring Team,\n\nI am writing to apply for the Cybersecurity Engineer - SIEM contract role in Toronto. I am based in North York, Ontario, and bring 5+ years of SOC and Blue Team experience working hands-on with Microsoft Sentinel and Splunk Enterprise Security, the platforms at the center of this position.\n\nAt CI Financial, I review Sentinel data connectors, log ingestion, and detection rules to find monitoring gaps, and I perform security tool health checks and log source validation. I also create and tune Sentinel analytics rules, workbooks, watchlists, and dashboards. Previously at Infosys, I used Splunk ES to build SPL queries, correlation searches, and dashboards, and I optimized Sentinel and Splunk correlation rules to reduce false positives and improve alert accuracy.\n\nI hold the Microsoft SC-200 certification, along with CompTIA CySA+ and GCIH. I communicate findings clearly in writing and verbally to both technical and non-technical stakeholders, and I enjoy collaborating with teams to turn security requirements into useful detections and reports.\n\nI would welcome the chance to discuss how I can support your SIEM platforms. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: 5+ years of hands-on Sentinel and Splunk ES work plus SC-200, covering the certification and dashboard requirements. Biggest gap: no stated experience with Google SecOps, Cribl, SIEM platform administration/upgrades, or banking-sector work beyond CI Financial's role, and the resume shows analyst rather than engineering/admin titles.",
- "keywords_matched": [
-  "microsoft sentinel"
- ],
+ "cover_letter": "Dear GTT, LLC Hiring Team,\n\nI am writing to apply for the Cybersecurity Engineer - SIEM role in Toronto. I am based in North York, Ontario, and the hybrid schedule suits me well.\n\nWith 5+ years in SOC and Blue Team operations, I have worked hands-on with Microsoft Sentinel, Splunk Enterprise Security, and IBM QRadar. At CI Financial, I create and tune Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards, and I review data connectors and log ingestion to close monitoring gaps. At Infosys, I developed SPL queries, correlation searches, and dashboards in Splunk ES, and worked with SOC, network, cloud, and IAM teams to reduce false positives.\n\nI also focus on automation: using SOAR, Python, PowerShell, and REST APIs, I helped reduce incident response time by approximately 40% through automated workflows and streamlined investigations. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to bring my SIEM engineering and detection tuning experience to your team and to discuss the contract further.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on SIEM engineering across Sentinel, Splunk ES, and QRadar with rule tuning and log ingestion work. Biggest gap is that the posting text was truncated, so unlisted requirements (work authorization, specific platforms) are unverified, and the master data does not state work authorization.",
+ "keywords_matched": [],
  "keywords_missing": []
 }

@@ -1,10 +1,10 @@
 {
  "method": "claude",
- "headline": "Cybersecurity Analyst | Threat Hunting, Incident Response & Detection Engineering | Blue Team Perspective",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating phishing, malware, compromised accounts, and unauthorized access across endpoint, identity, email, and cloud environments. Understands how attackers operate through MITRE ATT&CK-driven threat hunting, KQL and SPL query development, and detection engineering in Microsoft Sentinel and Splunk. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "Cybersecurity Analyst | Threat Hunting, Detection Engineering & Incident Response | Blue Team to Offensive",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating phishing, malware, credential theft, and compromised accounts across Windows, Linux, Azure, and AWS environments. Experienced in adversary-focused work: MITRE ATT&CK-driven threat hunting, lateral movement detection, and building KQL and SPL queries to surface suspicious activity. Reduced incident response time by approximately 40% through SOAR automation using Python, PowerShell, and REST APIs. Holds GCIH, SC-200, and CompTIA CySA+ certifications.",
  "skills": [
-  "MITRE ATT&CK",
   "Threat Hunting",
+  "MITRE ATT&CK",
   "Detection Engineering",
   "Incident Response",
   "Advanced Security Investigations",
@@ -14,13 +14,13 @@
   "REST APIs",
   "KQL",
   "SPL",
-  "Microsoft Sentinel",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
   "Microsoft Azure",
   "AWS",
+  "Active Directory",
   "Microsoft Entra ID",
-  "Vulnerability Management"
+  "Network Traffic Analysis",
+  "CrowdStrike Falcon",
+  "Microsoft Sentinel"
  ],
  "experience": [
   {
@@ -49,8 +49,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Dear League Hiring Team,\n\nI am writing to apply for the Staff Security Engineer (Offensive Security) role at League. I am based in North York, Ontario, close to your Toronto team. League's mission to close the gap in healthcare experience depends on protecting sensitive member data, and that is work I want to contribute to.\n\nMy background is on the defensive side: more than five years in SOC and Blue Team operations, most recently as a Level 2 Cybersecurity Analyst at CI Financial and previously at Infosys. Day to day I investigate compromised accounts, credential theft, malware, and unauthorized access, and I hunt proactively using MITRE ATT&CK, KQL, and SPL. That work has taught me how attackers move through endpoint, identity, email, and cloud environments, including Azure and AWS, and where defenses fail to catch them.\n\nI also automate with Python, PowerShell, and REST APIs, and my SOAR work reduced incident response time by approximately 40%. I hold GCIH, CompTIA CySA+, and SC-200 certifications.\n\nI should be candid that my experience is detection and response rather than hands-on penetration testing or red teaming. I would bring an attacker-aware defender's perspective and a strong drive to grow into offensive work.\n\nThank you for your consideration.\n\nKarthek Cholleti",
- "fit_notes": "Strongest match: threat hunting, MITRE ATT&CK knowledge, cloud (Azure/AWS) investigations, and Python/PowerShell automation. Biggest gap: this is a Staff-level offensive security role, and your resume shows no hands-on pen testing, red teaming, or exploit development experience; work authorization is also not in your data, so it was left out of the cover letter.",
+ "cover_letter": "Dear League Hiring Team,\n\nI am writing to apply for the Staff Security Engineer (Offensive Security) role at League. I am based in North York, Ontario, and am excited by League's mission to help people finish their care, which depends on keeping sensitive healthcare data secure.\n\nOver 5+ years in SOC and Blue Team roles at CI Financial and Infosys, I have investigated compromised accounts, credential theft, malware, and unauthorized access across Windows, Linux, Azure, and AWS environments. I hunt using MITRE ATT&CK, looking for lateral movement and command-and-control activity, which has given me a close understanding of how attackers operate and where defenses fail. I also write Python, PowerShell, and REST API automation, and my SOAR work reduced incident response time by approximately 40%.\n\nI hold GCIH, SC-200, and CompTIA CySA+ certifications. I should be upfront that my background is defensive rather than hands-on offensive testing, but I would bring a detection-minded perspective and a strong drive to deepen my offensive skills, helping League find weaknesses before real adversaries do.\n\nThank you for your consideration. I would welcome the chance to talk.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your adversary-focused threat hunting, MITRE ATT&CK knowledge, and Python/PowerShell automation. The biggest gap is that the master data shows no hands-on offensive security experience (pen testing, red teaming, exploit development), which a Staff-level offensive role will likely require.",
  "keywords_matched": [],
  "keywords_missing": []
 }

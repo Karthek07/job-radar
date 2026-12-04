@@ -1,26 +1,26 @@
 {
  "method": "claude",
- "headline": "SOC Level 2 Analyst | Alert Triage, Microsoft Sentinel, CrowdStrike Falcon & Cloud/Identity Investigations",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, triaging and investigating alerts across endpoint, network, cloud, and identity sources. Hands-on with Microsoft Sentinel, Defender XDR, Splunk ES, and CrowdStrike Falcon, using KQL and SPL and MITRE ATT&CK to correlate events and build investigation timelines. Improved detection quality by tuning Sentinel and Splunk correlation rules to reduce false positives, and reduced incident response time by approximately 40% through SOAR automation. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "SOC Level 2 Analyst | Alert Triage & Investigation | Microsoft Sentinel, CrowdStrike Falcon, MITRE ATT&CK",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience owning alert triage, structured investigations, and incident response across endpoint, identity, cloud, and network data sources. Hands-on with Microsoft Sentinel, Defender XDR, Splunk ES, and CrowdStrike Falcon, using KQL and SPL and MITRE ATT&CK to correlate events and build timelines. Reduced incident response time by approximately 40% through SOAR automation and improved detection accuracy by tuning correlation rules to cut false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "MITRE ATT&CK",
   "Incident Triage",
   "Incident Response",
   "Microsoft Sentinel",
   "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
   "KQL",
   "Splunk Enterprise Security",
   "Microsoft Entra ID",
   "Identity Threat Detection",
-  "Cloud Security Monitoring",
   "AWS",
+  "Cloud Security Monitoring",
   "TCP/IP",
   "DNS",
   "HTTP/HTTPS",
   "TLS",
-  "SIEM Rule Tuning",
-  "Endpoint Investigation",
-  "Threat Hunting"
+  "Endpoint Containment",
+  "Incident Documentation"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access across identity and endpoint data sources.",
+    "Correlated endpoint, identity, email, cloud, and network logs to build investigation timelines, determine incident scope and blast radius, and recommend remediation.",
     "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
-    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations."
    ]
   },
   {
@@ -41,16 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Monitored and triaged security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear AlphaSense Hiring Team,\n\nI am excited to apply for the Security Operations Analyst II role. I am based in North York, Ontario, and I am applying for the Canada-remote position. I have over five years of experience in SOC and Blue Team operations, and the role's focus on structured triage, investigation, and detection quality matches my day-to-day work.\n\nAt CI Financial, I investigate alerts across endpoint, identity, email, cloud, and network sources, correlating logs to determine scope and recommend remediation. I work daily in Microsoft Sentinel with KQL and in CrowdStrike Falcon and Defender for Endpoint, and I investigate cloud alerts across Azure and AWS. At Infosys, I used Splunk ES, QRadar, and CrowdStrike for threat hunting mapped to MITRE ATT&CK, and I helped reduce false positives by tuning correlation rules. SOAR automation I supported reduced incident response time by approximately 40%.\n\nI document findings, timelines, and root cause analysis in ServiceNow so colleagues can pick up a case without re-investigating, and I support junior analysts with escalations. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute to your Security Operations team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: hands-on Sentinel, CrowdStrike, and Entra ID/cloud investigation experience plus CySA+ and GCIH certifications. Biggest gap: no listed experience with GCP, Okta, CSPM tools like Wiz, or AWS-specific tooling like CloudTrail/GuardDuty; also his experience is Level 2 so the role may be slightly junior. Work authorization is not in the master data, so it was not mentioned.",
+ "cover_letter": "Dear AlphaSense Security Operations Hiring Team,\n\nI am applying for the Security Operations Analyst II role. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of SOC and Blue Team experience, and I am excited by a role centered on structured triage, thorough documentation, and growing detection quality.\n\nAt CI Financial and previously at Infosys, I have investigated alerts across endpoint, identity, cloud, and network sources, using Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon. I correlate events across log sources, determine scope, and recommend remediation. I have investigated compromised accounts, credential theft, and suspicious sign-ins, and reviewed cloud alerts across Azure and AWS. I use MITRE ATT&CK to label and communicate attacker behavior.\n\nI also care about detection quality. I have tuned correlation rules to reduce false positives, and I contributed to SOAR automation that reduced incident response time by approximately 40%. I document investigations in ServiceNow so colleagues can pick up a case without re-investigating, and I have supported junior analysts with escalations.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on SOC triage and investigation with Sentinel, CrowdStrike, and Entra ID, plus CySA+ and GCIH certifications. Biggest gap: no listed GCP, Okta, CSPM tools (Wiz/Prisma), or AWS-specific IR tooling like CloudTrail/GuardDuty, and the role is Tier 1–2 which is slightly junior to his experience; work authorization isn't in the master data, so it was not stated.",
  "keywords_matched": [
   "security monitoring",
   "incident response",

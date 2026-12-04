@@ -1,26 +1,26 @@
 {
  "method": "claude",
  "headline": "Cybersecurity Analyst | SIEM Administration & Optimization | Microsoft Sentinel, Splunk ES, QRadar",
- "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience administering and optimizing enterprise SIEM platforms including Microsoft Sentinel, Splunk Enterprise Security, and IBM QRadar. Experienced in log source integration, data connector and ingestion reviews, correlation rule tuning, dashboards, and reporting. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy, and reduced incident response time by approximately 40% through SOAR automation. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience supporting enterprise SIEM platforms including Microsoft Sentinel, Splunk Enterprise Security, and IBM QRadar. Experienced in log source integration, data connector and ingestion reviews, correlation rule tuning, dashboards, and reporting to improve security visibility and alert accuracy. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Microsoft Sentinel",
   "Splunk Enterprise Security",
   "IBM QRadar",
   "LogRhythm",
-  "Log Analysis",
   "Security Event Correlation",
+  "Log Analysis",
   "SIEM Rule Tuning",
   "Security Dashboards",
   "KQL",
   "SPL",
+  "Security Tool Health Checks",
+  "Detection Engineering",
   "Splunk SOAR",
   "Python",
   "PowerShell",
   "REST APIs",
-  "Detection Engineering",
-  "Security Tool Health Checks",
   "Incident Response",
-  "MITRE ATT&CK"
+  "Technical Incident Reporting"
  ],
  "experience": [
   {
@@ -29,9 +29,9 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility across the SIEM platform.",
-    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
     "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
     "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
    ]
   },
@@ -42,15 +42,15 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Collaborated with SOC, network, cloud, and IAM teams to improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
     "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello US Tech Solutions, Inc. hiring team,\n\nI'm applying for the Info Security Analyst II - 26-28256 role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help US Tech Solutions, Inc..\n\nKarthek Cholleti\n+1 437 443 9696 · karthekcholleti1@gmail.com",
- "fit_notes": "Strongest match is hands-on SIEM work (Sentinel, Splunk ES, QRadar) including log ingestion review, rule tuning, and dashboards. Biggest gap is that the master data shows no explicit SIEM platform administration or deployment ownership, and work authorization is not stated, so confirm both before applying.",
+ "cover_letter": "Hello US Tech Solutions, Inc. hiring team,\n\nI'm applying for the Info Security Analyst II - 26-28256 role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help US Tech Solutions, Inc..\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match is hands-on SIEM work (Sentinel, Splunk ES, QRadar) including connector/log ingestion reviews, tuning, and health checks. Biggest gap is that the master data shows no explicit SIEM platform administration or deployment ownership, and the posting text was truncated, so confirm the specific platform and work authorization requirements.",
  "keywords_matched": [],
  "keywords_missing": []
 }
