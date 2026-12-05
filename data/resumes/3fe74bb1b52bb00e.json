@@ -1,7 +1,7 @@
 {
  "method": "claude",
- "headline": "Detection & Response Analyst | Sentinel, Splunk ES, SOAR Automation, KQL/SPL Detection Engineering",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, incident response, and automation. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Builds KQL and SPL hunting queries mapped to MITRE ATT&CK and automates enrichment and ticketing with Python, PowerShell, and REST APIs. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "Detection & Response Engineer | Sentinel, Splunk ES, KQL/SPL | SOAR Automation | MITRE ATT&CK",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, incident response, and SOAR automation. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection precision by tuning Microsoft Sentinel and Splunk correlation rules to cut false positives. Experienced building KQL and SPL hunting queries mapped to MITRE ATT&CK, automating enrichment and ticketing with Python, PowerShell, and REST APIs, and securing Azure and AWS environments. Holds GCIH, SC-200, and CompTIA CySA+.",
  "skills": [
   "Detection Engineering",
   "Microsoft Sentinel",
@@ -16,10 +16,10 @@
   "PowerShell",
   "REST APIs",
   "Security Playbook Development",
-  "Workflow Automation",
-  "AWS",
-  "CrowdStrike Falcon",
   "Threat Hunting",
+  "AWS",
+  "Microsoft Azure",
+  "CrowdStrike Falcon",
   "Cyber Threat Intelligence"
  ],
  "experience": [
@@ -49,8 +49,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Dear Fullscript Hiring Team,\n\nI am writing to apply for the Staff Security Engineer, AI-Driven Detection & Response role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience centered on detection engineering, incident response, and automation.\n\nAt CI Financial and Infosys, I have created and tuned Microsoft Sentinel and Splunk detections, building KQL and SPL queries mapped to MITRE ATT&CK. Optimizing correlation rules reduced false positives and improved alert accuracy, and SOAR automation reduced incident response time by approximately 40%. I have automated enrichment, alerting, and ticket creation with Python, PowerShell, and REST APIs, which matches your goal of moving investigations from alert to resolution with minimal manual work.\n\nI have led Level 2 investigations from triage through containment and root cause analysis, investigated cloud alerts across Azure and AWS, maintained response playbooks, and supported junior analysts. I also communicate findings to technical and non-technical stakeholders. I hold GCIH, SC-200, and CompTIA CySA+ certifications.\n\nI have not yet worked directly on AI-specific threat detection or Terraform-managed controls, but I am eager to apply my detection and automation background to these areas. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is hands-on detection tuning, SOAR/Python automation with the ~40% response-time reduction, and the GCIH certification. Biggest gaps are the 8+ years requirement (he has 5+), Staff-level strategy ownership, and no documented experience with AI/LLM security workflows, Terraform detection-as-code, or Sigma.",
+ "cover_letter": "Dear Fullscript Hiring Team,\n\nI am applying for the Staff Security Engineer, AI-Driven Detection & Response role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years in SOC and Blue Team operations, and I am drawn to the work of building precise detections and automated response at scale.\n\nIn my current role at CI Financial and previously at Infosys, I have written and tuned detections in Microsoft Sentinel and Splunk Enterprise Security, using KQL and SPL and mapping hunts to MITRE ATT&CK. Tuning correlation rules reduced false positives and improved alert accuracy, and SOAR automation reduced incident response time by approximately 40%. I have automated enrichment, ticket creation, and response workflows with Python, PowerShell, and REST APIs, which aligns with your goal of moving investigations from alert to resolution with minimal manual work.\n\nI have led incident investigations from triage through containment and root cause analysis, investigated cloud alerts across Azure and AWS, maintained playbooks, and supported junior analysts. I hold GCIH, SC-200, and CompTIA CySA+, and I communicate findings clearly to technical and non-technical stakeholders.\n\nI would welcome the chance to discuss how I can contribute to Fullscript's detection and response capability.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on detection tuning, SOAR/Python automation, incident response, and GCIH with AWS/Azure exposure. Biggest gap: the 8+ years requirement (he has 5+) plus no listed experience with AI/LLM-driven SecOps, AI threat detection, Terraform/detection-as-code, or staff-level strategy ownership.",
  "keywords_matched": [
   "security monitoring",
   "incident response",

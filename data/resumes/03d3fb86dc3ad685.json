@@ -1,26 +1,26 @@
 {
  "method": "claude",
- "headline": "Security Operations Engineer | Detection Engineering, SIEM/SOAR Automation & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, SIEM/EDR tooling and incident response. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "headline": "Security Operations Analyst | Sentinel, Splunk ES, CrowdStrike | Detection Engineering & SOAR Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on threat detection, incident response, and security automation. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives, and strengthened endpoint security with CrowdStrike Falcon and Microsoft Defender XDR. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Microsoft Sentinel",
   "Splunk Enterprise Security",
   "CrowdStrike Falcon",
   "Microsoft Defender XDR",
+  "Incident Response",
   "Detection Engineering",
   "SIEM Rule Tuning",
   "KQL",
   "SPL",
   "Splunk SOAR",
-  "Security Orchestration",
+  "Automated Incident Response",
   "Python",
   "PowerShell",
-  "REST APIs",
-  "Incident Response",
-  "Threat Hunting",
   "Security Tool Health Checks",
   "MITRE ATT&CK",
-  "Workflow Automation"
+  "Threat Hunting",
+  "Microsoft Azure",
+  "Vulnerability Management"
  ],
  "experience": [
   {
@@ -31,8 +31,8 @@
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
     "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
     "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
-    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
-    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility."
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
    ]
   },
   {
@@ -42,15 +42,15 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
     "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Healthcare of Ontario Pension Plan Hiring Team,\n\nI am writing to apply for the Information Security Operations Engineer role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am drawn to the role because it combines security tooling, detection quality and automation.\n\nAt CI Financial and previously at Infosys, I have worked hands-on with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon and Microsoft Defender XDR. I have tuned correlation rules to reduce false positives, performed security tool health checks and log source validation, and reviewed Sentinel data connectors to close monitoring gaps. I also reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Splunk SOAR, Python, PowerShell and REST APIs.\n\nI hold the SC-200, CompTIA CySA+ and GCIH certifications, and I enjoy collaborating with network, cloud and IAM teams to improve security posture and document remediation clearly.\n\nI would welcome the chance to discuss how my experience can support HOOPP's security operations. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is hands-on SIEM/EDR engineering, detection tuning, tool health checks and SOAR automation. Biggest gap: the posting excerpt gives few specifics, and the master data does not state work authorization or pension/financial-sector tooling beyond CI Financial, so confirm requirements and authorization before applying.",
+ "cover_letter": "Dear Healthcare of Ontario Pension Plan hiring team,\n\nI am writing to apply for the Information Security Operations Engineer role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am excited by the opportunity to support security operations in Toronto.\n\nIn my current role at CI Financial, I tune Microsoft Sentinel analytics rules, review data connectors and log ingestion for monitoring gaps, and perform security tool health checks, log source validation, and EDR agent coverage reviews. At Infosys, I used Splunk Enterprise Security, CrowdStrike Falcon, and Splunk SOAR with Python, PowerShell, and REST APIs to automate enrichment and response workflows. Through SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications, and I enjoy collaborating with cross-functional teams to improve detection quality and strengthen security posture. I would welcome the chance to discuss how my experience can support your security operations team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on security tooling operations (Sentinel, Splunk, CrowdStrike), health checks, and SOAR automation. Biggest gap: the posting text was truncated, so specific requirements are unknown, and work authorization is not in the master data.",
  "keywords_matched": [],
  "keywords_missing": []
 }

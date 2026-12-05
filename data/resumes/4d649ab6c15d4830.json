@@ -1,12 +1,12 @@
 {
  "method": "claude",
- "headline": "SOC Level 2 Analyst | Sentinel, Splunk ES, CrowdStrike Falcon | Threat Detection & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, triaging and investigating alerts across SIEM, EDR/XDR, identity, email, network, and cloud telemetry. Hands-on with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Defender XDR, writing KQL and SPL queries and mapping activity to MITRE ATT&CK. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning correlation rules to cut false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "SOC Level 2 Analyst | Alert Triage, Incident Response & Threat Hunting | Sentinel, Splunk, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, triaging alerts and leading Level 2 investigations across SIEM, EDR/XDR, identity, email, and cloud telemetry. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, writing KQL and SPL queries and mapping activity to MITRE ATT&CK. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved alert accuracy by tuning correlation rules to cut false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
   "Incident Triage",
   "Incident Response",
-  "Security Monitoring",
   "Threat Hunting",
+  "Threat Detection",
   "MITRE ATT&CK",
   "Microsoft Sentinel",
   "Splunk Enterprise Security",
@@ -17,10 +17,10 @@
   "SIEM Rule Tuning",
   "Splunk SOAR",
   "Endpoint Containment",
-  "Microsoft Entra ID",
   "Active Directory",
-  "ServiceNow",
-  "TCP/IP"
+  "Microsoft Entra ID",
+  "Microsoft Azure",
+  "ServiceNow"
  ],
  "experience": [
   {
@@ -29,9 +29,9 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
-    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
-    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, perform root-cause analysis, and recommend remediation.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access, pivoting through to root-cause analysis.",
+    "Executed incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
     "Documented incident findings, investigation timelines, root cause analysis, and remediation actions in ServiceNow."
    ]
   },
@@ -49,8 +49,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Dear Arctiq Hiring Team,\n\nI am applying for the SOC Analyst role at Arctiq. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, including Level 2 incident investigation, and I am drawn to the chance to defend a diverse portfolio of clients.\n\nIn my current role at CI Financial and previously at Infosys, I have monitored and triaged alerts across SIEM, EDR/XDR, identity, email, network, and cloud telemetry using Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Defender XDR. I write KQL and SPL queries, investigate compromised accounts and malware end to end, and contain threats through endpoint isolation, account disabling, password resets, and session revocation. I document every case in ServiceNow with timelines and root cause analysis.\n\nI have also worked to make SOCs faster and more accurate: I reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and tuned correlation rules to cut false positives. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the opportunity to discuss how I can contribute to Arctiq's SOC.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is hands-on SIEM/EDR experience (Sentinel, Splunk, CrowdStrike) with KQL/SPL and containment playbooks, well above the 1+ year requirement. Biggest gap: the master data doesn't state work authorization for the US or shift/24x7 experience, and GCP is not listed.",
+ "cover_letter": "Dear Arctiq Hiring Team,\n\nI am excited to apply for the SOC Analyst position at Arctiq. I am a Cybersecurity Analyst based in North York, Ontario, Canada, with 5+ years of experience in SOC and Blue Team operations, including Level 2 incident investigation, threat detection, and response.\n\nYour posting emphasizes triaging alerts across SIEM, EDR/XDR, identity, email, and cloud telemetry, and that matches my daily work. At CI Financial and previously at Infosys, I have used Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Defender XDR to investigate compromised accounts, malware, and phishing, and to contain threats through host isolation, account disabling, and credential resets. I write KQL and SPL queries and map investigations to MITRE ATT&CK.\n\nI also care about making the SOC faster and more accurate. I reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and I have tuned correlation rules to reduce false positives. I document cases thoroughly in ServiceNow and communicate clearly with both technical and non-technical stakeholders.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications. I would welcome the chance to support Arctiq's clients and discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the hands-on Sentinel, Splunk, and CrowdStrike Level 2 experience with containment and SOAR automation, which exceeds the 1+ year requirement. Biggest gap: the master data does not confirm work authorization or availability for 24x7 shift rotation and on-call, and there is no GCP experience listed.",
  "keywords_matched": [
   "detection engineering",
   "mitre att&ck",

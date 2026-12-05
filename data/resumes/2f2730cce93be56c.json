@@ -1,26 +1,26 @@
 {
  "method": "claude",
- "headline": "Security Operations Analyst | IAM & Identity Threat Detection, Python/PowerShell/REST API Automation",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, bringing hands-on experience in identity threat detection, security automation, and incident response relevant to securing privileged access platforms. Automated incident enrichment, ticketing, and response workflows with Python, PowerShell, REST APIs, and SOAR playbooks, reducing incident response time by approximately 40%. Investigated compromised accounts, credential theft, and unauthorized access across Azure, AWS, and Windows/Linux environments, and ran security tool health checks to improve reliability. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "Security Engineer | Identity & Access, Automation (Python, PowerShell, REST APIs) | SOC L2 & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, bringing hands-on experience in identity threat detection, Microsoft Entra ID, Conditional Access, IAM and Active Directory. Built automation and integrations using Python, PowerShell, REST APIs and SOAR playbooks, helping reduce incident response time by approximately 40%. Experienced investigating compromised accounts and credential theft, and supporting containment through account disabling, password resets and session revocation. Holds SC-200, CompTIA CySA+ and GCIH certifications. Note: no direct CyberArk experience is listed.",
  "skills": [
-  "Identity Threat Detection",
   "IAM",
   "Microsoft Entra ID",
   "Conditional Access",
   "Active Directory",
+  "Identity Threat Detection",
   "Python",
   "PowerShell",
   "REST APIs",
   "Workflow Automation",
-  "Security Orchestration",
   "Automated Incident Response",
   "Security Playbook Development",
-  "Microsoft Azure",
-  "AWS",
   "Windows Server",
   "Linux",
+  "Microsoft Azure",
+  "AWS",
   "Security Tool Health Checks",
-  "Incident Response"
+  "Root Cause Analysis",
+  "ServiceNow"
  ],
  "experience": [
   {
@@ -31,8 +31,8 @@
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
     "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
     "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
-    "Supported incident containment through account disabling, password resets, session revocation, access restrictions, and endpoint isolation.",
-    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments to support platform reliability."
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
    ]
   },
   {
@@ -49,8 +49,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Dear Manulife Hiring Team,\n\nI am writing to apply for the Senior CyberArk Security Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and I am keen to move toward hands-on security engineering for privileged access.\n\nIn my work at CI Financial and Infosys, I have investigated compromised accounts, credential theft, suspicious sign-ins, and unauthorized access, and I have supported containment through account disabling, password resets, and session revocation. I have worked closely with IAM teams and across Azure, AWS, Windows, and Linux environments.\n\nAutomation is a core strength. I have used Python, PowerShell, REST APIs, and SOAR playbooks to automate enrichment, ticketing, and response workflows, and my automation and streamlined workflows helped reduce incident response time by approximately 40%. I have also performed security tool health checks and log source validation to improve reliability.\n\nI have not yet held a dedicated CyberArk engineering role, but my identity-focused investigations, automation experience, and certifications (SC-200, CompTIA CySA+, GCIH) give me a strong foundation, and I learn platforms quickly. I would welcome the chance to discuss how I can contribute to your PAM Engineering team.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is your Python/PowerShell/REST API automation and identity-compromise investigation experience with IAM teams. The biggest gap is that your master data shows no CyberArk or PAM platform engineering experience, so expect that to be the main screening concern.",
+ "cover_letter": "Dear Manulife Hiring Team,\n\nI am writing to apply for the Senior CyberArk Security Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and I am keen to move toward hands-on identity and privileged access engineering.\n\nIn my current role at CI Financial and previously at Infosys, I have automated incident enrichment, ticketing and response workflows using Python, PowerShell and REST APIs, and supported SOAR playbooks. This work contributed to reducing incident response time by approximately 40%. I have investigated compromised accounts, credential theft and suspicious sign-ins, and supported containment through account disabling, password resets and session revocation. I have also worked alongside IAM teams and have experience with Microsoft Entra ID, Conditional Access and Active Directory.\n\nI should be transparent that my background does not include direct CyberArk administration. I bring strong automation, integration and troubleshooting skills, a focus on platform reliability through tool health checks, and certifications including SC-200, CompTIA CySA+ and GCIH. I would welcome the chance to discuss how I can contribute to your PAM Engineering team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your automation (Python, PowerShell, REST APIs), identity-related incident work and IAM collaboration; the biggest gap is no listed CyberArk or PAM platform engineering experience, which is likely core to this role.",
  "keywords_matched": [],
  "keywords_missing": []
 }

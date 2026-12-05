@@ -1,25 +1,25 @@
 {
  "method": "claude",
- "headline": "Security Operations Engineer | Network Security, Firewalls, IDS/IPS & Incident Response | 5+ Yrs SOC",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, securing enterprise environments through threat detection, incident response, and network traffic analysis. Experienced analyzing firewall, DNS, proxy, and IDS/IPS logs to identify malicious connections and command-and-control activity, and collaborating with network, cloud, and IAM teams on remediation. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "Security Operations Analyst | Network Security, Firewall/IDS/IPS Analysis & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, securing enterprise environments through threat detection, incident response, and network traffic analysis. Hands-on with firewall, DNS, proxy, and IDS/IPS log analysis, plus Microsoft Sentinel, Splunk ES, and CrowdStrike Falcon. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
+  "Network Traffic Analysis",
   "Firewalls",
   "IDS/IPS",
-  "Network Traffic Analysis",
-  "TCP/IP",
-  "DNS",
   "VPN",
   "Proxy Logs",
+  "DNS",
+  "TCP/IP",
   "HTTP/HTTPS",
   "TLS",
-  "Incident Response",
-  "Threat Detection",
   "Windows Server",
   "Linux",
   "Active Directory",
+  "Incident Response",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
   "Python",
   "PowerShell",
-  "Security Tool Health Checks",
   "Vulnerability Management"
  ],
  "experience": [
@@ -29,9 +29,9 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
     "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
    ]
   },
@@ -49,8 +49,8 @@
   }
  ],
  "projects": [],
- "cover_letter": "Dear Jobgether Hiring Team,\n\nI am writing to apply for the Senior Network Infrastructure Operations & Security Engineer role. I am a Cybersecurity Analyst based in North York, Ontario, Canada, with over five years of experience in SOC and Blue Team operations, and I am keen to bring my security background to the work of securing and evolving a complex global network.\n\nAt Infosys and now at CI Financial, I have analyzed firewall logs, DNS traffic, proxy logs, and IDS/IPS alerts to identify malicious network connections and command-and-control activity. I have worked across Windows, Linux, and cloud environments, and collaborated closely with network, cloud, and IAM teams on incident response and remediation. I have also performed security tool health checks, log source validation, and security policy assessments.\n\nI automate repetitive work with Python, PowerShell, and REST APIs, and reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the opportunity to discuss how my security operations experience can support your network infrastructure and security goals. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is network log analysis (firewall, DNS, proxy, IDS/IPS) and security operations with automation experience. Biggest gap is hands-on network infrastructure engineering, such as data center operations, routing/switching, and device administration, which is not in your background.",
+ "cover_letter": "Dear Jobgether Hiring Team,\n\nI am writing to apply for the Senior Network Infrastructure Operations & Security Engineer role. I am based in North York, Ontario, Canada, and I bring more than five years of hands-on experience in security operations and Blue Team work protecting complex enterprise environments.\n\nIn my SOC roles at CI Financial and Infosys, I analyzed firewall logs, DNS traffic, proxy logs, and IDS/IPS alerts to identify malicious network connections and command-and-control activity. I have investigated incidents across Windows, Linux, Azure, and AWS environments, and I have worked closely with network, cloud, and IAM teams on response and remediation. I also performed security tool health checks, log source validation, and policy assessments.\n\nAutomation is a strength: using SOAR, Python, PowerShell, and REST APIs, I helped reduce incident response time by approximately 40%. I also tuned correlation rules in Microsoft Sentinel and Splunk to cut false positives and improve alert accuracy.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications. I should note that my background is security-focused rather than data center or network engineering, but I am eager to apply my security expertise to securing and evolving your global network infrastructure. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his network log analysis (firewall, DNS, proxy, IDS/IPS) and security operations experience with automation. Biggest gap is hands-on network and data center engineering (routing, switching, infrastructure operations), which the master data does not show.",
  "keywords_matched": [],
  "keywords_missing": []
 }
