@@ -1,26 +1,26 @@
 {
- "method": "claude",
- "headline": "Senior SOC Analyst | Incident Response, Threat Hunting & EDR (CrowdStrike, Defender) | SIEM Detection Tuning",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 investigations across endpoint, identity, cloud, and network telemetry through triage, containment, remediation, and root cause analysis. Hands-on with CrowdStrike Falcon, Microsoft Defender XDR, Microsoft Sentinel, and Splunk Enterprise Security, with KQL/SPL threat hunting mapped to MITRE ATT&CK. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "method": "keyword",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
   "Incident Response",
-  "Advanced Security Investigations",
-  "CrowdStrike Falcon",
-  "Microsoft Defender for Endpoint",
-  "SentinelOne",
-  "Microsoft Sentinel",
-  "Splunk Enterprise Security",
+  "Threat Detection",
   "Threat Hunting",
   "MITRE ATT&CK",
-  "KQL",
-  "SPL",
-  "SIEM Rule Tuning",
-  "Endpoint Containment",
-  "Malware Analysis",
+  "Proactive Threat Hunting",
+  "PowerShell",
+  "SentinelOne",
   "TCP/IP",
   "DNS",
-  "Windows Server",
-  "Linux"
+  "Firewalls",
+  "IDS/IPS",
+  "Linux",
+  "Microsoft Azure",
+  "AWS",
+  "Root Cause Analysis",
+  "SOC Level 2/Level 3",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
-    "Led incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
     "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
-    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
    ]
   },
   {
@@ -41,16 +41,15 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear PDI Technologies Hiring Team,\n\nI am excited to apply for the Senior SOC Analyst role. I am a Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, currently working at Level 2 at CI Financial and previously at Infosys, where I investigated complex incidents from triage through containment, remediation, and root cause analysis.\n\nThe posting's emphasis on EDR and SIEM depth matches my background. I work daily with CrowdStrike Falcon and Microsoft Defender for Endpoint for malware investigations and endpoint isolation, and with Microsoft Sentinel and Splunk Enterprise Security for correlation, hunting, and detection tuning. I have investigated compromised accounts, credential theft, lateral movement, and potential data exfiltration across Windows, Linux, Azure, and AWS environments. Through SOAR automation and streamlined workflows, I helped reduce incident response time by approximately 40%.\n\nI also support junior analysts on investigations and escalations, document findings in ServiceNow, and communicate recommendations to technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI am based in North York, Ontario, Canada. I would welcome the chance to discuss how I can help strengthen PDI's detection and response capabilities.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: hands-on CrowdStrike/Defender EDR, SIEM tuning, threat hunting, and the GCIH/CySA+/SC-200 certifications. Biggest gap: the role is remote in the United States and he is based in Canada (work authorization isn't in the data), plus no packet analysis (Wireshark/tcpdump), macOS, or formal mentorship-lead experience listed.",
+ "cover_letter": "Hello PDI Technologies hiring team,\n\nI'm applying for the Senior SOC Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help PDI Technologies.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
  "keywords_matched": [
   "incident response",
   "threat detection",

@@ -1,26 +1,26 @@
 {
- "method": "claude",
- "headline": "Senior SOC Analyst | Incident Response, SOAR Automation, Threat Hunting & SIEM/EDR Tuning",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigation, escalation, triage, containment, and root cause analysis across enterprise and cloud (Azure, AWS) environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved detection by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives, and built KQL and SPL hunting queries. Hands-on with CrowdStrike Falcon, Defender XDR, Splunk SOAR, Python, and PowerShell. Holds SC-200, CySA+, and GCIH.",
+ "method": "keyword",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
   "Incident Response",
-  "Incident Triage",
-  "Incident Escalation",
   "Threat Hunting",
-  "Detection Engineering",
-  "SIEM Rule Tuning",
-  "Splunk SOAR",
-  "Automated Incident Response",
-  "Security Playbook Development",
-  "Workflow Automation",
-  "Microsoft Sentinel",
+  "SOC Level 2/Level 3",
   "Splunk Enterprise Security",
   "CrowdStrike Falcon",
+  "TCP/IP",
+  "MITRE ATT&CK",
+  "Security Tool Health Checks",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
   "Microsoft Defender XDR",
-  "Python",
-  "PowerShell",
-  "KQL",
-  "SPL"
+  "DNS",
+  "NIST CSF",
+  "Security Policy Reviews",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "HTTP/HTTPS"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Built security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks to streamline incident response workflows.",
     "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
-    "Led incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
-    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation across SIEM and EDR tooling."
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response."
    ]
   },
   {
@@ -41,16 +41,15 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
     "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear PENN Entertainment Hiring Team,\n\nI am excited to apply for the Remote Senior Cyber Security Analyst - Incident Response role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience, and the focus of this role on incident response, automation, and detection tuning matches my background closely.\n\nIn my current role at CI Financial and previously at Infosys, I have handled Level 2 escalation, triage, containment, and root cause analysis across on-premises and cloud environments, including Azure and AWS. I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Splunk SOAR, Sentinel automation rules, Logic Apps, Python, PowerShell, and REST APIs.\n\nI have also tuned correlation rules in Microsoft Sentinel and Splunk to reduce false positives, and I hunt for threats with KQL and SPL queries, CrowdStrike Falcon, Defender XDR, and MITRE ATT&CK. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to bring this experience to PENN Interactive and help strengthen your response capabilities and detection coverage. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: SOAR-driven incident response automation (about 40% faster response) plus SIEM/EDR tuning and threat hunting. Biggest gap: no mention of AI-assisted alert tools or formal post-incident review leadership, and work authorization for Canada is not stated in your data.",
+ "cover_letter": "Hello PENN Entertainment hiring team,\n\nI'm applying for the Remote Senior Cyber Security Analyst - Incident Response role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help PENN Entertainment.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
  "keywords_matched": [
   "incident response",
   "threat hunting"

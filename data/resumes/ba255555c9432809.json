@@ -1,26 +1,26 @@
 {
- "method": "claude",
- "headline": "Security Operations Analyst | Incident Response, SOAR Automation & Detection Engineering | Sentinel, Splunk",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigation and response across enterprise environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, cutting false positives and raising alert accuracy. Experienced with CrowdStrike Falcon, Defender XDR, KQL, SPL, Python and REST APIs, and holds SC-200, CompTIA CySA+ and GCIH.",
+ "method": "keyword",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
   "Incident Response",
-  "Detection Engineering",
-  "Splunk SOAR",
-  "Security Orchestration",
-  "Automated Incident Response",
-  "Workflow Automation",
-  "Python",
-  "PowerShell",
-  "REST APIs",
-  "Microsoft Sentinel",
+  "SOC Level 2/Level 3",
   "Splunk Enterprise Security",
-  "KQL",
-  "SPL",
   "CrowdStrike Falcon",
-  "Microsoft Defender XDR",
-  "Threat Hunting",
+  "TCP/IP",
   "MITRE ATT&CK",
-  "Security Playbook Development"
+  "Security Tool Health Checks",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "DNS",
+  "NIST CSF",
+  "Security Policy Reviews",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "HTTP/HTTPS",
+  "NIST Incident Response"
  ],
  "experience": [
   {
@@ -32,7 +32,7 @@
     "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
     "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
     "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
-    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions."
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response."
    ]
   },
   {
@@ -42,15 +42,14 @@
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Marqeta Hiring Team,\n\nI am excited to apply for the Senior Security Engineer, Detection and Response role. Based in North York, Ontario, I bring 5+ years of SOC and Blue Team experience, with a focus on Level 2 incident response, detection engineering, and SOAR automation, which maps closely to what your team is building.\n\nAt Infosys and now CI Financial, I have led investigations into compromised accounts, malware, and credential theft, and coordinated containment through endpoint isolation, account disabling, and session revocation. I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Splunk SOAR, Python, PowerShell, and REST APIs to automate enrichment, ticketing, and response actions.\n\nI have also improved detection quality by tuning Microsoft Sentinel and Splunk correlation rules, reducing false positives, and writing KQL and SPL queries for threat hunting mapped to MITRE ATT&CK. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to help Marqeta engineer automated detections and speed up investigations through automation. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is SOAR automation with a roughly 40% response-time reduction plus hands-on incident response and detection engineering. The biggest gap is no documented experience with AI-driven or agentic SOAR tooling, nor fintech/payments context or a stated senior engineer or lead-responder title; work authorization for Canada is also not in your data, so it was left out of the letter.",
+ "cover_letter": "Hello Marqeta hiring team,\n\nI'm applying for the Senior Security Engineer, Detection and Response role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Marqeta.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
  "keywords_matched": [
   "incident response"
  ],
