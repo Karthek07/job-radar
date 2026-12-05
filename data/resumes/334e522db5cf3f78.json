@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "IT Security Engineer | Detection Engineering, SIEM/EDR & Security Automation | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, building and tuning detections, automating response and strengthening enterprise security for cloud-centric environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved alert accuracy by optimizing Microsoft Sentinel and Splunk correlation rules. Hands-on with Microsoft Sentinel, Defender XDR, Splunk ES, CrowdStrike Falcon, Azure and AWS, with scripting in Python and PowerShell. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "skills": [
+  "Detection Engineering",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Incident Response",
+  "Threat Hunting",
+  "KQL",
+  "SPL",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Microsoft Azure",
+  "AWS",
+  "IAM",
+  "Microsoft Entra ID",
+  "MITRE ATT&CK"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Hello Alpaca hiring team,\n\nI'm applying for the IT Security Engineer role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Alpaca.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match is detection engineering, SOAR/Python automation and Azure/AWS security monitoring in a financial services setting. Biggest gap is that the posting excerpt suggests broader IT security engineering (e.g., corporate IT/endpoint management, compliance) beyond SOC work, and work authorization isn't in your data, so it was not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Cloud Security Monitoring, Automation & Incident Response | Azure, AWS, Python",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, with hands-on cloud security monitoring across Microsoft Azure and AWS and security automation using Python, PowerShell, REST APIs, and SOAR playbooks. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced investigating cloud security alerts, identity threats, and security misconfigurations, and strengthening detection with Microsoft Sentinel, Splunk, and CrowdStrike Falcon. Holds SC-200, CompTIA CySA+, and GCIH certifications. Direct GCP, Kubernetes, and SBOM experience is not part of my background.",
+ "skills": [
+  "Cloud Security Monitoring",
+  "Microsoft Azure",
+  "AWS",
+  "IAM",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Automated Incident Response",
+  "Security Playbook Development",
+  "Security Orchestration",
+  "Vulnerability Management",
+  "Linux",
+  "Identity Threat Detection",
+  "Security Control Validation",
+  "NIST CSF",
+  "Incident Response",
+  "Detection Engineering"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear J M Group Inc Hiring Team,\n\nI am writing to apply for the Container Security Engineer position in Toronto. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am interested in moving toward cloud-native security engineering and security automation.\n\nIn my current role at CI Financial, I investigate cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations. I also automate incident enrichment, ticketing, and response workflows using Python, PowerShell, and REST APIs. At Infosys, I used Splunk SOAR and similar automation to improve SOC efficiency, and my SOAR work reduced incident response time by approximately 40%.\n\nI should be transparent that my hands-on experience is in Azure and AWS rather than GCP, and I have not worked directly with Kubernetes or SBOM management. I bring a strong foundation in cloud security monitoring, IAM, Linux, vulnerability management, and automation, along with SC-200, CompTIA CySA+, and GCIH certifications, and I learn new platforms quickly.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cloud security monitoring (Azure/AWS) plus Python/REST API security automation. The biggest gap is the core requirement: no GCP, Kubernetes, container security, or SBOM experience, and the role asks for 7-8 years of seniority versus 5+ years.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

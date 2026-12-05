@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Security Engineer | Detection Engineering, SIEM/SOAR Automation & Incident Response | Sentinel, Splunk ES",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, SIEM/EDR tooling, and incident response. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, with Python, PowerShell, and REST API automation. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Detection Engineering",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Splunk SOAR",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Incident Response",
+  "Threat Hunting",
+  "MITRE ATT&CK",
+  "Microsoft Azure"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear NuAxis Innovations Hiring Team,\n\nI am writing to apply for the Senior Security Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and I was drawn to NuAxis's mission of putting people and customer experience at the center of federal technology.\n\nIn my current role at CI Financial, and previously at Infosys, I have built and tuned detection content in Microsoft Sentinel and Splunk Enterprise Security, using KQL and SPL to improve alert accuracy and reduce false positives. I have also automated enrichment, ticketing, and response workflows with Splunk SOAR, Azure Logic Apps, Python, PowerShell, and REST APIs, helping reduce incident response time by approximately 40%.\n\nI work daily with CrowdStrike Falcon and Microsoft Defender XDR for endpoint investigation and containment, and I hold SC-200, CompTIA CySA+, and GCIH certifications. I enjoy collaborating with cross-functional teams and communicating clearly with technical and non-technical stakeholders.\n\nI would welcome the chance to discuss how my security engineering and automation experience can support your federal customers.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is SIEM detection engineering and SOAR automation (Sentinel, Splunk, Python, ~40% faster response). Biggest gaps: the posting is for a US-based federal role, and your data shows no US work authorization, clearance, or explicit security engineering/architecture title or federal compliance experience (e.g., FedRAMP/NIST 800-53); the posting text was also truncated, so verify requirem",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
