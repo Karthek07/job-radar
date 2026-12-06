@@ -1,25 +1,25 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Incident Response Analyst | SOC L2 | Compromise Investigation, Containment, Playbooks & Threat Hunting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigations of compromised accounts, malware, and credential theft across endpoint, identity, email, cloud, and network data. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and built incident response playbooks that improved SOC efficiency. Experienced with CrowdStrike Falcon, Microsoft Defender XDR, Sentinel, and Splunk ES, and holds GCIH, CompTIA CySA+, and SC-200 certifications.",
  "skills": [
   "Incident Response",
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
+  "Advanced Security Investigations",
+  "Incident Triage",
+  "Incident Escalation",
+  "Threat Hunting",
+  "Malware Analysis",
+  "Endpoint Investigation",
+  "Endpoint Containment",
+  "Security Playbook Development",
   "CrowdStrike Falcon",
-  "TCP/IP",
-  "MITRE ATT&CK",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
-  "Microsoft Sentinel",
   "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "HTTP/HTTPS",
+  "Splunk Enterprise Security",
+  "Root Cause Analysis",
+  "MITRE ATT&CK",
+  "Technical Incident Reporting",
+  "Remediation Coordination",
+  "Python",
   "NIST Incident Response"
  ],
  "experience": [
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access to determine the compromise scope.",
     "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders.",
-    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
     "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Check Point Software hiring team,\n\nI'm applying for the Senior Incident Response Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Check Point Software.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Check Point Software Hiring Team,\n\nI am writing to apply for the Senior Incident Response Analyst role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience focused on Level 2 incident investigation and response.\n\nDay to day, I investigate compromised accounts, malware infections, credential theft, and unauthorized access by correlating endpoint, identity, email, cloud, and network logs. I use CrowdStrike Falcon and Microsoft Defender for Endpoint for endpoint investigations, malware analysis, and isolation, and I coordinate containment and remediation with internal teams and customers. I document findings, timelines, and root cause in clear incident reports for technical and non-technical stakeholders.\n\nI have also built and updated incident response playbooks and automated workflows, and SOAR automation helped reduce incident response time by approximately 40%. I hold GCIH, CompTIA CySA+, and SC-200 certifications, and I have supported junior analysts through escalations and investigations.\n\nI would welcome the chance to bring this experience to Check Point's customers. I should be transparent that my background is primarily Level 2 rather than 10+ years of Tier 3 work, and I am eager to grow into that scope. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on incident investigation, containment, endpoint/malware analysis, and playbook work with GCIH certification. Biggest gaps: the 10+ years of experience and T3 forensics requirement (he has 5+ years, mostly L2), no listed tabletop/attack simulation or sandbox lab experience, and US work eligibility is not confirmed since he is based in Canada.",
  "keywords_matched": [
   "incident response"
  ],

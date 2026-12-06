@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Threat Hunting, Incident Response & Detection Engineering | Blue Team",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience investigating phishing, malware, compromised accounts, and network-based threats across enterprise and customer environments. Understands attacker behaviour through MITRE ATT&CK-aligned threat hunting, using KQL and SPL queries to find suspicious activity and lateral movement. Reduced incident response time by approximately 40% through SOAR automation and improved detection accuracy by tuning Sentinel and Splunk correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Threat Hunting",
+  "MITRE ATT&CK",
+  "Incident Response",
+  "Advanced Security Investigations",
+  "Detection Engineering",
+  "Malware Analysis",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "Python",
+  "PowerShell",
+  "Network Traffic Analysis",
+  "Microsoft Azure",
+  "AWS",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear KPMG Cyber Defense Hiring Team,\n\nI am writing to apply for the Consultant - Cyber Defense - Offensive Security role in Toronto. I am based in North York, Ontario, and I bring more than five years of hands-on SOC and Blue Team experience, currently as a Cybersecurity Analyst at CI Financial and previously as a SOC Analyst at Infosys.\n\nDay to day, I investigate how attackers actually operate: compromised accounts, credential theft, malware, lateral movement, and command-and-control activity across Windows, Linux, Azure, and AWS environments. I conduct proactive threat hunting with KQL and SPL queries mapped to MITRE ATT&CK, and I use Python, PowerShell, and REST APIs to automate investigation workflows. Through SOAR automation and streamlined workflows, I reduced incident response time by approximately 40%.\n\nI hold the SC-200, CompTIA CySA+, and GCIH certifications. I am also comfortable documenting findings, performing root cause analysis, and explaining recommendations to technical and non-technical stakeholders, which I understand matters in consulting delivery.\n\nI would welcome the chance to bring my defensive perspective to KPMG's offensive security team and grow further into offensive work. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is his threat hunting, incident investigation, and attacker-behaviour knowledge (MITRE ATT&CK, GCIH) plus scripting in Python and PowerShell. Biggest gap is the absence of any hands-on offensive security experience (penetration testing, red teaming, OSCP/CEH-type certifications) and consulting experience, and work authorization is not stated in his data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

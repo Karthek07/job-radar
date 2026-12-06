@@ -1,26 +1,26 @@
 {
- "method": "claude",
- "headline": "Threat Intelligence & Threat Hunting Analyst | SOC L2 | MITRE ATT&CK, Splunk, Sentinel, CrowdStrike",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on threat detection, threat hunting, and cyber threat intelligence. Analyzes threat intelligence feeds, malicious IPs, domains, and IOCs mapped to MITRE ATT&CK to identify emerging threats and improve detections. Builds KQL and SPL hunting queries and tunes Microsoft Sentinel and Splunk correlation rules to reduce false positives. Reduced incident response time by approximately 40% through SOAR automation. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "method": "keyword",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
  "skills": [
-  "Cyber Threat Intelligence",
-  "Threat Intelligence Feeds",
-  "IOC/IOA Analysis",
-  "MITRE ATT&CK",
-  "Threat Hunting",
-  "Proactive Threat Hunting",
-  "Cyberattack Trend Analysis",
-  "Detection Engineering",
-  "Incident Response",
+  "SOC Level 2/Level 3",
   "Splunk Enterprise Security",
-  "Microsoft Sentinel",
-  "KQL",
-  "SPL",
   "CrowdStrike Falcon",
-  "Python",
-  "Splunk SOAR",
-  "Behavioral Analytics",
-  "Malware Analysis"
+  "TCP/IP",
+  "MITRE ATT&CK",
+  "Security Tool Health Checks",
+  "Cyber Defense Center (CDC)",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "DNS",
+  "NIST CSF",
+  "Security Policy Reviews",
+  "Security Monitoring",
+  "IBM QRadar",
+  "Microsoft Defender for Endpoint",
+  "HTTP/HTTPS",
+  "NIST Incident Response",
+  "Release Management"
  ],
  "experience": [
   {
@@ -30,9 +30,9 @@
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
     "Analyzed threat intelligence feeds, malicious IPs, domains, and IOCs to identify emerging threats and improve detection capabilities.",
-    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
-    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
-    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation."
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK."
    ]
   },
   {
@@ -41,16 +41,15 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
     "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Epic Games Hiring Team,\n\nI am excited to apply for the Gaming Threat Intelligence Analyst role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of SOC and Blue Team experience, and I would welcome the chance to help protect Epic's players, creators, and platform.\n\nThreat intelligence is central to my work. I analyze threat intelligence feeds, malicious IPs, domains, and IOCs to identify emerging threats, and I map activity to MITRE ATT&CK during proactive and event-driven threat hunts using KQL, SPL, and CrowdStrike telemetry. I have investigated compromised accounts, credential theft, malware, and potential data exfiltration, and I have used that insight to tune Microsoft Sentinel and Splunk detections and reduce false positives.\n\nI also care about making intelligence operational. Through SOAR automation and streamlined investigation workflows, I reduced incident response time by approximately 40%, and I use Python, PowerShell, and REST APIs to automate enrichment and threat intelligence lookups. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI have not yet worked in the gaming industry, but I am eager to learn its threat landscape and collaborate with your teams. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is hands-on threat intelligence analysis, IOC work, and MITRE ATT&CK-driven hunting backed by SPL/KQL and SOAR automation. Biggest gap is no gaming-industry experience, and the master data does not show Montréal relocation or work authorization details (he is based in North York, ON), nor the job's full requirements, which were truncated.",
+ "cover_letter": "Hello Epic Games hiring team,\n\nI'm applying for the Gaming Threat Intelligence Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Epic Games.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
  "keywords_matched": [],
  "keywords_missing": []
 }
