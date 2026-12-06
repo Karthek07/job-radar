@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Security Operations Analyst | Splunk ES, CrowdStrike Falcon & SOAR Automation",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+ "method": "claude",
+ "headline": "Security Engineer | Detection Engineering, SOAR Automation & Cloud Security | Sentinel, Splunk, Python",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, security automation, and incident response across Azure, AWS, and enterprise environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules. Builds automation with Python, PowerShell, REST APIs, and Logic Apps. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
  "skills": [
-  "SOC Level 2/Level 3",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "TCP/IP",
-  "MITRE ATT&CK",
-  "Security Tool Health Checks",
-  "Cyber Defense Center (CDC)",
+  "Detection Engineering",
   "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Policy Reviews",
-  "Security Monitoring",
-  "IBM QRadar",
-  "Microsoft Defender for Endpoint",
-  "HTTP/HTTPS",
-  "NIST Incident Response",
-  "Release Management"
+  "Splunk Enterprise Security",
+  "Splunk SOAR",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Cloud Security Monitoring",
+  "Microsoft Azure",
+  "AWS",
+  "KQL",
+  "SPL",
+  "Incident Response",
+  "MITRE ATT&CK",
+  "Threat Hunting",
+  "Microsoft Entra ID"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
     "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
     "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
-    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
-    "Investigated security alerts using Microsoft Defender for Endpoint, Defender for Identity, Defender for Office 365, and Defender for Cloud.",
-    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response."
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
     "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
     "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Equinix hiring team,\n\nI'm applying for the Principal AI Security Engineer role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Equinix.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Equinix Hiring Team,\n\nI am writing to apply for the Principal AI Security Engineer role. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of experience in SOC and Blue Team operations, and I am drawn to Equinix's work securing global digital infrastructure.\n\nMy strongest contributions have been in detection engineering and security automation. I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. I have built automation using Python, PowerShell, REST APIs, Azure Logic Apps, and Splunk SOAR to enrich alerts, create tickets, and drive response workflows. I have also tuned Microsoft Sentinel and Splunk correlation rules to reduce false positives and improve alert accuracy.\n\nAt CI Financial and Infosys, I investigated incidents across Azure, AWS, Windows, and Linux environments, using KQL and SPL for threat hunting and MITRE ATT&CK to guide detection. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI have not worked directly on securing AI systems, but I bring a solid engineering and automation foundation in security, and I am eager to apply it to this area. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your SOAR automation, detection engineering, and cloud security experience (including the 40% response time reduction). Biggest gap is that the role is Principal-level AI security, and your data shows no AI/ML security, LLM threat modeling, or architecture leadership experience.",
  "keywords_matched": [],
  "keywords_missing": []
 }
