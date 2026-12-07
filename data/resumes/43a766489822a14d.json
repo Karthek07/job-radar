@@ -1,0 +1,69 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, Detection Engineering & Threat Hunting | Sentinel, Splunk, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience leading Level 2 incident investigations from triage through containment, remediation, and root cause analysis across endpoint, identity, email, cloud, and network. Improved detection by tuning Microsoft Sentinel and Splunk correlation rules and building KQL and SPL hunting queries, and reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Experienced with CrowdStrike Falcon and Defender XDR, MITRE ATT&CK, and Python/PowerShell automation. Holds GCIH, CompTIA CySA+, and SC-200.",
+ "skills": [
+  "Incident Response",
+  "Advanced Security Investigations",
+  "Detection Engineering",
+  "Threat Hunting",
+  "MITRE ATT&CK",
+  "CrowdStrike Falcon",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "Microsoft Defender XDR",
+  "Python",
+  "PowerShell",
+  "Root Cause Analysis",
+  "Security Playbook Development",
+  "AWS",
+  "Microsoft Azure",
+  "PCI DSS"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear North American Bancard hiring team,\n\nI am applying for the Principal Incident Response Analyst role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience focused on Level 2 incident investigation, containment, remediation, and root cause analysis.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated compromised accounts, credential theft, malware, and potential data exfiltration across Windows, Linux, and cloud environments, correlating endpoint, identity, email, cloud, and network logs to scope incidents. I use CrowdStrike Falcon and Microsoft Defender XDR for endpoint investigation and containment.\n\nYour emphasis on closing the loop between investigation and detection matches my work. I have tuned Microsoft Sentinel and Splunk correlation rules to reduce false positives, built KQL and SPL hunting queries aligned to MITRE ATT&CK, and automated workflows with Python, PowerShell, and SOAR, helping reduce incident response time by approximately 40%. I also support junior analysts during investigations and communicate findings to technical and non-technical stakeholders.\n\nI hold GCIH, CompTIA CySA+, and SC-200. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on incident response, Sentinel/Splunk/CrowdStrike detection tuning, threat hunting, automation, and GCIH/CySA+. Biggest gaps: the 7+ years requirement (you have 5+), no documented memory/disk forensics or principal-level lead of high-severity incidents, and the posting is US-based with no sponsorship while you are in Canada, so work authorization is a likely blocker.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting",
+  "detection engineering",
+  "cyber threat intelligence",
+  "mitre att&ck",
+  "microsoft sentinel",
+  "log analysis",
+  "python",
+  "powershell",
+  "linux",
+  "aws",
+  "root cause analysis"
+ ],
+ "keywords_missing": []
+}

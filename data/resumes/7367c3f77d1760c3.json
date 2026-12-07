@@ -1,0 +1,60 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Cloud (Azure/AWS) Security, Detection Engineering & SOAR Automation | Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, covering incident response, threat hunting, and detection engineering across cloud, endpoint, identity, and network environments. Investigates cloud security alerts in Microsoft Azure and AWS, including suspicious access, identity threats, and misconfigurations. Reduced incident response time by approximately 40% through SOAR automation and Python/PowerShell/REST API workflows, and improved detection accuracy by tuning Sentinel and Splunk rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Cloud Security Monitoring",
+  "Microsoft Azure",
+  "AWS",
+  "IAM",
+  "Identity Threat Detection",
+  "Incident Response",
+  "Detection Engineering",
+  "Threat Hunting",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Automated Incident Response",
+  "Microsoft Sentinel",
+  "KQL",
+  "Splunk Enterprise Security",
+  "MITRE ATT&CK",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear SimSpace Corporation Hiring Team,\n\nI am applying for the Senior Security Engineer, AI and Cloud role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years in SOC and Blue Team operations, and I am drawn to SimSpace's mission of pressure-testing controls and teams against realistic full kill chain attacks.\n\nIn my current role at CI Financial, I investigate cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and misconfigurations. I support containment through endpoint isolation, account disabling, session revocation, and access restrictions, and I document root cause analysis and remediation with the relevant owners.\n\nAutomation is a strength. At Infosys and CI Financial I used Python, PowerShell, REST APIs, and SOAR playbooks to automate enrichment, ticketing, and response, contributing to an approximate 40% reduction in incident response time. I have also tuned Sentinel and Splunk correlation rules to cut false positives, and I build KQL and SPL hunting queries across endpoint, identity, cloud, and network telemetry.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications, and I enjoy explaining technical findings to both engineers and stakeholders. I would welcome the chance to bring this experience to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: cloud (Azure/AWS) alert investigation, incident response, detection engineering, and Python/SOAR automation. Biggest gap: no listed GCP, Terraform/IaC review, or AI/MCP/LLM security experience, which are central to this role.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting",
+  "aws"
+ ],
+ "keywords_missing": []
+}
