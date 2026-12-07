@@ -1,0 +1,58 @@
+{
+ "method": "claude",
+ "headline": "Security Analyst | Python & REST API Automation, SOAR Workflows, Detection Engineering | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, building automated security workflows that reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced using Python, PowerShell, and REST APIs to automate enrichment, ticketing, and response, and in tuning detection rules to cut false positives. Strong grounding in vulnerability, malware, and identity-based attack vectors, with a track record of collaborating with engineering, cloud, and IAM teams to drive remediation. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "Security Playbook Development",
+  "Splunk SOAR",
+  "Detection Engineering",
+  "Vulnerability Management",
+  "Remediation Coordination",
+  "Root Cause Analysis",
+  "Microsoft Azure",
+  "AWS",
+  "IAM",
+  "MITRE ATT&CK",
+  "Cloud Security Monitoring"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Spotify Hiring Team,\n\nI am writing to apply for the Security Engineer, Product Security role. I am a Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, based in North York, ON, Canada, and I am drawn to your goal of turning vulnerability findings into reliable, actionable fixes.\n\nMy strongest overlap is security automation. At CI Financial and Infosys, I used Python, PowerShell, REST APIs, and SOAR platforms to automate enrichment, ticketing, and response workflows. Streamlined investigation workflows and SOAR automation reduced incident response time by approximately 40%. I have also tuned detection rules to reduce false positives, which taught me to balance security impact with the experience of the teams who receive the output.\n\nI regularly work with engineering, cloud, and IAM teams to coordinate remediation, document root causes, and incorporate feedback into improved playbooks. I understand common attack vectors across endpoint, identity, email, and cloud environments, and I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI have not yet built agentic AI remediation pipelines or evaluation frameworks in production, but I am eager to apply my automation and vulnerability-focused experience to that work and to learn quickly from your team.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on security automation with Python, REST APIs, and SOAR, plus cross-team remediation coordination. Biggest gap is software engineering depth and any agentic AI or AI-evaluation experience, since his background is SOC analysis rather than building production systems; the role is also Toronto-based, so confirm work authorization details.",
+ "keywords_matched": [
+  "python",
+  "vulnerability management"
+ ],
+ "keywords_missing": []
+}
