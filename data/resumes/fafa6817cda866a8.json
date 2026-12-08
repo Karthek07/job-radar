@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Cloud Security (Azure, AWS) | Threat Detection, IR & Automation",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, well suited to protecting cloud and AI infrastructure through threat detection, incident response, and security automation. Investigates cloud security alerts across Microsoft Azure and AWS, and strengthens endpoint security with CrowdStrike Falcon and Microsoft Defender XDR. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Cloud Security Monitoring",
+  "Microsoft Azure",
+  "AWS",
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Detection Engineering",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Linux",
+  "IAM",
+  "MITRE ATT&CK",
+  "Vulnerability Management",
+  "Automated Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear NexGen Cloud hiring team,\n\nI am excited to apply for the Infrastructure Security Engineer role. NexGen Cloud's work building Hyperstack, a GPU cloud platform for AI and HPC workloads, is exactly the kind of high-performance infrastructure environment where strong security engineering matters, and I would like to help protect it.\n\nI am a Cybersecurity Analyst with over five years of SOC and Blue Team experience, currently at CI Financial and previously at Infosys. I investigate cloud security alerts across Microsoft Azure and AWS, covering suspicious access, identity threats, and misconfigurations. I also use CrowdStrike Falcon and Microsoft Defender XDR for endpoint detection and containment, and I hunt threats with KQL and SPL queries mapped to MITRE ATT&CK.\n\nAutomation is a strength: using SOAR, Python, PowerShell, and REST APIs, I helped reduce incident response time by approximately 40%. I have also tuned Microsoft Sentinel and Splunk detections to cut false positives and improve alert accuracy, and I work comfortably across Linux and Windows environments.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications. I am based in North York, Ontario, and would welcome the chance to discuss how I can contribute to your infrastructure security team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cloud security alert investigation (Azure/AWS) plus Python/PowerShell automation and incident response. Biggest gap is likely hands-on infrastructure/GPU, Kubernetes, or hardening and IaC engineering experience, which isn't in your data and is probably expected for an engineer role; also the role is Québec-based and your work authorization isn't listed.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

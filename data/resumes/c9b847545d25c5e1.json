@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Security Engineer | Detection Engineering, Automation (Python) & Incident Response | Azure & AWS",
+ "summary": "Cybersecurity professional with 5+ years in SOC and Blue Team operations, bringing hands-on investigation, detection engineering, and automation experience to product security. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk rules. Experienced investigating threats across Azure, AWS, identity, and endpoint environments and driving remediation with teams I do not manage. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Detection Engineering",
+  "Microsoft Azure",
+  "AWS",
+  "Cloud Security Monitoring",
+  "IAM",
+  "Microsoft Entra ID",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "MITRE ATT&CK",
+  "Root Cause Analysis",
+  "Remediation Coordination",
+  "Vulnerability Management",
+  "Security Control Validation",
+  "NIST CSF",
+  "Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Built automation for incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Collaborated with internal teams and customers to drive remediation and security improvements, coordinating escalations across teams.",
+    "Improved security operations through alert tuning, detection engineering, playbook updates, and automation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate remediation, improve detection rules, reduce false positives, and document investigations using ServiceNow.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Beacon Holdings Hiring Team,\n\nI am writing to apply for the Sr. Security Engineer, Product Security role in Toronto. I am based in North York, Ontario, and I am excited by the chance to help secure portfolio company products with controls that stand up to customer and auditor scrutiny.\n\nOver 5+ years in SOC and Blue Team operations, I have investigated complex incidents, tuned detections in Microsoft Sentinel and Splunk, and built automation with Python, PowerShell, and REST APIs. My SOAR automation and streamlined workflows reduced incident response time by approximately 40%. I have also investigated cloud security alerts across Azure and AWS, including identity threats and misconfigurations, and I have driven remediation by working with engineering, cloud, and IAM teams I did not manage.\n\nI should be candid that my background is security operations rather than dedicated code review or application security, so I would be building on that foundation in secure design and code assessment. I bring strong tooling and automation skills, root cause analysis discipline, clear documentation, and certifications including SC-200, CompTIA CySA+, and GCIH.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is Python/REST API automation, cloud (Azure/AWS) investigation, and driving remediation across teams. Biggest gap is hands-on application security: code review, SAST/DAST, and secure SDLC experience are not in your background, and work authorization is not stated in your data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

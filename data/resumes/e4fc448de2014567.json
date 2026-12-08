@@ -1,0 +1,58 @@
+{
+ "method": "claude",
+ "headline": "Security Engineer | Detection & Monitoring, Endpoint, Identity & Cloud | Sentinel, Splunk, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on security monitoring and detection across endpoint, identity, network, and cloud logs. Built and tuned Microsoft Sentinel and Splunk correlation rules to cut false positives and improve alert accuracy, and reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Hands-on with CrowdStrike Falcon, Microsoft Defender XDR, Python, PowerShell, and REST APIs, with experience in Azure and AWS. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "Detection Engineering",
+  "Security Event Correlation",
+  "SIEM Rule Tuning",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Microsoft Entra ID",
+  "Microsoft Azure",
+  "AWS",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "Log Analysis",
+  "Incident Response",
+  "Active Directory",
+  "Cloud Security Monitoring"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility across endpoint, identity, and cloud sources.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Beacon Holdings Hiring Team,\n\nI am applying for the Sr. Security Engineer, Enterprise Security role. I am based in North York, Ontario, and I bring more than five years of hands-on SOC and Blue Team experience that maps closely to owning security monitoring and detection for portfolio companies.\n\nAt CI Financial, I review Microsoft Sentinel data connectors, log ingestion, and detection rules to find monitoring gaps, and I run security tool health checks, log source validation, and EDR agent coverage reviews. At Infosys, I worked with Splunk Enterprise Security, QRadar, CrowdStrike Falcon, and Defender XDR, and tuned correlation rules to reduce false positives. I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Python, PowerShell, and REST APIs.\n\nI have investigated endpoint, identity, network, and cloud alerts across Windows, Linux, Azure, and AWS, and I document findings and remediation clearly for technical and non-technical stakeholders. I also hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can support your enterprise security lead.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on detection engineering, log ingestion, and SOAR automation across Sentinel, Splunk, and CrowdStrike. Biggest gap is the broader infrastructure and compliance engineering scope (legacy systems, audit-ready controls, end-to-end environment hardening), which his data shows only partially; work authorization is also not stated in his data.",
+ "keywords_matched": [
+  "security monitoring"
+ ],
+ "keywords_missing": []
+}
