@@ -1,0 +1,58 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | SIEM, SOAR & EDR Investigations | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience investigating and responding to alerts at Level 2 using SIEM, SOAR and EDR tools, including Microsoft Sentinel, Splunk Enterprise Security, Splunk SOAR, CrowdStrike Falcon and Microsoft Defender XDR. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved alert accuracy by tuning Sentinel and Splunk correlation rules to reduce false positives. Supports junior analysts, prioritizes work against SLAs, and holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "skills": [
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "Splunk SOAR",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Microsoft Defender for Endpoint",
+  "Advanced Security Investigations",
+  "Incident Triage",
+  "Incident Escalation",
+  "Incident Response",
+  "Security Event Correlation",
+  "Log Analysis",
+  "Automated Incident Response",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "ServiceNow",
+  "Incident Documentation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Guided junior SOC analysts through incident investigations, technical troubleshooting, and escalation procedures.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Hello S.i. Systems hiring team,\n\nI'm applying for the Information Security Analyst II; to investigate cybersecurity alerts using SIEM, SOAR and EDR role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help S.i. Systems.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match: hands-on SIEM, SOAR and EDR investigations, the SC-200/CySA+ certifications, and experience supporting junior analysts. Biggest gap: the master data shows no formal shift-lead duties such as overseeing 24x7 coverage, peer-reviewing closed alerts or managing regional handovers, and it does not mention work authorization.",
+ "keywords_matched": [
+  "threat detection"
+ ],
+ "keywords_missing": []
+}

@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Security Operations Analyst | SOC Level 2 | Splunk ES, Microsoft Sentinel, CrowdStrike & Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, investigating, triaging and responding to security incidents across enterprise environments. Hands-on with Splunk Enterprise Security, Microsoft Sentinel, Defender XDR and CrowdStrike Falcon for monitoring, log analysis and threat hunting. Reduced incident response time by approximately 40% through SOAR automation and improved alert accuracy by tuning correlation rules to cut false positives. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "skills": [
+  "Security Monitoring",
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Threat Detection",
+  "Threat Hunting",
+  "MITRE ATT&CK",
+  "SPL",
+  "KQL",
+  "SIEM Rule Tuning",
+  "Splunk SOAR",
+  "Log Analysis",
+  "ServiceNow",
+  "Security Event Correlation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Bell Hiring Team,\n\nI am applying for the Security Operations Analyst I position at Bell. With more than five years in SOC and Blue Team operations, I am keen to help protect the networks and digital services that connect your customers.\n\nAt CI Financial and previously at Infosys, I have worked at Level 2, investigating and responding to phishing, malware, compromised accounts and network-based threats. I use Splunk Enterprise Security, Microsoft Sentinel, Defender XDR and CrowdStrike Falcon daily for monitoring, log analysis and threat hunting, writing SPL and KQL queries mapped to MITRE ATT&CK. I also analyzed firewall, DNS, proxy and IDS/IPS data to spot malicious connections and command-and-control activity.\n\nAutomation has been a strong focus: through SOAR workflows and streamlined investigation processes I helped reduce incident response time by approximately 40%, and tuning correlation rules reduced false positives. I document investigations in ServiceNow and work closely with network, cloud and IAM teams on containment and remediation.\n\nI am based in North York, Ontario, and hold SC-200, CompTIA CySA+ and GCIH certifications. I would welcome the chance to discuss how I can contribute to Bell's security operations team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on SOC monitoring and incident response with Splunk ES, Sentinel and CrowdStrike plus certifications. Biggest gap: this is an entry-level (Analyst I) role in Ottawa while you are at Level 2 and based in North York, so expect seniority and relocation/hybrid questions; the posting excerpt is also truncated, so check for specific tool or bilingual requirements.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "SOC Analyst & Team Lead Candidate | Security Monitoring, Incident Response & Escalation | 5+ Years",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience in security monitoring, incident triage, escalation, and response. Experienced prioritizing multiple investigations by severity, business impact, and SLA, and supporting junior SOC analysts with investigations and escalation procedures. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Skilled with Microsoft Sentinel, Splunk ES, and CrowdStrike Falcon, with clear incident documentation and stakeholder communication in ServiceNow.",
+ "skills": [
+  "Security Monitoring",
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "SOC Level 2/Level 3",
+  "Incident Documentation",
+  "Technical Incident Reporting",
+  "Security Playbook Development",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "ServiceNow",
+  "Threat Detection",
+  "Root Cause Analysis",
+  "Remediation Coordination",
+  "Security Tool Health Checks",
+  "Workflow Automation",
+  "Security Policy Reviews"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Paladin Security Group Hiring Team,\n\nI am writing to apply for the Security Operations Centre Operator - Team Lead position supporting the Canada Life site. I am a Cybersecurity Analyst based in North York, Ontario, with over five years of experience in SOC and Blue Team operations, and I am keen to bring that experience to a team lead role in a corporate financial services environment.\n\nIn my current role at CI Financial and previously at Infosys, I have monitored and investigated security alerts, triaged incidents, and coordinated containment and remediation. I manage multiple investigations at once, prioritizing by severity, business impact, and SLA requirements, and I document findings, timelines, and root cause analysis in ServiceNow. I also support junior SOC analysts with investigations, troubleshooting, and escalation procedures, which has prepared me to guide a team. Through SOAR automation and streamlined workflows, I helped reduce incident response time by approximately 40%.\n\nI am comfortable communicating findings and recommendations to both technical and non-technical stakeholders, and I am ready to work the rotating shift schedule. I would welcome the chance to discuss how I can contribute to the security operations at Canada Life.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your SOC monitoring, incident triage/escalation, and junior analyst support experience. The biggest gap is that this role appears to be a physical security/access control operations position (at a $25.63/hr rate), so your cyber-focused background and lack of formal team lead or physical security experience may not align well; work authorization was also not stated in your data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
