@@ -1,0 +1,70 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Detection Engineering, Incident Response & CrowdStrike | Sentinel, Splunk, SOAR",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, incident response, and threat hunting across cloud, identity, endpoint, and email telemetry. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Hands-on with CrowdStrike Falcon, Python automation, MITRE ATT&CK, and Azure and AWS alert investigation. Holds GCIH, SC-200, and CompTIA CySA+ certifications.",
+ "skills": [
+  "Detection Engineering",
+  "Incident Response",
+  "CrowdStrike Falcon",
+  "MITRE ATT&CK",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "Python",
+  "Splunk SOAR",
+  "Automated Incident Response",
+  "AWS",
+  "Cloud Security Monitoring",
+  "Threat Hunting",
+  "TCP/IP",
+  "DNS",
+  "SIEM Rule Tuning",
+  "PowerShell"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Goodleap Hiring Team,\n\nI am applying for the Staff Security Engineer, Security Operations role. I am a Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, based in North York, ON, Canada, and my work lines up closely with your focus on detection engineering, incident response, and automation.\n\nAt CI Financial and previously Infosys, I have built and tuned detections in Microsoft Sentinel and Splunk, mapped hunting to MITRE ATT&CK, and investigated incidents across endpoint, identity, email, and cloud, including Azure and AWS alerts. I use CrowdStrike Falcon for endpoint investigation and containment, and I have investigated phishing and BEC with Proofpoint, Abnormal Security, and Defender for Office 365. I reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, using Python, PowerShell, and REST APIs.\n\nI also support junior analysts with investigations and escalation, document incidents and root cause analysis, and communicate findings to technical and non-technical stakeholders. I hold GCIH, SC-200, and CompTIA CySA+ certifications.\n\nI would welcome the chance to discuss how I can help mature GoodLeap's security operations.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: detection engineering, incident response, CrowdStrike, email security, and Python/SOAR automation with a GCIH certification. Biggest gaps: no stated LLM agent or AI-activity monitoring experience, limited AWS depth (CloudTrail, GuardDuty), no detection-as-code, and no work authorization listed for a US-remote role.",
+ "keywords_matched": [
+  "security monitoring",
+  "incident response",
+  "detection engineering",
+  "mitre att&ck",
+  "log analysis",
+  "python",
+  "crowdstrike falcon",
+  "tcp/ip",
+  "dns",
+  "tls",
+  "aws",
+  "cloud security monitoring",
+  "soc 2"
+ ],
+ "keywords_missing": []
+}

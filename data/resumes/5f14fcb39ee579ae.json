@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "Senior Cybersecurity Analyst | SOC & Incident Response, SIEM Tuning, EDR, Threat Intelligence",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, covering incident response, SIEM configuration and tuning, endpoint protection, and threat intelligence. Optimized Microsoft Sentinel and Splunk correlation rules to reduce false positives and improve alert accuracy, and reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Experienced with CrowdStrike Falcon and Microsoft Defender XDR for endpoint protection and containment, and holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "SIEM Rule Tuning",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Cyber Threat Intelligence",
+  "Threat Hunting",
+  "Vulnerability Management",
+  "Security Tool Health Checks",
+  "Security Policy Reviews",
+  "Security Control Validation",
+  "NIST CSF",
+  "ISO 27001",
+  "SOC 2",
+  "PCI DSS",
+  "Splunk SOAR",
+  "ServiceNow"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility, supporting SIEM configuration and tuning.",
+    "Documented incident findings, investigation timelines, root cause analysis, and remediation actions using ServiceNow."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Bird Construction Hiring Team,\n\nI am writing to apply for the Senior Cyber Security Analyst - Corporate role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and your focus on running the security operations function, incident response, endpoint protection, SIEM tuning, and threat intelligence closely matches my background.\n\nAt CI Financial and previously Infosys, I have investigated and responded to complex incidents, tuned Microsoft Sentinel and Splunk correlation rules to reduce false positives, and used CrowdStrike Falcon and Microsoft Defender XDR for endpoint detection and containment. I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. I also perform security tool health checks, log source validation, EDR coverage reviews, and security policy assessments, and I document findings and recommendations for technical and non-technical stakeholders.\n\nI hold the SC-200, CompTIA CySA+, and GCIH certifications, and I am familiar with frameworks including NIST CSF, ISO 27001, PCI DSS, and SOC 2. I would welcome the chance to help strengthen Bird's cyber security program.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on SOC, incident response, SIEM tuning, and EDR experience with relevant certifications. Biggest gap is the program-level ownership in the posting (audits, certifications, security awareness training, and leading a team), which his data does not show directly, and no work authorization is listed in the data.",
+ "keywords_matched": [
+  "incident response",
+  "vulnerability management"
+ ],
+ "keywords_missing": []
+}

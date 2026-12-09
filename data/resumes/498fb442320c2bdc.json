@@ -1,0 +1,58 @@
+{
+ "method": "claude",
+ "headline": "Cyber Defense Engineer | Threat Detection & Response | Sentinel, Splunk ES, CrowdStrike Falcon",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on threat detection, incident response, and detection engineering. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives. Hands-on with Microsoft Defender XDR, CrowdStrike Falcon, KQL, and SPL to investigate and contain threats. Holds a Bachelor of Computer Applications plus SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Threat Detection",
+  "Incident Response",
+  "Detection Engineering",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Splunk SOAR",
+  "Automated Incident Response",
+  "MITRE ATT&CK",
+  "Python",
+  "PowerShell",
+  "Network Traffic Analysis",
+  "Microsoft Azure"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved security operations through alert tuning, detection engineering, playbook updates, and automation to strengthen threat detection and response.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility and the security measures in place.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Yeah! Global hiring team,\n\nI am writing to apply for the Cyber Defense Engineer: Threat Detection & Response role in Montreal. I am a Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, and I am currently based in North York, Ontario, Canada.\n\nYour posting emphasizes protecting systems, networks, and data, maintaining security measures, and responding to incidents. In my work I have investigated compromised accounts, malware, and phishing, and contained threats using CrowdStrike Falcon and Microsoft Defender XDR. I have also improved detection by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives, and I built KQL and SPL queries for threat hunting. Through SOAR automation and streamlined investigation workflows, I reduced incident response time by approximately 40%.\n\nI hold a Bachelor of Computer Applications along with the SC-200, CompTIA CySA+, and GCIH certifications. I also regularly document findings and communicate recommendations to both technical and non-technical stakeholders, which supports the strong analytical and communication skills you are seeking.\n\nThank you for your consideration. I would welcome the chance to discuss how I can help strengthen your security posture.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the hands-on threat detection, incident response, and SOAR automation experience with the 40% response-time reduction. Biggest gaps are that his degree is in Computer Applications rather than Cyber Security, the role is in Montreal while he is in North York, and the master data does not state work authorization or French language ability.",
+ "keywords_matched": [
+  "threat detection"
+ ],
+ "keywords_missing": []
+}
