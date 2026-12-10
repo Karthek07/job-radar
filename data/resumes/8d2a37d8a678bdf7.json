@@ -1,0 +1,60 @@
+{
+ "method": "claude",
+ "headline": "Senior SOC Analyst | Incident Response & DFIR | GCIH Certified | SIEM, EDR, Threat Hunting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigation, containment, and response across endpoint, network, identity, email, and cloud environments. Hands-on with Splunk Enterprise Security, Microsoft Sentinel, CrowdStrike Falcon, and Defender XDR, plus IDS/IPS, firewall, and proxy log analysis. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and built incident response playbooks and workflows. Holds GCIH, SC-200, and CompTIA CySA+ certifications.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Advanced Security Investigations",
+  "Incident Escalation",
+  "Threat Hunting",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "IDS/IPS",
+  "Firewalls",
+  "Proxy Logs",
+  "Network Traffic Analysis",
+  "Security Playbook Development",
+  "Root Cause Analysis",
+  "MITRE ATT&CK",
+  "Malware Analysis",
+  "Endpoint Containment"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Managed multiple security investigations and incident triage, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Sobeys Inc. Hiring Team,\n\nI am applying for the Senior Cyber Incident Response Specialist role. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of experience in SOC and Blue Team operations, focused on Level 2 incident investigation, containment, and response.\n\nAt CI Financial and previously at Infosys, I have investigated compromised accounts, malware, credential theft, phishing, and potential data exfiltration across endpoint, network, identity, email, and cloud environments. I work daily with Splunk Enterprise Security, Microsoft Sentinel, CrowdStrike Falcon, and Defender XDR, and I analyze firewall, proxy, DNS, and IDS/IPS data to scope incidents and drive containment. I also support junior analysts with investigations and escalation procedures.\n\nI have developed incident response playbooks and automated workflows, helping reduce incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. I document root cause analysis and remediation in ServiceNow and communicate findings to technical and non-technical stakeholders.\n\nI hold the GCIH certification, along with SC-200 and CompTIA CySA+, and a Bachelor of Computer Applications. I would welcome the chance to bring this experience to Sobeys security operations.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: 5+ years of L2 SOC incident response with SIEM/EDR/network tooling and a GCIH certification, which the posting lists. Biggest gap: no explicit experience leading major incidents or formal DFIR/forensics work (GCFA-style), and the degree is a BCA rather than computer science; also no stated work authorization in your data.",
+ "keywords_matched": [
+  "incident response",
+  "firewalls",
+  "ids/ips"
+ ],
+ "keywords_missing": []
+}

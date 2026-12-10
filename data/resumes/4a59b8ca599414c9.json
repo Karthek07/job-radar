@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "Senior Cybersecurity Analyst | Incident Response & SOAR Automation | Sentinel, Splunk ES, CrowdStrike Falcon",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigation, triage, containment, and escalation across on-premises and cloud environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Improved threat detection by tuning Microsoft Sentinel and Splunk correlation rules to cut false positives, and strengthened coverage through KQL and SPL threat hunting. Hands-on with CrowdStrike Falcon and Microsoft Defender XDR, and holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "Splunk SOAR",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "SIEM Rule Tuning",
+  "Threat Hunting",
+  "Detection Engineering",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Root Cause Analysis",
+  "Microsoft Azure"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear PENN Entertainment Hiring Team,\n\nI am excited to apply for the Remote Senior Cyber Security Analyst - Incident Response role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations, and your focus on leading incident response and automation across on-premises and cloud environments matches my background closely.\n\nIn my current role at CI Financial and previously at Infosys, I have handled Level 2 incident escalation, triage, containment, and root cause analysis. I have contained compromised accounts and endpoints using CrowdStrike Falcon and Microsoft Defender, and I have automated enrichment, ticketing, and response workflows with Splunk SOAR, Python, PowerShell, and REST APIs. That automation work helped reduce incident response time by approximately 40%.\n\nI also tune detection rules in Microsoft Sentinel and Splunk to reduce false positives, and I run threat hunts using KQL, SPL, and MITRE ATT&CK to strengthen coverage. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can support PENN's incident response and automation goals. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your SOAR automation experience (approx. 40% faster response) combined with Level 2 incident response and SIEM/EDR tuning. The biggest gap is that your data shows no AI-assisted alert monitoring tools or explicit post-incident review leadership, and no work authorization is listed in your contact data.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting"
+ ],
+ "keywords_missing": []
+}

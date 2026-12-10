@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Microsoft Sentinel & Defender XDR | SOAR Automation (~40% Faster IR)",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, with deep hands-on Microsoft Sentinel and Defender XDR experience, the ecosystem at the core of Ontinue's MXDR service. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Sentinel and Splunk correlation rules. Experienced in customer-facing incident escalations, playbook development, and supporting junior analysts. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "KQL",
+  "Incident Response",
+  "SOC Level 2/Level 3",
+  "Automated Incident Response",
+  "Security Orchestration",
+  "Security Playbook Development",
+  "Detection Engineering",
+  "SIEM Rule Tuning",
+  "Threat Hunting",
+  "Microsoft Defender for Endpoint",
+  "Splunk SOAR",
+  "CrowdStrike Falcon",
+  "Workflow Automation",
+  "Customer-Facing Security Analysis",
+  "Incident Escalation",
+  "MITRE ATT&CK"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Ontinue Hiring Team,\n\nI am writing to apply for the Director, Security Operations role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years in SOC and Blue Team operations, and Ontinue's focus on Microsoft-based MXDR aligns closely with my background.\n\nAt CI Financial, I work as a Level 2 SOC Analyst using Microsoft Sentinel and Defender XDR, building and tuning analytics rules, hunting queries, workbooks, and automation with Logic Apps and SOAR playbooks. At Infosys, I investigated and escalated Level 2 incidents, and used Splunk SOAR, Python, and REST APIs to automate workflows. That automation work helped reduce incident response time by approximately 40%.\n\nI have coordinated escalations and remediation with customers and internal teams, supported junior analysts, and turned investigation lessons into detection tuning and playbook improvements. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI should be candid that I have not yet held a formal people-management role leading regional managers or owning budgets and workforce planning. I would bring strong hands-on operational expertise, a focus on automation and continuous improvement, and a customer-first approach, and I am eager to grow into broader leadership.\n\nThank you for your consideration. I would welcome the chance to talk.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the hands-on Microsoft Sentinel/Defender XDR expertise plus SOAR automation results (~40% faster IR). The biggest gap is the director-level requirement: no documented experience leading managers, a 24x7 global SOC, budgets, or workforce planning, so this is a significant stretch.",
+ "keywords_matched": [
+  "incident response",
+  "microsoft sentinel"
+ ],
+ "keywords_missing": []
+}
