@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Security Engineer | Detection & Response | KQL/SPL Detection Engineering, SOAR Automation & Threat Hunting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, incident response, and threat hunting. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to cut false positives. Builds KQL and SPL queries, Python/PowerShell automation, and playbooks across endpoint, identity, email, and cloud (Azure, AWS) telemetry. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Detection Engineering",
+  "Incident Response",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Splunk SOAR",
+  "Automated Incident Response",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Security Playbook Development",
+  "CrowdStrike Falcon",
+  "MITRE ATT&CK",
+  "Microsoft Azure",
+  "AWS"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Sentry Hiring Team,\n\nI am applying for the Security Engineer, Detection & Response role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am drawn to Sentry's mission of helping developers fix problems before users notice them.\n\nMy work centers on detection and response. I build and tune detection rules and hunting queries in Microsoft Sentinel (KQL) and Splunk Enterprise Security (SPL), reducing false positives and improving alert accuracy. I have also automated enrichment, ticketing, and response workflows with Splunk SOAR, Python, PowerShell, and REST APIs; together with streamlined investigation workflows, this reduced incident response time by approximately 40%.\n\nAt CI Financial and Infosys, I investigated compromised accounts, malware, and cloud security alerts across Azure and AWS, correlating endpoint, identity, email, and network logs to determine scope and drive remediation. I also use MITRE ATT&CK to guide proactive threat hunting and detection improvements. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to bring this experience to your small, high-impact security team and to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is detection engineering and SOAR automation (KQL/SPL tuning, Python/PowerShell, the ~40% response-time reduction). Biggest gap: the posting is for a software company and the master data shows no software engineering, AppSec, or production-code experience, and work authorization isn't stated in your data, so it was not mentioned in the letter.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

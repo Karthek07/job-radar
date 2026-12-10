@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC L2 | Threat Detection, Incident Response & Threat Hunting | Sentinel, Splunk",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, focused on threat detection, incident response, and threat hunting to protect critical enterprise environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives. Hands-on with Splunk ES, Microsoft Sentinel, Defender XDR, and CrowdStrike Falcon, aligned to MITRE ATT&CK and NIST frameworks. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "MITRE ATT&CK",
+  "Detection Engineering",
+  "SIEM Rule Tuning",
+  "Cyber Threat Intelligence",
+  "KQL",
+  "SPL",
+  "Splunk SOAR",
+  "NIST CSF",
+  "NIST Incident Response",
+  "Network Traffic Analysis",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Alberta Electric System Operator Hiring Team,\n\nI am writing to apply for the Cybersecurity Analyst position. The AESO's role in keeping Alberta's interconnected power grid safe and reliable depends on strong security monitoring and rapid incident response, which is the work I have focused on for more than five years in SOC and Blue Team roles.\n\nIn my current role at CI Financial, I work as a Level 2 SOC analyst investigating compromised accounts, malware, and unauthorized access, and I coordinate containment through endpoint isolation, account disabling, and session revocation. At Infosys, I investigated complex incidents and ran proactive threat hunts using Splunk, Microsoft Sentinel, and CrowdStrike Falcon, aligned to MITRE ATT&CK. I reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and I improved detection accuracy by tuning correlation rules to cut false positives.\n\nI hold the SC-200, CompTIA CySA+, and GCIH certifications, and I am comfortable documenting findings and communicating recommendations to technical and non-technical stakeholders. I am based in North York, Ontario, and would welcome the chance to discuss how I can support the AESO's security team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on SOC L2 incident response, threat hunting, and detection tuning with SIEM/EDR tools plus SC-200, CySA+, and GCIH. Biggest gap is no listed OT/ICS or critical infrastructure experience, and work authorization is not in the data, so it is not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

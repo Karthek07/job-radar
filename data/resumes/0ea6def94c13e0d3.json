@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC L2 | Threat Detection, Incident Response & Threat Hunting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating and responding to complex incidents across endpoint, identity, cloud, and network environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules. Experienced with CrowdStrike Falcon, Defender XDR, KQL, SPL, and MITRE ATT&CK for threat hunting and containment. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Detection Engineering",
+  "MITRE ATT&CK",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "Cyber Threat Intelligence",
+  "Malware Analysis",
+  "Python",
+  "Vulnerability Management",
+  "Root Cause Analysis",
+  "Linux",
+  "NIST Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear BlackBerry QNX Hiring Team,\n\nI am writing to apply for the QNX Cybersecurity Analyst role. QNX's mission of delivering safe and secure foundations for safety-critical systems is a mission I would be proud to support, and I bring more than five years of hands-on SOC and Blue Team experience to it.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated compromised accounts, malware infections, credential theft, and unauthorized access across Windows, Linux, and cloud environments. I use Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon, and Defender XDR daily, and I conduct proactive threat hunting aligned to MITRE ATT&CK. By applying SOAR automation and streamlined investigation workflows, I helped reduce incident response time by approximately 40%, and I have improved detection accuracy by tuning correlation rules to reduce false positives.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications, and I am comfortable documenting root cause analysis and communicating findings to technical and non-technical stakeholders. I am based in North York, Ontario, and would welcome the chance to discuss how I can contribute to the QNX security team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your SOC L2 incident response, threat hunting, and detection engineering experience with the Linux and MITRE ATT&CK background. The biggest gap is that your master data shows no embedded, real-time OS, or product security (e.g., secure development, vulnerability disclosure/PSIRT) experience, and the role is in Ottawa while you are in North York, and your work authorization is no",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
