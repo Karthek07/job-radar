@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Security Engineer | Detection Engineering, Identity Threat Detection & SOAR Automation | SC-200, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on threat detection, incident response, and detection engineering across identity, cloud, and endpoint environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules. Experienced with Microsoft Entra ID, Conditional Access, Azure, and AWS, and automating with Python, PowerShell, and REST APIs. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Detection Engineering",
+  "Identity Threat Detection",
+  "Incident Response",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "Microsoft Entra ID",
+  "Conditional Access",
+  "IAM",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Splunk SOAR",
+  "Cloud Security Monitoring",
+  "Microsoft Azure",
+  "AWS",
+  "Threat Hunting",
+  "KQL",
+  "MITRE ATT&CK"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, credential theft, suspicious sign-ins, and unauthorized access, and malware infections across identity and cloud environments.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Okta Hiring Team,\n\nI am writing to apply for the Senior Security Engineer (Auth0) role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and Okta's mission of securing every identity strongly resonates with my work.\n\nIn my current role at CI Financial and previously at Infosys, I have investigated compromised accounts, credential theft, suspicious sign-ins, and unauthorized access across Windows, Linux, Azure, and AWS environments. I have built and tuned detection rules in Microsoft Sentinel and Splunk, reducing false positives and improving alert accuracy, and I have used KQL and SPL for threat hunting aligned to MITRE ATT&CK.\n\nI also focus on automation. Using SOAR, Python, PowerShell, and REST APIs, I helped reduce incident response time by approximately 40% through streamlined workflows. I work with Microsoft Entra ID and Conditional Access, and I collaborate closely with IAM, cloud, and network teams on remediation and detection improvements.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications. I would welcome the chance to discuss how I can contribute to securing identity at Okta.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: identity-focused incident investigation, detection engineering, and Python/SOAR automation across Azure and AWS. Biggest gap: no documented software engineering, application security, or secure-code/product security experience, and the title is Senior Security Engineer rather than analyst.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

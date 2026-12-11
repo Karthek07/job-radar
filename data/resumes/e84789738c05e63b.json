@@ -1,0 +1,60 @@
+{
+ "method": "claude",
+ "headline": "Incident Response Analyst | Advanced Investigations, Log Analysis | CrowdStrike, Splunk, Sentinel & Defender",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on Level 2 incident investigation, threat hunting, and incident response. Hands-on with CrowdStrike Falcon, Splunk Enterprise Security, Microsoft Sentinel, and Defender XDR for log analysis, endpoint investigations, and scoping compromises using KQL and SPL. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds GCIH, SC-200, and CompTIA CySA+ certifications.",
+ "skills": [
+  "Incident Response",
+  "Advanced Security Investigations",
+  "Log Analysis",
+  "Threat Hunting",
+  "CrowdStrike Falcon",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "Microsoft Defender for Endpoint",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "Root Cause Analysis",
+  "Endpoint Investigation",
+  "Malware Analysis",
+  "Endpoint Containment",
+  "Security Event Correlation",
+  "Technical Incident Reporting"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Used Splunk Enterprise Security and CrowdStrike Falcon for log analysis, endpoint investigations, threat hunting, and incident response."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Alquemy Search & Consulting hiring team,\n\nI am applying for the Sr. Cyber Security Incident Response Consultant contract. I am a Cybersecurity Analyst based in North York, Ontario, with over five years of SOC and Blue Team experience, and the tools you list are the ones I use every day: CrowdStrike Falcon, Splunk Enterprise Security, and Microsoft Sentinel and Defender XDR.\n\nIn my current role at CI Financial and previously at Infosys, I have led Level 2 investigations into compromised accounts, malware infections, credential theft, and unauthorized access. I correlate endpoint, identity, email, cloud, and network logs to determine incident scope, and I write KQL and SPL queries for threat hunting and log analysis across historical data. I support containment through endpoint isolation, account disabling, and session revocation, and I document root cause and remediation for technical and non-technical stakeholders.\n\nI also reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. I hold GCIH, SC-200, and CompTIA CySA+ certifications.\n\nI would welcome the chance to discuss how I can support your client's advanced investigations in a hybrid arrangement in the Toronto area.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the direct overlap with CrowdStrike, Splunk, and Sentinel/Defender plus log analysis and GCIH. Biggest gap is no explicit 'compromise assessment' or 'look-back analysis' wording, and the title is SOC analyst rather than senior IR consultant; work authorization isn't in the master data, so it isn't stated.",
+ "keywords_matched": [
+  "incident response",
+  "microsoft sentinel",
+  "log analysis"
+ ],
+ "keywords_missing": []
+}

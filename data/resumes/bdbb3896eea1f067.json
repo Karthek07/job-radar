@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC L2 | Threat Detection, Threat Hunting & Incident Response | CrowdStrike, Sentinel",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating and responding to threats using enterprise logs and endpoint data. Hands-on with CrowdStrike Falcon, Microsoft Defender XDR, Microsoft Sentinel, and Splunk Enterprise Security for detection, threat hunting, and incident containment. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications, and communicates findings to technical and non-technical stakeholders.",
+ "skills": [
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "Endpoint Investigation",
+  "Endpoint Containment",
+  "MITRE ATT&CK",
+  "KQL",
+  "SPL",
+  "Log Analysis",
+  "Security Orchestration",
+  "Cyber Threat Intelligence",
+  "Root Cause Analysis",
+  "Incident Triage",
+  "Malware Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Hello Sophos hiring team,\n\nI'm applying for the Senior Threat Analyst, MDR | 24/7 Cyber Defense role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Sophos.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match: 5+ years of SOC L2 work with CrowdStrike Falcon, endpoint investigations, and threat hunting, well above the 3+ year requirement. Biggest gap: no direct MDR/multi-customer provider experience or Sophos tooling listed, and work authorization and Montreal relocation are not stated in your data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

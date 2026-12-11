@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cloud Security Engineer | Azure & AWS Security Monitoring, Detection Engineering & Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, securing enterprise and cloud environments across Microsoft Azure and AWS. Experienced investigating cloud and identity threats, tuning Microsoft Sentinel and Splunk detections, and automating response with Python, PowerShell, REST APIs and SOAR, reducing incident response time by approximately 40%. Strong in endpoint security with CrowdStrike Falcon and Defender XDR, and in strengthening production security posture through health checks, IAM and incident response playbooks. Holds SC-200, CompTIA CySA+ and GCIH.",
+ "skills": [
+  "Microsoft Azure",
+  "AWS",
+  "Cloud Security Monitoring",
+  "Microsoft Entra ID",
+  "Conditional Access",
+  "IAM",
+  "Identity Threat Detection",
+  "Microsoft Sentinel",
+  "Incident Response",
+  "Detection Engineering",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Workflow Automation",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Linux",
+  "Vulnerability Management"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility across cloud environments.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear OTT Financial Group Hiring Team,\n\nI am writing to apply for the Senior Cloud Infrastructure & Security Engineer role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and I am drawn to OTT Pay's focus on strengthening the reliability and security of production systems that support merchant payments and cross-border transfers.\n\nIn my current role at CI Financial, I investigate cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats and security misconfigurations. I review Microsoft Sentinel data connectors and detection rules to close monitoring gaps, and I perform security tool health checks and policy assessments. I also automate enrichment, ticketing and response workflows with Python, PowerShell and REST APIs; across my SOC work, SOAR automation and streamlined workflows reduced incident response time by approximately 40%.\n\nAt Infosys, I handled Level 2 incidents across Windows, Linux and cloud environments, working closely with network, cloud and IAM teams. I hold SC-200, CompTIA CySA+ and GCIH certifications.\n\nI would welcome the chance to bring a hands-on, security-first approach to your cloud infrastructure. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is cloud security monitoring on Azure/AWS plus Python/PowerShell automation and IAM experience. Biggest gap is hands-on infrastructure engineering ownership (e.g., IaC, Kubernetes, CI/CD, production reliability), which is not in the master data; work authorization is also not stated.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}
