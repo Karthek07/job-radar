@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Systems Security Analyst | SOC L2 | Threat Detection, Incident Response & Security Monitoring",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating incidents, detecting threats, and strengthening enterprise security posture. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for monitoring, log analysis, and endpoint protection. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, and improved detection accuracy by tuning Sentinel and Splunk correlation rules to reduce false positives. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Security Monitoring",
+  "Incident Response",
+  "Threat Detection",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Vulnerability Management",
+  "Security Control Validation",
+  "Security Policy Reviews",
+  "Active Directory",
+  "MITRE ATT&CK",
+  "Windows Server",
+  "Linux"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Space Ops Inc. hiring team,\n\nI am writing to apply for the Systems Security Analyst position in Hamilton. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of experience in SOC and Blue Team operations, and I would welcome the chance to help protect your systems and data.\n\nIn my current role at CI Financial, I investigate and respond to complex incidents as a Level 2 analyst using Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon. I also perform security tool health checks, log source validation, EDR coverage reviews, and security policy assessments, which keeps monitoring reliable and gaps visible. Previously at Infosys, I handled incident triage, containment, and root cause analysis across Windows, Linux, and cloud environments.\n\nMy work has produced measurable results: I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and I improved alert accuracy by tuning correlation rules to reduce false positives. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would be glad to bring this hands-on approach to Space Ops Inc. and discuss how I can contribute to your security program. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the hands-on SOC, incident response, and security monitoring experience with SIEM/EDR tooling plus security control and policy reviews. Biggest gap: the posting gave no details, so any systems administration, hardening, or aerospace/compliance requirements are unknown, and the master data does not show work authorization.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

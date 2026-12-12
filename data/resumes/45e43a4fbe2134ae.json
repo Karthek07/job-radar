@@ -1,0 +1,60 @@
+{
+ "method": "claude",
+ "headline": "Security Automation | Splunk SOAR, Python & REST APIs | SOC Level 2 Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on security automation and incident response. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Hands-on with Splunk SOAR, Python, PowerShell and REST APIs to automate alert enrichment, ticketing and response workflows, plus playbook development across Splunk ES and Microsoft Sentinel. Experienced in supporting junior analysts and collaborating with cross-functional teams to improve security operations.",
+ "skills": [
+  "Splunk SOAR",
+  "Python",
+  "REST APIs",
+  "PowerShell",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "Workflow Automation",
+  "Security Playbook Development",
+  "Splunk Enterprise Security",
+  "SPL",
+  "Incident Response",
+  "Microsoft Sentinel",
+  "KQL",
+  "Detection Engineering",
+  "SIEM Rule Tuning",
+  "CrowdStrike Falcon",
+  "ServiceNow"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Sun Life Hiring Team,\n\nI am writing to apply for the Senior Security Automation Engineer (SOAR) role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, and automation has been central to my work.\n\nAt Infosys, I used Splunk SOAR, Python, PowerShell and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing and response workflows. Together with streamlined investigation workflows, this reduced incident response time by approximately 40%. In my current role at CI Financial, I support automation with Microsoft Sentinel automation rules, Azure Logic Apps and SOAR playbooks, and I use Python, PowerShell and REST APIs to automate incident enrichment, notifications and ticket creation.\n\nI also tune detections in Splunk Enterprise Security and Microsoft Sentinel, update playbooks, and work with network, cloud and IAM teams to improve incident response. I regularly support junior SOC analysts with investigations and escalation procedures, which prepares me to mentor other engineers. I hold SC-200, CompTIA CySA+ and GCIH certifications.\n\nI would welcome the chance to discuss how I can help Sun Life improve security operations through reliable, well-built automation. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on Splunk SOAR, Python and REST API automation with a quantified ~40% response-time reduction, plus junior analyst support. Biggest gap: no Ansible experience in your background, and no formal engineering lead or on-call deployment ownership is documented.",
+ "keywords_matched": [
+  "incident response",
+  "splunk soar",
+  "python",
+  "rest apis"
+ ],
+ "keywords_missing": []
+}

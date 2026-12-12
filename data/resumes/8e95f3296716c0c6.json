@@ -1,0 +1,58 @@
+{
+ "method": "claude",
+ "headline": "Threat Intelligence & SOC Analyst | MITRE ATT&CK, IOC Analysis, Threat Hunting | 5+ Years",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, with hands-on threat intelligence work analyzing threat intelligence feeds, malicious IPs, domains, and IOCs mapped to MITRE ATT&CK. Experienced in proactive threat hunting with KQL and SPL across Microsoft Sentinel, Splunk ES, Defender XDR, and CrowdStrike Falcon to identify emerging threats. Reduced incident response time by approximately 40% through SOAR automation and improved detection accuracy by tuning correlation rules. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Cyber Threat Intelligence",
+  "MITRE ATT&CK",
+  "IOC/IOA Analysis",
+  "Threat Intelligence Feeds",
+  "Threat Hunting",
+  "Proactive Threat Hunting",
+  "Event-Driven Threat Hunting",
+  "Cyberattack Trend Analysis",
+  "Threat Detection",
+  "Detection Engineering",
+  "Incident Response",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "KQL",
+  "SPL",
+  "Python",
+  "Technical Incident Reporting"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Analyzed threat intelligence feeds, malicious IPs, domains, and IOCs to identify emerging threats and improve detection capabilities.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Alignerr Corp. hiring team,\n\nI am writing to apply for the Remote Threat Intelligence Expert role supporting the development of frontier AI models. I am a Cybersecurity Analyst based in North York, Ontario, with over five years of experience in SOC and Blue Team operations, and I would welcome the chance to apply that practical threat expertise to your work.\n\nIn my current role at CI Financial, and previously at Infosys, I have analyzed threat intelligence feeds, malicious IPs, domains, and IOCs to identify emerging threats and improve detection capabilities. I use MITRE ATT&CK regularly to structure proactive and event-driven threat hunts with KQL and SPL across Microsoft Sentinel, Splunk Enterprise Security, Defender XDR, and CrowdStrike Falcon. I have also investigated phishing, malware, compromised accounts, and command-and-control activity, and I have documented findings clearly for both technical and non-technical audiences.\n\nMy work has reduced incident response time by approximately 40% through SOAR automation, and I hold SC-200, CompTIA CySA+, and GCIH certifications. I am comfortable with a flexible, remote, hourly contract and can contribute real-world CTI workflow knowledge to improve model quality.\n\nThank you for your consideration. I would be glad to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: 5+ years of SOC work with hands-on threat intelligence, IOC analysis, and MITRE ATT&CK-driven hunting. Biggest gap: no stated OSINT-specific experience or AI/model training experience, and work authorization isn't in the master data.",
+ "keywords_matched": [
+  "mitre att&ck"
+ ],
+ "keywords_missing": []
+}

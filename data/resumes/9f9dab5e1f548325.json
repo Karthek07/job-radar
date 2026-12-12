@@ -1,0 +1,62 @@
+{
+ "method": "claude",
+ "headline": "Detection Engineer & Blue Team Analyst | SIEM, EDR/XDR, SOAR, KQL/SPL | MITRE ATT&CK Threat-Informed Defense",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on detection engineering, threat hunting, and incident response across endpoint, identity, network, and cloud. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy, and reduced incident response time by approximately 40% through SOAR automation. Builds KQL and SPL queries mapped to MITRE ATT&CK, and scripts with Python and PowerShell. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Detection Engineering",
+  "MITRE ATT&CK",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Splunk SOAR",
+  "Python",
+  "PowerShell",
+  "Security Control Validation",
+  "Proactive Threat Hunting",
+  "Security Playbook Development",
+  "Security Event Correlation",
+  "Behavioral Analytics",
+  "Microsoft Azure"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments to validate security controls.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Mobility Global Inc. hiring team,\n\nI am applying for the Senior Purple Team Security Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years in SOC and Blue Team operations, and my work centers on the detection engineering and control validation this position emphasizes.\n\nAt CI Financial, I create and tune Microsoft Sentinel analytics rules, hunting queries, and workbooks, review data connectors and log ingestion for monitoring gaps, and run security tool health checks and EDR agent coverage reviews. At Infosys, I optimized Microsoft Sentinel and Splunk correlation rules to reduce false positives and improve alert accuracy, and conducted threat hunting with SPL, KQL, CrowdStrike telemetry, and MITRE ATT&CK. Through SOAR automation and streamlined workflows, I reduced incident response time by approximately 40%.\n\nI work daily with SIEM, EDR/XDR, SOAR, KQL, and SPL, and I script with Python and PowerShell. I also hold SC-200, CompTIA CySA+, and GCIH certifications. I would welcome the chance to bring this threat-informed, measurable approach to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on detection engineering and tuning with SIEM, EDR/XDR, SOAR, KQL/SPL, and Python/PowerShell. Biggest gap is no documented purple-team exercise or breach-and-attack simulation experience, plus no MITRE ATLAS/AI controls or Bash; work authorization is not in the data, and the posting's location is inconsistent (Northwest Territories vs. London, ON).",
+ "keywords_matched": [
+  "incident response",
+  "detection engineering",
+  "mitre att&ck",
+  "python",
+  "powershell"
+ ],
+ "keywords_missing": []
+}
