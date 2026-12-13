@@ -1,0 +1,61 @@
+{
+ "method": "claude",
+ "headline": "Security Operations Analyst | Sentinel, Defender XDR & KQL Detection Engineering | SOAR Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on cloud-first detection and response in Microsoft Sentinel and Defender XDR. Improved threat detection by optimizing Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Python, PowerShell and REST APIs. Experienced in KQL, MITRE ATT&CK-aligned threat hunting, and Azure/Entra ID identity threat investigations. Holds SC-200, CompTIA CySA+, and GCIH.",
+ "skills": [
+  "Microsoft Sentinel",
+  "KQL",
+  "Detection Engineering",
+  "SIEM Rule Tuning",
+  "MITRE ATT&CK",
+  "Microsoft Defender XDR",
+  "Microsoft Entra ID",
+  "Microsoft Azure",
+  "Identity Threat Detection",
+  "Security Orchestration",
+  "Automated Incident Response",
+  "Python",
+  "REST APIs",
+  "Incident Response",
+  "Threat Hunting",
+  "Splunk Enterprise Security",
+  "Conditional Access"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Workleap Hiring Team,\n\nI am applying for the Staff Security Operations Specialist role on LeapSec. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years in SOC and Blue Team operations, and your Azure-first, Sentinel and XDR environment matches the stack I work in every day.\n\nYour focus on removing noise from security tooling resonates with my work. I improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy. I write KQL and SPL daily for investigations and threat hunting, and I map hunts and detections to MITRE ATT&CK.\n\nOn automation, I reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, using Sentinel automation rules, Azure Logic Apps, Python, PowerShell and REST APIs to automate enrichment, ticketing and response. I have also investigated compromised accounts, suspicious sign-ins and cloud alerts across Azure and AWS, and I hold SC-200, CompTIA CySA+ and GCIH.\n\nI have not yet built agentic systems such as MCP servers with evals, but I am keen to apply my automation and detection background to that work. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: Sentinel/KQL detection tuning, false-positive reduction, SOAR automation and Azure/Entra identity investigations. Biggest gaps: no documented agentic/MCP/LLM security systems with evals or prompt-injection experience, no detections-as-code or developer-facing work, and the master data doesn't show 7+ years or French.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting",
+  "detection engineering",
+  "mitre att&ck",
+  "soc 2"
+ ],
+ "keywords_missing": []
+}
