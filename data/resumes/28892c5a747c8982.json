@@ -1,0 +1,56 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | Incident Response, Threat Detection & Sentinel/Splunk/CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, delivering Level 2 incident investigation, threat detection, and incident response across enterprise environments. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows, and improved detection accuracy by tuning Microsoft Sentinel and Splunk correlation rules to cut false positives. Hands-on with Microsoft Defender XDR, CrowdStrike Falcon, KQL and SPL, with experience aligning work to NIST and MITRE ATT&CK. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Security Monitoring",
+  "Threat Detection",
+  "Threat Hunting",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "NIST CSF",
+  "Vulnerability Management",
+  "Root Cause Analysis",
+  "ServiceNow",
+  "Security Policy Reviews",
+  "Microsoft Entra ID",
+  "Security Control Validation"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Hands-on experience with Microsoft Sentinel and Microsoft Defender XDR for security monitoring, incident investigation, threat detection, and response.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Hello Presto hiring team,\n\nI'm applying for the RQ00226 - Security Analyst - Intermediate role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Presto.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match is hands-on SOC/incident response experience with 5+ years and relevant certifications (SC-200, CySA+, GCIH). Biggest gap is the posting's emphasis on risk management and cybersecurity management, which is only lightly covered in your data (policy reviews, NIST CSF), and work authorization isn't stated in your data.",
+ "keywords_matched": [],
+ "keywords_missing": []
+}

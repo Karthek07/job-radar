@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "Cyber Threat Intelligence Analyst | Threat Hunting, IOC/TTP Analysis & MITRE ATT&CK | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on threat detection, threat hunting, and cyber threat intelligence. Experienced analyzing threat intelligence feeds, malicious IPs, domains, and IOCs, and correlating endpoint, identity, email, cloud, and network logs to determine scope and recommend remediation. Maps adversary activity to MITRE ATT&CK and builds KQL and SPL queries to surface emerging threats. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Cyber Threat Intelligence",
+  "Threat Intelligence Feeds",
+  "IOC/IOA Analysis",
+  "MITRE ATT&CK",
+  "Threat Hunting",
+  "Proactive Threat Hunting",
+  "Event-Driven Threat Hunting",
+  "Cyberattack Trend Analysis",
+  "Behavioral Analytics",
+  "Threat Detection",
+  "Security Event Correlation",
+  "Log Analysis",
+  "KQL",
+  "SPL",
+  "Network Traffic Analysis",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "Python"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Investigated phishing and email security threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Rubicon Path Hiring Team,\n\nI am applying for the IT Security R&D Specialist / Cyber Threat Intelligence Analyst role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, including Level 2 incident investigation, threat hunting, and threat intelligence analysis.\n\nIn my current role at CI Financial and previously at Infosys, I have analyzed threat intelligence feeds, malicious IPs, domains, and IOCs, and correlated endpoint, identity, email, cloud, and network logs to determine incident scope and recommend remediation. I use MITRE ATT&CK and KQL and SPL queries to hunt for suspicious activity, lateral movement, and emerging threats, and I have used Python, PowerShell, and REST APIs to automate enrichment and threat intelligence lookups. Through SOAR automation and streamlined workflows, I helped reduce incident response time by approximately 40%.\n\nI do not yet have hands-on experience with OT environments such as PLCs, SCADA, DCS, or CNC systems, but I bring strong analytical foundations in correlation, profiling adversary tactics, and turning data into actionable findings, and I am eager to apply them to OT threat intelligence. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nThank you for your consideration. I would welcome the chance to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your hands-on threat intelligence feed and IOC analysis, log correlation, and MITRE ATT&CK-based hunting. The biggest gap is no documented OT/ICS experience (PLC, SCADA, DCS, CNC), and work authorization is not in your data, so it was left out of the cover letter.",
+ "keywords_matched": [
+  "cyber threat intelligence",
+  "threat intelligence feeds"
+ ],
+ "keywords_missing": []
+}

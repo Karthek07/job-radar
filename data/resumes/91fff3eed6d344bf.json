@@ -1,0 +1,57 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Threat Intelligence, Threat Hunting & MITRE ATT&CK | Sentinel, Splunk, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, applying cyber threat intelligence, IOC/IOA analysis, and MITRE ATT&CK to detect and respond to emerging threats. Experienced analyzing threat intelligence feeds, malicious IPs, domains, and IOCs, and turning them into improved detections using KQL and SPL. Developed hunting queries and tuned Microsoft Sentinel and Splunk correlation rules to cut false positives, and reduced incident response time by approximately 40% through SOAR automation. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Cyber Threat Intelligence",
+  "Threat Intelligence Feeds",
+  "IOC/IOA Analysis",
+  "MITRE ATT&CK",
+  "Threat Hunting",
+  "Proactive Threat Hunting",
+  "Event-Driven Threat Hunting",
+  "Cyberattack Trend Analysis",
+  "Detection Engineering",
+  "Behavioral Analytics",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "CrowdStrike Falcon",
+  "Incident Response",
+  "Technical Incident Reporting"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Analyzed threat intelligence feeds, malicious IPs, domains, and IOCs to identify emerging threats and improve detection capabilities.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Scotiabank Cyber Threat Intelligence Hiring Team,\n\nI am excited to apply for the Senior Analyst, Cyber Threat Intelligence role. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of experience in SOC and Blue Team operations, and I would welcome the chance to contribute to Scotiabank's global threat intelligence function.\n\nIn my current role at CI Financial, I analyze threat intelligence feeds, malicious IPs, domains, and IOCs to identify emerging threats and improve detection capabilities. I conduct proactive threat hunting with Microsoft Sentinel, Defender XDR, and CrowdStrike Falcon, guided by MITRE ATT&CK. At Infosys, I used Splunk SPL and Sentinel KQL to hunt for IOCs, lateral movement, and command-and-control activity, and I used Splunk SOAR to automate threat intelligence lookups, helping reduce incident response time by approximately 40%.\n\nI am comfortable communicating findings and recommendations to both technical and non-technical stakeholders, and I understand the importance of working within governing policies and procedures. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on threat intelligence feed/IOC analysis, MITRE ATT&CK-driven hunting, and detection improvement. Biggest gap is that his experience is SOC-focused rather than a dedicated CTI role (no stated experience with strategic intelligence reporting, adversary tracking, or a senior/lead scope), and work authorization isn't in the data.",
+ "keywords_matched": [
+  "cyber threat intelligence"
+ ],
+ "keywords_missing": []
+}

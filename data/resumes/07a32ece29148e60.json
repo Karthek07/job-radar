@@ -1,0 +1,76 @@
+{
+ "method": "claude",
+ "headline": "Senior SOC Analyst | Threat Detection, Incident Response & SOAR Automation | Sentinel, Splunk, CrowdStrike",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, focused on Level 2 incident investigation, threat detection, threat hunting, and incident response. Improved threat detection by tuning Microsoft Sentinel and Splunk correlation rules to reduce false positives, and reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced with EDR/XDR (CrowdStrike Falcon, Defender), MITRE ATT&CK mapping, threat intelligence, and Python/PowerShell scripting. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Threat Detection",
+  "Detection Engineering",
+  "SIEM Rule Tuning",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "CrowdStrike Falcon",
+  "Microsoft Defender for Endpoint",
+  "MITRE ATT&CK",
+  "Cyber Threat Intelligence",
+  "Splunk SOAR",
+  "Python",
+  "PowerShell",
+  "KQL",
+  "SPL",
+  "Threat Hunting",
+  "Active Directory",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security telemetry visibility.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Newfold Digital Hiring Team,\n\nI am applying for the Security Operations Analyst, Senior role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, currently working as a Level 2 SOC Analyst at CI Financial and previously at Infosys.\n\nYour posting emphasizes threat-informed detections, tuning, and automated response playbooks. I have created and tuned Microsoft Sentinel analytics rules and Splunk correlation rules to reduce false positives, and my SOAR automation work with Python, PowerShell, and REST APIs helped reduce incident response time by approximately 40%. I investigate incidents end to end across endpoint, identity, email, cloud, and network telemetry using CrowdStrike Falcon, Microsoft Defender, and Splunk, and I map activity to MITRE ATT&CK.\n\nI also review log ingestion and data connectors to close monitoring gaps, document root cause and remediation in ServiceNow, and support junior analysts with investigations and escalations. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to discuss how I can contribute to your security operations team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: SIEM detection tuning, SOAR/Python automation, EDR and MITRE ATT&CK experience, plus SC-200, CySA+ and GCIH certifications. Biggest gap: no listed experience with Google SecOps, Tanium, Recorded Future, digital forensics/reverse engineering, or audit support, and work authorization is not stated in the data.",
+ "keywords_matched": [
+  "security monitoring",
+  "incident response",
+  "threat detection",
+  "cyber threat intelligence",
+  "mitre att&ck",
+  "python",
+  "powershell",
+  "microsoft defender for endpoint",
+  "sentinelone",
+  "malware analysis",
+  "tcp/ip",
+  "dns",
+  "firewalls",
+  "ids/ips",
+  "linux",
+  "active directory",
+  "aws",
+  "cloud security monitoring",
+  "vulnerability management"
+ ],
+ "keywords_missing": []
+}
