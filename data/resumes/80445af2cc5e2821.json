@@ -1,0 +1,63 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Splunk Enterprise Security, SIEM Monitoring, Detection Engineering & Incident Escalation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, with hands-on Splunk Enterprise Security experience in log correlation, SPL searches, correlation searches, and dashboards. Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy, and reduced incident response time by approximately 40% through SOAR automation. Experienced in EDR/XDR, cloud security logging, security tool health checks, log source validation, and ServiceNow-based documentation. Skilled at escalating incidents, coordinating with stakeholders, and communicating findings to technical and non-technical audiences.",
+ "skills": [
+  "Splunk Enterprise Security",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Security Event Correlation",
+  "Log Analysis",
+  "Security Dashboards",
+  "Splunk SOAR",
+  "Python",
+  "Security Tool Health Checks",
+  "Linux",
+  "Incident Escalation",
+  "CrowdStrike Falcon",
+  "Cloud Security Monitoring",
+  "Detection Engineering",
+  "PowerShell",
+  "Incident Response",
+  "ServiceNow",
+  "Technical Incident Reporting"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Regeneron Defensive Operations Hiring Team,\n\nI am writing to apply for the Senior Principal Information Security Analyst, Defensive Operations role. I am a Cybersecurity Analyst based in North York, Ontario, Canada, with 5+ years of SOC and Blue Team experience, and Splunk Enterprise Security is central to much of my work.\n\nAt Infosys, I used Splunk ES for real-time monitoring, log correlation, and incident investigations, and developed SPL queries, correlation searches, and dashboards. I improved detection by optimizing Splunk and Microsoft Sentinel correlation rules, which reduced false positives, and I cut incident response time by approximately 40% through SOAR automation. In my current role at CI Financial, I perform security tool health checks, log source validation, and reviews of log ingestion and detection rules to close monitoring gaps, and I communicate findings to both technical and non-technical stakeholders.\n\nI work with Python, PowerShell, Linux, EDR/XDR tools, and cloud security logging, and I am comfortable escalating incidents and coordinating with stakeholders and cross-functional teams. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI should be transparent that my experience has been as a hands-on analyst rather than as a formal people manager, and I would welcome the chance to discuss how my platform and detection experience could support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on Splunk ES, SPL, correlation tuning, and SOC escalation experience with log source health checks. Biggest gap is the 5+ years leading technical teams and vendor/SLA management, plus Red Hat Linux, Bash, rsyslog, and Splunk forwarder administration depth, and 10+ years in IT; the cover letter does not state US work authorization since none is in the data.",
+ "keywords_matched": [
+  "security monitoring",
+  "incident escalation",
+  "splunk enterprise security",
+  "python",
+  "linux",
+  "change management"
+ ],
+ "keywords_missing": []
+}

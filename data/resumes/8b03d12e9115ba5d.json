@@ -1,0 +1,61 @@
+{
+ "method": "claude",
+ "headline": "Security Operations Analyst | Incident Response, SIEM Detection Engineering & SOAR Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigation, containment, and post-incident documentation across enterprise and customer environments. Builds and tunes SIEM detections in Microsoft Sentinel and Splunk Enterprise Security, improving alert accuracy and reducing false positives. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Experienced with CrowdStrike Falcon, Microsoft Defender XDR, and phishing investigations, and holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "SOC Level 2/Level 3",
+  "Detection Engineering",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "SIEM Rule Tuning",
+  "KQL",
+  "SPL",
+  "Splunk SOAR",
+  "Automated Incident Response",
+  "Python",
+  "CrowdStrike Falcon",
+  "Microsoft Defender XDR",
+  "Microsoft Entra ID",
+  "Security Playbook Development",
+  "MITRE ATT&CK",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Carrot Hiring Team,\n\nI am writing to apply for the Sr. Security Operations Manager role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years in SOC and Blue Team operations, and your focus on hands-on incident response, SIEM detection, and automation matches the work I do every day.\n\nAt CI Financial and previously Infosys, I have handled Level 2 incident investigations from triage through containment, root cause analysis, and documentation, and communicated findings to technical and non-technical stakeholders. I build and tune detections in Microsoft Sentinel and Splunk Enterprise Security, which has reduced false positives and improved alert accuracy. I also reduced incident response time by approximately 40% through SOAR automation using Python, PowerShell, and REST APIs, and I have coordinated with IT, cloud, and IAM teams on remediation.\n\nI have worked with CrowdStrike Falcon and Microsoft Defender XDR, and investigated phishing and compromised-account incidents. I hold SC-200, CompTIA CySA+, and GCIH certifications. I have not yet held a formal people-management or incident commander title, but I have supported junior analysts and coordinated escalations, and I am eager to grow into a player-coach role.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on SIEM detection engineering, incident response, and SOAR automation with CrowdStrike. Biggest gaps are formal management experience (MSSP management, incident commander, tabletop exercises), Okta/Google Workspace, AI agent security, and healthcare/HIPAA exposure. Work authorization is not in your data, so it was left out of the letter.",
+ "keywords_matched": [
+  "incident response",
+  "workflow automation",
+  "iso 27001",
+  "pci dss",
+  "soc 2"
+ ],
+ "keywords_missing": []
+}
