@@ -1,56 +1,56 @@
 {
  "method": "claude",
- "headline": "Cybersecurity Analyst | SOC Level 2 | Endpoint, Cloud, Identity & Network Investigations | SIEM, EDR, XDR",
- "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience conducting hands-on Level 2 investigations across endpoint, cloud, identity, and network domains. Experienced with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, including alert tuning that reduced false positives and SOAR automation that cut incident response time by approximately 40%. Supports junior analysts, coordinates containment and escalation, and documents incidents and playbooks for technical and non-technical stakeholders. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response, SIEM, EDR/XDR & Threat Hunting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, completing hands-on Level 2 investigations spanning endpoint, cloud, identity and network domains. Experienced with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon and Microsoft Defender XDR, and with tuning detections to reduce false positives. Reduced incident response time by approximately 40% through alert enrichment and ticketing automation, and supports junior analysts with investigations and escalation. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
  "skills": [
+  "SOC Level 2",
   "Incident Response",
-  "Advanced Security Investigations",
   "Incident Triage",
   "Incident Escalation",
-  "Splunk Enterprise Security",
   "Microsoft Sentinel",
+  "Splunk Enterprise Security",
   "CrowdStrike Falcon",
   "Microsoft Defender XDR",
-  "SIEM Rule Tuning",
-  "Security Playbook Development",
   "Threat Hunting",
-  "MITRE ATT&CK",
+  "SIEM Rule Tuning",
+  "Analyst Support",
+  "Security Playbook Development",
   "Firewalls",
   "IDS/IPS",
-  "Proxy Logs",
-  "Microsoft Azure",
   "Windows Server",
-  "Linux"
+  "Linux",
+  "MITRE ATT&CK",
+  "ServiceNow"
  ],
  "experience": [
   {
-   "id": "cifinancial",
+   "id": "ci-financial",
    "bullets": [
-    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
-    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
-    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Supported junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
-    "Managed multiple security investigations, prioritizing incidents based on severity, business impact, and SLA requirements.",
-    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
-    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation."
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access across endpoint, identity and cloud domains.",
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders."
    ]
   },
   {
    "id": "infosys",
    "bullets": [
-    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
-    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
-    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow."
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Investigated phishing, BEC and email threats using Proofpoint, Abnormal Security and Defender for Office 365, including email header analysis, malicious URL investigation and message tracing."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear TD Hiring Team,\n\nI am writing to apply for the Cyber Security SOC Analyst role at TD. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, currently working as a Level 2 SOC Analyst at CI Financial and previously at Infosys.\n\nYour posting emphasizes hands-on L1 and L2 investigations across endpoint, cloud, identity, and network domains, which is the core of my daily work. I investigate alerts using Microsoft Sentinel, Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon, and I correlate logs across sources to determine scope and recommend remediation. I have tuned correlation rules to reduce false positives, and my SOAR automation work reduced incident response time by approximately 40%.\n\nI also support junior analysts with investigations and escalation procedures, prioritize work against SLA requirements, and document incidents, root cause, and remediation in ServiceNow. I have updated playbooks and communicated findings to both technical and non-technical stakeholders.\n\nI hold SC-200, CompTIA CySA+, and GCIH certifications, and a Bachelor of Computer Applications. I would welcome the chance to discuss how I can contribute to TD's SOC.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match: 5+ years of hands-on L1/L2 SOC investigations across SIEM, EDR, and XDR tools, with junior analyst support and relevant certifications (SC-200, CySA+, GCIH). Biggest gap: no documented shift lead or 24x7 operations oversight, scheduling, or formal incident manager experience, and no WAF or mobile OS experience listed.",
+ "cover_letter": "Dear TD Hiring Team,\n\nI am applying for the Cyber Security SOC Analyst role at TD. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n\nAt CI Financial I work as a Level 2 SOC Analyst, investigating complex security incidents across endpoint, identity, email, cloud and network domains using Microsoft Sentinel, Defender XDR and CrowdStrike Falcon. I prioritize investigations by severity, business impact and SLA requirements, document evidence and root cause in ServiceNow, and support junior analysts with investigations and escalation procedures. Previously at Infosys, I managed Level 2 SOC incidents for enterprise clients and used Splunk SOAR, Python, PowerShell and REST APIs to automate alert enrichment and ticketing, reducing incident response time by approximately 40%.\n\nI also tune detections to reduce false positives, which aligns with your focus on alert tuning for the cybersecurity control plane. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications and a Bachelor of Computer Applications.\n\nI would welcome the chance to bring my hands-on investigation experience to TD's CSOC team and discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on L2 investigation across SIEM/EDR/XDR with junior analyst support, detection tuning and bank-sector SOC experience. Biggest gap is the shift-lead duties (24x7 coverage, workload distribution, scheduling) and formal incident manager/leadership experience, plus WAF and mobile OS exposure, which are not in your master data; work authorization is also not stated, so it was n",
  "keywords_matched": [
   "incident triage"
  ],

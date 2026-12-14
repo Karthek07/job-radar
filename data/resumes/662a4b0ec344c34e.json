@@ -1,56 +1,56 @@
 {
  "method": "claude",
- "headline": "Cybersecurity Engineer | SIEM, Microsoft Sentinel & Splunk ES | KQL/SPL Detection Engineering & SOAR",
- "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience, specializing in SIEM monitoring, detection engineering, and incident response. Hands-on with Microsoft Sentinel, Splunk Enterprise Security, and IBM QRadar, optimizing correlation rules to reduce false positives and improve alert accuracy. Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "headline": "SIEM & Detection Engineering Analyst | Microsoft Sentinel, Splunk ES | KQL & SPL | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments, focused on SIEM monitoring, detection engineering and log analysis. Builds and tunes Microsoft Sentinel analytics rules and Splunk Enterprise Security correlation searches using KQL and SPL, reducing false positives. Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
  "skills": [
   "Microsoft Sentinel",
   "Splunk Enterprise Security",
-  "IBM QRadar",
-  "LogRhythm",
   "KQL",
   "SPL",
   "SIEM Rule Tuning",
-  "Security Event Correlation",
   "Log Analysis",
   "Detection Engineering",
   "Security Dashboards",
+  "Detection Effectiveness Monitoring",
+  "Log Source Validation",
   "Splunk SOAR",
+  "Sentinel Automation Rules",
   "Python",
   "PowerShell",
-  "REST APIs",
-  "Threat Hunting",
-  "MITRE ATT&CK",
-  "Incident Response"
+  "IBM QRadar",
+  "LogRhythm",
+  "Security Playbook Development",
+  "MITRE ATT&CK"
  ],
  "experience": [
   {
-   "id": "cifinancial",
+   "id": "ci-financial",
    "bullets": [
-    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
-    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
-    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
-    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
-    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments.",
-    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs."
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify SIEM monitoring and logging gaps.",
+    "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation."
    ]
   },
   {
    "id": "infosys",
    "bullets": [
-    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
-    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
-    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Monitored and investigated security alerts using Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon, and Microsoft Defender XDR to identify suspicious activities and potential cyber threats.",
-    "Collaborated with SOC, network, cloud, and IAM teams to improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats."
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear GTT, LLC Hiring Team,\n\nI am writing to apply for the Cybersecurity Engineer - SIEM role in Toronto. I am based in North York, Ontario, and the hybrid schedule suits me well.\n\nWith 5+ years in SOC and Blue Team operations, I have worked hands-on with Microsoft Sentinel, Splunk Enterprise Security, and IBM QRadar. At CI Financial, I create and tune Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards, and I review data connectors and log ingestion to close monitoring gaps. At Infosys, I developed SPL queries, correlation searches, and dashboards in Splunk ES, and worked with SOC, network, cloud, and IAM teams to reduce false positives.\n\nI also focus on automation: using SOAR, Python, PowerShell, and REST APIs, I helped reduce incident response time by approximately 40% through automated workflows and streamlined investigations. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI would welcome the chance to bring my SIEM engineering and detection tuning experience to your team and to discuss the contract further.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is hands-on SIEM engineering across Sentinel, Splunk ES, and QRadar with rule tuning and log ingestion work. Biggest gap is that the posting text was truncated, so unlisted requirements (work authorization, specific platforms) are unverified, and the master data does not state work authorization.",
+ "cover_letter": "Dear GTT, LLC Hiring Team,\n\nI am writing to apply for the Cybersecurity Engineer - SIEM contract role in Toronto. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n\nAt CI Financial, I develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives. I also perform security tool health checks, log source validation and data connector reviews to identify monitoring gaps. At Infosys, I used Splunk Enterprise Security to build SPL queries, correlation searches and dashboards, and monitored alerts across Splunk, Sentinel, IBM QRadar, CrowdStrike Falcon and Defender XDR.\n\nI have also automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications.\n\nThe hybrid Toronto arrangement suits me well, and I would welcome the chance to discuss how my SIEM and detection experience can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on Sentinel and Splunk ES detection tuning, KQL/SPL and log source validation. The biggest gap is that the posting excerpt was truncated, and your data shows no dedicated SIEM platform engineering (deployment, architecture) experience, and no work authorization details were provided for the cover letter.",
  "keywords_matched": [],
  "keywords_missing": []
 }
