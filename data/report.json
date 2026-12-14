@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T20:07:26+00:00",
- "raw": 2938,
+ "updated": "2026-12-14T20:15:18+00:00",
+ "raw": 2939,
  "passed": 140,
  "unique": 101,
- "new": 4,
+ "new": 5,
  "tailored_this_run": 25,
  "ai_used_today": 40,
  "ai_enabled": true,
@@ -12,7 +12,7 @@
  "sources": {
   "jsearch": "already ran today (free tier: once a day)",
   "amazon.jobs": 838,
-  "jobbank": 101,
+  "jobbank": 102,
   "eluta_http": "none ",
   "eluta": 0,
   "remotive": 12,
