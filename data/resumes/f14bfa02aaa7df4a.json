@@ -1,0 +1,63 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SIEM & Detection Engineering | Sentinel, Splunk ES, SOAR Automation, Threat Hunting",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on SIEM detection engineering, SOAR automation and Level 2 incident investigation. Optimized Microsoft Sentinel and Splunk correlation rules to reduce false positives, and wrote KQL and SPL hunting queries to surface emerging threats. Reduced incident response time by approximately 40% through SOAR automation and streamlined workflows, with Python, PowerShell and REST API integrations. Experienced across Azure, Entra ID, and endpoint security with CrowdStrike Falcon and Defender XDR; holds SC-200, CompTIA CySA+ and GCIH.",
+ "skills": [
+  "Detection Engineering",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "SIEM Rule Tuning",
+  "Splunk SOAR",
+  "Security Playbook Development",
+  "Python",
+  "REST APIs",
+  "Threat Hunting",
+  "Incident Response",
+  "MITRE ATT&CK",
+  "Microsoft Entra ID",
+  "Microsoft Azure",
+  "CrowdStrike Falcon",
+  "SentinelOne",
+  "Log Analysis"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Reviewed Microsoft Sentinel data connectors, log ingestion, and detection rules to identify monitoring gaps and improve security visibility.",
+    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
+    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
+    "Supported security automation using Microsoft Sentinel automation rules, Azure Logic Apps, and SOAR playbooks."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Nesto Hiring Team,\n\nI am applying for the Senior Cyber Defense Analyst, SIEM and Detection Engineering role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years in SOC and Blue Team operations, and your focus on building detections and automating response matches the work I do best.\n\nAt CI Financial I create and tune Microsoft Sentinel analytics rules, hunting queries, workbooks and watchlists, and review data connectors and log ingestion to find monitoring gaps. Previously at Infosys I optimized Sentinel and Splunk correlation rules to reduce false positives, and used Splunk SOAR with Python, PowerShell and REST APIs to automate enrichment and response, helping cut incident response time by approximately 40%.\n\nI have investigated compromised accounts, malware and credential theft across Azure, AWS and Entra ID environments, and I run threat hunts mapped to MITRE ATT&CK, turning findings into detections and playbooks. I also work with CrowdStrike Falcon and Defender for Endpoint, and I hold SC-200, CompTIA CySA+ and GCIH.\n\nI have not yet worked in Google SecOps or YARA-L, but I am comfortable moving between query and rule languages such as KQL and SPL and would be excited to bring that approach to your cloud-native team.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match: SIEM detection tuning, SOAR automation with Python/REST APIs, threat hunting and GCIH/CySA+ certifications. Biggest gaps: no Google SecOps/YARA-L, SentinelOne depth, containers/CI-CD/Kubernetes, purple teaming and agentic SOC/AI experience, and he has 5+ years versus the 7+ requested.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting",
+  "detection engineering",
+  "python",
+  "sentinelone",
+  "malware analysis"
+ ],
+ "keywords_missing": []
+}

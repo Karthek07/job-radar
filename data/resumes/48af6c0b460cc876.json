@@ -1,0 +1,64 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Threat Hunting & Incident Response | Log Analysis, EDR & Network Security",
+ "summary": "Cybersecurity Analyst with 5+ years of experience in SOC and Blue Team operations, focused on threat hunting, incident investigation, containment, and response. Hunts threats using KQL, SPL, CrowdStrike telemetry, and MITRE ATT&CK, and analyzes firewall, DNS, proxy, and IDS/IPS logs to find malicious network activity. Strengthened endpoint security with CrowdStrike Falcon and Microsoft Defender, and reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Holds SC-200, CompTIA CySA+, and GCIH certifications.",
+ "skills": [
+  "Threat Hunting",
+  "Incident Response",
+  "Proactive Threat Hunting",
+  "Log Analysis",
+  "Network Traffic Analysis",
+  "Firewalls",
+  "IDS/IPS",
+  "Active Directory",
+  "TCP/IP",
+  "DNS",
+  "Endpoint Containment",
+  "CrowdStrike Falcon",
+  "Splunk Enterprise Security",
+  "MITRE ATT&CK",
+  "Vulnerability Management",
+  "Python",
+  "PowerShell",
+  "Security Playbook Development"
+ ],
+ "experience": [
+  {
+   "id": "cifinancial",
+   "bullets": [
+    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
+    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
+    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
+    "Conducted proactive threat hunting using Microsoft Sentinel, Defender XDR, CrowdStrike Falcon, and MITRE ATT&CK.",
+    "Correlated endpoint, identity, email, cloud, and network logs to identify threats, determine incident scope, and recommend remediation.",
+    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
+    "Performed security tool health checks, log source validation, EDR agent coverage reviews, and security policy assessments to improve monitoring and endpoint protection."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
+    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
+    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
+    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities.",
+    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
+    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
+    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Tourmaline Oil Corp. hiring team,\n\nI am writing to apply for the OT Threat Hunting Cybersecurity Analyst role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations, centered on threat hunting, incident investigation, containment, and response.\n\nIn my current role at CI Financial and previously at Infosys, I have hunted threats using KQL, SPL, CrowdStrike telemetry, and MITRE ATT&CK, and analyzed firewall, DNS, proxy, and IDS/IPS logs to identify malicious network connections and command-and-control activity. I have led Level 2 investigations through containment, remediation, and root cause analysis, and I have supported containment through endpoint isolation, account disabling, and access restrictions. I also automated response workflows with Python, PowerShell, and REST APIs, helping reduce incident response time by approximately 40%.\n\nI have solid grounding in networking, firewalls, Active Directory, and authentication, and I am keen to apply it to production and field environments. I do not yet have hands-on SCADA or ICS experience, and I would welcome the chance to build that knowledge alongside your OT, network, and automation teams while contributing my detection and response skills. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the hands-on threat hunting, incident response, and network log analysis experience plus Active Directory and firewall knowledge. The biggest gap is no listed SCADA/ICS, Purdue Model, or industrial protocol experience, and limited documented vulnerability management in the roles.",
+ "keywords_matched": [
+  "incident response",
+  "threat detection",
+  "threat hunting",
+  "log analysis",
+  "firewalls",
+  "active directory",
+  "vulnerability management"
+ ],
+ "keywords_missing": []
+}
