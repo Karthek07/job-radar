@@ -1,56 +1,56 @@
 {
  "method": "claude",
- "headline": "Cybersecurity Analyst | SOC L2 | Incident Response, Threat Hunting & Endpoint/Network Investigations",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, leading Level 2 incident investigations involving compromised accounts, malware, credential theft, phishing/BEC, and potential data exfiltration across Windows, Linux, and cloud environments. Hands-on with CrowdStrike Falcon, Microsoft Defender XDR, Splunk ES, and Microsoft Sentinel for endpoint, network, and log analysis, containment, and root cause analysis. Reduced incident response time by approximately 40% through SOAR automation and Python/PowerShell scripting. Holds GCIH, CompTIA CySA+, and SC-200.",
+ "headline": "Cybersecurity Analyst | Incident Response & Forensic Triage | EDR, SIEM, BEC & Threat Hunting | GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, focused on Level 2 incident investigation, EDR-based forensic triage and incident response. Experienced reconstructing incident timelines, determining root cause and scope, and supporting containment for compromised accounts, credential theft, malware and BEC. Hands-on with CrowdStrike Falcon, Microsoft Defender, Sentinel and Splunk ES, and automated enrichment workflows that cut incident response time by approximately 40%. Holds GIAC GCIH, SC-200 and CompTIA CySA+.",
  "skills": [
   "Incident Response",
-  "Advanced Security Investigations",
-  "Endpoint Investigation",
-  "Malware Analysis",
-  "Endpoint Containment",
+  "EDR-Based Forensic Analysis",
+  "Forensic Triage",
+  "Investigation Timeline Reconstruction",
   "Root Cause Analysis",
+  "Incident Scope Assessment",
+  "Malware Investigation",
+  "Endpoint Telemetry Analysis",
   "CrowdStrike Falcon",
-  "Microsoft Defender for Endpoint",
+  "Microsoft Defender XDR",
   "Splunk Enterprise Security",
   "Microsoft Sentinel",
-  "Network Traffic Analysis",
-  "Active Directory",
   "Threat Hunting",
   "MITRE ATT&CK",
+  "Active Directory",
+  "Network Traffic Analysis",
   "Python",
-  "PowerShell",
-  "Microsoft Azure",
-  "AWS"
+  "PowerShell"
  ],
  "experience": [
   {
-   "id": "cifinancial",
+   "id": "ci-financial",
    "bullets": [
-    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
-    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
-    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Investigated compromised accounts, malware infections, credential theft, suspicious sign-ins, and unauthorized access, correlating evidence to determine incident scope.",
-    "Performed endpoint investigations using CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware analysis and endpoint isolation.",
-    "Supported incident containment through endpoint isolation, account disabling, password resets, session revocation, and access restrictions.",
-    "Prepared incident reports and communicated security findings and recommendations to technical and non-technical stakeholders, and supported junior SOC analysts with investigations and escalation."
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope, establish root cause and recommend remediation.",
+    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Support containment through endpoint isolation, account disabling, password resets, session revocation and access restrictions.",
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
    "id": "infosys",
    "bullets": [
-    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
-    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
-    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Analyzed firewall logs, DNS traffic, proxy logs, IDS/IPS alerts, and threat intelligence feeds to identify malicious network connections, command-and-control activity, and emerging security threats.",
-    "Investigated phishing, business email compromise (BEC), and email-based threats using Proofpoint, Abnormal Security, and Microsoft Defender for Office 365, including email header analysis, malicious URL investigation, and message tracing.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Performed EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, understand attack activity, determine root causes and support containment and remediation.",
+    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
+    "Investigated phishing, BEC and email threats using Proofpoint, Abnormal Security and Defender for Office 365, including email header analysis, malicious URL investigation and message tracing.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Arctic Wolf Hiring Team,\n\nI am excited to apply for the Senior Incident Response Forensic Analyst role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of SOC and Blue Team experience, currently handling Level 2 incident investigations at CI Financial and previously at Infosys.\n\nYour focus on intrusions in Active Directory environments and Business Email Compromise matches work I do regularly. I have investigated compromised accounts, credential theft, malware, unauthorized access, and potential data exfiltration across Windows, Linux, Azure, and AWS, and I have investigated BEC and phishing using Proofpoint, Abnormal Security, and Defender for Office 365, including email header analysis and message tracing. I use CrowdStrike Falcon and Microsoft Defender for Endpoint for endpoint investigations, malware analysis, and containment, and I analyze firewall, DNS, proxy, and IDS/IPS logs to find command-and-control activity.\n\nI also write Python and PowerShell automation, which helped reduce incident response time by approximately 40%. I hold GCIH, CompTIA CySA+, and SC-200, and I enjoy mentoring junior analysts and clearly communicating findings to technical and non-technical stakeholders.\n\nI would welcome the chance to discuss how I can contribute to the Pack.\n\nSincerely,\nKarthek Cholleti",
- "fit_notes": "Strongest match is hands-on incident response across endpoint, identity, email/BEC, and network investigations with EDR/SIEM tooling and GCIH. Biggest gap is dedicated disk/host forensic tooling (Magnet Axiom, EnCase, FTK, X-Ways), reverse engineering, and GCFA/GCFE-type certifications, plus work authorization is not stated in the data.",
+ "cover_letter": "Dear Arctic Wolf Hiring Team,\n\nI am writing to apply for the Senior Incident Response Forensic Analyst role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience across financial services and enterprise environments, currently working as a Level 2 SOC Analyst at CI Financial.\n\nYour posting emphasizes investigations of network intrusions and Business Email Compromise. In my work I have performed EDR-based forensic triage with CrowdStrike Falcon and Microsoft Defender for Endpoint, reconstructed incident timelines, determined root cause and scope, and supported containment for malware, compromised accounts and credential theft. At Infosys I investigated phishing and BEC using Proofpoint, Abnormal Security and Defender for Office 365, and analyzed firewall, DNS, proxy and IDS/IPS logs to identify command-and-control activity.\n\nI also automated alert enrichment and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%. I document findings for technical and non-technical stakeholders and support junior analysts with investigations and escalation. I hold GIAC GCIH, SC-200 and CompTIA CySA+.\n\nI would welcome the chance to bring this experience to your DFIR team and discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on EDR forensic triage, BEC/phishing investigation, incident response and a GCIH certification. Biggest gap is deep host forensics tooling (Magnet Axiom, EnCase, FTK, X-Ways), Mac/Linux disk forensics, cloud forensic acquisition and consulting experience, none of which appear in your data.",
  "keywords_matched": [
   "incident response",
   "malware analysis",

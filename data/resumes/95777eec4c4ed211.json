@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "SIEM & Detection Engineering Analyst | Microsoft Sentinel, Splunk ES | KQL & SPL",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SOC Level 2 | SIEM, SOAR & Detection Engineering | Sentinel, Splunk ES",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, working at the boundary between detection content and the analysts who use it. Hands-on with Microsoft Sentinel, Splunk Enterprise Security and Splunk SOAR, tuning detections to reduce false positives and building automation that cut incident response time by approximately 40%. Experienced in log source validation, EDR coverage reviews, ServiceNow documentation and stakeholder reporting. Holds SC-200, CompTIA CySA+ and GIAC GCIH.",
  "skills": [
-  "Incident Response",
-  "Threat Detection",
   "Detection Engineering",
+  "SIEM Rule Tuning",
   "Microsoft Sentinel",
-  "SPL",
-  "IAM",
-  "NIST Incident Response",
-  "SOC Level 2",
-  "Forensic Triage",
   "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "TCP/IP",
+  "Splunk SOAR",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "Log Source Validation",
+  "Detection Effectiveness Monitoring",
+  "Security Dashboards",
+  "SOC Reporting",
+  "Incident Response",
+  "KQL",
+  "SPL",
   "MITRE ATT&CK",
-  "Cyber Defense Center (CDC)",
-  "EDR-Based Forensic Analysis",
-  "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF"
+  "NIST Incident Response",
+  "ServiceNow",
+  "EDR Coverage Reviews"
  ],
  "experience": [
   {
@@ -30,9 +30,9 @@
     "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
     "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
     "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps.",
     "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders.",
-    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
-    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps."
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
     "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
     "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
-    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
     "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
     "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
-    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment."
+    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Equinix hiring team,\n\nI'm applying for the Senior Product Manager, Security Operations (SecOps) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Equinix.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Equinix Hiring Team,\n\nI am a Cybersecurity Analyst based in North York, Ontario, applying for the Senior Product Manager, Security Operations role. I have not held a formal product manager title, but I have spent over five years on the analyst side of the boundary this role owns: using detections, automation and telemetry that engineering teams build, and helping make them work in production.\n\nAt CI Financial I work as a Level 2 SOC Analyst, developing Sentinel analytics rules, hunting queries and workbooks to improve detection accuracy and reduce false positives. I also run log source validation, data connector reviews and EDR coverage reviews to find monitoring gaps. At Infosys, I automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.\n\nI know Microsoft Sentinel, Splunk Enterprise Security and SOAR workflows well, and I regularly coordinate with SOC, network, cloud and IAM teams and document outcomes for technical and non-technical stakeholders. I would bring that practitioner perspective on analyst needs, alert quality and automation to your roadmap.\n\nThank you for your consideration.\n\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on SIEM/SOAR, detection tuning and automation experience with measurable results (approximately 40% faster response). The biggest gap is that the role requires prior Product Manager experience owning roadmaps and backlogs, which is not in his history; work authorization for Canada is also not stated in the data.",
  "keywords_matched": [
   "incident response",
   "threat detection",
