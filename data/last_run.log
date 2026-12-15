@@ -1,8 +1,8 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 347s, eluta 133s, adzuna 64s, amazon_jobs 24s, jobbank 21s
-fetched 4697 raw postings
-148 passed filters, 74 unique
-closed check: 113 links checked, 0 closed postings removed
-done: 139 jobs listed, 6 new, 0 tailored, 0 prep, 0 requests
-== main finished in 436s (exit 0)
-cross-profile: 1 profiles, 112 companies, 0 found in more than one profile, 13 companies applied to before
+slowest sources: workday 130s, eluta 126s, adzuna 55s, amazon_jobs 18s, jobbank 17s
+fetched 4933 raw postings
+131 passed filters, 88 unique
+closed check: 23 links checked, 0 closed postings removed
+done: 164 jobs listed, 26 new, 0 tailored, 0 prep, 0 requests
+== main finished in 149s (exit 0)
+cross-profile: 1 profiles, 131 companies, 0 found in more than one profile, 13 companies applied to before
