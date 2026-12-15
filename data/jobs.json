@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T15:31:36+00:00",
- "count": 260,
- "new_this_run": 21,
+ "updated": "2026-12-15T15:43:29+00:00",
+ "count": 262,
+ "new_this_run": 2,
  "profile_hash": "55b628600ac6",
  "jobs": [
   {
@@ -164,7 +164,7 @@
    "also_on": [],
    "posted": "2026-12-12T17:04:02+00:00",
    "first_seen": "2026-12-03T18:33:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 86,
    "reasons": [
     "Remote in Canada",
@@ -232,7 +232,7 @@
    "also_on": [],
    "posted": "2026-12-14T12:28:52+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 80,
    "reasons": [
     "12 km from North York",
@@ -343,7 +343,7 @@
    "also_on": [],
    "posted": "2026-12-15T07:54:55+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 78,
    "reasons": [
     "12 km from North York",
@@ -388,7 +388,7 @@
    "also_on": [],
    "posted": "2026-12-08T23:40:46+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 77,
    "reasons": [
     "12 km from North York",
@@ -561,7 +561,7 @@
    "also_on": [],
    "posted": "2026-11-16T17:02:48+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 76,
    "reasons": [
     "Remote, North America / anywhere",
@@ -730,7 +730,7 @@
    "also_on": [],
    "posted": "2026-12-12T05:38:06+00:00",
    "first_seen": "2026-12-13T13:23:55+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 75,
    "reasons": [
     "12 km from North York",
@@ -810,7 +810,7 @@
    "also_on": [],
    "posted": "2026-12-14T22:19:50+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 74,
    "reasons": [
     "Remote in Canada",
@@ -897,6 +897,52 @@
    "company_owner": "main",
    "also_in": [],
    "applied_before": []
+  },
+  {
+   "id": "db2508f5692ffcd7",
+   "title": "Senior Information Security Analyst (SOC)",
+   "company": "TD",
+   "location": "Toronto, Ontario",
+   "country": "CA",
+   "remote": false,
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Senior-Information-Security-Analyst--SOC-_R_1523261",
+   "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Senior-Information-Security-Analyst--SOC-_R_1523261",
+   "source": "workday",
+   "also_on": [],
+   "posted": "",
+   "first_seen": "2026-12-15T15:43:29+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
+   "score": 72,
+   "reasons": [
+    "12 km from North York"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "",
+   "resume_pdf": "data/resumes/db2508f5692ffcd7.pdf",
+   "resume_docx": "data/resumes/db2508f5692ffcd7.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
+   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
+   "cover_letter": "Hello TD hiring team,\n\nI'm applying for the Senior Information Security Analyst (SOC) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help TD.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+   "keywords_missing": [],
+   "keywords_matched": [],
+   "tailor_method": "keyword",
+   "profile_hash": "55b628600ac6",
+   "work_mode": "onsite",
+   "company_key": "td",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [
+    {
+     "title": "Cyber Security SOC Analyst",
+     "company": "TD",
+     "profile": "main",
+     "date": "2026-12-03",
+     "status": "applied",
+     "job_id": "a5732f80fb5aa90b",
+     "source": "app"
+    }
+   ]
   },
   {
    "id": "5e8f7d163d4ed8d4",
@@ -1332,7 +1378,7 @@
    "also_on": [],
    "posted": "2026-12-13T05:38:36+00:00",
    "first_seen": "2026-12-14T20:07:26+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 72,
    "reasons": [
     "14 km from North York",
@@ -1378,7 +1424,7 @@
    "also_on": [],
    "posted": "2026-12-13T11:47:31+00:00",
    "first_seen": "2026-12-15T05:02:40+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 72,
    "reasons": [
     "12 km from North York",
@@ -1527,7 +1573,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:45:38+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 71,
    "reasons": [
     "12 km from North York",
@@ -1615,7 +1661,7 @@
    "also_on": [],
    "posted": "2026-11-19T16:39:00+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 70,
    "reasons": [
     "Remote in Canada",
@@ -1949,7 +1995,7 @@
    "also_on": [],
    "posted": "2026-12-10T19:11:04+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 69,
    "reasons": [
     "Remote, North America / anywhere",
@@ -2000,7 +2046,7 @@
    "also_on": [],
    "posted": "2026-11-26T11:31:00+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 68,
    "reasons": [
     "Remote in Canada",
@@ -2097,7 +2143,7 @@
    "also_on": [],
    "posted": "2026-12-03T17:36:57+00:00",
    "first_seen": "2026-12-03T19:50:34+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 68,
    "reasons": [
     "12 km from North York",
@@ -2242,7 +2288,7 @@
    "also_on": [],
    "posted": "2026-12-13T03:30:55+00:00",
    "first_seen": "2026-12-13T13:23:55+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 68,
    "reasons": [
     "Remote in Canada",
@@ -2294,7 +2340,7 @@
    "also_on": [],
    "posted": "2026-12-13T05:36:21+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 68,
    "reasons": [
     "2689 km from North York",
@@ -2389,7 +2435,7 @@
    "also_on": [],
    "posted": "2026-12-15T02:02:08+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 68,
    "reasons": [
     "Remote in Canada",
@@ -2438,7 +2484,7 @@
    "also_on": [],
    "posted": "2026-12-08T20:56:37+00:00",
    "first_seen": "2026-12-11T10:13:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 67,
    "reasons": [
     "12 km from North York",
@@ -2482,7 +2528,7 @@
    "also_on": [],
    "posted": "2026-12-10T17:44:19+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 67,
    "reasons": [
     "2689 km from North York",
@@ -2528,7 +2574,7 @@
    "also_on": [],
    "posted": "2026-11-23T06:00:54+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 66,
    "reasons": [
     "Remote, North America / anywhere",
@@ -2580,7 +2626,7 @@
    "also_on": [],
    "posted": "2026-11-27T09:18:00+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -2677,7 +2723,7 @@
    "also_on": [],
    "posted": "2026-11-30T18:24:42+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 66,
    "reasons": [
     "Remote in Canada",
@@ -2734,7 +2780,7 @@
    "also_on": [],
    "posted": "2026-11-30T19:32:18+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 66,
    "reasons": [
     "Remote in Canada",
@@ -2812,6 +2858,46 @@
    "closed": "the page answers 410"
   },
   {
+   "id": "a5732f80fb5aa90b",
+   "title": "Cyber Security SOC Analyst",
+   "company": "TD",
+   "location": "Toronto, Ontario",
+   "country": "CA",
+   "remote": false,
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Cyber-Security-SOC-Analyst_R_1523775",
+   "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Cyber-Security-SOC-Analyst_R_1523775",
+   "source": "workday",
+   "also_on": [],
+   "posted": "2026-12-03T08:00:00+00:00",
+   "first_seen": "2026-12-03T18:12:47+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
+   "score": 66,
+   "reasons": [
+    "12 km from North York"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "Work Location: \nToronto, Ontario, Canada \n Hours: \n37.5 \n Line of Business: \nTechnology Solutions \n Pay Details: \n$69,700 - $98,400 CAD \n TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs.\n\n As a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role.\n\n Job Description: \n About This Role \n We are looking for someone to join a group of skilled Cyber Security Operations Centre (SOC) Analysts. You will primarily be responsible for conducting L1 and L2 cyber security alert investigations spanning endpoint, cloud, identity, and network security domains. You may also participate on projects of moderate to high complexity and provide complex reporting, analysis, and assessments at the functional, business line or enterprise level.\n Meaningful work is fueled by meaningful performance and career development conversations with your manager.\n Here are the essential job functions of this position: \n\n• Able to complete hands-on-keys L1 and L2 security investigations and to guide junior Analysts in doing the same.\n\n• Able to perform hands-on peer reviews of closed L1 and L2 investigations.\n\n• Has a solid foundation, knowledge, skills and technical ability to investigate any cybersecurity events,  evaluate alerts to evaluate legitimacy and accuracy, and identify alert tuning requirement for TD's cybersecurity control plane.\n\n• Oversee shift operations and ensure 24x7x365 operational coverage is met. Ensure conflicts with meetings, breaks and other engagements are managed to always ensure proper coverage.\n\n• Distribute workload among shift members to ensure quality and accuracy of investigations, priority and adherence to SLO/SLAs.\n\n• Ensure the SLA for event investigations are not breached and escalate to CSOC Senior Leaders any alerts or investigations that are subject to SLA breach as per procedure.\n\n• Consult with L3 teams to provide support for open or ongoing L3 incidents.\n\n• Manage the regional shift handovers and ensure the starting shift/region has everything needed to pick-up and resolve any open cases.\n\n• Take accountability for ensuring the shift completes all required tasks, while escalating any concerns or issues to Senior Leads and Managers.\n\n• The candidate is responsible for delivering communications for process/workflow changes or updates and monitor the effective execution of the process/workflow\n\n• Assist with scheduling, assuring coverage and reporting to management 24/7 on team members absence (sick, emergency, etc.).\n\n Job Requirements \n What can you bring to TD?  Share your credentials, your relevant experience and knowledge can be just as likely to get our attention. Here are the minimum requirements for this position:\n\n• University degree, preferred in information technology (IT) and/or information security.\n\n• Information Security Certification / Accreditation are an asset.\n\n• 3-5 years of practical or relevant experience.\n\n• Expert knowledge of IT security and Incident Management practices across multiple domains\n\n• Candidate should possess moderate to strong hands-on experience in all modern Operating Systems (Window/NIX/Cloud/Mobile).\n\n• Candidate should possess strong hands-on experience with traditional detection and response tools such as SIEM, EDR, XDR, Firewall, WAF, email proxies, NIDS, and equivalent.\n\n• Advanced knowledge of organization, technology controls, cybersecurity, and risk assessment issues\n\n• Strong leadership and people building skills within IT and Cybersecurity.\n\n• Demonstrated ability to participate in complex, comprehensive or large projects and initiatives\n\n• Ability to serve as a lead expert resource in technology controls and information security for project teams, the business, organization, and outside vendors.\n\n• Must be eligible for employment under regulatory standards applicable to the position.\n Qualifications \n Here are the preferred qualifications for this role:\n\n• Moderate to advanced hands-on experience on all modern operating systems, roles base access, internal files structures, registries, and data storage.\n\n• Moderate experience working cybersecurity events and incidents related to network layer 7/application and internet facing attacks.\n\n• Moderate to advanced experience authoring and maintaining playbooks and other process/governance documentation.\n\n• Moderate to advanced experience as an Incident Manager working on complex information security and cybercrime-related incidents, requiring coordination with internal and external enterprise teams, as well as third parties, vendors, partners, etc.\n\n• Moderate to advanced experience authoring communications related to cybercrime and information security incident triage, incident containment, and incident recovery.\n\n Who We Are: \n TD is one of the world's leading global financial institutions and is the fifth largest bank in North America by branches/stores. Every day, we strive to make every interaction, product, and experience remarkably human and refreshingly simple for over 27 million households and businesses in Canada, the United States and around the world. More than 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper relationships, ensure disciplined execution, and build a simpler, faster banking experience. TD is deeply committed to being a leader in client experience, that is why we believe that all colleagues, no matter where they work, are client facing. Together, we are reimagining what banking can be for our clients, colleagues and communities. \n\n Our Total Rewards Package \nOur Total Rewards package reflects the investments we make in our colleagues to help them and their families achieve their financial, physical, and mental well-being goals. Total Rewards at TD includes a base salary, variable compensation, and several other key plans such as health and well-being benefits, savings and retirement programs, paid time off, banking benefits and discounts, career development, and reward and recognition programs. Learn more \n\n Additional Information: \nWe’re delighted that you’re considering building a career with TD. Through regular development conversations, training programs, and a competitive benefits plan, we’re committed to providing the support our colleagues need to thrive both at work and at home.\n\n Please be advised that this job opportunity is subject to provincial regulation for employment purposes. It is imperative to acknowledge that each province or territory within the jurisdiction of Canada may have its own set of regulations, requirements.\n\n Colleague Development \n If you’re interested in a specific career path or are looking to build certain skills, we want to help you succeed. You’ll have regular career, development, and performance conversations with your manager, as well as access to an online learning platform and a variety of mentoring programs to help you unlock future opportunities.\n\n If you’re passionate about helping clients and building deep, lasting relationships, TD offers diverse career paths where you can grow your expertise and make a meaningful impact.  \n\n We're committed to your success and foster a respectful workplace where diverse perspectives are valued, everyone has fair opportunities to grow, and you can unlock your full potential to achieve your career goals. Here at TD, we hire and develop the best.\n\n Training & Onboarding \nWe will provide training and onboarding sessions to ensure that you’ve got everything you need to succeed in your new role.\n\n Interview Process  \nWe’ll reach out to candidates of interest to schedule an interview. We do our best to communicate outcomes to all applicants by email or phone call.\n\n Accommodation \nYour accessibility is important to us. Please let us know if you’d like accommodations (including accessible meeting rooms, captioning for virtual interviews, etc.) to help us remove barriers so that you can participate throughout the interview process.\n\nWe look forward to hearing from you!\n\n Language Requirement (Quebec only): \nSans Objet",
+   "description_from": "posting page",
+   "resume_pdf": "data/resumes/a5732f80fb5aa90b.pdf",
+   "resume_docx": "data/resumes/a5732f80fb5aa90b.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response, SIEM, EDR/XDR & Threat Hunting",
+   "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, completing hands-on Level 2 investigations spanning endpoint, cloud, identity and network domains. Experienced with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon and Microsoft Defender XDR, and with tuning detections to reduce false positives. Reduced incident response time by approximately 40% through alert enrichment and ticketing automation, and supports junior analysts with investigations and escalation. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+   "cover_letter": "Dear TD Hiring Team,\n\nI am applying for the Cyber Security SOC Analyst role at TD. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n\nAt CI Financial I work as a Level 2 SOC Analyst, investigating complex security incidents across endpoint, identity, email, cloud and network domains using Microsoft Sentinel, Defender XDR and CrowdStrike Falcon. I prioritize investigations by severity, business impact and SLA requirements, document evidence and root cause in ServiceNow, and support junior analysts with investigations and escalation procedures. Previously at Infosys, I managed Level 2 SOC incidents for enterprise clients and used Splunk SOAR, Python, PowerShell and REST APIs to automate alert enrichment and ticketing, reducing incident response time by approximately 40%.\n\nI also tune detections to reduce false positives, which aligns with your focus on alert tuning for the cybersecurity control plane. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications and a Bachelor of Computer Applications.\n\nI would welcome the chance to bring my hands-on investigation experience to TD's CSOC team and discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+   "keywords_missing": [],
+   "keywords_matched": [
+    "incident triage"
+   ],
+   "tailor_method": "claude",
+   "fit_notes": "Strongest match is hands-on L2 investigation across SIEM/EDR/XDR with junior analyst support, detection tuning and bank-sector SOC experience. Biggest gap is the shift-lead duties (24x7 coverage, workload distribution, scheduling) and formal incident manager/leadership experience, plus WAF and mobile OS exposure, which are not in your master data; work authorization is also not stated, so it was n",
+   "profile_hash": "55b628600ac6",
+   "work_mode": "onsite",
+   "company_key": "td",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "809a3d01524cb9d0",
    "title": "Cyber Security SOC Analyst",
    "company": "TD Bank",
@@ -2864,7 +2950,7 @@
    "also_on": [],
    "posted": "2026-12-06T20:23:53+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York"
@@ -2955,7 +3041,7 @@
    "also_on": [],
    "posted": "2026-12-14T19:25:13+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 66,
    "reasons": [
     "Remote in Canada",
@@ -3002,7 +3088,7 @@
    "also_on": [],
    "posted": "2026-11-26T20:32:18+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 65,
    "reasons": [
     "Remote in Canada",
@@ -3052,7 +3138,7 @@
    ],
    "posted": "2026-12-10T00:07:55+00:00",
    "first_seen": "2026-12-11T23:22:29+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 65,
    "reasons": [
     "Elsewhere in Canada",
@@ -3100,7 +3186,7 @@
    "also_on": [],
    "posted": "2026-12-11T16:42:06+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 65,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3143,7 +3229,7 @@
    "also_on": [],
    "posted": "2026-12-14T16:43:13+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 65,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3209,7 +3295,7 @@
    "also_on": [],
    "posted": "2026-11-19T16:42:34+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 64,
    "reasons": [
     "US remote, mentions Canada",
@@ -3303,7 +3389,7 @@
    "also_on": [],
    "posted": "2026-11-24T09:13:49+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 64,
    "reasons": [
     "504 km from North York",
@@ -3349,7 +3435,7 @@
    "also_on": [],
    "posted": "2026-12-01T08:33:28+00:00",
    "first_seen": "2026-12-05T18:30:56+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 64,
    "reasons": [
     "504 km from North York",
@@ -3400,7 +3486,7 @@
    "also_on": [],
    "posted": "2026-12-07T21:21:02+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 64,
    "reasons": [
     "Remote in Canada",
@@ -3731,7 +3817,7 @@
    "also_on": [],
    "posted": "2026-11-19T16:53:53+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "Remote in Canada",
@@ -3782,7 +3868,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:10:51+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "Remote in Canada",
@@ -3836,7 +3922,7 @@
    "also_on": [],
    "posted": "2026-11-21T04:58:16+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "2689 km from North York",
@@ -3882,7 +3968,7 @@
    "also_on": [],
    "posted": "2026-11-23T09:10:33+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "3347 km from North York",
@@ -3928,7 +4014,7 @@
    "also_on": [],
    "posted": "2026-11-24T05:58:41+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "12 km from North York",
@@ -4155,7 +4241,7 @@
    "also_on": [],
    "posted": "2026-12-12T19:31:15+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "Remote in Canada",
@@ -4232,7 +4318,7 @@
    "also_on": [],
    "posted": "2026-12-13T05:44:32+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "3338 km from North York",
@@ -4276,7 +4362,7 @@
    "also_on": [],
    "posted": "2026-12-13T19:30:33+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 62,
    "reasons": [
     "Remote in Canada",
@@ -4359,7 +4445,7 @@
    "also_on": [],
    "posted": "2026-11-26T08:36:17+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 61,
    "reasons": [
     "US remote – may be for US residents only",
@@ -4470,7 +4556,7 @@
    ],
    "posted": "2026-11-25T18:33:00+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 60,
    "reasons": [
     "Remote, North America / anywhere",
@@ -4511,51 +4597,6 @@
    "applied_before": []
   },
   {
-   "id": "a5732f80fb5aa90b",
-   "title": "Cyber Security SOC Analyst",
-   "company": "TD",
-   "location": "Toronto, Ontario, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://notify.careers/postings/9d7de250-151f-444f-b29e-eba020c01da1",
-   "apply_url": "https://notify.careers/postings/9d7de250-151f-444f-b29e-eba020c01da1",
-   "source": "notify",
-   "also_on": [],
-   "posted": "2026-12-03T08:00:00+00:00",
-   "first_seen": "2026-12-03T18:12:47+00:00",
-   "last_seen": "2026-12-03T18:12:47+00:00",
-   "score": 60,
-   "reasons": [
-    "12 km from North York",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Matches: incident triage"
-   ],
-   "matched": [
-    "incident triage"
-   ],
-   "salary": "",
-   "description": "Work Location: \nToronto, Ontario, Canada \n Hours: \n37.5 \n Line of Business: \nTechnology Solutions \n Pay Details: \n$69,700 - $98,400 CAD \n TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs.\n\n As a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role.\n\n Job Description: \n About This Role \n We are looking for someone to join a group of skilled Cyber Security Operations Centre (SOC) Analysts. You will primarily be responsible for conducting L1 and L2 cyber security alert investigations spanning endpoint, cloud, identity, and network security domains. You may also participate on projects of moderate to high complexity and provide complex reporting, analysis, and assessments at the functional, business line or enterprise level.\n Meaningful work is fueled by meaningful performance and career development conversations with your manager.\n Here are the essential job functions of this position: \n\n• Able to complete hands-on-keys L1 and L2 security investigations and to guide junior Analysts in doing the same.\n\n• Able to perform hands-on peer reviews of closed L1 and L2 investigations.\n\n• Has a solid foundation, knowledge, skills and technical ability to investigate any cybersecurity events,  evaluate alerts to evaluate legitimacy and accuracy, and identify alert tuning requirement for TD's cybersecurity control plane.\n\n• Oversee shift operations and ensure 24x7x365 operational coverage is met. Ensure conflicts with meetings, breaks and other engagements are managed to always ensure proper coverage.\n\n• Distribute workload among shift members to ensure quality and accuracy of investigations, priority and adherence to SLO/SLAs.\n\n• Ensure the SLA for event investigations are not breached and escalate to CSOC Senior Leaders any alerts or investigations that are subject to SLA breach as per procedure.\n\n• Consult with L3 teams to provide support for open or ongoing L3 incidents.\n\n• Manage the regional shift handovers and ensure the starting shift/region has everything needed to pick-up and resolve any open cases.\n\n• Take accountability for ensuring the shift completes all required tasks, while escalating any concerns or issues to Senior Leads and Managers.\n\n• The candidate is responsible for delivering communications for process/workflow changes or updates and monitor the effective execution of the process/workflow\n\n• Assist with scheduling, assuring coverage and reporting to management 24/7 on team members absence (sick, emergency, etc.).\n\n Job Requirements \n What can you bring to TD?  Share your credentials, your relevant experience and knowledge can be just as likely to get our attention. Here are the minimum requirements for this position:\n\n• University degree, preferred in information technology (IT) and/or information security.\n\n• Information Security Certification / Accreditation are an asset.\n\n• 3-5 years of practical or relevant experience.\n\n• Expert knowledge of IT security and Incident Management practices across multiple domains\n\n• Candidate should possess moderate to strong hands-on experience in all modern Operating Systems (Window/NIX/Cloud/Mobile).\n\n• Candidate should possess strong hands-on experience with traditional detection and response tools such as SIEM, EDR, XDR, Firewall, WAF, email proxies, NIDS, and equivalent.\n\n• Advanced knowledge of organization, technology controls, cybersecurity, and risk assessment issues\n\n• Strong leadership and people building skills within IT and Cybersecurity.\n\n• Demonstrated ability to participate in complex, comprehensive or large projects and initiatives\n\n• Ability to serve as a lead expert resource in technology controls and information security for project teams, the business, organization, and outside vendors.\n\n• Must be eligible for employment under regulatory standards applicable to the position.\n Qualifications \n Here are the preferred qualifications for this role:\n\n• Moderate to advanced hands-on experience on all modern operating systems, roles base access, internal files structures, registries, and data storage.\n\n• Moderate experience working cybersecurity events and incidents related to network layer 7/application and internet facing attacks.\n\n• Moderate to advanced experience authoring and maintaining playbooks and other process/governance documentation.\n\n• Moderate to advanced experience as an Incident Manager working on complex information security and cybercrime-related incidents, requiring coordination with internal and external enterprise teams, as well as third parties, vendors, partners, etc.\n\n• Moderate to advanced experience authoring communications related to cybercrime and information security incident triage, incident containment, and incident recovery.\n\n Who We Are: \n TD is one of the world's leading global financial institutions and is the fifth largest bank in North America by branches/stores. Every day, we strive to make every interaction, product, and experience remarkably human and refreshingly simple for over 27 million households and businesses in Canada, the United States and around the world. More than 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper relationships, ensure disciplined execution, and build a simpler, faster banking experience. TD is deeply committed to being a leader in client experience, that is why we believe that all colleagues, no matter where they work, are client facing. Together, we are reimagining what banking can be for our clients, colleagues and communities. \n\n Our Total Rewards Package \nOur Total Rewards package reflects the investments we make in our colleagues to help them and their families achieve their financial, physical, and mental well-being goals. Total Rewards at TD includes a base salary, variable compensation, and several other key plans such as health and well-being benefits, savings and retirement programs, paid time off, banking benefits and discounts, career development, and reward and recognition programs. Learn more \n\n Additional Information: \nWe’re delighted that you’re considering building a career with TD. Through regular development conversations, training programs, and a competitive benefits plan, we’re committed to providing the support our colleagues need to thrive both at work and at home.\n\n Please be advised that this job opportunity is subject to provincial regulation for employment purposes. It is imperative to acknowledge that each province or territory within the jurisdiction of Canada may have its own set of regulations, requirements.\n\n Colleague Development \n If you’re interested in a specific career path or are looking to build certain skills, we want to help you succeed. You’ll have regular career, development, and performance conversations with your manager, as well as access to an online learning platform and a variety of mentoring programs to help you unlock future opportunities.\n\n If you’re passionate about helping clients and building deep, lasting relationships, TD offers diverse career paths where you can grow your expertise and make a meaningful impact.  \n\n We're committed to your success and foster a respectful workplace where diverse perspectives are valued, everyone has fair opportunities to grow, and you can unlock your full potential to achieve your career goals. Here at TD, we hire and develop the best.\n\n Training & Onboarding \nWe will provide training and onboarding sessions to ensure that you’ve got everything you need to succeed in your new role.\n\n Interview Process  \nWe’ll reach out to candidates of interest to schedule an interview. We do our best to communicate outcomes to all applicants by email or phone call.\n\n Accommodation \nYour accessibility is important to us. Please let us know if you’d like accommodations (including accessible meeting rooms, captioning for virtual interviews, etc.) to help us remove barriers so that you can participate throughout the interview process.\n\nWe look forward to hearing from you!\n\n Language Requirement (Quebec only): \nSans Objet",
-   "resume_pdf": "data/resumes/a5732f80fb5aa90b.pdf",
-   "resume_docx": "data/resumes/a5732f80fb5aa90b.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response, SIEM, EDR/XDR & Threat Hunting",
-   "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, completing hands-on Level 2 investigations spanning endpoint, cloud, identity and network domains. Experienced with Microsoft Sentinel, Splunk Enterprise Security, CrowdStrike Falcon and Microsoft Defender XDR, and with tuning detections to reduce false positives. Reduced incident response time by approximately 40% through alert enrichment and ticketing automation, and supports junior analysts with investigations and escalation. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
-   "cover_letter": "Dear TD Hiring Team,\n\nI am applying for the Cyber Security SOC Analyst role at TD. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n\nAt CI Financial I work as a Level 2 SOC Analyst, investigating complex security incidents across endpoint, identity, email, cloud and network domains using Microsoft Sentinel, Defender XDR and CrowdStrike Falcon. I prioritize investigations by severity, business impact and SLA requirements, document evidence and root cause in ServiceNow, and support junior analysts with investigations and escalation procedures. Previously at Infosys, I managed Level 2 SOC incidents for enterprise clients and used Splunk SOAR, Python, PowerShell and REST APIs to automate alert enrichment and ticketing, reducing incident response time by approximately 40%.\n\nI also tune detections to reduce false positives, which aligns with your focus on alert tuning for the cybersecurity control plane. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications and a Bachelor of Computer Applications.\n\nI would welcome the chance to bring my hands-on investigation experience to TD's CSOC team and discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "incident triage"
-   ],
-   "tailor_method": "claude",
-   "profile_hash": "55b628600ac6",
-   "fit_notes": "Strongest match is hands-on L2 investigation across SIEM/EDR/XDR with junior analyst support, detection tuning and bank-sector SOC experience. Biggest gap is the shift-lead duties (24x7 coverage, workload distribution, scheduling) and formal incident manager/leadership experience, plus WAF and mobile OS exposure, which are not in your master data; work authorization is also not stated, so it was n",
-   "company_key": "td",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
-   "work_mode": "onsite",
-   "description_from": "posting page"
-  },
-  {
    "id": "598e4478ed7716c4",
    "title": "Principal Incident Response Consultant",
    "company": "Sophos",
@@ -4568,7 +4609,7 @@
    "also_on": [],
    "posted": "2026-11-30T18:20:13+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 59,
    "reasons": [
     "Remote in Canada",
@@ -4642,7 +4683,7 @@
    "also_on": [],
    "posted": "2026-12-09T05:30:40+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 59,
    "reasons": [
     "504 km from North York",
@@ -4681,7 +4722,7 @@
    "also_on": [],
    "posted": "2026-12-09T05:31:35+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 59,
    "reasons": [
     "2689 km from North York",
@@ -4720,7 +4761,7 @@
    "also_on": [],
    "posted": "2026-12-09T16:25:48+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 59,
    "reasons": [
     "Elsewhere in Canada",
@@ -4768,7 +4809,7 @@
    ],
    "posted": "2026-12-09T19:05:07+00:00",
    "first_seen": "2026-12-11T23:22:29+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 59,
    "reasons": [
     "Elsewhere in Canada",
@@ -4812,7 +4853,7 @@
    "also_on": [],
    "posted": "2026-12-10T14:50:49+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 59,
    "reasons": [
     "Remote, North America / anywhere",
@@ -4850,7 +4891,7 @@
    "also_on": [],
    "posted": "2026-12-12T11:38:42+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 59,
    "reasons": [
     "Remote in Canada"
@@ -4955,7 +4996,7 @@
    "also_on": [],
    "posted": "2026-12-07T16:48:27+00:00",
    "first_seen": "2026-12-07T21:50:38+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 58,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5172,7 +5213,7 @@
    "also_on": [],
    "posted": "2026-12-12T14:48:06+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 58,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5239,7 +5280,7 @@
    "also_on": [],
    "posted": "2026-12-12T18:18:10+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 58,
    "reasons": [
     "Remote, North America / anywhere",
@@ -5593,7 +5634,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:07:03+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 57,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5655,7 +5696,7 @@
    "also_on": [],
    "posted": "2026-11-19T04:52:47+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 56,
    "reasons": [
     "2689 km from North York"
@@ -5709,6 +5750,49 @@
    "description_from": "posting page"
   },
   {
+   "id": "ceed0e25c8ecb6d6",
+   "title": "Senior Information Security Analyst",
+   "company": "TD",
+   "location": "Toronto, Ontario, Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Senior-Information-Security-Analyst_R_1525263",
+   "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Senior-Information-Security-Analyst_R_1525263",
+   "source": "workday",
+   "also_on": [],
+   "posted": "2026-12-01T00:00:00+00:00",
+   "first_seen": "2026-12-15T15:43:29+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
+   "score": 56,
+   "reasons": [
+    "12 km from North York",
+    "Matches: incident response, change management, servicenow, python"
+   ],
+   "matched": [
+    "incident response",
+    "change management",
+    "servicenow",
+    "python"
+   ],
+   "salary": "",
+   "description": "Work Location: \nToronto, Ontario, Canada \n Hours: \n37.5 \n Line of Business: \nTechnology Solutions \n Pay Details: \n$81,600 - $115,200 CAD \n TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs.\n\n As a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role.\n\n Job Description: \n Senior   Information Security Analyst   (L9)   \n\n Job Description   \n\n KEY ACCOUNTABILITIES   \n\n CUSTOMER   \n\n• Provide consultation and advice to partners on a broad range Technology Controls / Information Security programs / policies / standards and incidents for own specialized area   \n\n• Conduct project consulting on assessment of risk, definition of required controls, appropriateness of implemented control procedures, vulnerability   assessments   and any other relevant areas   \n\n• Lead or contribute to completion of risk and control   assessments for an application portfolio   to   assess   design and operating effectiveness   of bank and third-party systems , articulate and document impact of control gaps to the business and the overall Bank, risk mitigation and remediation plans, remediation strategy document as applicable   \n\n• Contribute to the definition, development, and oversight of a global security management strategy and framework   \n\n• Ensure technology, processes, and governance are in place to   monitor , detect, prevent, and react to both current and emerging technology / security threats against TDBG’s business   \n\n• Develop on-going Technology Risk reporting, monitoring key   trends   and defining metrics to regularly measure control effectiveness for own area   \n\n• Work proactively with technology partners / stakeholders and service/platform owners to ensure all technology security components are integrated into the bank’s overall Enterprise Architecture, and any control gaps are addressed.   \n\n• Consult on Regulatory compliance requirements,   reporting   and questions   \n\n• Provide support and consulting in preparation for Audits and in composing management responses and   appropriate remediation   activities   \n\n• Participate in computer security incident responses relevant to business (or enterprise wide) and represent respective function and Enterprise position to the business, and business needs to incident response team   \n\n SHAREHOLDER   \n\n• Adhere to internal policies / procedures, technology control standards, and applicable regulatory guidelines   \n\n• Contribute to the review of internal processes and activities and   assist   in   identifying   potential opportunities for improvement   \n\n• Adhere to and   advise   on / oversee / monitor / enforce enterprise frameworks and methodologies that relate to technology controls / information security   activities   \n\n• Influence behavior to reduce risk and foster a strong technology risk management culture throughout the enterprise   \n\n• Remain informed of emerging issues, industry   trends   and/or relevant changes   \n\n• Define / develop / implement / manage standards, policies, procedures, and solutions that mitigate risk and maximize security, availability of service,   efficiency   and effectiveness   \n\n• Actively   manage   relationships with other areas of Technology / businesses / corporate and/or control functions and ensure alignment with enterprise and/or regulatory requirements   \n\n• Keep abreast of emerging issues, trends, and evolving regulatory requirements and assess potential impacts to the Bank   \n\n• Assess / identify key issues and escalate to   appropriate levels   and relevant stakeholders where   required   \n\n• Maintain a culture of risk management and control, supported by effective processes and sound infrastructure   an   in alignment with risk appetite   \n\n• Participate in business specific / cross-functional / enterprise initiatives as a subject matter expert helping to   identify   risk / provide guidance   \n\n• May develop / provide / contribute to complex reporting, analysis, and assessments at the functional or enterprise level   \n\n EMPLOYEE / TEAM   \n\n• Document internal processes and make periodic updates to existing documentation   \n\n• Continuously enhance knowledge /   expertise   in own area   \n\n• Keep current on emerging trends / developments and grow knowledge of   the business , analytical   tools   and techniques   \n\n• Prioritize and manage own workload to deliver quality results and meet assigned timelines   \n\n• Support a positive work environment that promotes service to the business, quality,   innovation   and teamwork and ensure   timely   communication of issues/ points of interest   \n\n• Identify   and recommend opportunities to enhance productivity,   effectiveness   and operational efficiency   \n\n• Establish effective relationships across multiple business and technology partners,   program   and project managers   \n\n• Participate   in knowledge transfer within the team and business units   \n\n BREADTH & DEPTH   \n\n• Advanced knowledge of one or more technology controls / security domains,   disciplines   and practices   \n\n• Sound to advanced knowledge of organization, technology controls / security/ risk issues   \n\n• May   participate   on projects of moderate to high complexity   \n\n• Acts as a key resource and subject matter expert in at least one technology niche/ field and/or line of business   \n\n• Generally   reports to Manager or Senior Manager   \n\n EXPERIENCE & EDUCATION   \n\n• University degree   \n\n• Information security certification / accreditation an asset   \n\n• Familiarity with industry standard frameworks ( e.g.   NIST   CSF/800-53 , ISO   27001 , COBIT, CIS, PCI, GLBA, SOX /ITGC )   \n\n• 5-7years of relevant experience   \n\n• Skills to   identify , assess, and   monitor   technology risks including information security, cyber security, resilience, operations/change management quality, data quality/security, and IT compliance.   \n\n• Strong critical thinking - ability to decompose complex issues into manageable pieces.   \n\n• Ability to articulate ideas, share   experiences   and skills.   \n\n• Firm commitment to staying informed/abreast of emerging cyber and information security issues, industry trends.   \n\n• Strength in prioritizing and managing your own workload to deliver quality results and meet timelines with limited guidance from management.   \n\n• Knowledge of industry standards and best practices in the areas of technology, information and cyber security, risk   management   and governance.   \n\n• High flexibility   and are   comfortable working in a fluid, changing environment.   \n\n• Strong communication ,   written   and presentation skills.   \n\n• Ability to multi-task and manage multiple team and client demands concurrently.   \n\n• Dedicated team player; comfortable with a dynamic work environment.   \n\n• Diligent and resourceful in research and information gathering.   \n\n• Proficiency   with enterprise   collaboration and productivity   t ools , including   J ira, Confluence , SharePoint ,   and Microsoft   O ffice   \n\n• Data analysis   experience , preferably using   Power BI   or Tableau   \n\n• Familiarity with Python and generative AI is an asset   \n\n• Familiarity with   GRC platforms   ( e.g.   Arc her,   ServiceNow   IRM )   \n\n Define,   develop   and/or implement Technology Controls / Information Security related policies, programs, tools and provide specialized   expertise   and guidance on assessing risks,   identifying   potential   gaps   and providing security solutions to mitigate risks and protect the Bank. May   participate   on   projects of moderate to high complexity and provide complex reporting, analysis, and assessments at the functional, business line or enterprise level for   own   area.   \n\n Who We Are: \n TD is one of the world's leading global financial institutions and is the fifth largest bank in North America by branches/stores. Every day, we strive to make every interaction, product, and experience remarkably human and refreshingly simple for over 27 million households and businesses in Canada, the United States and around the world. More than 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper relationships, ensure disciplined execution, and build a simpler, faster banking experience. TD is deeply committed to being a leader in client experience, that is why we believe that all colleagues, no matter where they work, are client facing. Together, we are reimagining what banking can be for our clients, colleagues and communities. \n\n Our Total Rewards Package \nOur Total Rewards package reflects the investments we make in our colleagues to help them and their families achieve their financial, physical, and mental well-being goals. Total Rewards at TD includes a base salary, variable compensation, and several other key plans such as health and well-being benefits, savings and retirement programs, paid time off, banking benefits and discounts, career development, and reward and recognition programs. Learn more \n\n Additional Information: \nWe’re delighted that you’re considering building a career with TD. Through regular development conversations, training programs, and a competitive benefits plan, we’re committed to providing the support our colleagues need to thrive both at work and at home.\n\n Please be advised that this job opportunity is subject to provincial regulation for employment purposes. It is imperative to acknowledge that each province or territory within the jurisdiction of Canada may have its own set of regulations, requirements.\n\n Colleague Development \n If you’re interested in a specific career path or are looking to build certain skills, we want to help you succeed. You’ll have regular career, development, and performance conversations with your manager, as well as access to an online learning platform and a variety of mentoring programs to help you unlock future opportunities.\n\n If you’re passionate about helping clients and building deep, lasting relationships, TD offers diverse career paths where you can grow your expertise and make a meaningful impact.  \n\n We're committed to your success and foster a respectful workplace where diverse perspectives are valued, everyone has fair opportunities to grow, and you can unlock your full potential to achieve your career goals. Here at TD, we hire and develop the best.\n\n Training & Onboarding \nWe will provide training and onboarding sessions to ensure that you’ve got everything you need to succeed in your new role.\n\n Interview Process  \nWe’ll reach out to candidates of interest to schedule an interview. We do our best to communicate outcomes to all applicants by email or phone call.\n\n Accommodation \nYour accessibility is important to us. Please let us know if you’d like accommodations (including accessible meeting rooms, captioning for virtual interviews, etc.) to help us remove barriers so that you can participate throughout the interview process.\n\nWe look forward to hearing from you!\n\n Language Requirement (Quebec only): \nSans Objet",
+   "work_mode": "onsite",
+   "company_key": "td",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [
+    {
+     "title": "Cyber Security SOC Analyst",
+     "company": "TD",
+     "profile": "main",
+     "date": "2026-12-03",
+     "status": "applied",
+     "job_id": "a5732f80fb5aa90b",
+     "source": "app"
+    }
+   ]
+  },
+  {
    "id": "e009caae0932d354",
    "title": "Info Security Analyst II - 26-28256",
    "company": "US Tech Solutions, Inc.",
@@ -5759,7 +5843,7 @@
    "also_on": [],
    "posted": "2026-12-03T16:59:19+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 56,
    "reasons": [
     "Remote in Canada",
@@ -5827,7 +5911,7 @@
    "also_on": [],
    "posted": "2026-12-05T11:34:08+00:00",
    "first_seen": "2026-12-05T17:11:01+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 56,
    "reasons": [
     "2689 km from North York",
@@ -5866,7 +5950,7 @@
    "also_on": [],
    "posted": "2026-12-05T11:36:39+00:00",
    "first_seen": "2026-12-05T17:11:01+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 56,
    "reasons": [
     "3347 km from North York",
@@ -5905,7 +5989,7 @@
    "also_on": [],
    "posted": "2026-12-06T07:51:33+00:00",
    "first_seen": "2026-12-05T17:11:01+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 56,
    "reasons": [
     "12 km from North York"
@@ -6072,7 +6156,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:04:48+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 55,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6192,7 +6276,7 @@
    "also_on": [],
    "posted": "2026-12-01T19:31:02+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 55,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6296,7 +6380,7 @@
    "also_on": [],
    "posted": "2026-12-04T06:01:12+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 54,
    "reasons": [
     "Remote, North America / anywhere",
@@ -6328,7 +6412,7 @@
    "also_on": [],
    "posted": "2026-12-09T23:38:24+00:00",
    "first_seen": "2026-12-10T02:57:46+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 54,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6386,7 +6470,7 @@
    "also_on": [],
    "posted": "2026-12-10T18:46:20+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 54,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6442,7 +6526,7 @@
    "also_on": [],
    "posted": "2026-12-14T05:39:28+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 54,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6576,46 +6660,6 @@
    "applied_before": []
   },
   {
-   "id": "949643f5b8c0d87b",
-   "title": "Sr. Threat Hunting Intelligence Analyst - CAO Elite (Remote)",
-   "company": "CrowdStrike",
-   "location": "Capitol, Richmond, USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/6003671954?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/6003671954?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-14T07:46:32+00:00",
-   "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-15T05:02:40+00:00",
-   "score": 53,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Posted in the last 3 days"
-   ],
-   "matched": [],
-   "salary": "$96,566 – $96,566",
-   "description": "USA - Remote, VA Full time R31253 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn't changed - we're here to stop breaches, and we've redefined modern security with the world's most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We're always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. **About the Role:** CrowdStrike's Counter Adversary Operations (CAO) Elite is looking for a highly motivated, self-driven, detailed-oriented, and experienced Senior Analyst dedicated to making a difference in global security by protecting organizations against the most advanced attackers in the world. In this role, you will leverage CrowdStrike CAO's extensive resources to provide advanced threat hunting expertise and intelligence analysis to safeguard our customers' environments. You will develop a trusted partnership by helping customers identify and operationalize timely, actionable, and relevant threat intelligence and threat hunt findings. You'll work directly with some of the world's largest and most targeted organizations, briefing findings on live nation-state and criminal activity up to the CISO and executive level. This position offers exceptional growth opportunities, blending technical mastery with strategic advisory services, all powered by CrowdStrike's world-class intelligence and hunting capabilities. You'll also work at the leading edge of AI-driven security operations, creating, directing, and supervising AI agents to accelerate your hunting and intelligence work. After a period of learning our custom-built tool suite, workflows, and methodologies you will join other CAO Elite Analysts protecting our customer's networks by performing tailored threat hunting and customer specific threat intelligence operations, including: + Executing sophisticated threat hunting operations + Providing high value, actionable, threat intelligence aligned to the customer's requirements using your expertise and knowledge of the threat landscape + Delivering high-impact briefings and recommendations spanning threat hunting, dark web, and intelligence information relevant to your customer + Responding to customers' ad hoc requests for information and support + Building lasting partnerships with customers As you grow in the role you will have opportunities to undertake research, improve our threat hunting service, develop specialized intelligence knowledge, and work with other CrowdStrike teams across a broad range of topics and projects. **Am I a CAO Elite Analyst?** + Are you passionate about threat hunting, threat intelligence, and dark web monitoring? + Do you love working with customers and interacting with stakeholders from SOC analysts to CISOs? + Are you a skilled communicator who enjoys crafting and delivering targeted presentations? + Do you crave new and innovative work that leads the way? **What You'll Do:** + Maintain ownership of assigned customer accounts, facilitate high levels of customer satisfaction, and be a trusted advisor for CAO Elite customers + Perform threat hunting, research dark web data, and research tailored threat intelligence for CAO Elite customers based on their specific requirements and environment + Prepare and deliver customer presentations relating to intelligence reports, dark web alerts, and threat hunting findings on a regular basis + Respond to customer requests relating to threat intelligence, threat hunting, and dark web monitoring **What You'll Need:** All candidates must possess the following qualifications: + 3 - 5+ years of experience in two (or more) of the following areas: Incident response or security operations Threat hunting Cyber Threat intelligence Dark web monitoring + Exemplary organizational skills with the ability to communicate both executive and detailed level findings to clients; ability to effectively communicate tasks, guidance, and methodology with internal teams. + Demonstrated ability to utilize AI and autonomous agents to enhance threat intelligence analysis and deliver measurable customer outcomes. + Presentation Delivery: a background in presenting, briefing, and delivering reports to stakeholders ranging from individual contributors to executives. + Incident Handling: experience conducting threat hunting or managing incident response for organizations, investigating targeted threats such as the Advanced Persistent Threat, Organized Crime, and Hacktivists. + Intelligence Tradecraft: knowledge of cyber threat intelligence terminology and data communication concepts and technologies. + Willingness and ability to support a rotational weekend on-call schedule to ensure continuous support for critical customer requirements. + Must be able to satisfy customer-mandated identity verification requirements, including government-issued ID documentation and limited personal contact information, as a condition of supporting assigned accounts. + Ability to travel on short notice, up to 5% of the time. + Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. **Bonus Points:** + Familiarity with LogScale or similar query languages used in large-scale threat hunting + Understanding of contemporary scripting languages + Familiarity with application programming interfaces (API) \\#LI-AM6 \\#LI-Remote **Benefits of Working at CrowdStrike:** + Market leader in compensation and equity awards + Comprehensive physical and mental wellness programs + Competitive vacation and holidays for recharge + Paid parental and adoption leaves + Professional development opportunities for all employees regardless of level or role + Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections + Vibrant office culture with world class amenities + Great Place to Work Certified across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com . Find out more about your rights as an applicant. (http://www.eeoc.gov/sites/default/files/2023-06/22-088\\_EEOC\\_KnowYourRights6.12ScreenRdr.pdf) CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation (https://www.e-verify.gov/sites/default/files/everify/posters/EVerifyParticipationPoster.pdf) Right to Work For detailed information about the U.S. benefits package, please click here (http://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/page/a78c53e64ec61001f47d48a4699e0000) . The base salary range for this position for all U.S. candidates is $85,000 - $120,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that includes health insurance, 401k and paid time off. CrowdStrike is committed to fair and equitable compensation practices. Placement within the pay range is dependent on a variety of factors including, but not limited to, relevant work experience, skills, certifications, job level, supervisory status, and location. It is expected that all employees maintain legal entitlement to work in the country they're hired into. Where permitted by applicable law, applicants selected to move forward in the hiring process are subject to background checks, including but not limited to criminal record, credit, and/or reference checks. CrowdStrike was founded in 2011 to fix a fundamental problem: The sophisticated attacks that were forcing the world's leading businesses into the headlines could not be solved with existing malware-based defenses. Founder George Kurtz realized that a brand new approach was needed - one that combines the most advanced endpoint protection with expert intelligence to pinpoint the adversaries perpetrating the attacks, not just the malware. There's much more to the story of how Falcon has redefined endpoint protection but there's only one thing to remember about CrowdStrike: We stop breaches.",
-   "description_from": "posting page",
-   "resume_pdf": "data/resumes/949643f5b8c0d87b.pdf",
-   "resume_docx": "data/resumes/949643f5b8c0d87b.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
-   "cover_letter": "Hello CrowdStrike hiring team,\n\nI'm applying for the Sr. Threat Hunting Intelligence Analyst - CAO Elite (Remote) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help CrowdStrike.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "threat hunting"
-   ],
-   "tailor_method": "keyword",
-   "profile_hash": "d158aab3692e",
-   "work_mode": "remote",
-   "company_key": "crowdstrike",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
    "id": "ea8491ce6bec90c2",
    "title": "Senior Threat Hunting Intelligence Analyst - West (Remote)",
    "company": "CrowdStrike",
@@ -6700,13 +6744,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/6004105781?se=ONynKJ348RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=AC75482BBFAE817A8E05D6D02EF6CE9143FDA8B5",
-   "apply_url": "https://www.adzuna.com/land/ad/6004105781?se=ONynKJ348RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=AC75482BBFAE817A8E05D6D02EF6CE9143FDA8B5",
+   "url": "https://www.adzuna.com/land/ad/6004105781?se=_uA-2Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=AC75482BBFAE817A8E05D6D02EF6CE9143FDA8B5",
+   "apply_url": "https://www.adzuna.com/land/ad/6004105781?se=_uA-2Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=AC75482BBFAE817A8E05D6D02EF6CE9143FDA8B5",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-14T15:50:33+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 53,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6735,7 +6779,7 @@
    "also_on": [],
    "posted": "2026-12-14T17:57:17+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 53,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6900,7 +6944,7 @@
    "also_on": [],
    "posted": "2026-11-27T05:13:26+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 52,
    "reasons": [
     "2689 km from North York"
@@ -6975,7 +7019,7 @@
    "also_on": [],
    "posted": "2026-12-08T17:04:15+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 52,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7068,7 +7112,7 @@
    "also_on": [],
    "posted": "2026-12-11T07:48:22+00:00",
    "first_seen": "2026-12-11T23:22:29+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 52,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7187,7 +7231,7 @@
    "also_on": [],
    "posted": "2026-11-21T23:50:03+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7253,7 +7297,7 @@
    "also_on": [],
    "posted": "2026-12-04T08:02:21+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7294,7 +7338,7 @@
    "also_on": [],
    "posted": "2026-12-10T12:41:38+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7345,7 +7389,7 @@
    "also_on": [],
    "posted": "2026-12-14T16:43:57+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7402,7 +7446,7 @@
    "also_on": [],
    "posted": "2026-11-22T07:48:11+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 50,
    "reasons": [
     "12 km from North York",
@@ -7440,7 +7484,7 @@
    "also_on": [],
    "posted": "2026-12-09T03:23:51+00:00",
    "first_seen": "2026-12-09T11:14:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 50,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7704,7 +7748,7 @@
    "also_on": [],
    "posted": "2026-12-12T00:29:00+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 50,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7777,7 +7821,7 @@
    "also_on": [],
    "posted": "2026-11-19T21:28:37+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7814,7 +7858,7 @@
    "also_on": [],
    "posted": "2026-12-01T22:16:20+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7891,7 +7935,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:31:12+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 49,
    "reasons": [
     "2689 km from North York"
@@ -7988,7 +8032,7 @@
    "also_on": [],
    "posted": "2026-12-12T11:37:56+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 49,
    "reasons": [
     "Elsewhere in Canada"
@@ -8025,7 +8069,7 @@
    "also_on": [],
    "posted": "2026-12-14T03:23:06+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8060,7 +8104,7 @@
    "also_on": [],
    "posted": "2026-12-14T14:34:12+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8095,7 +8139,7 @@
    "also_on": [],
    "posted": "2026-12-10T21:56:05+00:00",
    "first_seen": "2026-12-11T10:13:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 48,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8182,7 +8226,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:18:26+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8254,7 +8298,7 @@
    "also_on": [],
    "posted": "2026-11-23T16:24:46+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8454,7 +8498,7 @@
    "also_on": [],
    "posted": "2026-12-12T13:28:17+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8711,7 +8755,7 @@
    "also_on": [],
    "posted": "2026-11-29T15:56:11+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8811,7 +8855,7 @@
    "also_on": [],
    "posted": "2026-12-08T23:05:32+00:00",
    "first_seen": "2026-12-11T10:13:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8872,7 +8916,7 @@
    "also_on": [],
    "posted": "2026-12-09T23:13:51+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8895,13 +8939,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5998245513?se=fOv5LZ348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
-   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=fOv5LZ348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "url": "https://www.adzuna.com/land/ad/5998245513?se=lE4635748RGaRIEaFVXUHg&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=lE4635748RGaRIEaFVXUHg&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-10T13:39:44+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8936,7 +8980,7 @@
    "also_on": [],
    "posted": "2026-12-10T23:08:28+00:00",
    "first_seen": "2026-12-11T10:13:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8966,13 +9010,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5999908512?se=fOv5LZ348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=1D1155D3903E80A66452D36F426C24A6DB786879",
-   "apply_url": "https://www.adzuna.com/land/ad/5999908512?se=fOv5LZ348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=1D1155D3903E80A66452D36F426C24A6DB786879",
+   "url": "https://www.adzuna.com/land/ad/5999908512?se=lE4635748RGaRIEaFVXUHg&utm_medium=api&utm_source=f5c1f59c&v=1D1155D3903E80A66452D36F426C24A6DB786879",
+   "apply_url": "https://www.adzuna.com/land/ad/5999908512?se=lE4635748RGaRIEaFVXUHg&utm_medium=api&utm_source=f5c1f59c&v=1D1155D3903E80A66452D36F426C24A6DB786879",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-11T11:46:34+00:00",
    "first_seen": "2026-12-11T23:22:29+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9005,7 +9049,7 @@
    "also_on": [],
    "posted": "2026-12-06T19:30:21+00:00",
    "first_seen": "2026-12-06T22:46:47+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9094,7 +9138,7 @@
    "also_on": [],
    "posted": "2026-12-14T04:03:36+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9140,7 +9184,7 @@
    "also_on": [],
    "posted": "2026-12-14T09:00:22+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9174,7 +9218,7 @@
    "also_on": [],
    "posted": "2026-12-03T03:29:24+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 44,
    "reasons": [
     "Remote in Canada",
@@ -9236,7 +9280,7 @@
    ],
    "posted": "2026-12-09T18:00:21+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9250,7 +9294,7 @@
     "pci dss"
    ],
    "salary": "",
-   "description": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and explainable AI that supports analysts with clear insights instead of black-box guesses. It helps teams zero in on real threats, act faster, and make decisions with confidence.\n\nMore than 60,000 organizations across 180 countries use Graylog products â from Security and Enterprise to our long-standing Open edition â to gain clarity, context, and control across their environments. Rooted in open source and headquartered in Houston, we continue to grow a global community and customer base that values speed, transparency, and practical innovation.Â \n\nWeâre a people-first company. Remote-friendly by design, we offer the flexibility to work where youâre most effective â whether thatâs one of our hubs in Hamburg, London, or Houston, or from a home office anywhere in the world. Prefer the office? Go for it. Want to hot-desk now and then? No problem. Fully remote? That works too.\n\nAnd yes, itâs working. In addition to industry recognition, Graylog was named to BuiltInâs Best Places to Work list â a reflection of how we operate and the impact our teams make every day.\n\nIf youâre looking to join a team that values curiosity, craftsmanship, and impact â and you want to build tools that make real work easier â we think youâll feel right at home.\n\n Role summary \n\n Graylog is hiring a Senior Detection Engineer to build theÂ detection content that resource-constrained security teams rely on out of the box: use cases, detection rules, dashboards, reports, and the remediation guidance that ships with them. You will help set the standard for how detections are defined, built, tested, documented, and shipped. \n\n Key Responsibilities \n\n Define and manage use cases \n\n• Own the detection use case lifecycle: document the business need, the threat, and the implementation for every use case, kept as versioned artifacts. \n\n• Turn customer threat profiles, MITRE ATT&CK coverage gaps, actively exploited vulnerabilities, and field feedback into a scored, visible detection backlog, working with product management. \n\n Author detection content \n\n• Write detections against a normalized data model: vendor agnostic detections, single-event detections, multi-stage correlation chains, anomaly detection, writing detections based on novelty detection or baselining use cases. . \n\n• Focused on continuous delivery of quality detection content and documentation. \n\n• Work with product engineering to define the alerting capabilities detections need, such as novelty, outlier, and multi-stage query detection, so content drives the roadmap. \n\n• Partner with developers to support the development of additional capability to support detections. \n\n Build detection-as-code \n\n• Stand up and run the separate detections repository: an open rule format, automated tests, peer review, and CI/CD. \n\n• Put a quality gate in front of imported third-party and community Sigma rules, so nothing ships unreviewed. \n\n• Review field, partner, and community contributions to the repository. \n\n Validate, document, and tune \n\n• Define \"done\": positive and negative test data, ATT&CK mapping, a detection strategy, tuning guidance, and response guidance. \n\n• Be able to build guidance and procedure steps for content to provide insight to the customer on how to handle the specific threat identified. Conduct QA on detection content using tools like Atomic Red Team and Caldera for testing. Keep shipped content healthy by tuning false positives and reacting to schema drift. \n\n Build dashboards and reports \n\n• Deliver the dashboards, reports, and saved searches that make each detection usable by an analyst on day one. \n\n Raise the bar for the team \n\n• Write the content standard and contributing guide, and mentor newer engineers and field contributors. \n\n• Give the schema and parser teams structured feedback on field coverage and event categorization. \n\n• Capture research in a shared knowledge base so it is retained, and feed customer feedback back into the backlog. \n\n Required qualifications \n\n The best fit is a SOC analyst or engineer who moved into content, or a detection engineer from another SIEM vendor. This is a hands-on SIEM role rather than a pure threat-research or threat-hunting role. \n\n• 3 to 5+ years in security operations, detection engineering, or SIEM content development, with a track record of detections that ran in production. \n\n• Hands-on SIEM experience: building correlation rules, alerts, and dashboards in Graylog, Splunk, Elastic, Sentinel, QRadar, Chronicle, or similar. \n\n• Deep working knowledge of MITRE ATT&CK, attacker TTPs, and how they appear in endpoint, identity, network, and cloud logs. \n\n• Experience writing Lucene Queries and Sigma rules or an equivalent open detection format, and reasoning from normalized fields (ECS,GIM, or similar) to threats rather than from vendor log strings. \n\n• Familiarity with code: Python or similar for tooling, tests, and automation, plus Git and pull-request workflows. \n\n• Experience testing detections: false-positive analysis, tuning, and positive and negative test cases. \n\n• Clear writing. You will produce use case definitions, tuning guidance, and response guidance that analysts rely on. \n\n• Ability to work independently on a small team, andÂ to help set standards others follow. \n\n Preferred qualifications \n\n• Experience with detection-as-code: rule repositories, CI pipelines, automated rule testing, and linting. \n\n• Familiarity with adversary emulation tools such as Atomic Red Team, Caldera, or breach-and-attack simulation platforms. \n\n• Experience with Graylog pipelines, event definitions, or OpenSearch queries. \n\n• Exposure to anomaly or statistical detection (baselining, outlier and rare-event logic), or a willingness to learn it. \n\n• Background in compliance frameworks (NIST 800-53, CMMC, PCI DSS), enough to map detections to controls. \n\n• Experience with cloud, container, or emerging attack surfaces such as GenAI and AI agents. \n\n• Prior contribution to open-source detection projects (Sigma, SigmaHQ, or similar), or published detection research. \n\nPlease mention the word **INFALLIBLY** and tag RMTcyLjE3Mi4yMzkuMjE3 when applying to show you read the job post completely (#RMTcyLjE3Mi4yMzkuMjE3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and explainable AI that supports analysts with clear insights instead of black-box guesses. It helps teams zero in on real threats, act faster, and make decisions with confidence.\n\nMore than 60,000 organizations across 180 countries use Graylog products â from Security and Enterprise to our long-standing Open edition â to gain clarity, context, and control across their environments. Rooted in open source and headquartered in Houston, we continue to grow a global community and customer base that values speed, transparency, and practical innovation.Â \n\nWeâre a people-first company. Remote-friendly by design, we offer the flexibility to work where youâre most effective â whether thatâs one of our hubs in Hamburg, London, or Houston, or from a home office anywhere in the world. Prefer the office? Go for it. Want to hot-desk now and then? No problem. Fully remote? That works too.\n\nAnd yes, itâs working. In addition to industry recognition, Graylog was named to BuiltInâs Best Places to Work list â a reflection of how we operate and the impact our teams make every day.\n\nIf youâre looking to join a team that values curiosity, craftsmanship, and impact â and you want to build tools that make real work easier â we think youâll feel right at home.\n\n Role summary \n\n Graylog is hiring a Senior Detection Engineer to build theÂ detection content that resource-constrained security teams rely on out of the box: use cases, detection rules, dashboards, reports, and the remediation guidance that ships with them. You will help set the standard for how detections are defined, built, tested, documented, and shipped. \n\n Key Responsibilities \n\n Define and manage use cases \n\n• Own the detection use case lifecycle: document the business need, the threat, and the implementation for every use case, kept as versioned artifacts. \n\n• Turn customer threat profiles, MITRE ATT&CK coverage gaps, actively exploited vulnerabilities, and field feedback into a scored, visible detection backlog, working with product management. \n\n Author detection content \n\n• Write detections against a normalized data model: vendor agnostic detections, single-event detections, multi-stage correlation chains, anomaly detection, writing detections based on novelty detection or baselining use cases. . \n\n• Focused on continuous delivery of quality detection content and documentation. \n\n• Work with product engineering to define the alerting capabilities detections need, such as novelty, outlier, and multi-stage query detection, so content drives the roadmap. \n\n• Partner with developers to support the development of additional capability to support detections. \n\n Build detection-as-code \n\n• Stand up and run the separate detections repository: an open rule format, automated tests, peer review, and CI/CD. \n\n• Put a quality gate in front of imported third-party and community Sigma rules, so nothing ships unreviewed. \n\n• Review field, partner, and community contributions to the repository. \n\n Validate, document, and tune \n\n• Define \"done\": positive and negative test data, ATT&CK mapping, a detection strategy, tuning guidance, and response guidance. \n\n• Be able to build guidance and procedure steps for content to provide insight to the customer on how to handle the specific threat identified. Conduct QA on detection content using tools like Atomic Red Team and Caldera for testing. Keep shipped content healthy by tuning false positives and reacting to schema drift. \n\n Build dashboards and reports \n\n• Deliver the dashboards, reports, and saved searches that make each detection usable by an analyst on day one. \n\n Raise the bar for the team \n\n• Write the content standard and contributing guide, and mentor newer engineers and field contributors. \n\n• Give the schema and parser teams structured feedback on field coverage and event categorization. \n\n• Capture research in a shared knowledge base so it is retained, and feed customer feedback back into the backlog. \n\n Required qualifications \n\n The best fit is a SOC analyst or engineer who moved into content, or a detection engineer from another SIEM vendor. This is a hands-on SIEM role rather than a pure threat-research or threat-hunting role. \n\n• 3 to 5+ years in security operations, detection engineering, or SIEM content development, with a track record of detections that ran in production. \n\n• Hands-on SIEM experience: building correlation rules, alerts, and dashboards in Graylog, Splunk, Elastic, Sentinel, QRadar, Chronicle, or similar. \n\n• Deep working knowledge of MITRE ATT&CK, attacker TTPs, and how they appear in endpoint, identity, network, and cloud logs. \n\n• Experience writing Lucene Queries and Sigma rules or an equivalent open detection format, and reasoning from normalized fields (ECS,GIM, or similar) to threats rather than from vendor log strings. \n\n• Familiarity with code: Python or similar for tooling, tests, and automation, plus Git and pull-request workflows. \n\n• Experience testing detections: false-positive analysis, tuning, and positive and negative test cases. \n\n• Clear writing. You will produce use case definitions, tuning guidance, and response guidance that analysts rely on. \n\n• Ability to work independently on a small team, andÂ to help set standards others follow. \n\n Preferred qualifications \n\n• Experience with detection-as-code: rule repositories, CI pipelines, automated rule testing, and linting. \n\n• Familiarity with adversary emulation tools such as Atomic Red Team, Caldera, or breach-and-attack simulation platforms. \n\n• Experience with Graylog pipelines, event definitions, or OpenSearch queries. \n\n• Exposure to anomaly or statistical detection (baselining, outlier and rare-event logic), or a willingness to learn it. \n\n• Background in compliance frameworks (NIST 800-53, CMMC, PCI DSS), enough to map detections to controls. \n\n• Experience with cloud, container, or emerging attack surfaces such as GenAI and AI agents. \n\n• Prior contribution to open-source detection projects (Sigma, SigmaHQ, or similar), or published detection research. \n\nPlease mention the word **INFALLIBLY** and tag RNTIuMTU0LjEzMS45OQ== when applying to show you read the job post completely (#RNTIuMTU0LjEzMS45OQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "work_mode": "remote",
    "company_key": "graylog",
    "company_owner": "main",
@@ -9427,7 +9471,7 @@
    "also_on": [],
    "posted": "2026-12-11T20:52:57+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9464,7 +9508,7 @@
    "also_on": [],
    "posted": "2026-11-17T23:43:02+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9566,7 +9610,7 @@
    "also_on": [],
    "posted": "2026-12-01T16:56:23+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9605,7 +9649,7 @@
    "also_on": [],
    "posted": "2026-12-01T16:57:19+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9642,7 +9686,7 @@
    "also_on": [],
    "posted": "2026-12-03T08:04:33+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9665,13 +9709,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5989974971?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=141346E55707E45CC58D81D0D037BFA37D8DC8FB",
-   "apply_url": "https://www.adzuna.com/land/ad/5989974971?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=141346E55707E45CC58D81D0D037BFA37D8DC8FB",
+   "url": "https://www.adzuna.com/land/ad/5989974971?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=141346E55707E45CC58D81D0D037BFA37D8DC8FB",
+   "apply_url": "https://www.adzuna.com/land/ad/5989974971?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=141346E55707E45CC58D81D0D037BFA37D8DC8FB",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-04T15:16:52+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9693,13 +9737,13 @@
    "location": "Pineridge, Lexington County, USA",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5989979479?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=6770D4F44B6DAB2BB629255A70E3F9EEC8722E0B",
-   "apply_url": "https://www.adzuna.com/land/ad/5989979479?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=6770D4F44B6DAB2BB629255A70E3F9EEC8722E0B",
+   "url": "https://www.adzuna.com/land/ad/5989979479?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=6770D4F44B6DAB2BB629255A70E3F9EEC8722E0B",
+   "apply_url": "https://www.adzuna.com/land/ad/5989979479?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=6770D4F44B6DAB2BB629255A70E3F9EEC8722E0B",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-04T15:18:35+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9721,13 +9765,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5990076644?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=29B334BC5FB86ED904BFF6A970821D7414BF17C1",
-   "apply_url": "https://www.adzuna.com/land/ad/5990076644?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=29B334BC5FB86ED904BFF6A970821D7414BF17C1",
+   "url": "https://www.adzuna.com/land/ad/5990076644?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=29B334BC5FB86ED904BFF6A970821D7414BF17C1",
+   "apply_url": "https://www.adzuna.com/land/ad/5990076644?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=29B334BC5FB86ED904BFF6A970821D7414BF17C1",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-04T19:18:55+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9755,7 +9799,7 @@
    "also_on": [],
    "posted": "2026-12-15T07:41:21+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9791,7 +9835,7 @@
    "also_on": [],
    "posted": "2026-12-15T13:03:55+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9827,7 +9871,7 @@
    "also_on": [],
    "posted": "2026-11-20T16:55:59+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 42,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9881,6 +9925,50 @@
    "applied_before": []
   },
   {
+   "id": "949643f5b8c0d87b",
+   "title": "Sr. Threat Hunting Intelligence Analyst - CAO Elite (Remote)",
+   "company": "Crowdstrike",
+   "location": "USA - Remote, VA, United States of America",
+   "country": "US",
+   "remote": true,
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-VA/Sr-Threat-Hunting-Intelligence-Analyst---CAO-Elite--Remote-_R31253-1",
+   "apply_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-VA/Sr-Threat-Hunting-Intelligence-Analyst---CAO-Elite--Remote-_R31253-1",
+   "source": "workday",
+   "also_on": [],
+   "posted": "2026-12-11T00:00:00+00:00",
+   "first_seen": "2026-12-14T06:25:07+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
+   "score": 42,
+   "reasons": [
+    "US remote – may be for US residents only",
+    "Matches: incident response, threat hunting, cyber threat intelligence"
+   ],
+   "matched": [
+    "incident response",
+    "threat hunting",
+    "cyber threat intelligence"
+   ],
+   "salary": "",
+   "description": "USA - Remote, VA Full time R31253 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn't changed - we're here to stop breaches, and we've redefined modern security with the world's most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We're always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. **About the Role:** CrowdStrike's Counter Adversary Operations (CAO) Elite is looking for a highly motivated, self-driven, detailed-oriented, and experienced Senior Analyst dedicated to making a difference in global security by protecting organizations against the most advanced attackers in the world. In this role, you will leverage CrowdStrike CAO's extensive resources to provide advanced threat hunting expertise and intelligence analysis to safeguard our customers' environments. You will develop a trusted partnership by helping customers identify and operationalize timely, actionable, and relevant threat intelligence and threat hunt findings. You'll work directly with some of the world's largest and most targeted organizations, briefing findings on live nation-state and criminal activity up to the CISO and executive level. This position offers exceptional growth opportunities, blending technical mastery with strategic advisory services, all powered by CrowdStrike's world-class intelligence and hunting capabilities. You'll also work at the leading edge of AI-driven security operations, creating, directing, and supervising AI agents to accelerate your hunting and intelligence work. After a period of learning our custom-built tool suite, workflows, and methodologies you will join other CAO Elite Analysts protecting our customer's networks by performing tailored threat hunting and customer specific threat intelligence operations, including: + Executing sophisticated threat hunting operations + Providing high value, actionable, threat intelligence aligned to the customer's requirements using your expertise and knowledge of the threat landscape + Delivering high-impact briefings and recommendations spanning threat hunting, dark web, and intelligence information relevant to your customer + Responding to customers' ad hoc requests for information and support + Building lasting partnerships with customers As you grow in the role you will have opportunities to undertake research, improve our threat hunting service, develop specialized intelligence knowledge, and work with other CrowdStrike teams across a broad range of topics and projects. **Am I a CAO Elite Analyst?** + Are you passionate about threat hunting, threat intelligence, and dark web monitoring? + Do you love working with customers and interacting with stakeholders from SOC analysts to CISOs? + Are you a skilled communicator who enjoys crafting and delivering targeted presentations? + Do you crave new and innovative work that leads the way? **What You'll Do:** + Maintain ownership of assigned customer accounts, facilitate high levels of customer satisfaction, and be a trusted advisor for CAO Elite customers + Perform threat hunting, research dark web data, and research tailored threat intelligence for CAO Elite customers based on their specific requirements and environment + Prepare and deliver customer presentations relating to intelligence reports, dark web alerts, and threat hunting findings on a regular basis + Respond to customer requests relating to threat intelligence, threat hunting, and dark web monitoring **What You'll Need:** All candidates must possess the following qualifications: + 3 - 5+ years of experience in two (or more) of the following areas: Incident response or security operations Threat hunting Cyber Threat intelligence Dark web monitoring + Exemplary organizational skills with the ability to communicate both executive and detailed level findings to clients; ability to effectively communicate tasks, guidance, and methodology with internal teams. + Demonstrated ability to utilize AI and autonomous agents to enhance threat intelligence analysis and deliver measurable customer outcomes. + Presentation Delivery: a background in presenting, briefing, and delivering reports to stakeholders ranging from individual contributors to executives. + Incident Handling: experience conducting threat hunting or managing incident response for organizations, investigating targeted threats such as the Advanced Persistent Threat, Organized Crime, and Hacktivists. + Intelligence Tradecraft: knowledge of cyber threat intelligence terminology and data communication concepts and technologies. + Willingness and ability to support a rotational weekend on-call schedule to ensure continuous support for critical customer requirements. + Must be able to satisfy customer-mandated identity verification requirements, including government-issued ID documentation and limited personal contact information, as a condition of supporting assigned accounts. + Ability to travel on short notice, up to 5% of the time. + Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. **Bonus Points:** + Familiarity with LogScale or similar query languages used in large-scale threat hunting + Understanding of contemporary scripting languages + Familiarity with application programming interfaces (API) \\#LI-AM6 \\#LI-Remote **Benefits of Working at CrowdStrike:** + Market leader in compensation and equity awards + Comprehensive physical and mental wellness programs + Competitive vacation and holidays for recharge + Paid parental and adoption leaves + Professional development opportunities for all employees regardless of level or role + Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections + Vibrant office culture with world class amenities + Great Place to Work Certified across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com . Find out more about your rights as an applicant. (http://www.eeoc.gov/sites/default/files/2023-06/22-088\\_EEOC\\_KnowYourRights6.12ScreenRdr.pdf) CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation (https://www.e-verify.gov/sites/default/files/everify/posters/EVerifyParticipationPoster.pdf) Right to Work For detailed information about the U.S. benefits package, please click here (http://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/page/a78c53e64ec61001f47d48a4699e0000) . The base salary range for this position for all U.S. candidates is $85,000 - $120,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that includes health insurance, 401k and paid time off. CrowdStrike is committed to fair and equitable compensation practices. Placement within the pay range is dependent on a variety of factors including, but not limited to, relevant work experience, skills, certifications, job level, supervisory status, and location. It is expected that all employees maintain legal entitlement to work in the country they're hired into. Where permitted by applicable law, applicants selected to move forward in the hiring process are subject to background checks, including but not limited to criminal record, credit, and/or reference checks. CrowdStrike was founded in 2011 to fix a fundamental problem: The sophisticated attacks that were forcing the world's leading businesses into the headlines could not be solved with existing malware-based defenses. Founder George Kurtz realized that a brand new approach was needed - one that combines the most advanced endpoint protection with expert intelligence to pinpoint the adversaries perpetrating the attacks, not just the malware. There's much more to the story of how Falcon has redefined endpoint protection but there's only one thing to remember about CrowdStrike: We stop breaches.",
+   "description_from": "posting page",
+   "resume_pdf": "data/resumes/949643f5b8c0d87b.pdf",
+   "resume_docx": "data/resumes/949643f5b8c0d87b.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 | Threat Detection, Threat Hunting & Incident Response",
+   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, and advanced threat investigations. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, and network-based threats. Strong ability to coordinate incident containment, improve detection capabilities, and collaborate with cross-functional teams to strengthen enterprise security posture.",
+   "cover_letter": "Hello CrowdStrike hiring team,\n\nI'm applying for the Sr. Threat Hunting Intelligence Analyst - CAO Elite (Remote) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations, specializing in Level 2 security incident investigation, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations.\n• Reduced incident response time by approximately 40% through SOAR automation and streamlined investigation workflows.\n• Improved threat detection by optimizing Microsoft Sentinel and Splunk correlation rules, reducing false positives and enhancing alert accuracy.\n• Enhanced threat hunting capabilities by developing KQL and SPL queries to identify suspicious activities and emerging threats.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help CrowdStrike.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+   "keywords_missing": [],
+   "keywords_matched": [
+    "threat hunting"
+   ],
+   "tailor_method": "keyword",
+   "profile_hash": "d158aab3692e",
+   "work_mode": "remote",
+   "company_key": "crowdstrike",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "e0ac73b4e6072257",
    "title": "Information Security Analyst - Remote",
    "company": "Placements24",
@@ -9925,7 +10013,7 @@
    "also_on": [],
    "posted": "2026-12-12T03:46:30+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 42,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9960,7 +10048,7 @@
    "also_on": [],
    "posted": "2026-11-19T17:00:25+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10053,13 +10141,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5989974458?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=2C91528605430E46A93C00BB9763248E5E7F7247",
-   "apply_url": "https://www.adzuna.com/land/ad/5989974458?se=TsntL5348RGbkZChuGDukQ&utm_medium=api&utm_source=f5c1f59c&v=2C91528605430E46A93C00BB9763248E5E7F7247",
+   "url": "https://www.adzuna.com/land/ad/5989974458?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=2C91528605430E46A93C00BB9763248E5E7F7247",
+   "apply_url": "https://www.adzuna.com/land/ad/5989974458?se=mOVR4Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=2C91528605430E46A93C00BB9763248E5E7F7247",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-04T15:16:43+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10087,7 +10175,7 @@
    "also_on": [],
    "posted": "2026-12-04T20:16:18+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10110,13 +10198,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5990848116?se=ONynKJ348RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=E8F90F7587E1EACC603570A4AA29F4B23D678F14",
-   "apply_url": "https://www.adzuna.com/land/ad/5990848116?se=ONynKJ348RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=E8F90F7587E1EACC603570A4AA29F4B23D678F14",
+   "url": "https://www.adzuna.com/land/ad/5990848116?se=_uA-2Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=E8F90F7587E1EACC603570A4AA29F4B23D678F14",
+   "apply_url": "https://www.adzuna.com/land/ad/5990848116?se=_uA-2Z748RG7356P8RvHMw&utm_medium=api&utm_source=f5c1f59c&v=E8F90F7587E1EACC603570A4AA29F4B23D678F14",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-05T03:14:20+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10144,7 +10232,7 @@
    "also_on": [],
    "posted": "2026-12-07T06:27:17+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10173,7 +10261,7 @@
    "also_on": [],
    "posted": "2026-12-07T09:11:46+00:00",
    "first_seen": "2026-12-06T01:40:24+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10272,7 +10360,7 @@
    "also_on": [],
    "posted": "2026-12-14T16:43:31+00:00",
    "first_seen": "2026-12-11T23:22:29+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10304,7 +10392,7 @@
    "also_on": [],
    "posted": "2026-12-01T06:04:01+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 40,
    "reasons": [
     "Remote, North America / anywhere",
@@ -10336,7 +10424,7 @@
    "also_on": [],
    "posted": "2026-12-11T20:27:15+00:00",
    "first_seen": "2026-12-11T10:13:07+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 40,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10378,7 +10466,7 @@
    "also_on": [],
    "posted": "2026-11-19T16:48:47+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10413,7 +10501,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:18:26+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10447,7 +10535,7 @@
    "also_on": [],
    "posted": "2026-11-26T16:51:31+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10482,7 +10570,7 @@
    "also_on": [],
    "posted": "2026-12-07T16:48:21+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10582,7 +10670,7 @@
    "also_on": [],
    "posted": "2026-11-23T18:15:55+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 37,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10616,7 +10704,7 @@
    "also_on": [],
    "posted": "2026-12-11T05:50:53+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 37,
    "reasons": [
     "3338 km from North York",
@@ -10645,7 +10733,7 @@
    "also_on": [],
    "posted": "2026-11-20T13:44:52+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10683,7 +10771,7 @@
    "also_on": [],
    "posted": "2026-11-20T18:49:02+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10714,7 +10802,7 @@
    "also_on": [],
    "posted": "2026-11-25T15:01:30+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10786,7 +10874,7 @@
    "also_on": [],
    "posted": "2026-12-07T17:28:56+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10817,7 +10905,7 @@
    "also_on": [],
    "posted": "2026-12-07T22:13:04+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-15T15:31:36+00:00",
+   "last_seen": "2026-12-15T15:43:29+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
