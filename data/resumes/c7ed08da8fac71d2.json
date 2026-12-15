@@ -1,0 +1,73 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response & Alert Triage | Microsoft Sentinel, Defender XDR, CrowdStrike | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, investigating security events using endpoint, identity, email, cloud, network and SIEM telemetry to determine scope, root cause and containment. Experienced in incident response, timeline reconstruction, detection tuning, log-source gap reviews and MITRE ATT&CK-driven threat hunting. Reduced incident response time by approximately 40% through automation with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Incident Triage",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "CrowdStrike Falcon",
+  "SentinelOne",
+  "KQL",
+  "Threat Hunting",
+  "MITRE ATT&CK",
+  "Log Source Validation",
+  "SIEM Rule Tuning",
+  "Microsoft Entra ID",
+  "PowerShell",
+  "Python",
+  "Root Cause Analysis",
+  "PCI DSS",
+  "NIST CSF",
+  "ISO 27001"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Triage and investigate alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps and coverage issues.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Performed EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, understand attack activity, determine root causes and support containment and remediation.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Investigated phishing, BEC and email threats using Proofpoint, Abnormal Security and Defender for Office 365, including email header analysis, malicious URL investigation and message tracing.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Woodbine Entertainment Group hiring team,\n\nI am writing to apply for the Cyber Security Analyst 10-month contract. Based in North York, Ontario, I bring 5+ years of SOC and Blue Team experience in financial services and enterprise environments, which closely matches the hands-on, investigation-focused work described in your posting.\n\nAt CI Financial, I investigate complex incidents as a Level 2 SOC Analyst, correlating endpoint, identity, email, cloud and network logs to determine scope and recommend remediation. I also run security tool health checks, log source validation and EDR coverage reviews to identify monitoring gaps, and I tune Sentinel analytics rules to reduce false positives. At Infosys, I managed Level 2 incidents for enterprise clients and cut incident response time by approximately 40% by automating enrichment and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n\nI document evidence, timelines and root cause in ServiceNow and write reports for both technical and non-technical audiences. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications, and I am comfortable with MITRE ATT&CK, NIST CSF, ISO 27001 and PCI DSS.\n\nI would welcome the chance to support your team and help strengthen Woodbine's security posture.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on alert investigation across endpoint, identity, email, cloud and SIEM telemetry, plus the SC-200, CySA+ and GCIH certifications. Biggest gap is the lack of listed experience with Microsoft Purview/DLP, MXDR provider work, and formal audit or PCI evidence-gathering; work authorization is not in the master data, so it is not stated.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting",
+  "vulnerability management",
+  "microsoft sentinel",
+  "log analysis",
+  "kql",
+  "python",
+  "powershell",
+  "sentinelone",
+  "mitre att&ck",
+  "tcp/ip",
+  "dns",
+  "firewalls",
+  "nist csf",
+  "iso 27001",
+  "pci dss"
+ ],
+ "keywords_missing": []
+}

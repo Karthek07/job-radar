@@ -1,56 +1,60 @@
 {
  "method": "claude",
- "headline": "Security Engineer | Cloud Security (Azure & AWS) | Detection Engineering, Automation & Incident Response",
- "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating and remediating security incidents across enterprise cloud environments in Azure and AWS. Strong in detection engineering and automation, using KQL, SPL, Python, PowerShell and REST APIs; reduced incident response time by approximately 40% through SOAR automation and streamlined workflows. Experienced collaborating with cross-functional teams on remediation and security improvements. Holds SC-200, CompTIA CySA+ and GCIH certifications.",
+ "headline": "Cybersecurity Analyst | Incident Response & Threat Hunting | Python/PowerShell Automation | Azure & AWS",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, with hands-on Python, PowerShell and REST API automation for security workflows. Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR. Experienced investigating cloud and identity threats across Azure and AWS, and tuning detections to cut false positives. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
  "skills": [
-  "Cloud Security Monitoring",
-  "Microsoft Azure",
-  "AWS",
   "Python",
   "PowerShell",
   "REST APIs",
-  "Detection Engineering",
   "Workflow Automation",
   "Security Playbook Development",
-  "Incident Response",
-  "Root Cause Analysis",
-  "Remediation Coordination",
+  "Microsoft Azure",
+  "AWS",
   "IAM",
   "Microsoft Entra ID",
-  "Vulnerability Management",
-  "MITRE ATT&CK",
+  "Cloud Security Monitoring",
+  "Incident Response",
+  "Threat Hunting",
+  "Detection Engineering",
   "Microsoft Sentinel",
-  "Splunk Enterprise Security"
+  "Splunk Enterprise Security",
+  "MITRE ATT&CK",
+  "Vulnerability Management",
+  "Identity Threat Detection"
  ],
  "experience": [
   {
-   "id": "cifinancial",
+   "id": "ci-financial",
    "bullets": [
-    "Worked as a Level 2 SOC Analyst, investigating and responding to complex security incidents across enterprise and customer environments.",
-    "Developed and optimized KQL queries in Microsoft Sentinel for incident investigations, threat hunting, detection tuning, and reporting.",
-    "Created and tuned Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists, and dashboards to improve threat detection.",
-    "Investigated cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations.",
-    "Automated incident enrichment, alert notifications, ticket creation, and response workflows using Python, PowerShell, and REST APIs.",
-    "Improved SOC operations through alert tuning, detection engineering, playbook updates, and automation.",
-    "Collaborated with internal teams and customers to coordinate incident escalations, remediation, and security improvements."
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Investigate cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats and misconfigurations.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps.",
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
    "id": "infosys",
    "bullets": [
-    "Managed and investigated Level 2 SOC security incidents, performing advanced threat analysis, incident triage, containment, remediation, and root cause analysis across enterprise environments.",
-    "Hands-on experience with Splunk Enterprise Security (ES) for real-time security monitoring, log correlation, incident investigations, and developing SPL queries, correlation searches, and dashboards.",
-    "Extensive experience with CrowdStrike Falcon EDR/XDR and Microsoft Defender for Endpoint for endpoint threat detection, malware investigations, behavioral analysis, threat hunting, and incident containment.",
-    "Leveraged Splunk SOAR, Python, PowerShell, and REST APIs to automate alert enrichment, threat intelligence lookups, incident ticketing, and response workflows, improving SOC efficiency.",
-    "Investigated complex security incidents involving compromised accounts, credential theft, malware infections, unauthorized access, and potential data exfiltration across Windows, Linux, and cloud environments.",
-    "Collaborated with SOC, network, cloud, and IAM teams to coordinate incident response, improve detection rules, reduce false positives, and document investigations and remediation activities using ServiceNow.",
-    "Conducted proactive and event-driven threat hunting using Splunk SPL, Microsoft Sentinel KQL, CrowdStrike telemetry, and MITRE ATT&CK to identify IOCs, suspicious authentication, lateral movement, and malicious activities."
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Dear Coalition Hiring Team,\n\nI am writing to apply for the Senior Application Security Engineer role. Coalition's Active Insurance approach, using security tooling to prevent digital risk before it strikes, matches the proactive, detection-focused work I have done for more than five years in SOC and Blue Team operations.\n\nI am based in North York, Ontario, and am interested in a role in Canada. At CI Financial, I investigate cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats, and security misconfigurations. I also automate incident enrichment, ticketing, and response workflows with Python, PowerShell, and REST APIs. Earlier at Infosys, I used Splunk SOAR and similar automation, which helped reduce incident response time by approximately 40%.\n\nI work closely with engineering, cloud, and IAM teams to coordinate remediation and improve detections, and I document root causes clearly for technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+, and GCIH certifications.\n\nI should be candid that my background is stronger in security operations and cloud security than in dedicated application security practices, but I am eager to apply my investigative and automation skills to securing Coalition's applications and cloud environment.\n\nThank you for your consideration.\n\nKarthek Cholleti",
- "fit_notes": "Strongest match is your cloud security (Azure/AWS) investigation work and Python/PowerShell/REST API automation. The biggest gap is dedicated application security experience (secure code review, SAST/DAST, threat modeling, AppSec tooling), which is not in your background.",
- "keywords_matched": [],
+ "cover_letter": "Dear Coalition Hiring Team,\n\nI am applying for the Senior Application Security Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments. I should be upfront that my background is in security operations and incident response rather than dedicated application security, but several parts of your posting match work I do every day.\n\nAt Infosys, I automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%. At CI Financial, I build similar automation with Sentinel automation rules, Azure Logic Apps and SOAR playbooks, investigate cloud alerts across Azure and AWS, and tune detections to reduce false positives. I also run tool health checks and coverage reviews, and I support junior analysts through investigations and escalations.\n\nYour emphasis on building tooling that other teams rely on, retiring noise, and prioritizing findings by real risk reflects how I approach detection tuning and incident triage. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications, and I learn new areas quickly. I would welcome the chance to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: Python/REST API security automation (the ~40% response-time reduction), cloud and identity investigation in Azure/AWS, and incident response experience. Biggest gap: no application security, threat modeling, secure code review or AI code reviewer/agent tooling experience in the master data, which is the core of this role.",
+ "keywords_matched": [
+  "incident response",
+  "python",
+  "aws"
+ ],
  "keywords_missing": []
 }
