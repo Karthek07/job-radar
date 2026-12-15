@@ -3850,5 +3850,35 @@
   "reason": "the job board didn't pass us on to the employer",
   "at": "2026-12-15T16:45:33.865565+00:00",
   "v": 5
+ },
+ "4cdc8bd2d86a597f": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-12-15T17:15:58.953216+00:00",
+  "v": 5
+ },
+ "81c8439225356e15": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-15T17:15:58.953216+00:00",
+  "v": 5
+ },
+ "817ab41afe9debf2": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-15T17:15:58.953216+00:00",
+  "v": 5
+ },
+ "04bc68fb5a9d85bb": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-15T17:15:58.953216+00:00",
+  "v": 5
+ },
+ "4c7e7dda225f67f7": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-15T17:15:58.953216+00:00",
+  "v": 5
  }
 }
