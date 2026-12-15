@@ -1,16 +1,24 @@
 {
   "_readme": "What the engine searches for. Filled in from your resume the first time; change it any time in Search preferences.",
   "queries": [
-    "Incident Response Analyst / Security Incident Responder",
-    "SOC Analyst L2 / Senior SOC Analyst",
-    "Threat Analyst / Threat Detection Analyst",
+    "Incident Response Analyst",
+    "Security Incident Responder",
+    "SOC Analyst L2",
+    "Senior SOC Analyst",
+    "Threat Analyst",
+    "Threat Detection Analyst",
     "Security Operations Analyst",
     "Cyber Threat Analyst",
-    "Cybersecurity Analyst/ Detection Engineer / Threat Detection Engineer",
+    "Cybersecurity Analyst",
+    "Detection Engineer",
+    "Threat Detection Engineer",
     "Security Engineer, Security Operations",
-    "Microsoft Sentinel Engineer / SIEM Engineer",
-    "Threat Intelligence Analyst / Security Engineer, Threat Intelligence",
-    "Security Automation Engineer / SOAR Engineer"
+    "Microsoft Sentinel Engineer",
+    "SIEM Engineer",
+    "Threat Intelligence Analyst",
+    "Security Engineer, Threat Intelligence",
+    "Security Automation Engineer",
+    "SOAR Engineer"
   ],
   "title_terms": {
     "required": [
