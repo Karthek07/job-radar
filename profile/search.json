@@ -213,5 +213,6 @@
     "hide_no_company": true,
     "hide_lmia": true,
     "stale_days": 10
-  }
+  },
+  "auto_tailor": false
 }
