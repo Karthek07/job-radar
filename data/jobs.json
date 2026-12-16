@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T18:56:07+00:00",
- "count": 169,
- "new_this_run": 7,
+ "updated": "2026-12-16T19:35:52+00:00",
+ "count": 167,
+ "new_this_run": 1,
  "profile_hash": "55b628600ac6",
  "jobs": [
   {
@@ -150,7 +150,7 @@
    "also_on": [],
    "posted": "2026-12-12T17:04:02+00:00",
    "first_seen": "2026-12-03T18:33:15+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 90,
    "reasons": [
     "Remote in Canada",
@@ -581,7 +581,7 @@
    "also_on": [],
    "posted": "2026-12-14T22:19:50+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 76,
    "reasons": [
     "Remote in Canada",
@@ -651,7 +651,7 @@
    "also_on": [],
    "posted": "2026-12-15T14:53:26+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 76,
    "reasons": [
     "Remote in Canada",
@@ -774,7 +774,7 @@
    "also_on": [],
    "posted": "2026-12-12T05:38:06+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 73,
    "reasons": [
     "12 km from North York",
@@ -1184,7 +1184,7 @@
    "also_on": [],
    "posted": "2026-12-08T23:40:46+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 72,
    "reasons": [
     "12 km from North York",
@@ -1343,7 +1343,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:34:52+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 71,
    "reasons": [
     "12 km from North York",
@@ -1423,7 +1423,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:45:38+00:00",
    "first_seen": "2026-12-15T20:16:42+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 71,
    "reasons": [
     "12 km from North York",
@@ -1627,7 +1627,7 @@
    "also_on": [],
    "posted": "2026-12-07T17:39:32+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 70,
    "reasons": [
     "12 km from North York",
@@ -1752,52 +1752,6 @@
    "ats_prev": 62
   },
   {
-   "id": "a5c00e989848369c",
-   "title": "Senior Security Engineer – Pre-Sales (AI Threat Detection)",
-   "company": "Vectra AI, Inc.",
-   "location": "Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.jobleads.com/ca/job/senior-security-engineer-pre-sales-ai-threat-detection--canada--ee7eb234153ec2f026e4ebd903aa63ad3",
-   "apply_url": "https://www.jobleads.com/ca/job/senior-security-engineer-pre-sales-ai-threat-detection--canada--ee7eb234153ec2f026e4ebd903aa63ad3",
-   "source": "jobleads",
-   "also_on": [],
-   "posted": "2026-12-12T00:00:00+00:00",
-   "first_seen": "2026-12-07T08:01:48+00:00",
-   "last_seen": "2026-12-13T00:04:21+00:00",
-   "score": 70,
-   "reasons": [
-    "2689 km from North York",
-    "Posted in the last 3 days",
-    "Title matches your search"
-   ],
-   "matched": [],
-   "salary": "",
-   "description": "Vectra.ai is seeking a Security Engineer (Pre-Sales) to blend deep technical expertise with client-facing skills, guiding prospects through technical discovery and delivering compelling demos and proofs‑of‑concept to demonstrate value.\n\nYou will lead pre-sales engagements, communicate with stakeholders, and maintain in-depth knowledge of Vectra's product line, while traveling within the region as needed to drive successful outcomes.",
-   "resume_pdf": "data/resumes/a5c00e989848369c.pdf",
-   "resume_docx": "data/resumes/a5c00e989848369c.docx",
-   "headline": "Cybersecurity Analyst | Threat Detection & Response | Sentinel, Splunk ES, CrowdStrike | SOC L2",
-   "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience across financial services and enterprise environments, investigating and responding to real-world threats that detection platforms must surface. Hands-on with Microsoft Sentinel, Defender XDR, Splunk Enterprise Security and CrowdStrike Falcon, with threat hunting, MITRE ATT&CK and detection tuning experience. Reduced incident response time by approximately 40% through automation with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
-   "cover_letter": "Dear Vectra AI, Inc. hiring team,\n\nI am applying for the Senior Security Engineer – Pre-Sales (AI Threat Detection) role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience across financial services and enterprise environments.\n\nI have spent my career on the customer side of threat detection: investigating compromised accounts, credential theft, malware and command-and-control activity, and tuning detections to reduce false positives. At CI Financial I work with Microsoft Sentinel, Defender XDR and CrowdStrike Falcon, and at Infosys I used Splunk Enterprise Security and supported enterprise clients as a Level 2 analyst. That gives me a practical understanding of what security teams need from a detection platform and the questions prospects ask during technical discovery.\n\nI also automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%. I regularly prepare incident reports for technical and non-technical stakeholders, a skill that carries over to demos and proofs-of-concept. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications.\n\nI would welcome the chance to discuss how my hands-on detection and response background can support Vectra's prospects.\n\nSincerely,\nKarthek Cholleti",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "threat detection"
-   ],
-   "tailor_method": "claude",
-   "fit_notes": "Strongest match is hands-on threat detection, hunting and SIEM/EDR/XDR experience that gives credibility with security buyers. Biggest gap is no pre-sales, demo, POC or Vectra product experience, and no stated work authorization in the data.",
-   "profile_hash": "55b628600ac6",
-   "work_mode": "onsite",
-   "company_key": "vectra ai",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
-   "ats_score": null,
-   "ats_matched": [],
-   "ats_missing": [],
-   "ats_hash": "bd10078c1436",
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
-  },
-  {
    "id": "481acc190f979851",
    "title": "Senior Security Operations Lead — Incident Response",
    "company": "BDO Canada LLP",
@@ -1915,7 +1869,7 @@
    ],
    "posted": "2026-12-15T18:38:12+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 70,
    "reasons": [
     "Remote in Canada",
@@ -2027,7 +1981,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:32:56+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 69,
    "reasons": [
     "12 km from North York",
@@ -2077,7 +2031,7 @@
    "also_on": [],
    "posted": "2026-12-13T05:31:52+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 69,
    "reasons": [
     "12 km from North York",
@@ -2116,7 +2070,7 @@
    "also_on": [],
    "posted": "2026-12-13T05:38:36+00:00",
    "first_seen": "2026-12-14T20:07:26+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 69,
    "reasons": [
     "14 km from North York",
@@ -2187,7 +2141,7 @@
    "also_on": [],
    "posted": "2026-12-13T11:47:31+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 69,
    "reasons": [
     "12 km from North York",
@@ -2255,7 +2209,7 @@
    "also_on": [],
    "posted": "2026-11-19T16:39:00+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 68,
    "reasons": [
     "Remote in Canada",
@@ -2331,7 +2285,7 @@
    "also_on": [],
    "posted": "2026-11-28T09:20:10+00:00",
    "first_seen": "2026-12-14T20:07:26+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 68,
    "reasons": [
     "24 km from North York",
@@ -2411,7 +2365,7 @@
    "also_on": [],
    "posted": "2026-12-03T17:36:57+00:00",
    "first_seen": "2026-12-03T19:50:34+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 68,
    "reasons": [
     "12 km from North York",
@@ -2566,7 +2520,7 @@
    "also_on": [],
    "posted": "2026-11-23T09:15:00+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -2630,7 +2584,7 @@
    "also_on": [],
    "posted": "2026-11-26T11:31:00+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 66,
    "reasons": [
     "Remote in Canada",
@@ -2705,7 +2659,7 @@
    "also_on": [],
    "posted": "2026-11-27T09:18:00+00:00",
    "first_seen": "2026-12-16T18:56:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -2755,7 +2709,7 @@
    "also_on": [],
    "posted": "2026-11-28T05:01:25+00:00",
    "first_seen": "2026-12-14T20:15:18+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 66,
    "reasons": [
     "15 km from North York",
@@ -2862,7 +2816,7 @@
    "also_on": [],
    "posted": "2026-11-30T19:32:18+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 66,
    "reasons": [
     "Remote in Canada",
@@ -3008,6 +2962,52 @@
    "ats_prev": 91
   },
   {
+   "id": "809a3d01524cb9d0",
+   "title": "Cyber Security SOC Analyst",
+   "company": "TD Bank",
+   "location": "Toronto, Ontario, Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.adzuna.ca/details/5990922802?utm_medium=api&utm_source=f5c1f59c",
+   "apply_url": "https://www.adzuna.ca/details/5990922802?utm_medium=api&utm_source=f5c1f59c",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-12-05T05:12:57+00:00",
+   "first_seen": "2026-12-16T19:35:52+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
+   "score": 66,
+   "reasons": [
+    "12 km from North York",
+    "Short preview only – score is from the title"
+   ],
+   "matched": [],
+   "salary": "$69,700 – $98,400",
+   "description": "Office Focused Toronto, Ontario Full time R_1523775 **Work Location:** Toronto, Ontario, Canada **Hours:** 37.5 **Line of Business:** Technology Solutions **Pay Details:** $69,700 - $98,400 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs. As a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role. **Job Description:** **About This Role** We are looking for someone to join a group of skilled Cyber Security Operations Centre (SOC) Analysts. You will primarily be responsible for conducting L1 and L2 cyber security alert investigations spanning endpoint, cloud, identity, and network security domains. You may also participate on projects of moderate to high complexity and provide complex reporting, analysis, and assessments at the functional, business line or enterprise level. Meaningful work is fueled by meaningful performance and career development conversations with your manager. **Here are the essential job functions of this position:** + Able to complete hands-on-keys L1 and L2 security investigations and to guide junior Analysts in doing the same. + Able to perform hands-on peer reviews of closed L1 and L2 investigations. + Has a solid foundation, knowledge, skills and technical ability to investigate any cybersecurity events, evaluate alerts to evaluate legitimacy and accuracy, and identify alert tuning requirement for TD's cybersecurity control plane. + Oversee shift operations and ensure 24x7x365 operational coverage is met. Ensure conflicts with meetings, breaks and other engagements are managed to always ensure proper coverage. + Distribute workload among shift members to ensure quality and accuracy of investigations, priority and adherence to SLO/SLAs. + Ensure the SLA for event investigations are not breached and escalate to CSOC Senior Leaders any alerts or investigations that are subject to SLA breach as per procedure. + Consult with L3 teams to provide support for open or ongoing L3 incidents. + Manage the regional shift handovers and ensure the starting shift/region has everything needed to pick-up and resolve any open cases. + Take accountability for ensuring the shift completes all required tasks, while escalating any concerns or issues to Senior Leads and Managers. + The candidate is responsible for delivering communications for process/workflow changes or updates and monitor the effective execution of the process/workflow + Assist with scheduling, assuring coverage and reporting to management 24/7 on team members absence (sick, emergency, etc.). **Job Requirements** **What can you bring to TD?** Share your credentials, your relevant experience and knowledge can be just as likely to get our attention. Here are the minimum requirements for this position: + University degree, preferred in information technology (IT) and/or information security. + Information Security Certification / Accreditation are an asset. + 3-5 years of practical or relevant experience. + Expert knowledge of IT security and Incident Management practices across multiple domains + Candidate should possess moderate to strong hands-on experience in all modern Operating Systems (Window/NIX/Cloud/Mobile). + Candidate should possess strong hands-on experience with traditional detection and response tools such as SIEM, EDR, XDR, Firewall, WAF, email proxies, NIDS, and equivalent. + Advanced knowledge of organization, technology controls, cybersecurity, and risk assessment issues + Strong leadership and people building skills within IT and Cybersecurity. + Demonstrated ability to participate in complex, comprehensive or large projects and initiatives + Ability to serve as a lead expert resource in technology controls and information security for project teams, the business, organization, and outside vendors. + Must be eligible for employment under regulatory standards applicable to the position. **Qualifications** Here are the preferred qualifications for this role: + Moderate to advanced hands-on experience on all modern operating systems, roles base access, internal files structures, registries, and data storage. + Moderate experience working cybersecurity events and incidents related to network layer 7/application and internet facing attacks. + Moderate to advanced experience authoring and maintaining playbooks and other process/governance documentation. + Moderate to advanced experience as an Incident Manager working on complex information security and cybercrime-related incidents, requiring coordination with internal and external enterprise teams, as well as third parties, vendors, partners, etc. + Moderate to advanced experience authoring communications related to cybercrime and information security incident triage, incident containment, and incident recovery. **Who We Are:** TD is one of the world's leading global financial institutions and is the fifth largest bank in North America by branches/stores. Every day, we strive to make every interaction, product, and experience remarkably human and refreshingly simple for over 27 million households and businesses in Canada, the United States and around the world. More than 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper relationships, ensure disciplined execution, and build a simpler, faster banking experience. TD is deeply committed to being a leader in client experience, that is why we believe that all colleagues, no matter where they work, are client facing. Together, we are reimagining what banking can be for our clients, colleagues and communities. **Our Total Rewards Package** Our Total Rewards package reflects the investments we make in our colleagues to help them and their families achieve their financial, physical, and mental well-being goals. Total Rewards at TD includes a base salary, variable compensation, and several other key plans such as health and well-being benefits, savings and retirement programs, paid time off, banking benefits and discounts, career development, and reward and recognition programs. Learn more (http://www.td.com/ca/en/about-td/who-we-are/benefits-of-working-at-td) **Additional Information:** We're delighted that you're considering building a career with TD. Through regular development conversations, training programs, and a competitive benefits plan, we're committed to providing the support our colleagues need to thrive both at work and at home. Please be advised that this job opportunity is subject to provincial regulation for employment purposes. It is imperative to acknowledge that each province or territory within the jurisdiction of Canada may have its own set of regulations, requirements. **Colleague Development** If you're interested in a specific career path or are looking to build certain skills, we want to help you succeed. You'll have regular career, development, and performance conversations with your manager, as well as access to an online learning platform and a variety of mentoring programs to help you unlock future opportunities. If you're passionate about helping clients and building deep, lasting relationships, TD offers diverse career paths where you can grow your expertise and make a meaningful impact. We're committed to your success and foster a respectful workplace where diverse perspectives are valued, everyone has fair opportunities to grow, and you can unlock your full potential to achieve your career goals. Here at TD, we hire and develop the best. **Training & Onboarding** We will provide training and onboarding sessions to ensure that you've got everything you need to succeed in your new role. **Interview Process** We'll reach out to candidates of interest to schedule an interview. We do our best to communicate outcomes to all applicants by email or phone call. **Accommodation** Your accessibility is important to us. Please let us know if you'd like accommodations (including accessible meeting rooms, captioning for virtual interviews, etc.) to help us remove barriers so that you can participate throughout the interview process. We look forward to hearing from you! **Language Requirement (Quebec only):** Sans Objet US Labor & Employment Posters (https://tdbank.site.findly.com/wp-content/uploads/sites/3875/2026/07/USApplicantRights\\_revised\\_7-13-2026.pdf) | California Privacy (https://www.td.com/us/en/personal-banking/privacy/california/) | Accessibility (https://www.td.com/us/en/personal-banking/universal-footer/accessibility/) | FAQ (https://cdn-static.findly.com/wp-content/uploads/sites/3345/2024/08/02032545/FAQ\\_EN.pdf) **Our Values** At TD we're guided by our purpose to enrich the lives of our customers, communities and colleagues, and share a set of values that shape our culture and guide our behavior. In exchange for how our colleagues show up to help TD succeed, we are committed to delivering a colleague experience grounded in Impact, Growth and a Culture of Care. No matter where you work across TD, we empower you to make an impact at work and in your community, explore and grow your career and be part of our caring and inclusive culture. **Our Commitment to Diversity, Equity, and Inclusion** At TD, we're committed to fostering an environment where all colleagues are encouraged to bring their authentic selves to work, experience equitable opportunities, and feel respected and supported. We're dedicated to building an inclusive workforce that reflects the diversity of the customers and the communities in which we live and serve. **Helping to Make an Impact in Communities - TD Ready Commitment** TD has a long-standing commitment to help drive progress towards a more inclusive and sustainable future. That's why we launched the TD Ready Commitment in 2018, now a multi-year North American initiative. Under the TD Ready Commitment, we are targeting a total of C$1 billion by 2030 in community giving across four key, interconnected drivers of change: Financial Security, Vibrant Planet, Connected Communities, and Better Health. It's our goal to help support change, nurture progress, and contribute to making the world a better, more inclusive place for our customers, colleagues, and communities. Learn more: Canada (https://www.td.com/ca/en/about-td/ready-commitment) | US (https://www.td.com/us/en/about-us/communities/ready-commitment) | Europe & Asia Pacific (https://www.td.com/ca/en/about-td/ready-commitment) Federal law prohibits job discrimination based on race, color, sex, sexual orientation, gender identity, national origin, religion, age, equal pay, disability and genetic information.",
+   "description_from": "posting page",
+   "ats_score": 91,
+   "ats_matched": [
+    "SIEM",
+    "Playbooks",
+    "EDR",
+    "XDR",
+    "SOC",
+    "Triage",
+    "Containment",
+    "Alert Tuning",
+    "Firewalls",
+    "Incident Triage"
+   ],
+   "ats_missing": [
+    "Risk Assessment"
+   ],
+   "ats_hash": "bd10078c1436",
+   "work_mode": "onsite",
+   "company_key": "td bank",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "d400e5df5fd22b96",
    "title": "Detection Engineer, Falcon Complete (Remote, CAN)",
    "company": "CrowdStrike",
@@ -3090,7 +3090,7 @@
    "also_on": [],
    "posted": "2026-12-06T20:23:53+00:00",
    "first_seen": "2026-12-15T15:22:15+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 66,
    "reasons": [
     "12 km from North York",
@@ -3163,7 +3163,7 @@
    ],
    "posted": "2026-12-14T19:25:13+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 66,
    "reasons": [
     "Remote in Canada",
@@ -3228,7 +3228,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:10:51+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 64,
    "reasons": [
     "Remote in Canada",
@@ -3525,7 +3525,7 @@
    "also_on": [],
    "posted": "2026-11-26T08:36:17+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 63,
    "reasons": [
     "US remote – may be for US residents only",
@@ -4178,7 +4178,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:50:05+00:00",
    "first_seen": "2026-12-15T16:55:05+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 61,
    "reasons": [
     "2689 km from North York",
@@ -4243,7 +4243,7 @@
    "also_on": [],
    "posted": "2026-11-20T05:07:51+00:00",
    "first_seen": "2026-12-14T20:15:18+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 60,
    "reasons": [
     "3379 km from North York",
@@ -4353,7 +4353,7 @@
    "also_on": [],
    "posted": "2026-12-03T16:59:19+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 60,
    "reasons": [
     "Remote in Canada",
@@ -4466,7 +4466,7 @@
    "also_on": [],
    "posted": "2026-12-12T14:48:06+00:00",
    "first_seen": "2026-12-13T00:04:21+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 60,
    "reasons": [
     "US remote – may be for US residents only",
@@ -4769,7 +4769,7 @@
    "also_on": [],
    "posted": "2026-12-03T17:29:45+00:00",
    "first_seen": "2026-12-14T20:15:18+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 58,
    "reasons": [
     "504 km from North York",
@@ -4837,7 +4837,7 @@
    "also_on": [],
    "posted": "2026-12-07T23:16:48+00:00",
    "first_seen": "2026-12-16T07:42:41+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 58,
    "reasons": [
     "504 km from North York",
@@ -5179,7 +5179,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:04:48+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 57,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5426,7 +5426,7 @@
    "also_on": [],
    "posted": "2026-12-04T05:31:01+00:00",
    "first_seen": "2026-12-16T18:56:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 56,
    "reasons": [
     "12 km from North York",
@@ -5544,7 +5544,7 @@
    "also_on": [],
    "posted": "2026-12-06T07:51:33+00:00",
    "first_seen": "2026-12-15T17:45:58+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 56,
    "reasons": [
     "12 km from North York",
@@ -5611,7 +5611,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:07:03+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 55,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5705,7 +5705,7 @@
    "also_on": [],
    "posted": "2026-12-10T00:07:55+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 55,
    "reasons": [
     "Elsewhere in Canada",
@@ -5759,7 +5759,7 @@
    "also_on": [],
    "posted": "2026-12-14T16:43:57+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 55,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5845,7 +5845,7 @@
    "also_on": [],
    "posted": "2026-12-14T17:57:17+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 55,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5960,7 +5960,7 @@
    "also_on": [],
    "posted": "2026-11-22T07:48:11+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 54,
    "reasons": [
     "12 km from North York",
@@ -6076,7 +6076,7 @@
    "also_on": [],
    "posted": "2026-12-04T08:02:21+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 53,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6208,7 +6208,7 @@
    "also_on": [],
    "posted": "2026-12-09T23:38:24+00:00",
    "first_seen": "2026-12-10T02:57:46+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 52,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6297,7 +6297,7 @@
    "also_on": [],
    "posted": "2026-12-10T18:46:20+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 52,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6504,7 +6504,7 @@
    "also_on": [],
    "posted": "2026-11-21T23:50:03+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6604,7 +6604,7 @@
    "also_on": [],
    "posted": "2026-12-01T22:16:20+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6763,7 +6763,7 @@
    "also_on": [],
    "posted": "2026-11-21T04:53:09+00:00",
    "first_seen": "2026-12-16T07:42:41+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 50,
    "reasons": [
     "2689 km from North York",
@@ -6817,7 +6817,7 @@
    "also_on": [],
    "posted": "2026-11-27T05:13:26+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 50,
    "reasons": [
     "2689 km from North York",
@@ -6912,7 +6912,7 @@
    "also_on": [],
    "posted": "2026-12-11T07:48:22+00:00",
    "first_seen": "2026-12-11T23:22:29+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 50,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6965,7 +6965,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:10:22+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7028,7 +7028,7 @@
    "also_on": [],
    "posted": "2026-12-06T19:30:21+00:00",
    "first_seen": "2026-12-06T22:46:47+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7110,7 +7110,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:31:12+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "2689 km from North York",
@@ -7180,7 +7180,7 @@
    "also_on": [],
    "posted": "2026-12-11T05:43:56+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "2689 km from North York",
@@ -7264,7 +7264,7 @@
    "also_on": [],
    "posted": "2026-12-12T05:34:58+00:00",
    "first_seen": "2026-12-13T13:23:55+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "12 km from North York",
@@ -7326,7 +7326,7 @@
    "also_on": [],
    "posted": "2026-12-12T11:37:56+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "Elsewhere in Canada",
@@ -7421,7 +7421,7 @@
    "also_on": [],
    "posted": "2026-12-13T05:44:32+00:00",
    "first_seen": "2026-12-16T18:56:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "3338 km from North York",
@@ -7468,7 +7468,7 @@
    "also_on": [],
    "posted": "2026-12-16T10:39:45+00:00",
    "first_seen": "2026-12-16T18:56:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7518,7 +7518,7 @@
    "also_on": [],
    "posted": "2026-12-04T06:01:12+00:00",
    "first_seen": "2026-12-14T19:41:30+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 48,
    "reasons": [
     "Remote, North America / anywhere",
@@ -7648,7 +7648,7 @@
    "also_on": [],
    "posted": "2026-12-11T20:52:57+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 48,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7768,7 +7768,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:18:26+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7885,7 +7885,7 @@
    "also_on": [],
    "posted": "2026-11-30T17:12:44+00:00",
    "first_seen": "2026-12-15T20:16:42+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7951,7 +7951,7 @@
    "also_on": [],
    "posted": "2026-12-08T17:04:15+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8091,7 +8091,7 @@
    "also_on": [],
    "posted": "2026-12-14T12:28:52+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 47,
    "reasons": [
     "12 km from North York",
@@ -8362,13 +8362,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5998245513?se=wkThdYL58RG8CKkJbp3zTg&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
-   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=wkThdYL58RG8CKkJbp3zTg&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "url": "https://www.adzuna.com/land/ad/5998245513?se=RO9T_of58RGPc_XzyBVRNw&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=RO9T_of58RGPc_XzyBVRNw&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-10T13:39:44+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8409,7 +8409,7 @@
    "also_on": [],
    "posted": "2026-12-10T23:08:28+00:00",
    "first_seen": "2026-12-11T10:13:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8481,13 +8481,13 @@
    "location": "Williams, Tulsa County, USA",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/6000211285?se=Ln_UfIL58RGnyNp6in2TQg&utm_medium=api&utm_source=f5c1f59c&v=31758F9BCBE739BD8A59507688945AA30A407551",
-   "apply_url": "https://www.adzuna.com/land/ad/6000211285?se=Ln_UfIL58RGnyNp6in2TQg&utm_medium=api&utm_source=f5c1f59c&v=31758F9BCBE739BD8A59507688945AA30A407551",
+   "url": "https://www.adzuna.com/land/ad/6000211285?se=zNwsBYj58RGPc_XzyBVRNw&utm_medium=api&utm_source=f5c1f59c&v=31758F9BCBE739BD8A59507688945AA30A407551",
+   "apply_url": "https://www.adzuna.com/land/ad/6000211285?se=zNwsBYj58RGPc_XzyBVRNw&utm_medium=api&utm_source=f5c1f59c&v=31758F9BCBE739BD8A59507688945AA30A407551",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-11T15:40:03+00:00",
    "first_seen": "2026-12-15T16:55:05+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8559,7 +8559,7 @@
    "also_on": [],
    "posted": "2026-12-03T22:05:39+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8626,7 +8626,7 @@
    "also_on": [],
    "posted": "2026-12-05T03:44:03+00:00",
    "first_seen": "2026-12-16T07:42:41+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8693,7 +8693,7 @@
    "also_on": [],
    "posted": "2026-12-16T10:40:42+00:00",
    "first_seen": "2026-12-16T18:56:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8858,7 +8858,7 @@
    "also_on": [],
    "posted": "2026-11-19T17:00:25+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8909,7 +8909,7 @@
    "also_on": [],
    "posted": "2026-11-26T16:51:31+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8964,7 +8964,7 @@
    "also_on": [],
    "posted": "2026-11-28T10:42:25+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9076,7 +9076,7 @@
    "also_on": [],
    "posted": "2026-12-10T19:11:04+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 42,
    "reasons": [
     "Remote, North America / anywhere",
@@ -9180,13 +9180,13 @@
    "location": "Canada",
    "country": "CA",
    "remote": false,
-   "url": "https://www.adzuna.ca/land/ad/6005485918?se=ppirc4L58RGnyNp6in2TQg&utm_medium=api&utm_source=f5c1f59c&v=CE7E41D1A3BCF616FB4BD09658D60994B601375D",
-   "apply_url": "https://www.adzuna.ca/land/ad/6005485918?se=ppirc4L58RGnyNp6in2TQg&utm_medium=api&utm_source=f5c1f59c&v=CE7E41D1A3BCF616FB4BD09658D60994B601375D",
+   "url": "https://www.adzuna.ca/land/ad/6005485918?se=Lj1a_If58RG8CKkJbp3zTg&utm_medium=api&utm_source=f5c1f59c&v=CE7E41D1A3BCF616FB4BD09658D60994B601375D",
+   "apply_url": "https://www.adzuna.ca/land/ad/6005485918?se=Lj1a_If58RG8CKkJbp3zTg&utm_medium=api&utm_source=f5c1f59c&v=CE7E41D1A3BCF616FB4BD09658D60994B601375D",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-15T17:44:12+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 42,
    "reasons": [
     "2689 km from North York",
@@ -9241,7 +9241,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:18:26+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9298,7 +9298,7 @@
    "also_on": [],
    "posted": "2026-12-03T08:04:33+00:00",
    "first_seen": "2026-12-16T07:42:41+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9460,7 +9460,7 @@
    "also_on": [],
    "posted": "2026-12-07T06:27:17+00:00",
    "first_seen": "2026-12-10T19:38:14+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9722,7 +9722,7 @@
    "also_on": [],
    "posted": "2026-12-14T14:34:12+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9808,7 +9808,7 @@
    "also_on": [],
    "posted": "2026-11-26T20:32:18+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 40,
    "reasons": [
     "Remote in Canada",
@@ -9879,7 +9879,7 @@
    "also_on": [],
    "posted": "2026-11-20T13:44:52+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9945,7 +9945,7 @@
    "also_on": [],
    "posted": "2026-11-25T15:01:30+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10017,7 +10017,7 @@
    "also_on": [],
    "posted": "2026-11-30T18:24:42+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 39,
    "reasons": [
     "Remote in Canada",
@@ -10092,59 +10092,6 @@
    "applied_before": []
   },
   {
-   "id": "95777eec4c4ed211",
-   "title": "Senior Product Manager, Security Operations (SecOps)",
-   "company": "Equinix",
-   "location": "Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/5998558819?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/5998558819?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-10T17:44:19+00:00",
-   "first_seen": "2026-12-16T18:56:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
-   "score": 38,
-   "reasons": [
-    "2689 km from North York",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "",
-   "description": "Job DescriptionJob Description Who are we? \n Equinix is the world’s digital infrastructure company®, shortening the path to connectivity to enable the innovations that enrich our work, life and planet. \n\nA place where bold ideas are welcomed, human connection is valued, and everyone has the opportunity to shape their future. \n\nA career at Equinix means being at the center of shaping what comes next and amplifying customer value through innovation and impact. You’ll work across teams, influence key decisions, and help shape the path forward. You’ll find belonging, purpose, and a team that welcomes you—because when you feel valued, you’re empowered to do your best work. \n\n Job Summary \n We are looking for a Product Manager, SecOps to lead the strategy, roadmap, and adoption of security capabilities embedded directly into our engineering ecosystem. This is not a policy-writing or governance role. It is a product role focused on making security scalable, automated, developer-friendly, and measurable.\n\n Security Operations depends on tight coordination between the teams that build and manage security capabilities and the teams that use those capabilities to detect and respond to threats. This Product Manager role creates a single product owner for that boundary, ensuring detections, automation, telemetry onboarding, and platform changes are production-ready, governed, measurable, and adopted by analysts and responders. \n\n Responsibilities Role ownership \n\n• End-to-end detection lifecycle: Drive the process from threat-informed idea generation through rule development, testing, deployment, tuning, analyst adoption, and retirement. \n\n• SecOps backlog prioritization: Maintain and prioritize a shared roadmap across telemetry onboarding, detection content, SOAR playbooks, analyst workflows, and platform enhancements. \n\n• Operational readiness: Ensure new capabilities launch with runbooks, ownership, success criteria, training, support processes, documentation, and release criteria. \n\n• Cross-team process improvement: Identify and reduce friction in handoffs between engineering and operations, resolving delivery blockers and unclear ownership. \n\n• Platform value realization: Translate security platform capabilities into measurable outcomes, including improved alert quality, faster response, broader telemetry coverage, and higher automation effectiveness. \n\n• Stakeholder alignment: Create clear decision-making forums and communication rhythms across security engineering, monitoring and response, incident management, and threat intelligence. \n\n Key areas of focus \n\n• Detection and rule lifecycle: Own the product process for how detections move from concept to value, including intake, prioritization, test standards, analyst validation, tuning, coverage review, readiness criteria, handoff quality, false-positive trends, alert fidelity, and lifecycle decisions. \n\n• Telemetry and log onboarding strategy: Prioritize log sources, parser improvements, and schema normalization based on risk, coverage gaps, investigative value, analyst needs, concrete use cases, dependencies, sequencing, and effort tradeoffs. \n\n• SOAR and automation governance: Scale automation safely by improving how ideas are submitted, reviewed, built, tested, approved, and adopted; clarify ownership, controls, approvals, adoption measures, success rates, analyst time savings, and failure patterns. \n\n• Platform roadmap and feature adoption: Partner with technical leaders to shape adoption of SIEM, SOAR, and AI-assisted operational capabilities, including rollout plans, operational testing, enablement, success metrics, detection-as-code, composite detections, and standardized content management. \n\n• Metrics, reporting, and operating cadence: Define KPIs, health dashboards, and recurring reviews for detection quality, onboarding throughput, automation effectiveness, operational readiness, roadmap priorities, launch readiness, and post-launch performance. \n\n What you'll do \n\n• Own and maintain the SecOps product roadmap across shared engineering and operations priorities. \n\n• Partner with leaders in detection engineering, monitoring and response, incident management, and threat intelligence to define quarterly objectives. \n\n• Facilitate prioritization decisions for detections, log sources, automations, integrations, and workflow improvements. \n\n• Define launch criteria for new security content and capabilities, including documentation, training, support model, and success measures. \n\n• Run structured intake and triage for stakeholder requests and convert them into a clear, ranked backlog. \n\n• Lead cross-functional reviews to resolve delivery blockers, unclear ownership, and handoff gaps. \n\n• Develop metrics that show whether new capabilities are improving response speed, alert quality, coverage, and analyst efficiency. \n\n• Document requirements, business value, user workflows, acceptance criteria, and rollout plans. \n\n• Represent operational needs in platform discussions and represent engineering realities in operational planning. \n\n• Drive continuous improvement based on analyst feedback, incident learnings, and evolving threat priorities. \n\n Qualifications \n\n• Must-have qualifications \n\n• Experience as a Product Manager owning cross-functional delivery in a complex technical environment. \n\n• Strong understanding of Security Operations concepts, including SIEM, detection engineering, incident response, case management, and security automation. \n\n• Experience prioritizing roadmaps and backlogs across multiple stakeholder groups with competing demands. \n\n• Ability to translate technical platform work into clear user value, measurable outcomes, and release criteria. \n\n• Strong written and verbal communication skills, including the ability to work effectively with engineers, analysts, managers, and executives. \n\n• Experience building processes, KPIs, and operating cadences in environments where teams depend on one another for outcomes. \n\n• Comfort working with ambiguity and turning loosely defined needs into clear plans and decisions.​\n\n Preferred qualifications \n\n• Experience supporting or partnering closely with Security Operations Center, incident response, or threat detection teams. \n\n• Familiarity with security telemetry pipelines, data normalization, and log onboarding workflows. \n\n• Experience with SIEM and SOAR platforms such as Google SecOps, Chronicle, Splunk, Microsoft Sentinel, Palo Alto XSIAM, or similar technologies. \n\n• Exposure to detection engineering practices such as rule testing, content lifecycle management, and detection-as-code. \n\n• Understanding of response automation design, control frameworks, and approval models for high-impact actions. \n\n• Experience using data to evaluate false positives, alert quality, operational throughput, and workflow adoption. \n\n• Knowledge of common security frameworks and operating models such as NIST incident response guidance. \n\n The targeted pay range for this position in the following location is / locations are:\n United States - Dallas Infomart Office DAI : 136,000 - 204,000 USD / Annual\n United States - Ashburn Office AEO : 150,000 - 224,000 USD / Annual\n Canada - Toronto Office TRO : 131,000 - 181,000 CAD / Annual\n Our pay ranges reflect the minimum and maximum target for new hire pay for the full-time position determined by role, level, and location. The pay range shown is based on our compensation structure in place at the time of posting and may be updated periodically based on business needs. Individual pay is based on additional factors including job-related skills, experience, and relevant education and/or training.\n The targeted pay range listed reflects the base pay only and does not include bonus, equity, or benefits. Employees are eligible for bonus, and equity may be offered depending on the position.\n\n Equinix Benefits \n As an employee, you become important to Equinix’s success. We ensure all your benefits are in line with our core values: competitive, inclusive, sustainable, connected and efficient. We keep them competitive within the current marketplace to ensure we’re providing you with the best package possible. So, wherever you are in your career and life, you’ll be able to enhance your experience and bring your whole self to work.\n\n Employee Assistance Program : An Employee Assistance program is available to all employees.\n US Benefits: - Insurance: You may enroll in health, life, disability and voluntary plans that are designed for you and your eligible family members. - Retirement: You and Equinix may contribute to a retirement plan to help you plan for your financial future. - Paid Time Off (PTO) and Paid Holidays: You will receive an accrued amount of PTO each pay period along with various paid holidays for you to rest and recharge. Eligibility requirements apply to some benefits. Benefits are subject to change and may be subject to specific plan or program terms. Canada Core Benefits: - Insurance: You may enroll in healthcare coverage that is designed to complement the provincial healthcare system, along with life, disability and optional benefit plans that are designed for you and your eligible family members. - Retirement: You may also enroll in Equinix-sponsored retirement or savings plans: Defined Contribution Pension Plan (DCPP), Group Retirement Savings Plan (RRSP) and Tax-Free Savings Plan (TSFA). - Vacation and Paid Holidays: Equinix offers both vacation and personal time, along with various paid holidays for you to rest and recharge. Eligibility requirements apply to some benefits. Benefits are subject to specific plan or program terms, and to change at Equinix discretion. \n Equinix is committed to ensuring that our employment process is open to all individuals, including those with a disability. If you are a qualified candidate and need assistance or an accommodation, please let us know by completing this form.\n\n Equinix is an Equal Employment Opportunity and, in the U.S., an Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to unlawful consideration of race, color, religion, creed, national or ethnic origin, ancestry, place of birth, citizenship, sex, pregnancy / childbirth or related medical conditions, sexual orientation, gender identity or expression, marital or domestic partnership status, age, veteran or military status, physical or mental disability, medical condition, genetic information, political / organizational affiliation, status as a victim or family member of a victim of crime or abuse, or any other status protected by applicable law. \n\n We use artificial intelligence in our hiring process. Learn more here . \n This posting is a new position within our organization.",
-   "description_from": "posting page",
-   "ats_score": 89,
-   "ats_matched": [
-    "SIEM",
-    "Splunk",
-    "Microsoft Sentinel",
-    "SOAR",
-    "Automation",
-    "Playbooks",
-    "NIST",
-    "SOC",
-    "Incident Response",
-    "Threat Intelligence",
-    "Detection Engineering",
-    "Log Analysis",
-    "Triage",
-    "Alert Tuning",
-    "Threat Detection",
-    "NIST Incident Response"
-   ],
-   "ats_missing": [
-    "Google SecOps / Chronicle",
-    "Palo Alto"
-   ],
-   "ats_hash": "bd10078c1436",
-   "work_mode": "onsite",
-   "company_key": "equinix",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
    "id": "bd122d9ddd1b990b",
    "title": "Senior Incident Response Analyst",
    "company": "Check Point Software",
@@ -10157,7 +10104,7 @@
    "also_on": [],
    "posted": "2026-12-10T19:32:36+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 38,
    "reasons": [
     "Remote in Canada",
@@ -10222,7 +10169,7 @@
    "also_on": [],
    "posted": "2026-12-11T21:29:59+00:00",
    "first_seen": "2026-12-15T21:26:56+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 38,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10268,7 +10215,7 @@
    "also_on": [],
    "posted": "2026-11-19T17:01:31+00:00",
    "first_seen": "2026-12-15T16:55:05+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 37,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10320,7 +10267,7 @@
    "also_on": [],
    "posted": "2026-11-23T18:15:55+00:00",
    "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 37,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10372,7 +10319,7 @@
    "also_on": [],
    "posted": "2026-12-07T16:48:21+00:00",
    "first_seen": "2026-12-14T19:28:27+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 37,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10416,7 +10363,7 @@
    "also_on": [],
    "posted": "2026-12-14T04:03:36+00:00",
    "first_seen": "2026-12-14T06:25:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 37,
    "reasons": [
     "US remote – may be for US residents only",
@@ -10458,46 +10405,6 @@
    "ats_hash": "bd10078c1436",
    "work_mode": "remote",
    "company_key": "crowdstrike",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "32f0e1397c3f52ed",
-   "title": "Product Marketing Manager, Security Operations",
-   "company": "Sophos",
-   "location": "Canada",
-   "country": "CA",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/sophos/f0772929-e5de-4998-933c-e47311d3481a",
-   "apply_url": "https://jobs.ashbyhq.com/sophos/f0772929-e5de-4998-933c-e47311d3481a/application",
-   "source": "ashby",
-   "also_on": [],
-   "posted": "2026-12-16T16:27:31+00:00",
-   "first_seen": "2026-12-16T18:56:07+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
-   "score": 37,
-   "reasons": [
-    "Remote in Canada",
-    "Posted in the last 3 days",
-    "Asks for 3+ yrs – you have 5"
-   ],
-   "matched": [],
-   "salary": "CA$118K – CA$196K",
-   "description": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities.\n\nAbout Sophos\n\n────────────────────────────────────────────────────────────\n\nSophos, a global cybersecurity leader, defends more than 625,000 organizations worldwide with Sophos Fusion, the industry's first AI-native defense system: a single, connected architecture where every control point operates as one. Powered by agentic AI and elite human expertise, Sophos detects, investigates, and neutralizes threats before they become business-disrupting events. Working alongside a global network of managed service providers, resellers, and technology partners, Sophos compounds intelligence from every threat encountered and every environment defended to make every customer's defense stronger than the last.\n\n\n\nRole Summary\n\n────────────────────────────────────────────────────────────\n\nAs Product Marketing Manager (PMM), you will be part of a team supporting the Security Operations portfolio within Sophos Fusion, which includes Sophos Endpoint and EDR, Sophos XDR, Sophos MDR, Sophos ITDR, and more. You will work closely with key internal and external stakeholders to build and deliver product marketing programs and resources that maximize awareness and understanding of Sophos Fusion and your designated solutions among sellers, customers, prospects, and partners.\n\nAs a Product Marketing Manager, your primary goal is to act as a partner to the business to accelerate marketing impact and sales success for our security operations portfolio. You will provide actionable analysis of customer needs and market and competitive opportunities, and turn these insights into messaging, resources, and programs that accelerate retention, expansion, and new logo sales.\n\nWorking closely with multiple groups within Sophos, including Product Management, Sales and Partner Enablement, Sales, Competitive and Market Intelligence, PR and Communications, Analyst Relations Creative Services, and Web and Digital Programs, you will lead product marketing content development, keep the organization current on product messaging, drive the product marketing side of launches and key GTM initiatives, and guide the overall go-to-market strategy.\n\nThis is a remote working position with daily collaboration with globally distributed teams, and requires some worldwide travel to Sophos offices and events. As an individual contributor you will be part of the security operations pod within the broader Product and Content Marketing team.\n\nYou must be AI-forward in how you work, combining AI and human expertise to research faster, draft sharper, and deliver at the pace the market demands. \n\n\n\nWhat you will own\n\n────────────────────────────────────────────────────────────\n\nPositioning and Messaging\n\n - Own positioning and messaging for your designated security operations solutions within the Sophos Fusion portfolio.\n\n - Advance the narrative around security operations in the AI era, anchored in Sophos' corporate positioning.\n\n - Translate technical capability into clear, differentiated, sales- and channel-ready stories that resonate with security buyers, MSPs, and end customers.\n\n - Develop and maintain the messaging frameworks, value propositions, competitive positioning, and proof points that ladder to the broader Sophos narrative.\n\n \nLaunch and GTM Execution\n\n - Lead go-to-market planning for security operations solution launches. You will help define the launch strategy and act as SME to the wider marketing and GTM organization, supporting their end-to-end execution from internal readiness through external announcement, partner enablement, and demand generation.\n\n - Partner with Product Management and the Marketing Leadership group to optimize market readiness for our security operations solutions.\n\n - Build the asset library that powers your solutions, including pitch decks, solution briefs, web copy, video scripts, demo narratives, FAQs, and sales playbooks.\n\n \nChannel and Sales Enablement\n\n - Equip the Sophos channel network (MSPs, MSSPs, resellers, VARs) to sell, position, and operationalize Sophos’ security operations solutions with confidence.\n\n - Build enablement programs in partnership with Sales Enablement and Channel Marketing that meet sellers and partners where they are, from first pitch through technical deep dive.\n\n - Author the talk tracks, objection handling, and competitive positioning that frontline sellers and SEs need to win security operations deals.\n\n \nMarket and Competitive Intelligence\n\n - Maintain a working point of view on the security operations market, including category boundaries, competitive moves, analyst coverage, and where Sophos is uniquely positioned to lead.\n\n - Support briefings for the analyst research community (e.g., Gartner, IDC, Omdia, etc.) on Sophos' security operations portfolio.\n\n \nCustomer and Voice of the Market\n\n - Build a feedback loop with customers, partners, and the field to test, refine, and validate messaging in-market.\n\n - Work with the Customer Marketing and Channel Marketing teams to develop the customer and partner evidence, including case studies, quotes, references, and outcome data, that proves the value of Sophos security operations solutions. \n\nHow we work with AI\n\n────────────────────────────────────────────────────────────\n\nAt Sophos, AI is part of how we work every day. It is not a future state, and it is not a bonus skill. It is a tool we trust our team to use, and a capability we invest in together.\n\nIn this role, that means using AI to move faster on competitive and market research, sharpen positioning and messaging, build and refine launch and enablement frameworks, draw insight from campaign and market data, and collaborate more effectively across a global organization.\n\nWe are a cybersecurity company that sells AI-native defense. The most powerful thing we can do for our customers is live the same fluency we advocate for them. That means learning out loud, building together, and raising the bar for what marketing can be.\n\n\n\nWhat you bring\n\n──────────────────────────────────────────────────────────── \nRequired\n\n - 3+ years of experience in endpoint security or security operations product marketing or a similar role.\n\n - Understanding and affinity for technology and ability to learn technical product details.\n\n - Strong writing and editorial judgment: the ability to distill complex concepts and produce clear, compelling, accurate content independently, and to critically review and improve AI-assisted output.\n\n - Excellent interpersonal, communication, and presentation skills; ability to deliver presentations that inspire audiences with varied technical expertise.\n\n - Hands-on familiarity with AI tools to speed up research, drafting, and analysis is advantageous. A willingness to learn is essential.\n\n - Intellectual curiosity, creativity, and a well-rounded understanding of marketing strategies and tactics (content creation, social media, PR, SEO/AIO, etc.).\n\n - Strong cross-functional collaboration skills and comfort with high-visibility initiatives.\n\n - Demonstrated ability to work independently, managing resources and several projects simultaneously.\n\n - Strategic thinking, and the ability to turn vision into structured plans and actions.\n\n - Strong work ethic, integrity, and organizational skills.\n\n - Comfort operating in ambiguity, on short timelines, in a fast-moving market.\n\n - This is a 100% remote role; however some worldwide travel is required. \n\nPreferred\n\n - Experience marketing MDR, XDR, EDR, ITDR, or SIEM, ideally including a managed service where you sold an outcome rather than a feature set.\n\n - Experience in a channel-led business, with an understanding of how MSPs and MSSPs build, price, and sell services on top of a vendor's technology.\n\n - Familiarity with independent testing and analyst evaluations, such as third-party tests (e.g., MITRE, PIVOT), analyst evaluations (e.g., Gartner Magic Quadrant, IDC MarketScape), and experience turning results into proof points sellers can use.\n\n - Experience marketing AI-driven security operations capabilities, such as agentic investigation and response, and the judgment to separate what the product actually does from category hype.\n\n - Experience running launches across multiple regions: Americas, EMEA and APJ.\n\n - Working knowledge of the threat landscape; enough to connect attacker behavior to customer need and value propositions.\n\nIn Canada, the base salary for this role ranges from CA$118,000 to CA$196,000. In addition to base salary, we offer additional compensation including bonus eligibility and a comprehensive benefits package. A candidate’s specific pay within this range will depend on a variety of factors, including job-related skills, training, location, experience, relevant education, certifications, and other business and organizational needs.\n\nWhat does remote mean at Sophos?\nSophos supports flexible ways of working, with many roles offered remotely and others working in a hybrid model. For remote roles, you may work remotely within the location specified in the job posting. Candidates must reside in and be authorized to work in that location. Our teams collaborate across locations and time zones, using technology to stay connected and deliver results.\n\n \n\nOur Commitment To You\n\nSophos welcomes applicants with diverse experiences, perspectives, and backgrounds. We believe great ideas come from different ways of thinking, and we are committed to building a workplace where people can contribute, grow, and succeed.\n\nWe evaluate all candidates based on job-related skills, qualifications, and experience, and are committed to providing equal employment opportunities consistent with applicable laws and regulations.\n\nIf you require a reasonable accommodation during any stage of the recruitment process, please let your recruiter know. Any information shared will be used only to evaluate and provide the requested accommodation.",
-   "ats_score": 100,
-   "ats_matched": [
-    "SIEM",
-    "Playbooks",
-    "EDR",
-    "XDR",
-    "MITRE ATT&CK",
-    "Identity Threat Detection"
-   ],
-   "ats_missing": [],
-   "ats_hash": "bd10078c1436",
-   "work_mode": "remote",
-   "company_key": "sophos",
    "company_owner": "main",
    "also_in": [],
    "applied_before": []
@@ -10617,7 +10524,7 @@
    "also_on": [],
    "posted": "2026-12-14T12:31:27+00:00",
    "first_seen": "2026-12-15T16:55:05+00:00",
-   "last_seen": "2026-12-16T18:56:07+00:00",
+   "last_seen": "2026-12-16T19:35:52+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
