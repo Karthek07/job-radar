@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T15:00:04+00:00",
- "count": 129,
+ "updated": "2026-12-18T20:30:32+00:00",
+ "count": 130,
  "new_this_run": 0,
  "profile_hash": "55b628600ac6",
  "jobs": [
@@ -17,7 +17,7 @@
    "also_on": [],
    "posted": "2026-11-21T18:09:16+00:00",
    "first_seen": "2026-11-21T18:09:16+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 87,
    "reasons": [
     "Remote in Canada",
@@ -480,6 +480,11 @@
    "ats_missing": [
     "CIS Controls"
    ],
+   "work_mode": "hybrid",
+   "company_key": "leo berwick",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 45,
    "ats_ready": false,
    "ats_added": [
@@ -489,12 +494,7 @@
     "ISO 27001",
     "SOC 2"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "leo berwick",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "6b0527bfcaf97e94",
@@ -509,7 +509,7 @@
    "also_on": [],
    "posted": "2026-12-14T22:19:50+00:00",
    "first_seen": "2026-12-14T22:19:50+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 73,
    "reasons": [
     "Remote in Canada",
@@ -638,6 +638,11 @@
     "Git",
     "CI/CD"
    ],
+   "work_mode": "remote",
+   "company_key": "exalto consulting",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 67,
    "ats_ready": false,
    "ats_added": [
@@ -648,12 +653,7 @@
     "Entra ID / Azure AD",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "exalto consulting",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "db2508f5692ffcd7",
@@ -1396,64 +1396,6 @@
    "ats_dropped": []
   },
   {
-   "id": "e916a58f94ffbb31",
-   "title": "Infrastructure Security Engineer",
-   "company": "lemon.io",
-   "location": "Remote – the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco",
-   "country": "CA",
-   "remote": true,
-   "url": "https://www.workingnomads.com/job/go/2100640/",
-   "apply_url": "https://www.workingnomads.com/job/go/2100640/",
-   "source": "workingnomads",
-   "also_on": [
-    "himalayas"
-   ],
-   "posted": "2026-12-15T18:38:12+00:00",
-   "first_seen": "2026-12-15T18:38:12+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
-   "score": 70,
-   "reasons": [
-    "Remote in Canada",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Matches: threat detection, python, linux, aws",
-    "Asks for 5+ yrs – you have 5"
-   ],
-   "matched": [
-    "threat detection",
-    "python",
-    "linux",
-    "aws"
-   ],
-   "salary": "",
-   "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n\n We’re currently seeking an Infrastructure Security Engineer for our client — one of the fastest-growing AI infrastructure companies, building the platform powering the next generation of generative AI. Backed by leading investors, the company enables organizations to train, fine-tune, and deploy state-of-the-art AI models at scale through cutting-edge GPU infrastructure and distributed systems.\n\n Eligible locations: the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco.\n\n Who we’re looking for\nInfrastructure Security Engineer with: \n\n• 5+ years of experience in security engineering.\n\n• 3+ years of experience with Linux.\n\n• 3+ years of experience with AWS or GCP.\n\n• Hands-on experience hardening infrastructure and securing production systems.\n\n• Experience with security scanning, vulnerability remediation, telemetry, and threat detection.\n\n• Experience with automation and infrastructure-as-code for security.\n\n Other requirements: \n\n• You own complex infrastructure projects end-to-end: from scoping and design documentation to implementation, production launch, and ongoing reliability.\n\n• You can demonstrate the impact of your work on production systems, such as improved performance, scalability, reliability, or resource efficiency.\n\n• You communicate clearly in English, explain technical trade-offs, and collaborate effectively with engineers, product managers, and non-technical stakeholders.\n\n• You remain hands-on, write production code daily, and deliver well-tested solutions in incremental milestones.\n\n• You contribute through code reviews, design feedback, documentation, and mentoring.\n\n• You can provide 2–4 hours of overlap with Mountain Time.\n\n How it works \n\n• Apply and complete your profile\n\n• Verify your role\n\n• Once approved, we match you with a project.\n\n NOT YOUR TECH STACK? \n\n We’re looking for experienced tech professionals in the following roles: Data Engineer, Data Annotator, Site Reliability Engineer, Full-Stack: React & Node Developer, Software Architect (Python or Go), Software Engineer for Infrastructure Agent Systems (Python, Go, or TypeScript), Software Engineer for AI Data Center Infrastructure, Network Operations Engineer, Storage Engineer, Back-end: Python & LLM Developer, Senior Product Director, Product Manager, BAS Integration Engineer, Observability Engineer, Full-Stack: Java & React Developer, Full-Stack: Python & React Developer, Web & Blockchain Developer, DevOps Engineer, AI Engineer, Full-Stack/Mobile: React & Node & React Native Developer, Full-Stack: React & .NET Developer, Front-end: Vue & Nuxt Developer, Full-Stack: Angular & .NET Developer, Full-Stack: Vue & .NET Developer, Blockchain: Solana Developer, Full-Stack: Python & Vue Developer, C++ Developer, Storage Infrastructure Engineer (Ceph Platform), Back-end: Node & TypeScript Developer, Back-end: Magento 2 / Adobe Commerce Developer, Full-Stack/Mobile: React Native & Node Developer, Full-Stack: PHP & Angular Developer, Blockchain: Solidity Developer, Full-Stack: Svelte Developer, Unreal Engine Engineer, UI/UX Designer, Full-Stack: React & Ruby Developer, Full-Stack: React & Golang Developer, Mobile: Android & iOS Developer, Full-Stack: Angular & Node Developer, Animator, Full-Stack: React & Python & Node Developer, Electron Developer, Project Manager, Platform Engineer, Embedded Software Engineer, Back-end: TypeScript Developer, Solutions Architect, MLOps Engineer, Back-end: Python & Node Developer, Back-end: Rust Developer, Back-end: Golang Developer, Shopify Developer, WordPress Developer, Machine Learning Engineer, Scala Developer, Full-Stack/Mobile: React Native & Ruby Developer, Full-Stack/Mobile: React Native & Python Developer, AI Automation Architect, Manual QA Engineer, and Data Architect. Reach out!\n\n We do not provide visa assistance. Contract engagements do not include the employee benefits typically associated with direct employment.\n\n We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and South Africa).\nTags: security engineer,linux,gcp,aws,english",
-   "ats_score": 83,
-   "ats_matched": [
-    "Automation",
-    "Python",
-    "Threat Detection",
-    "AWS",
-    "Linux"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "GCP"
-   ],
-   "ats_prev": 33,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "AWS",
-    "Linux"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "lemon",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
    "id": "e7186cfcbdf309d3",
    "title": "Microsoft Security Engineer-Client Consulting",
    "company": "Cyclotron",
@@ -1563,17 +1505,17 @@
    "ats_missing": [
     "Kubernetes"
    ],
+   "work_mode": "onsite",
+   "company_key": "robinhood",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 50,
    "ats_ready": false,
    "ats_added": [
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "robinhood",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "73514df618cabccc",
@@ -1757,7 +1699,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:34:52+00:00",
    "first_seen": "2026-12-10T05:34:52+00:00",
-   "last_seen": "2026-12-18T08:11:52+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 68,
    "reasons": [
     "12 km from North York",
@@ -1818,11 +1760,6 @@
    "ats_missing": [
     "GCIA"
    ],
-   "work_mode": "onsite",
-   "company_key": "first national",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 58,
    "ats_ready": true,
    "ats_added": [
@@ -1836,7 +1773,12 @@
     "Network Traffic Analysis",
     "Incident Documentation"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "onsite",
+   "company_key": "first national",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "bfcd6b0915b1db03",
@@ -1885,6 +1827,11 @@
     "Terraform",
     "CI/CD"
    ],
+   "work_mode": "onsite",
+   "company_key": "sentry",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 53,
    "ats_ready": false,
    "ats_added": [
@@ -1892,12 +1839,7 @@
     "Azure",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "sentry",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "e7399a14cf6e9d18",
@@ -1914,7 +1856,7 @@
    ],
    "posted": "2026-12-18T00:36:50+00:00",
    "first_seen": "2026-12-18T00:36:50+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 68,
    "reasons": [
     "Remote in Canada",
@@ -2055,6 +1997,63 @@
     "AWS"
    ],
    "ats_dropped": []
+  },
+  {
+   "id": "e916a58f94ffbb31",
+   "title": "Infrastructure Security Engineer",
+   "company": "lemon.io",
+   "location": "Remote – the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco",
+   "country": "CA",
+   "remote": true,
+   "url": "https://www.workingnomads.com/job/go/2100640/",
+   "apply_url": "https://www.workingnomads.com/job/go/2100640/",
+   "source": "workingnomads",
+   "also_on": [
+    "himalayas"
+   ],
+   "posted": "2026-12-15T18:38:12+00:00",
+   "first_seen": "2026-12-15T18:38:12+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
+   "score": 67,
+   "reasons": [
+    "Remote in Canada",
+    "Title matches your search",
+    "Matches: threat detection, python, linux, aws",
+    "Asks for 5+ yrs – you have 5"
+   ],
+   "matched": [
+    "threat detection",
+    "python",
+    "linux",
+    "aws"
+   ],
+   "salary": "",
+   "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n\n We’re currently seeking an Infrastructure Security Engineer for our client — one of the fastest-growing AI infrastructure companies, building the platform powering the next generation of generative AI. Backed by leading investors, the company enables organizations to train, fine-tune, and deploy state-of-the-art AI models at scale through cutting-edge GPU infrastructure and distributed systems.\n\n Eligible locations: the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco.\n\n Who we’re looking for\nInfrastructure Security Engineer with: \n\n• 5+ years of experience in security engineering.\n\n• 3+ years of experience with Linux.\n\n• 3+ years of experience with AWS or GCP.\n\n• Hands-on experience hardening infrastructure and securing production systems.\n\n• Experience with security scanning, vulnerability remediation, telemetry, and threat detection.\n\n• Experience with automation and infrastructure-as-code for security.\n\n Other requirements: \n\n• You own complex infrastructure projects end-to-end: from scoping and design documentation to implementation, production launch, and ongoing reliability.\n\n• You can demonstrate the impact of your work on production systems, such as improved performance, scalability, reliability, or resource efficiency.\n\n• You communicate clearly in English, explain technical trade-offs, and collaborate effectively with engineers, product managers, and non-technical stakeholders.\n\n• You remain hands-on, write production code daily, and deliver well-tested solutions in incremental milestones.\n\n• You contribute through code reviews, design feedback, documentation, and mentoring.\n\n• You can provide 2–4 hours of overlap with Mountain Time.\n\n How it works \n\n• Apply and complete your profile\n\n• Verify your role\n\n• Once approved, we match you with a project.\n\n NOT YOUR TECH STACK? \n\n We’re looking for experienced tech professionals in the following roles: Data Engineer, Data Annotator, Site Reliability Engineer, Full-Stack: React & Node Developer, Software Architect (Python or Go), Software Engineer for Infrastructure Agent Systems (Python, Go, or TypeScript), Software Engineer for AI Data Center Infrastructure, Network Operations Engineer, Storage Engineer, Back-end: Python & LLM Developer, Senior Product Director, Product Manager, BAS Integration Engineer, Observability Engineer, Full-Stack: Java & React Developer, Full-Stack: Python & React Developer, Web & Blockchain Developer, DevOps Engineer, AI Engineer, Full-Stack/Mobile: React & Node & React Native Developer, Full-Stack: React & .NET Developer, Front-end: Vue & Nuxt Developer, Full-Stack: Angular & .NET Developer, Full-Stack: Vue & .NET Developer, Blockchain: Solana Developer, Full-Stack: Python & Vue Developer, C++ Developer, Storage Infrastructure Engineer (Ceph Platform), Back-end: Node & TypeScript Developer, Back-end: Magento 2 / Adobe Commerce Developer, Full-Stack/Mobile: React Native & Node Developer, Full-Stack: PHP & Angular Developer, Blockchain: Solidity Developer, Full-Stack: Svelte Developer, Unreal Engine Engineer, UI/UX Designer, Full-Stack: React & Ruby Developer, Full-Stack: React & Golang Developer, Mobile: Android & iOS Developer, Full-Stack: Angular & Node Developer, Animator, Full-Stack: React & Python & Node Developer, Electron Developer, Project Manager, Platform Engineer, Embedded Software Engineer, Back-end: TypeScript Developer, Solutions Architect, MLOps Engineer, Back-end: Python & Node Developer, Back-end: Rust Developer, Back-end: Golang Developer, Shopify Developer, WordPress Developer, Machine Learning Engineer, Scala Developer, Full-Stack/Mobile: React Native & Ruby Developer, Full-Stack/Mobile: React Native & Python Developer, AI Automation Architect, Manual QA Engineer, and Data Architect. Reach out!\n\n We do not provide visa assistance. Contract engagements do not include the employee benefits typically associated with direct employment.\n\n We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and South Africa).\nTags: security engineer,linux,gcp,aws,english",
+   "ats_score": 83,
+   "ats_matched": [
+    "Automation",
+    "Python",
+    "Threat Detection",
+    "AWS",
+    "Linux"
+   ],
+   "ats_hash": "f197ccaca914",
+   "ats_missing": [
+    "GCP"
+   ],
+   "ats_prev": 33,
+   "ats_ready": false,
+   "ats_added": [
+    "Automation",
+    "AWS",
+    "Linux"
+   ],
+   "ats_dropped": [],
+   "work_mode": "remote",
+   "company_key": "lemon",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "662a4b0ec344c34e",
@@ -2349,6 +2348,11 @@
     "Git",
     "CI/CD"
    ],
+   "work_mode": "onsite",
+   "company_key": "jane",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 55,
    "ats_ready": false,
    "ats_added": [
@@ -2356,12 +2360,7 @@
     "Playbooks",
     "SOC 2"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "jane",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "edef316905271ecc",
@@ -2402,6 +2401,11 @@
     "SQL",
     "Threat Modeling"
    ],
+   "work_mode": "onsite",
+   "company_key": "jane",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 38,
    "ats_ready": false,
    "ats_added": [
@@ -2409,12 +2413,7 @@
     "SOC 2",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "jane",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "2021bbc2d69ac4bd",
@@ -2477,6 +2476,11 @@
     "CISSP",
     "OSCP"
    ],
+   "work_mode": "hybrid",
+   "company_key": "vopay",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 40,
    "ats_ready": false,
    "ats_added": [
@@ -2490,12 +2494,7 @@
     "Linux",
     "TLS"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "vopay",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "9827f3d050d759dc",
@@ -2510,7 +2509,7 @@
    "also_on": [],
    "posted": "2026-12-18T07:55:33+00:00",
    "first_seen": "2026-12-18T07:55:33+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 66,
    "reasons": [
     "1185 km from North York",
@@ -2580,7 +2579,7 @@
    "also_on": [],
    "posted": "2026-11-19T18:10:51+00:00",
    "first_seen": "2026-11-19T18:10:51+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 64,
    "reasons": [
     "Remote in Canada",
@@ -2959,7 +2958,7 @@
    "also_on": [],
    "posted": "2026-12-14T19:25:13+00:00",
    "first_seen": "2026-12-14T19:25:13+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 63,
    "reasons": [
     "Remote in Canada",
@@ -3604,7 +3603,7 @@
    "also_on": [],
    "posted": "2026-12-12T14:48:06+00:00",
    "first_seen": "2026-12-12T14:48:06+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 60,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3728,7 +3727,7 @@
    "also_on": [],
    "posted": "2026-12-17T05:55:19+00:00",
    "first_seen": "2026-12-17T05:55:19+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 60,
    "reasons": [
     "Remote in Canada",
@@ -4517,6 +4516,40 @@
    "ats_dropped": []
   },
   {
+   "id": "2aca059af8c93bf7",
+   "title": "Senior Security Engineer, Application Security",
+   "company": "Flex",
+   "location": "Remote – USA",
+   "country": "US",
+   "remote": true,
+   "url": "https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2",
+   "apply_url": "https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2",
+   "source": "jobicy",
+   "also_on": [],
+   "posted": "2026-12-18T13:13:35+00:00",
+   "first_seen": "2026-12-18T13:13:35+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
+   "score": 56,
+   "reasons": [
+    "US remote, mentions Canada",
+    "Posted in the last 3 days",
+    "Title matches your search"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and allowing eligible on time payments to help build a positive credit history, Flex puts households back in control of their cash flow.\n\n That work brings together people with different perspectives who challenge the status quo and take ownership of solving difficult problems. For you, that means doing the best work of your career next to people who make you better, and together bringing ideas to life that make a real impact for the people we serve.\n\n About the role \n\n You’ll help Flex’s product and engineering teams build secure applications and APIs. You’ll work with teams from design through release, and build tools that make secure development easier across Flex.\n\n What you’ll do \n\n• Lead threat modeling and security design reviews for applications and APIs. Work with engineering teams to fix issues and verify the controls.\n\n• Build reusable safeguards for authentication, authorization, and protection of sensitive data.\n\n• Improve security checks in development and CI, prioritize findings, and help teams resolve recurring weaknesses.\n\n• Own cross-team application security projects from design through rollout. Define how you’ll measure coverage and risk reduction.\n\n• Help investigate application security incidents and turn findings into lasting fixes.\n\n What you’ll bring \n\n• Experience in application or product security and hands-on experience building production software or security tooling.\n\n• Experience reviewing API and application designs, including authentication and authorization, and working with engineering teams to ship fixes.\n\n• Experience making security checks useful in everyday development workflows.\n\n• A record of owning cross-team work and explaining security trade-offs to technical and nontechnical partners.\n\n Nice to have \n\n• Experience with fintech, payments, or another regulated environment.\n\n• Experience automating security checks for cloud-native applications.\n\n Compensation \n\n Flex takes a market-based approach to pay, and compensation may vary depending on your primary work location. Work locations are categorized into one of three tiers based on a cost of labor index for that geographic area. The successful candidate’s starting pay will be commensurate with their experience, qualifications, and Flex’s internal leveling guidelines and benchmarks.\n\n Tier 1 (NYC/Bay Area, Los Angeles, Seattle)\n\n $155,000—$190,000 USD\n\n Tier 2 (Austin, Washington D.C. Philadelphia, San Diego, Chicago, Atlanta)\n\n $140,000—$170,000 USD\n\n Tier 3 (Salt Lake City, all other USA cities)\n\n $130,000—$160,000 USD\n\n Life at Flex \n\n Building a successful company takes a diverse team of intelligent, curious, determined, empathetic, and self-aware people. Our headquarters is in New York City, with employees across the US, Australia, Canada, and South America. We’re growing quickly and deliberately, with a focus on building an inclusive culture. We value the perspectives our people bring and take pride in being an equal opportunity workplace.\n\n Offices \n\n Roles posted in New York, San Francisco, and Salt Lake City are hybrid positions with on-site expectations of 2-3 days per week in our local offices. For candidates outside of these areas, you may be eligible for our relocation assistance program.\n\n Benefits \n\n View our benefits and more at getflex.com/careers .",
+   "ats_score": null,
+   "ats_matched": [],
+   "ats_hash": "f197ccaca914",
+   "ats_missing": [],
+   "ats_note": "The description names too few skills to score",
+   "work_mode": "hybrid",
+   "company_key": "flex",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "952292a54357b51f",
    "title": "Security Engineer - Enterprise Security",
    "company": "Spotify",
@@ -4696,7 +4729,7 @@
    "also_on": [],
    "posted": "2026-12-10T00:07:53+00:00",
    "first_seen": "2026-12-10T00:07:53+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 52,
    "reasons": [
     "Elsewhere in Canada",
@@ -4814,7 +4847,7 @@
    "also_on": [],
    "posted": "2026-12-14T17:57:17+00:00",
    "first_seen": "2026-12-14T17:57:17+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 52,
    "reasons": [
     "US remote – may be for US residents only",
@@ -4889,7 +4922,7 @@
    "also_on": [],
    "posted": "2026-12-16T14:00:00+00:00",
    "first_seen": "2026-12-16T14:00:00+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 52,
    "reasons": [
     "1121 km from North York",
@@ -4907,6 +4940,83 @@
    "ats_note": "The description names too few skills to score",
    "work_mode": "onsite",
    "company_key": "ville de qu bec",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
+   "id": "dd75e6ef4735ffac",
+   "title": "SOC Analyst",
+   "company": "Outsourced",
+   "location": "Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.adzuna.ca/details/6010105408?utm_medium=api&utm_source=f5c1f59c",
+   "apply_url": "https://www.adzuna.ca/details/6010105408?utm_medium=api&utm_source=f5c1f59c",
+   "source": "adzuna",
+   "also_on": [],
+   "posted": "2026-12-18T14:50:17+00:00",
+   "first_seen": "2026-12-18T14:50:17+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
+   "score": 52,
+   "reasons": [
+    "2689 km from North York",
+    "Posted in the last 3 days",
+    "Short preview only – score is from the title"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "About Outsourced \nOutsourced is a premier offshore staffing provider. We help leading international companies build and scale dedicated, high-performing offshore teams. With a global workforce of 1,800+professionals across our primary operating hubs in the Philippines and expanding international markets (India, Colombia, Malaysia, Vietnam, and Argentina), we deliver top 1% talent, modern workspace environments, and comprehensive human resource management to clients worldwide.\n\n About the role The SOC Analyst is the first line of investigation for security events across Company’s managed service clients. You will work alerts from start to finish: triage, investigate, contain within approved runbooks, document, and escalate with a clear recommendation.\n We need someone who can work independently without a lot of oversight. You should be able to make a sound call under pressure, explain it plainly to a client or an engineer, and stand behind it. When the evidence doesn’t support a conclusion, you should be just as willing to say so.\n Key responsibilities Detection and response \n\n• Monitor, triage and investigate alerts in SentinelOne and Huntress. Separate true positives from noise and record the reasoning.\n\n• Take containment actions only within Company-approved runbooks, such as isolating an endpoint or killing a process. Escalate anything outside those runbooks.\n\n• Escalate confirmed or suspected incidents to the right Company engineer or manager, with a clear summary of what happened, what has been done, and what is recommended next.\n\n• Tune detections and exclusions with the team to cut false positives. Use vendor-documented methods only.\n Vulnerability management \n\n• Review Qualys scan results and help prioritize remediation by risk and business impact.\n\n• Track critical and actively exploited vulnerabilities through to remediation or a documented exception.\n Ticketing and documentation \n\n• Work tickets in ConnectWise PSA with accurate time entries, notes and status updates.\n\n• Write investigation notes and incident timelines that someone else can audit and reproduce.\n\n• Contribute to runbooks and knowledge base articles as gaps are found.\n Communication \n\n• Brief clients and internal staff on findings in plain language, sticking to confirmed facts.\n\n• Join incident bridges and client calls when needed, and give clear, calm status updates.\n\n• Contribute security findings to client reporting, such as monthly status reports.\n Required qualifications SOC analyst experience \n\n• 4+ years in a SOC analyst or equivalent security operations role, ideally at an MSP or MSSP supporting multiple clients.\n\n• Hands-on experience with each of these: \n• o SentinelOne : alert triage, threat investigation, and response actions in the management console.\n\n• o Huntress : working incident reports and following remediation guidance.\n\n• o Qualys : reading vulnerability scan results and prioritizing remediation.\n\n• o ConnectWise : ticket workflow and documentation in ConnectWise PSA (Manage). Familiarity with ConnectWise RMM or ScreenConnect is a plus.\n\n• Working knowledge of Windows and Microsoft 365 / Entra ID, common attack techniques (MITRE ATT&CK), and log analysis.\n Communication \n\n• Writes clear, accurate ticket notes and incident summaries for both technical and non-technical readers.\n\n• Explains risk to a client without jargon, speculation or overpromising.\n Critical thinking \n\n• Forms a hypothesis, tests it against evidence, and changes course when the evidence says to.\n\n• Clearly separates what is confirmed, what is suspected and what is still unknown.\n\n• Knows when to escalate, and doesn’t sit on a problem.\n Confidence \n\n• Makes decisions within their authority, owns them, and explains them.\n\n• Stays calm and clear with clients and senior staff during an active incident.\n\n• Comfortable pushing back or asking questions when something doesn’t add up.\n Preferred qualifications \n• Security certifications such as CompTIA Security+ or CySA+, GIAC (GCIH, GSEC), Microsoft SC-200, or vendor certifications from SentinelOne or Qualys.\n\n• Experience with a SIEM such as Logz.io, Microsoft Sentinel or Splunk, including writing or tuning detection rules.\n\n• Experience with firewall logs, for example Palo Alto.\n\n• Scripting for investigation or automation, for example PowerShell or Python.\n Has worked in a SOC 2, ISO 27001 or similarly audited environment.\n\nWork Schedule: 9pm - 6am Manila Time (Mon-Fri)\nMust be comfortable working Homebased\nMust have reliable internet connection at home\n\n Note: As part of our recruitment process, we conduct a background check on all hired candidates. Please ensure that all required documents are prepared and submitted promptly.\n\nBy clicking on the \"I'm Interested\" button I hereby allow Outsourced Quality Assured Services, Inc. (\"Outsourced\") to store and collect my personal information for the purposes of employment application. As such, I agree and authorize Outsourced to collect, store, or continue to use my personal information for the above-stated purpose, and to retain my personal information for a period of 1 year, and for these purposes only.",
+   "description_from": "posting page",
+   "ats_score": 93,
+   "ats_matched": [
+    "SIEM",
+    "Splunk",
+    "Microsoft Sentinel",
+    "Automation",
+    "Playbooks",
+    "SentinelOne",
+    "Python",
+    "PowerShell",
+    "MITRE ATT&CK",
+    "ISO 27001",
+    "SOC 2",
+    "SOC",
+    "Vulnerability Management",
+    "Detection Engineering",
+    "Log Analysis",
+    "Triage",
+    "Containment",
+    "Alert Tuning",
+    "Entra ID / Azure AD",
+    "Firewalls",
+    "Windows",
+    "Microsoft 365",
+    "CySA+",
+    "GCIH",
+    "SC-200"
+   ],
+   "ats_hash": "f197ccaca914",
+   "ats_missing": [
+    "Palo Alto",
+    "Security+"
+   ],
+   "ats_prev": 59,
+   "ats_ready": false,
+   "ats_added": [
+    "Automation",
+    "Playbooks",
+    "SentinelOne",
+    "ISO 27001",
+    "SOC 2",
+    "Entra ID / Azure AD",
+    "Firewalls",
+    "Windows",
+    "Microsoft 365"
+   ],
+   "ats_dropped": [],
+   "work_mode": "onsite",
+   "company_key": "outsourced",
    "company_owner": "main",
    "also_in": [],
    "applied_before": []
@@ -5276,7 +5386,7 @@
    "also_on": [],
    "posted": "2026-12-18T02:27:17+00:00",
    "first_seen": "2026-12-18T02:27:17+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5376,7 +5486,7 @@
    "also_on": [],
    "posted": "2026-12-09T23:38:24+00:00",
    "first_seen": "2026-12-09T23:38:24+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5474,7 +5584,7 @@
    "also_on": [],
    "posted": "2026-12-10T18:46:20+00:00",
    "first_seen": "2026-12-10T18:46:20+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5690,60 +5800,6 @@
    "ats_dropped": [
     "Linux"
    ]
-  },
-  {
-   "id": "e0f555c73e3f8c87",
-   "title": "Domain Consultant - Security Operations Transformation",
-   "company": "Palo Alto Networks",
-   "location": "Greater Vancouver, British Columbia, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/6002393653?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/6002393653?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-12T06:00:00+00:00",
-   "first_seen": "2026-12-12T06:00:00+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
-   "score": 49,
-   "reasons": [
-    "3338 km from North York",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$204,800 – $281,600",
-   "description": "Our Mission \n\n At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place.\n\n Who We Are \n\n In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work at each day and is defined by our values: Disruption, Collaboration, Execution, Integrity, and Inclusion. We weave AI into the fabric of everything we do and use it to augment the impact every individual can have. If you are passionate about solving real-world problems and ideating beside the best and the brightest, we invite you to join us!\n\nThis role is remote, but distance is no barrier to impact. Our hybrid teams collaborate across geographies to solve big problems, stay close to our customers, and grow together. You will be part of a culture that values trust, accountability, and shared success where your work truly matters. \n Job Summary \n\n Your Career\n\n As a Domain Consultant for SOC Transformation you will be the expert for our Cortex portfolio, a Next-Gen AI-powered security operations platform. You will play a key role in defining technical solutions that secure a customer’s key business imperatives. You evangelize our industry leading solutions in Security Intelligence and Automation, XDR, Attack Surface Management, SOAR and Incident Response that establish Palo Alto Networks as a customer’s cybersecurity partner of choice.\n\n Your Impact\n\n• Collaborate with account teams to recommend and develop customer solutions within your assigned specialization area\n\n• Present to customers as our expert at all levels in the customer hierarchy, from practitioner to senior leadership\n\n• As the main technical point of contact for Cortex, you will assist and collaborate to respond effectively to RFIs/RFPs.\n\n• Lead and support customer demonstrations that showcase our unique value proposition\n\n• Scope and lead Proof of Value (PoV) projects for prospective customers and partners based on best practices to ensure technical win in your assigned opportunities\n\n• Drive high technical validation and PoV win rates within your assigned specialization area\n\n• Responsible for discussing and highlighting product alignment with customer requirements and differentiation\n\n• Architect solutions that will help our customers strengthen and simplify their security posture\n\n• Document High-Level Design and Key Use Cases to ensure proper implementation and value realization of Palo Alto Networks Solutions\n\n• Help our customers build and develop further their services around Cortex solutions\n\n• Lead conversations about industry trends and emerging changes to the security landscape \n\n• Discuss, with credibility, competitive offers in the marketplace and position ours as the best alternative\n\n• Position Palo Alto Networks or Partner delivered services as appropriate to ensure proper implementation and value realization of Palo Alto Networks solutions\n\n• Initiate projects to improve individual team’s performance\n\n• Implement organizational policies & help others adopt\n\n• Act as a conduit for customer feedback to Product Management, Technical Marketing, competitor intelligence, and R&D to create requirements and deliver product features for our customers\n\n Qualifications \n Your Experience\n\n• 6+ years experience in Security Operations or pre-sales/sales engineering within SIEM, SOAR, SOC, and/or XDR/EDR environments\n\n• IBM QRadar design, deployment, and/or pre-sales experience highly desirable\n\n• Experience in working with customers, demonstrating problem-solving skills and a can-do attitude\n\n• Solid understanding of Security Operations Center processes \n\n• Advanced knowledge of SIEM and/or SOAR solutions\n\n• Scripting experience is a plus - Python preferred\n\n• This is a field sales position where travel requirements may be required to support in person customer meetings, please discuss with the recruiter on the specifics for this position.\n\n• Proficient in English\n\n Compensation Disclosure \n\n The compensation offered for this position will depend on qualifications, experience, and work location. For candidates who receive an offer at the posted level, the starting base salary (for non-sales roles) or base salary + commission target (for sales/com-missioned roles) is expected to be the annual range listed below. The offered compensation may also include restricted stock units and a bonus. A description of our employee benefits may be found here.\n\n$204,800.00 - $281,600.00/yr \n Our Commitment \n\n We’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\n\n We are committed to providing reasonable accommodations for all qualified individuals with a disability. If you require assistance or accommodation due to a disability or special need, please contact us at accommodations@paloaltonetworks.com.\n\n Palo Alto Networks is an equal opportunity employer. We celebrate diversity in our workplace, and all qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or other legally protected characteristics.\n\n All your information will be kept confidential according to EEO guidelines.\n\nIs role eligible for Immigration Sponsorship? No. Please note that we will not sponsor applicants for work visas for this position.",
-   "description_from": "posting page",
-   "ats_score": 55,
-   "ats_matched": [
-    "SIEM",
-    "QRadar",
-    "SOAR",
-    "Automation",
-    "EDR",
-    "XDR",
-    "Python",
-    "SOC",
-    "Incident Response",
-    "Detection Engineering"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Palo Alto"
-   ],
-   "ats_prev": 44,
-   "ats_ready": false,
-   "ats_added": [
-    "QRadar",
-    "Automation"
-   ],
-   "ats_dropped": [],
-   "ats_note": "Job title (Domain Consultant - Security Operations Transformation) doesn't match your experience or target roles – skills alone would be 91%",
-   "work_mode": "hybrid",
-   "company_key": "palo alto networks",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
   },
   {
    "id": "55b9c4d5434a349c",
@@ -6013,7 +6069,7 @@
    "also_on": [],
    "posted": "2026-12-11T20:52:57+00:00",
    "first_seen": "2026-12-11T20:52:57+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 48,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6307,6 +6363,11 @@
     "Tanium",
     "Okta"
    ],
+   "work_mode": "remote",
+   "company_key": "lakeshore learning materials",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 38,
    "ats_ready": true,
    "ats_added": [
@@ -6314,12 +6375,7 @@
     "Active Directory",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "lakeshore learning materials",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "f9343cb018563908",
@@ -6591,7 +6647,7 @@
    "also_on": [],
    "posted": "2026-12-18T02:30:24+00:00",
    "first_seen": "2026-12-18T02:30:24+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6845,6 +6901,11 @@
     "CISSP",
     "CEH"
    ],
+   "work_mode": "hybrid",
+   "company_key": "wcb alberta",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 67,
    "ats_ready": true,
    "ats_added": [
@@ -6854,12 +6915,7 @@
     "Firewalls",
     "IDS/IPS"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "wcb alberta",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "81c8439225356e15",
@@ -7021,7 +7077,7 @@
    "also_on": [],
    "posted": "2026-12-18T05:33:04+00:00",
    "first_seen": "2026-12-18T05:33:04+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 46,
    "reasons": [
     "3377 km from North York",
@@ -7352,7 +7408,7 @@
    "also_on": [],
    "posted": "2026-12-14T07:17:10+00:00",
    "first_seen": "2026-12-14T07:17:10+00:00",
-   "last_seen": "2026-12-18T08:11:52+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7391,11 +7447,6 @@
     "macOS",
     "GCFA"
    ],
-   "work_mode": "hybrid",
-   "company_key": "dragonfli",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 60,
    "ats_ready": false,
    "ats_added": [
@@ -7405,7 +7456,12 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "hybrid",
+   "company_key": "dragonfli",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "f43b217f43587a90",
@@ -7461,13 +7517,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5998245513?se=mso_xrr68RGQlq-zfLwoBQ&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
-   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=mso_xrr68RGQlq-zfLwoBQ&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "url": "https://www.adzuna.com/land/ad/5998245513?se=5EeT-CH78RGZkr6tJ8CzkA&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=5EeT-CH78RGZkr6tJ8CzkA&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-10T13:39:44+00:00",
    "first_seen": "2026-12-10T13:39:44+00:00",
-   "last_seen": "2026-12-18T08:11:52+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7488,12 +7544,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "stanley david and associates",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
+   "applied_before": []
   },
   {
    "id": "3bb2474c5cb034e8",
@@ -7508,7 +7564,7 @@
    "also_on": [],
    "posted": "2026-12-10T23:08:28+00:00",
    "first_seen": "2026-12-10T23:08:28+00:00",
-   "last_seen": "2026-12-18T08:11:52+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7565,11 +7621,6 @@
     "Okta",
     "Security+"
    ],
-   "work_mode": "remote",
-   "company_key": "fixity",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 58,
    "ats_ready": false,
    "ats_added": [
@@ -7585,7 +7636,12 @@
     "Linux",
     "Incident Documentation"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "remote",
+   "company_key": "fixity",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "8aa12ee994c28374",
@@ -7921,7 +7977,7 @@
    "also_on": [],
    "posted": "2026-12-10T19:11:04+00:00",
    "first_seen": "2026-12-10T19:11:04+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 39,
    "reasons": [
     "Remote, North America / anywhere",
@@ -7999,7 +8055,7 @@
    "also_on": [],
    "posted": "2026-12-17T19:32:16+00:00",
    "first_seen": "2026-12-17T19:32:16+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8075,7 +8131,7 @@
    "also_on": [],
    "posted": "2026-12-11T21:29:59+00:00",
    "first_seen": "2026-12-11T21:29:59+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 38,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8129,7 +8185,7 @@
    "also_on": [],
    "posted": "2026-12-14T14:34:12+00:00",
    "first_seen": "2026-12-14T14:34:12+00:00",
-   "last_seen": "2026-12-18T15:00:04+00:00",
+   "last_seen": "2026-12-18T20:30:32+00:00",
    "score": 38,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8198,12 +8254,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "global solutions group",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "858ef0cfd1c4269e",
