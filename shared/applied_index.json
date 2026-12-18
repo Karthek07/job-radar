@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:09:44+00:00",
+ "updated": "2026-12-18T03:10:25+00:00",
  "profiles": {
   "main": "Cybersecurity Analyst"
  },
@@ -23,6 +23,17 @@
     "date": "2026-12-03",
     "status": "applied",
     "job_id": "445473f54ee0089a",
+    "source": "app"
+   }
+  ],
+  "beyondtrust": [
+   {
+    "title": "Sr SOC Analyst",
+    "company": "BeyondTrust",
+    "profile": "main",
+    "date": "2026-12-18",
+    "status": "applied",
+    "job_id": "5a7d874c218fae74",
     "source": "app"
    }
   ],
