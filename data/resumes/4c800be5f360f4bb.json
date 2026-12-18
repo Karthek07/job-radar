@@ -4,10 +4,11 @@
  "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
  "skills": [
   "Vulnerability Management",
-  "SPL",
   "Python",
   "Linux",
   "SOC Level 2",
+  "Windows Server",
+  "SPL",
   "Forensic Triage",
   "Splunk Enterprise Security",
   "CrowdStrike Falcon",
@@ -19,8 +20,7 @@
   "Microsoft Defender XDR",
   "DNS",
   "NIST CSF",
-  "Security Monitoring",
-  "Endpoint Telemetry Analysis"
+  "Security Monitoring"
  ],
  "experience": [
   {

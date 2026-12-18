@@ -7,12 +7,10 @@
   "Incident Triage",
   "Microsoft Sentinel",
   "Microsoft Defender XDR",
-  "CrowdStrike Falcon",
   "SentinelOne",
   "KQL",
   "Threat Hunting",
   "MITRE ATT&CK",
-  "Log Source Validation",
   "SIEM Rule Tuning",
   "Microsoft Entra ID",
   "PowerShell",
@@ -20,7 +18,13 @@
   "Root Cause Analysis",
   "PCI DSS",
   "NIST CSF",
-  "ISO 27001"
+  "ISO 27001",
+  "Security Playbook Development",
+  "Vulnerability Management",
+  "Log Analysis",
+  "Azure Logic Apps",
+  "TCP/IP",
+  "VPN"
  ],
  "experience": [
   {

@@ -6,6 +6,9 @@
   "ServiceNow",
   "SOC Reporting",
   "SOC Level 2",
+  "NIST CSF",
+  "Security Monitoring",
+  "PCI DSS",
   "Forensic Triage",
   "Splunk Enterprise Security",
   "CrowdStrike Falcon",
@@ -16,11 +19,8 @@
   "Microsoft Sentinel",
   "Microsoft Defender XDR",
   "DNS",
-  "NIST CSF",
-  "Security Monitoring",
   "Endpoint Telemetry Analysis",
-  "IBM QRadar",
-  "Defender for Endpoint"
+  "IBM QRadar"
  ],
  "experience": [
   {

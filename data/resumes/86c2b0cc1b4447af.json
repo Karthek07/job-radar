@@ -4,23 +4,23 @@
  "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, focused on SIEM detection engineering, SOAR automation and Level 2 incident investigation. Builds and tunes detections in KQL and SPL (Microsoft Sentinel, Splunk Enterprise Security) and automated enrichment and response with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%. Experienced in threat hunting with MITRE ATT&CK and CrowdStrike Falcon, and in Azure, AWS and Entra ID monitoring. Holds SC-200, CompTIA CySA+ and GIAC GCIH.",
  "skills": [
   "Detection Engineering",
-  "Microsoft Sentinel",
-  "Splunk Enterprise Security",
-  "KQL",
-  "SPL",
   "SIEM Rule Tuning",
   "Splunk SOAR",
   "Security Playbook Development",
   "Python",
   "REST APIs",
-  "Log Source Validation",
   "Threat Hunting",
-  "MITRE ATT&CK",
   "Microsoft Entra ID",
   "Microsoft Azure",
   "Incident Response",
-  "CrowdStrike Falcon",
-  "SentinelOne"
+  "SentinelOne",
+  "Log Analysis",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "Log Source Validation",
+  "MITRE ATT&CK"
  ],
  "experience": [
   {
