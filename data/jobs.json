@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T14:07:45+00:00",
- "count": 145,
+ "updated": "2026-12-19T18:23:58+00:00",
+ "count": 136,
  "new_this_run": 0,
  "profile_hash": "55b628600ac6",
  "jobs": [
@@ -147,7 +147,7 @@
    "also_on": [],
    "posted": "2026-11-21T18:09:16+00:00",
    "first_seen": "2026-11-21T18:09:16+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 87,
    "reasons": [
     "Remote in Canada",
@@ -458,7 +458,7 @@
    "also_on": [],
    "posted": "2026-12-14T22:19:50+00:00",
    "first_seen": "2026-12-14T22:19:50+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 73,
    "reasons": [
     "Remote in Canada",
@@ -1017,6 +1017,21 @@
     "CEH",
     "CCSP"
    ],
+   "work_mode": "onsite",
+   "company_key": "scotiabank",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [
+    {
+     "title": "Senior Analyst Cyber Threat Intelligence",
+     "company": "Scotiabank",
+     "profile": "main",
+     "date": "2026-12-13",
+     "status": "applied",
+     "job_id": "91fff3eed6d344bf",
+     "source": "app"
+    }
+   ],
    "ats_prev": 6,
    "ats_ready": false,
    "ats_added": [
@@ -1032,22 +1047,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "scotiabank",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [
-    {
-     "title": "Senior Analyst Cyber Threat Intelligence",
-     "company": "Scotiabank",
-     "profile": "main",
-     "date": "2026-12-13",
-     "status": "applied",
-     "job_id": "91fff3eed6d344bf",
-     "source": "app"
-    }
-   ]
+   "ats_dropped": []
   },
   {
    "id": "f28badd32e70f2d4",
@@ -1391,7 +1391,7 @@
    "also_on": [],
    "posted": "2026-12-19T13:38:15+00:00",
    "first_seen": "2026-12-19T13:38:15+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 69,
    "reasons": [
     "US remote – may be for US residents only",
@@ -1573,7 +1573,7 @@
    "also_on": [],
    "posted": "2026-12-10T05:34:52+00:00",
    "first_seen": "2026-12-10T05:34:52+00:00",
-   "last_seen": "2026-12-18T20:30:32+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 68,
    "reasons": [
     "12 km from North York",
@@ -1634,11 +1634,6 @@
    "ats_missing": [
     "GCIA"
    ],
-   "work_mode": "onsite",
-   "company_key": "first national",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 58,
    "ats_ready": true,
    "ats_added": [
@@ -1652,7 +1647,12 @@
     "Network Traffic Analysis",
     "Incident Documentation"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "onsite",
+   "company_key": "first national",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "bfcd6b0915b1db03",
@@ -1701,6 +1701,11 @@
     "Terraform",
     "CI/CD"
    ],
+   "work_mode": "onsite",
+   "company_key": "sentry",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 53,
    "ats_ready": false,
    "ats_added": [
@@ -1708,12 +1713,7 @@
     "Azure",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "sentry",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "e7399a14cf6e9d18",
@@ -1725,10 +1725,12 @@
    "url": "https://himalayas.app/companies/hashgraph/jobs/senior-security-operations-analyst?utm_source=api",
    "apply_url": "https://himalayas.app/companies/hashgraph/jobs/senior-security-operations-analyst?utm_source=api",
    "source": "himalayas",
-   "also_on": [],
+   "also_on": [
+    "adzuna"
+   ],
    "posted": "2026-12-18T00:36:50+00:00",
    "first_seen": "2026-12-18T00:36:50+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 68,
    "reasons": [
     "Remote in Canada",
@@ -1839,6 +1841,11 @@
     "CI/CD",
     "macOS"
    ],
+   "work_mode": "hybrid",
+   "company_key": "asana",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 57,
    "ats_ready": false,
    "ats_added": [
@@ -1848,12 +1855,7 @@
     "Azure",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "asana",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "bee1de3c3fdeff02",
@@ -1960,7 +1962,7 @@
    ],
    "posted": "2026-12-15T18:38:12+00:00",
    "first_seen": "2026-12-15T18:38:12+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 67,
    "reasons": [
     "Remote in Canada",
@@ -2219,6 +2221,11 @@
     "Git",
     "CI/CD"
    ],
+   "work_mode": "onsite",
+   "company_key": "jane",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 55,
    "ats_ready": false,
    "ats_added": [
@@ -2226,12 +2233,7 @@
     "Playbooks",
     "SOC 2"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "jane",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "edef316905271ecc",
@@ -2380,7 +2382,7 @@
    "also_on": [],
    "posted": "2026-12-18T07:55:33+00:00",
    "first_seen": "2026-12-18T07:55:33+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 66,
    "reasons": [
     "1185 km from North York",
@@ -2475,6 +2477,11 @@
     "Fortinet",
     "CISSP"
    ],
+   "work_mode": "hybrid",
+   "company_key": "sky",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 0,
    "ats_ready": false,
    "ats_added": [
@@ -2483,12 +2490,7 @@
     "TCP/IP",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "sky",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "f6f3f7dd7cbfa3c8",
@@ -2538,18 +2540,18 @@
     "Terraform",
     "Git"
    ],
+   "work_mode": "hybrid",
+   "company_key": "cover genius",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 53,
    "ats_ready": false,
    "ats_added": [
     "Automation",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "cover genius",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "5a7d874c218fae74",
@@ -2628,6 +2630,11 @@
    "ats_missing": [
     "CSPM"
    ],
+   "work_mode": "remote",
+   "company_key": "beyondtrust",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 82,
    "ats_ready": true,
    "ats_added": [
@@ -2635,12 +2642,7 @@
     "Playbooks",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "beyondtrust",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "8add2aab3202fed9",
@@ -2944,7 +2946,7 @@
    "also_on": [],
    "posted": "2026-12-14T19:25:13+00:00",
    "first_seen": "2026-12-14T19:25:13+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 63,
    "reasons": [
     "Remote in Canada",
@@ -3413,81 +3415,6 @@
    "ats_dropped": []
   },
   {
-   "id": "1178238c107269d2",
-   "title": "Lead Network Security Engineer",
-   "company": "Scotiabank",
-   "location": "Toronto, Ontario, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/6007869790?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/6007869790?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-17T02:00:01+00:00",
-   "first_seen": "2026-12-17T02:00:01+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 62,
-   "reasons": [
-    "12 km from North York",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "",
-   "description": "Requisition ID: 281705 \n\nJoin a purpose driven winning team, committed to results, in an inclusive and high-performing culture.\n\n We are looking for a dynamic and experienced Lead Network Security Engineer to join our team. As the Lead Network Security Engineer, you will be responsible for providing technical leadership and strategic direction in the design, implementation, and management of network security solutions and platforms. You will play a pivotal role in protecting Scotiabank's network infrastructure from evolving cyber threats and ensuring the confidentiality, integrity, and availability of our systems and data.\n As the Lead, Network Security Engineer under Security Engineering & Deployment, you will be responsible for working with a diverse team, leveraging industry leading technology and processes to engineer, maintain, integrate and automate security tools and infrastructure. Contribute to the overall success of the Network Security Engineering team with a global focus on Network Security supporting the achievement of the Bank’s information security objectives of integrity, confidentiality/privacy, availability, and continuity. \n\n Is this role right for you? In this role you will: \n\n• Based on industry standards and trends, define Network Security vision, strategy and operational policies. Develop and implement network security strategies and procedures to mitigate risks and enhance the overall security posture of the organization.\n\n• Take technical ownership of Network Security Engineering initiatives from proposals to designs through to production implementation.\n\n• Participate in the evaluation and vendor selection process for new Network Security technologies by preparing RFPs, bid proposals, contracts, scope of work reports, and other documentation for IT projects and associated efforts.\n\n• Collaborate with cross-functional teams to integrate security best practices into the design and implementation of new network security technologies and initiatives.\n\n• Evaluate network security resiliency and performance to provide statistical reports and enhancement recommendations to executives, stakeholders and department heads.\n\n• Assess emerging threats and vulnerabilities and recommend proactive security measures to safeguard against potential attacks.\n\n• Identify technology and security gaps, develop comprehensive mitigating strategies and contingencies.\n\n• Collaborate with Business and other technology groups to ensure that all initiatives are appropriately assessed and reviewed in terms of risk and security compliance.\n\n• Provide leadership and technical guidance though security and threat reviews.\n\n• Ensure rapid recovery in the event of a disaster, the Network and Security Architect is required to coordinate the review of policies and procedures to ensure compliance with disaster recovery and contingency plans.\n\n• Conduct regular security assessments and audits to identify gaps in security controls and implement remediation measures as needed.\n\n• Research, review and actively stay informed on newly emerging technologies.\n\n• Serve as a subject matter expert on network security technologies, trends, and industry best practices.\n\n Do you have the skills that will enable you to succeed in this role? We’d love to work with you if you have: \n\n Education/Experience \n\n• Bachelor's degree in Computer Science, Information Technology, or related field. Advanced degree or relevant certifications (e.g., CISSP, CCNP Security, CEH) preferred.\n\n• 5+ years of leadership experience with demonstrated success in implementing continuous improvement and strategic initiatives.\n\n• 8+ years of experience in network security engineering or related role planning, designing and deploying large-scale enterprise or data-center infrastructure/technologies. With in depth knowledge of network security principles, protocols, architectures and technologies.\n\n Professional Certification \n\n• Google/Azure Cloud Security Engineering, CISSP, CCSP\n\n Technical Skills \n\n• In-depth working knowledge of network security principles, protocols, architectures, and technologies is essential. This includes strong working knowledge of industry leading technology providers within the below spaces:\n\n• Next Generation Firewalls (NGFWs)\n\n• Network Access Control (NAC)\n\n• Email Security\n\n• Network Segregation and Microsegmentation\n\n• Content Delivery Network (CDN)\n\n• Zero Trust Security Architecture (ZTA) and Software-Defined Perimeter (SDP)\n\n• Cloud Native Security\n\n• Cloud Secure Web Gateways (SWGs)\n\n• Secure Access Service Edge (SASE)\n Familiarity with Google and Azure cloud computing platforms and understanding of cloud security best practices. Ability to implement security controls, monitor cloud environments, and address unique security challenges in the cloud.Experience designing and operating secured DDoS resilient infrastructures with WAF, CDNs, SLB, security gateways and content filtering.Demonstrated excellence in documenting complex enterprise level systems, processes, and proactively sharing and communicating complex technical information.Excellent knowledge of information security standards and best practices.Excellent knowledge in overall network security assessment, penetration testing and vulnerability management. \n Abilities \n\n• Ability to recommend areas of operational system and process improvements\n\n• Demonstrated excellence in documenting complex enterprise level systems and procedures, and proactively sharing and communicating complex technical and procedural information\n\n• Sound understanding of general business conditions and practices with ability to think strategically with ability to effectively translate business requirements into effective security solutions.\n\n• Strong understanding of regulatory compliance requirements and industry standards related to network security (e.g., ISO 27001, NIST, PCI DSS).\n\n• Proficiency in conducting risk assessments, identifying vulnerabilities, and assessing the potential impact of security threats. Ability to develop risk mitigation strategies and prioritize security measures based on risk levels.\n\n• Ability to interact and effectively communicate technology concepts to senior business managers.\n\n Attributes \n\n• Proactive and results-oriented with good time management skills, and the ability to work well under pressure and focus on multiple priorities concurrently.\n\n• Commitment to staying updated with the latest cybersecurity trends, technologies, and best practices. Ability to adapt to evolving security threats and technological advancements to continuously improve network security posture.\n\n• Excellent communication skills to convey complex technical concepts to non-technical stakeholders. Ability to engage with business leaders, IT teams, and external partners to articulate security risks, requirements, and solutions.\n\n• Excellent organizational, interpersonal and presentation skills.\n\n• Very hands-on person, who embraces new technologies and concepts.\n\n What’s in it for you ? \n\n• Diversity, Equity, Inclusion & Allyship - We strive to create an inclusive culture where every employee is empowered to reach their fullest potential, respected for who they are, and are embraced through bias-free practices and inclusive values across Scotiabank. We embrace diversity and provide opportunities for all employee to learn, grow & participate through our various Employee Resource Groups (ERGs) that span across diverse gender identities, ethnicity, race, age, ability & veterans. \n\n• Accessibility and Workplace Accommodations - We value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. Scotiabank continues to locate, remove and prevent barriers so that we can build a diverse and inclusive environment while meeting accessibility requirements.\n\n• Upskilling through online courses, cross-functional development opportunities, and tuition assistance. \n\n• Competitive Rewards program including bonus, flexible vacation, personal, sick days and benefits will start on day one. \n\n Location(s): Canada : Ontario : Toronto \n\nScotiabank is a leading bank in the Americas. Guided by our purpose: \"for every future\", we help our customers, their families and their communities achieve success through a broad range of advice, products and services, including personal and commercial banking, wealth management and private banking, corporate and investment banking, and capital markets. \n\nAt Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. If you require technical assistance, please click here. Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those candidates who are selected for an interview will be contacted.",
-   "description_from": "posting page",
-   "ats_score": 60,
-   "ats_matched": [
-    "Automation",
-    "NIST",
-    "ISO 27001",
-    "PCI DSS",
-    "Email Security",
-    "Vulnerability Management",
-    "Azure",
-    "Cloud Security",
-    "Firewalls"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Penetration Testing",
-    "Risk Assessment",
-    "Zero Trust",
-    "CISSP",
-    "CEH",
-    "CCSP"
-   ],
-   "ats_prev": 7,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "NIST",
-    "ISO 27001",
-    "PCI DSS",
-    "Email Security",
-    "Azure",
-    "Cloud Security",
-    "Firewalls"
-   ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "scotiabank",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [
-    {
-     "title": "Senior Analyst Cyber Threat Intelligence",
-     "company": "Scotiabank",
-     "profile": "main",
-     "date": "2026-12-13",
-     "status": "applied",
-     "job_id": "91fff3eed6d344bf",
-     "source": "app"
-    }
-   ]
-  },
-  {
    "id": "8a3a06ae26ff7956",
    "title": "Product Security Engineer",
    "company": "Trojan Technologies",
@@ -3641,6 +3568,11 @@
     "Penetration Testing",
     "Fortinet"
    ],
+   "work_mode": "onsite",
+   "company_key": "cree board of health and social of james bay",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 48,
    "ats_ready": false,
    "ats_added": [
@@ -3653,12 +3585,7 @@
     "Windows",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "cree board of health and social of james bay",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "6cd7bc726045238c",
@@ -3697,6 +3624,11 @@
    "ats_missing": [
     "CCSP"
    ],
+   "work_mode": "remote",
+   "company_key": "goodlife fitness centres",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 0,
    "ats_ready": false,
    "ats_added": [
@@ -3707,12 +3639,7 @@
     "Firewalls",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "goodlife fitness centres",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "15f482c5dcf7ad93",
@@ -3758,18 +3685,18 @@
     "CISSP",
     "CEH"
    ],
+   "work_mode": "remote",
+   "company_key": "kal tire",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 43,
    "ats_ready": false,
    "ats_added": [
     "Azure",
     "Firewalls"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "kal tire",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "f4326d3cf7368adb",
@@ -3798,136 +3725,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "hybrid",
    "company_key": "source code",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "417a2865012abcbf",
-   "title": "Cyber Threat Analyst",
-   "company": "NikSoft Systems Corp.",
-   "location": "Remote – United States",
-   "country": "US",
-   "remote": true,
-   "url": "https://himalayas.app/companies/niksoft-systems-corp/jobs/cyber-threat-analyst?utm_source=api",
-   "apply_url": "https://himalayas.app/companies/niksoft-systems-corp/jobs/cyber-threat-analyst?utm_source=api",
-   "source": "himalayas",
-   "also_on": [],
-   "posted": "2026-12-12T14:48:06+00:00",
-   "first_seen": "2026-12-12T14:48:06+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 60,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Title matches your search",
-    "Matches: incident response, threat detection, detection engineering, malware analysis, splunk enterprise security, splunk soar",
-    "Asks for 5+ yrs – you have 5"
-   ],
-   "matched": [
-    "incident response",
-    "threat detection",
-    "detection engineering",
-    "malware analysis",
-    "splunk enterprise security",
-    "splunk soar",
-    "python",
-    "powershell",
-    "sentinelone",
-    "mitre att&ck",
-    "linux",
-    "aws",
-    "iso 27001"
-   ],
-   "salary": "",
-   "description": "NikSoft Systems Corporation is a recognized Information Technology solutions provider. Founded in 1998 and based in Reston, Virginia, NikSoft is a CMMI Level 3 Certified company with an established reputation for excellence and on-time delivery with a consistently high customer satisfaction rating from its Federal Government and private consulting contracts.\n NikSoft is currently conducting a search for a Cyber-Threat Analyst to add to its team in support of the United States Postal Service's Cybersecurity program and the CISO Operations team. The successful candidate will support the Detection and Automation Engineering (DAE) program by designing, implementing, and maintaining automated and Super Intelligent (SI)-enabled security detection and integration capabilities across an unparalleled large-scale enterprise environment with over 800 Information Technology systems, tens of thousands of servers and desktop devices, processing billions of dollars in annual revenue and supporting a diverse user base spread across the entire US. Join the NikSoft team to scale your career to the next level.\n Responsibilities: The successful candidate will strengthen threat detection and response through detection engineering, security automation, systems integration, data analysis, SI-enabled solutions, and the continuous improvement of detection content and operational workflows. Key responsibilities include:\n\n• Detection Engineering & Automation/SI: Build automation/SI and integration workflows to improve threat detection and response.\n\n• Security Platform Integration: Integrate and optimize security technologies (e.g., SIEM, EDR, SOAR, threat intelligence) into a cohesive detection architecture.\n\n• Requirements-to-Implementation: Perform requirements analysis and translate operational security needs into scalable, reliable, and maintainable technical specifications and implementable solutions.\n\n• Testing & Validation: Execute testing, evaluation, and validation of detections and automation/SI workflows; drive continuous improvements based on results and operational feedback.\n\n• Security Data Analysis: Analyze telemetry to identify anomalies, trends, and detection gaps; recommend and implement detection enhancements.\n\n• Documentation & Sustainment: Create and maintain technical documentation, SOPs, and runbooks to support reliable operations.\n\n• Cross-Functional Coordination: Collaborate closely with Security Operations (SOC), threat intelligence, CISO engineering, and incident response stakeholders to align detections with threat priorities and operational processes.\n\n• Emerging Capability Evaluation: Research and assess new security and SI/ML capabilities to enhance overall detection effectiveness.\n\n Required Qualifications:\n\n• SOAR & Automation Experience (Candidates must meet at least one of the following, though meeting both is ideal; preference will be given to candidates with Splunk SOAR playbook experience) :\n\n• At least 2 years of experience developing and implementing Splunk SOAR automation playbooks (Preferred).\n\n• At least 1 year of experience developing and implementing SentinelOne Hyperautomation workflows.\n\n• Bachelor's degree in IT, cybersecurity, or a related field with 5+ years of relevant cybersecurity and threat analysis experience.\n\n• Core Technical Knowledge:\n\n• Security automation and orchestration (SOAR) tools: SentinelOne, SentinelOne Hyperautomation, Splunk Enterprise Security, and Splunk SOAR Playbook Automation.\n\n• Artificial Intelligence (AI) Security, as well as machine learning and SI for security.\n\n• Programming and scripting proficiency (Python, PowerShell, Bash) alongside API integration and development.\n\n• SOC operations and processes, threat intelligence lifecycle and analysis, and incident response methodologies.\n\n• Malware analysis, digital forensics procedures, and risk assessment methodologies.\n\n• Frameworks, Standards & Compliance:\n\n• Working knowledge of NIST SP 800-53 Security Controls, CIS Controls, and the MITRE ATT&CK Framework.\n\n• Required Certifications:\n\n• CompTIA Security+ (or equivalent baseline certification).\n\n• One of the following: GIAC Certified Intrusion Analyst (GCIA), GIAC Certified Incident Handler (GCIH), or CompTIA CySA+.\n\n• Programming/scripting certification or demonstrated proficiency (e.g., Python, PowerShell, or similar).\n\n Desired Qualifications:\n\n• Beneficial Technical Knowledge: Operating systems (Windows/Linux/Unix), cloud platforms (AWS/Azure/GCP), detection engineering methodologies, network protocols and architecture, and security architecture and design.\n\n• Beneficial Compliance & Frameworks: Familiarity with the CISA NICE Framework, ISO 27001/27002, FISMA, FedRAMP, OMB Circulars and Federal Cybersecurity Directives, and the Privacy Act.\n\n• Preferred Certifications: CISSP or GIAC Security Essentials (GSEC), CompTIA SecAI+, and GIAC Continuous Monitoring Certification (GMON) or a similar continuous monitoring/detection-focused certification.\n\n * Candidates must be able to obtain a Postal Sensitive Clearance (US Citizenship or Green Card required). Additionally, candidates must not have traveled outside of the USA for a combined period not to exceed 6 months within the last 3 years. \n Originally posted on Himalayas",
-   "resume_pdf": "data/resumes/417a2865012abcbf.pdf",
-   "resume_docx": "data/resumes/417a2865012abcbf.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
-   "cover_letter": "Hello NikSoft Systems Corp. hiring team,\n\nI'm applying for the Cyber Threat Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help NikSoft Systems Corp..\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "incident response",
-    "threat detection",
-    "detection engineering",
-    "malware analysis",
-    "splunk enterprise security",
-    "splunk soar",
-    "python",
-    "powershell",
-    "sentinelone",
-    "mitre att&ck",
-    "linux",
-    "aws",
-    "iso 27001"
-   ],
-   "tailor_method": "keyword",
-   "fit_notes": "Strongest match: Splunk SOAR playbook automation with Python/PowerShell/REST APIs, plus GCIH and CySA+ certifications. Biggest gap: the role requires US citizenship or a Green Card for a Postal Sensitive Clearance, and he is based in Canada; he also lacks Security+ and SentinelOne Hyperautomation experience in his data.",
-   "profile_hash": "55b628600ac6",
-   "ats_score": 81,
-   "ats_matched": [
-    "SIEM",
-    "Splunk",
-    "Splunk Enterprise Security",
-    "SOAR",
-    "Splunk SOAR",
-    "Automation",
-    "Playbooks",
-    "EDR",
-    "SentinelOne",
-    "Python",
-    "PowerShell",
-    "REST APIs",
-    "MITRE ATT&CK",
-    "NIST",
-    "ISO 27001",
-    "SOC",
-    "Incident Response",
-    "Threat Intelligence",
-    "Digital Forensics",
-    "Malware Analysis",
-    "Detection Engineering",
-    "Security Monitoring",
-    "Threat Detection",
-    "Azure",
-    "AWS",
-    "Windows",
-    "Linux",
-    "CySA+",
-    "GCIH"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Bash",
-    "CIS Controls",
-    "Risk Assessment",
-    "GCP",
-    "CISSP",
-    "Security+",
-    "GCIA"
-   ],
-   "ats_prev": 56,
-   "ats_ready": true,
-   "ats_added": [
-    "Automation",
-    "Playbooks",
-    "SentinelOne",
-    "NIST",
-    "ISO 27001",
-    "Azure",
-    "AWS",
-    "Windows",
-    "Linux"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "niksoft",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "54e0104c70f563b7",
@@ -3942,7 +3745,7 @@
    "also_on": [],
    "posted": "2026-12-17T05:55:19+00:00",
    "first_seen": "2026-12-17T05:55:19+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 60,
    "reasons": [
     "Remote in Canada",
@@ -4032,6 +3835,11 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "work_mode": "hybrid",
+   "company_key": "la vie en rose",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 64,
    "ats_ready": false,
    "ats_added": [
@@ -4040,12 +3848,7 @@
     "Firewalls",
     "IDS/IPS"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "la vie en rose",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "345dcbd2ec76b04d",
@@ -4198,6 +4001,130 @@
    "ats_dropped": []
   },
   {
+   "id": "417a2865012abcbf",
+   "title": "Cyber Threat Analyst",
+   "company": "NikSoft Systems Corp.",
+   "location": "Remote – United States",
+   "country": "US",
+   "remote": true,
+   "url": "https://himalayas.app/companies/niksoft-systems-corp/jobs/cyber-threat-analyst?utm_source=api",
+   "apply_url": "https://himalayas.app/companies/niksoft-systems-corp/jobs/cyber-threat-analyst?utm_source=api",
+   "source": "himalayas",
+   "also_on": [],
+   "posted": "2026-12-12T14:48:06+00:00",
+   "first_seen": "2026-12-12T14:48:06+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
+   "score": 57,
+   "reasons": [
+    "US remote – may be for US residents only",
+    "Title matches your search",
+    "Matches: incident response, threat detection, detection engineering, malware analysis, splunk enterprise security, splunk soar",
+    "Asks for 5+ yrs – you have 5"
+   ],
+   "matched": [
+    "incident response",
+    "threat detection",
+    "detection engineering",
+    "malware analysis",
+    "splunk enterprise security",
+    "splunk soar",
+    "python",
+    "powershell",
+    "sentinelone",
+    "mitre att&ck",
+    "linux",
+    "aws",
+    "iso 27001"
+   ],
+   "salary": "",
+   "description": "NikSoft Systems Corporation is a recognized Information Technology solutions provider. Founded in 1998 and based in Reston, Virginia, NikSoft is a CMMI Level 3 Certified company with an established reputation for excellence and on-time delivery with a consistently high customer satisfaction rating from its Federal Government and private consulting contracts.\n NikSoft is currently conducting a search for a Cyber-Threat Analyst to add to its team in support of the United States Postal Service's Cybersecurity program and the CISO Operations team. The successful candidate will support the Detection and Automation Engineering (DAE) program by designing, implementing, and maintaining automated and Super Intelligent (SI)-enabled security detection and integration capabilities across an unparalleled large-scale enterprise environment with over 800 Information Technology systems, tens of thousands of servers and desktop devices, processing billions of dollars in annual revenue and supporting a diverse user base spread across the entire US. Join the NikSoft team to scale your career to the next level.\n Responsibilities: The successful candidate will strengthen threat detection and response through detection engineering, security automation, systems integration, data analysis, SI-enabled solutions, and the continuous improvement of detection content and operational workflows. Key responsibilities include:\n\n• Detection Engineering & Automation/SI: Build automation/SI and integration workflows to improve threat detection and response.\n\n• Security Platform Integration: Integrate and optimize security technologies (e.g., SIEM, EDR, SOAR, threat intelligence) into a cohesive detection architecture.\n\n• Requirements-to-Implementation: Perform requirements analysis and translate operational security needs into scalable, reliable, and maintainable technical specifications and implementable solutions.\n\n• Testing & Validation: Execute testing, evaluation, and validation of detections and automation/SI workflows; drive continuous improvements based on results and operational feedback.\n\n• Security Data Analysis: Analyze telemetry to identify anomalies, trends, and detection gaps; recommend and implement detection enhancements.\n\n• Documentation & Sustainment: Create and maintain technical documentation, SOPs, and runbooks to support reliable operations.\n\n• Cross-Functional Coordination: Collaborate closely with Security Operations (SOC), threat intelligence, CISO engineering, and incident response stakeholders to align detections with threat priorities and operational processes.\n\n• Emerging Capability Evaluation: Research and assess new security and SI/ML capabilities to enhance overall detection effectiveness.\n\n Required Qualifications:\n\n• SOAR & Automation Experience (Candidates must meet at least one of the following, though meeting both is ideal; preference will be given to candidates with Splunk SOAR playbook experience) :\n\n• At least 2 years of experience developing and implementing Splunk SOAR automation playbooks (Preferred).\n\n• At least 1 year of experience developing and implementing SentinelOne Hyperautomation workflows.\n\n• Bachelor's degree in IT, cybersecurity, or a related field with 5+ years of relevant cybersecurity and threat analysis experience.\n\n• Core Technical Knowledge:\n\n• Security automation and orchestration (SOAR) tools: SentinelOne, SentinelOne Hyperautomation, Splunk Enterprise Security, and Splunk SOAR Playbook Automation.\n\n• Artificial Intelligence (AI) Security, as well as machine learning and SI for security.\n\n• Programming and scripting proficiency (Python, PowerShell, Bash) alongside API integration and development.\n\n• SOC operations and processes, threat intelligence lifecycle and analysis, and incident response methodologies.\n\n• Malware analysis, digital forensics procedures, and risk assessment methodologies.\n\n• Frameworks, Standards & Compliance:\n\n• Working knowledge of NIST SP 800-53 Security Controls, CIS Controls, and the MITRE ATT&CK Framework.\n\n• Required Certifications:\n\n• CompTIA Security+ (or equivalent baseline certification).\n\n• One of the following: GIAC Certified Intrusion Analyst (GCIA), GIAC Certified Incident Handler (GCIH), or CompTIA CySA+.\n\n• Programming/scripting certification or demonstrated proficiency (e.g., Python, PowerShell, or similar).\n\n Desired Qualifications:\n\n• Beneficial Technical Knowledge: Operating systems (Windows/Linux/Unix), cloud platforms (AWS/Azure/GCP), detection engineering methodologies, network protocols and architecture, and security architecture and design.\n\n• Beneficial Compliance & Frameworks: Familiarity with the CISA NICE Framework, ISO 27001/27002, FISMA, FedRAMP, OMB Circulars and Federal Cybersecurity Directives, and the Privacy Act.\n\n• Preferred Certifications: CISSP or GIAC Security Essentials (GSEC), CompTIA SecAI+, and GIAC Continuous Monitoring Certification (GMON) or a similar continuous monitoring/detection-focused certification.\n\n * Candidates must be able to obtain a Postal Sensitive Clearance (US Citizenship or Green Card required). Additionally, candidates must not have traveled outside of the USA for a combined period not to exceed 6 months within the last 3 years. \n Originally posted on Himalayas",
+   "resume_pdf": "data/resumes/417a2865012abcbf.pdf",
+   "resume_docx": "data/resumes/417a2865012abcbf.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
+   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
+   "cover_letter": "Hello NikSoft Systems Corp. hiring team,\n\nI'm applying for the Cyber Threat Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help NikSoft Systems Corp..\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+   "keywords_missing": [],
+   "keywords_matched": [
+    "incident response",
+    "threat detection",
+    "detection engineering",
+    "malware analysis",
+    "splunk enterprise security",
+    "splunk soar",
+    "python",
+    "powershell",
+    "sentinelone",
+    "mitre att&ck",
+    "linux",
+    "aws",
+    "iso 27001"
+   ],
+   "tailor_method": "keyword",
+   "fit_notes": "Strongest match: Splunk SOAR playbook automation with Python/PowerShell/REST APIs, plus GCIH and CySA+ certifications. Biggest gap: the role requires US citizenship or a Green Card for a Postal Sensitive Clearance, and he is based in Canada; he also lacks Security+ and SentinelOne Hyperautomation experience in his data.",
+   "profile_hash": "55b628600ac6",
+   "ats_score": 81,
+   "ats_matched": [
+    "SIEM",
+    "Splunk",
+    "Splunk Enterprise Security",
+    "SOAR",
+    "Splunk SOAR",
+    "Automation",
+    "Playbooks",
+    "EDR",
+    "SentinelOne",
+    "Python",
+    "PowerShell",
+    "REST APIs",
+    "MITRE ATT&CK",
+    "NIST",
+    "ISO 27001",
+    "SOC",
+    "Incident Response",
+    "Threat Intelligence",
+    "Digital Forensics",
+    "Malware Analysis",
+    "Detection Engineering",
+    "Security Monitoring",
+    "Threat Detection",
+    "Azure",
+    "AWS",
+    "Windows",
+    "Linux",
+    "CySA+",
+    "GCIH"
+   ],
+   "ats_hash": "f197ccaca914",
+   "ats_missing": [
+    "Bash",
+    "CIS Controls",
+    "Risk Assessment",
+    "GCP",
+    "CISSP",
+    "Security+",
+    "GCIA"
+   ],
+   "ats_prev": 56,
+   "ats_ready": true,
+   "ats_added": [
+    "Automation",
+    "Playbooks",
+    "SentinelOne",
+    "NIST",
+    "ISO 27001",
+    "Azure",
+    "AWS",
+    "Windows",
+    "Linux"
+   ],
+   "ats_dropped": [],
+   "work_mode": "remote",
+   "company_key": "niksoft",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "dc433d754039d1a5",
    "title": "Security Engineer / Architect",
    "company": "Chartwell",
@@ -4285,7 +4212,7 @@
     "python"
    ],
    "salary": "",
-   "description": "Work Location: \nToronto, Ontario, Canada \n Hours: \n37.5 \n Line of Business: \nTechnology Solutions \n Pay Details: \n$81,600 - $115,200 CAD \n TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs.\n\n As a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role.\n\n Job Description: \n Senior   Information Security Analyst   (L9)   \n\n Job Description   \n\n KEY ACCOUNTABILITIES   \n\n CUSTOMER   \n\n• Provide consultation and advice to partners on a broad range Technology Controls / Information Security programs / policies / standards and incidents for own specialized area   \n\n• Conduct project consulting on assessment of risk, definition of required controls, appropriateness of implemented control procedures, vulnerability   assessments   and any other relevant areas   \n\n• Lead or contribute to completion of risk and control   assessments for an application portfolio   to   assess   design and operating effectiveness   of bank and third-party systems , articulate and document impact of control gaps to the business and the overall Bank, risk mitigation and remediation plans, remediation strategy document as applicable   \n\n• Contribute to the definition, development, and oversight of a global security management strategy and framework   \n\n• Ensure technology, processes, and governance are in place to   monitor , detect, prevent, and react to both current and emerging technology / security threats against TDBG’s business   \n\n• Develop on-going Technology Risk reporting, monitoring key   trends   and defining metrics to regularly measure control effectiveness for own area   \n\n• Work proactively with technology partners / stakeholders and service/platform owners to ensure all technology security components are integrated into the bank’s overall Enterprise Architecture, and any control gaps are addressed.   \n\n• Consult on Regulatory compliance requirements,   reporting   and questions   \n\n• Provide support and consulting in preparation for Audits and in composing management responses and   appropriate remediation   activities   \n\n• Participate in computer security incident responses relevant to business (or enterprise wide) and represent respective function and Enterprise position to the business, and business needs to incident response team   \n\n SHAREHOLDER   \n\n• Adhere to internal policies / procedures, technology control standards, and applicable regulatory guidelines   \n\n• Contribute to the review of internal processes and activities and   assist   in   identifying   potential opportunities for improvement   \n\n• Adhere to and   advise   on / oversee / monitor / enforce enterprise frameworks and methodologies that relate to technology controls / information security   activities   \n\n• Influence behavior to reduce risk and foster a strong technology risk management culture throughout the enterprise   \n\n• Remain informed of emerging issues, industry   trends   and/or relevant changes   \n\n• Define / develop / implement / manage standards, policies, procedures, and solutions that mitigate risk and maximize security, availability of service,   efficiency   and effectiveness   \n\n• Actively   manage   relationships with other areas of Technology / businesses / corporate and/or control functions and ensure alignment with enterprise and/or regulatory requirements   \n\n• Keep abreast of emerging issues, trends, and evolving regulatory requirements and assess potential impacts to the Bank   \n\n• Assess / identify key issues and escalate to   appropriate levels   and relevant stakeholders where   required   \n\n• Maintain a culture of risk management and control, supported by effective processes and sound infrastructure   an   in alignment with risk appetite   \n\n• Participate in business specific / cross-functional / enterprise initiatives as a subject matter expert helping to   identify   risk / provide guidance   \n\n• May develop / provide / contribute to complex reporting, analysis, and assessments at the functional or enterprise level   \n\n EMPLOYEE / TEAM   \n\n• Document internal processes and make periodic updates to existing documentation   \n\n• Continuously enhance knowledge /   expertise   in own area   \n\n• Keep current on emerging trends / developments and grow knowledge of   the business , analytical   tools   and techniques   \n\n• Prioritize and manage own workload to deliver quality results and meet assigned timelines   \n\n• Support a positive work environment that promotes service to the business, quality,   innovation   and teamwork and ensure   timely   communication of issues/ points of interest   \n\n• Identify   and recommend opportunities to enhance productivity,   effectiveness   and operational efficiency   \n\n• Establish effective relationships across multiple business and technology partners,   program   and project managers   \n\n• Participate   in knowledge transfer within the team and business units   \n\n BREADTH & DEPTH   \n\n• Advanced knowledge of one or more technology controls / security domains,   disciplines   and practices   \n\n• Sound to advanced knowledge of organization, technology controls / security/ risk issues   \n\n• May   participate   on projects of moderate to high complexity   \n\n• Acts as a key resource and subject matter expert in at least one technology niche/ field and/or line of business   \n\n• Generally   reports to Manager or Senior Manager   \n\n EXPERIENCE & EDUCATION   \n\n• University degree   \n\n• Information security certification / accreditation an asset   \n\n• Familiarity with industry standard frameworks ( e.g.   NIST   CSF/800-53 , ISO   27001 , COBIT, CIS, PCI, GLBA, SOX /ITGC )   \n\n• 5-7years of relevant experience   \n\n• Skills to   identify , assess, and   monitor   technology risks including information security, cyber security, resilience, operations/change management quality, data quality/security, and IT compliance.   \n\n• Strong critical thinking - ability to decompose complex issues into manageable pieces.   \n\n• Ability to articulate ideas, share   experiences   and skills.   \n\n• Firm commitment to staying informed/abreast of emerging cyber and information security issues, industry trends.   \n\n• Strength in prioritizing and managing your own workload to deliver quality results and meet timelines with limited guidance from management.   \n\n• Knowledge of industry standards and best practices in the areas of technology, information and cyber security, risk   management   and governance.   \n\n• High flexibility   and are   comfortable working in a fluid, changing environment.   \n\n• Strong communication ,   written   and presentation skills.   \n\n• Ability to multi-task and manage multiple team and client demands concurrently.   \n\n• Dedicated team player; comfortable with a dynamic work environment.   \n\n• Diligent and resourceful in research and information gathering.   \n\n• Proficiency   with enterprise   collaboration and productivity   t ools , including   J ira, Confluence , SharePoint ,   and Microsoft   O ffice   \n\n• Data analysis   experience , preferably using   Power BI   or Tableau   \n\n• Familiarity with Python and generative AI is an asset   \n\n• Familiarity with   GRC platforms   ( e.g.   Arc her,   ServiceNow   IRM )   \n\n Define,   develop   and/or implement Technology Controls / Information Security related policies, programs, tools and provide specialized   expertise   and guidance on assessing risks,   identifying   potential   gaps   and providing security solutions to mitigate risks and protect the Bank. May   participate   on   projects of moderate to high complexity and provide complex reporting, analysis, and assessments at the functional, business line or enterprise level for   own   area.   \n\n Who We Are: \n TD is one of the world's leading global financial institutions and is the fifth largest bank in North America by branches/stores. Every day, we strive to make every interaction, product, and experience remarkably human and refreshingly simple for over 27 million households and businesses in Canada, the United States and around the world. More than 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper relationships, ensure disciplined execution, and build a simpler, faster banking experience. TD is deeply committed to being a leader in client experience, that is why we believe that all colleagues, no matter where they work, are client facing. Together, we are reimagining what banking can be for our clients, colleagues and communities. \n\n Our Total Rewards Package \nOur Total Rewards package reflects the investments we make in our colleagues to help them and their families achieve their financial, physical, and mental well-being goals. Total Rewards at TD includes a base salary, variable compensation, and several other key plans such as health and well-being benefits, savings and retirement programs, paid time off, banking benefits and discounts, career development, and reward and recognition programs. Learn more \n\n Additional Information: \nWe’re delighted that you’re considering building a career with TD. Through regular development conversations, training programs, and a competitive benefits plan, we’re committed to providing the support our colleagues need to thrive both at work and at home.\n\n Please be advised that this job opportunity is subject to provincial regulation for employment purposes. It is imperative to acknowledge that each province or territory within the jurisdiction of Canada may have its own set of regulations, requirements.\n\n Colleague Development \n If you’re interested in a specific career path or are looking to build certain skills, we want to help you succeed. You’ll have regular career, development, and performance conversations with your manager, as well as access to an online learning platform and a variety of mentoring programs to help you unlock future opportunities.\n\n If you’re passionate about helping clients and building deep, lasting relationships, TD offers diverse career paths where you can grow your expertise and make a meaningful impact.  \n\n We're committed to your success and foster a respectful workplace where diverse perspectives are valued, everyone has fair opportunities to grow, and you can unlock your full potential to achieve your career goals. Here at TD, we hire and develop the best.\n\n Training & Onboarding \nWe will provide training and onboarding sessions to ensure that you’ve got everything you need to succeed in your new role.\n\n Interview Process  \nWe’ll reach out to candidates of interest to schedule an interview. We do our best to communicate outcomes to all applicants by email or phone call.\n\n Accommodation \nYour accessibility is important to us. Please let us know if you’d like accommodations (including accessible meeting rooms, captioning for virtual interviews, etc.) to help us remove barriers so that you can participate throughout the interview process.\n\nWe look forward to hearing from you!\n\n Language Requirement (Quebec only): \nSans Objet",
+   "description": "Work Location: Toronto, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs. As a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role. Job Description: Senior Information Security Analyst (L9) Job Description KEY ACCOUNTABILITIES CUSTOMER Provide consultation and advice to partners on a broad range Technology Controls / Information Security programs / policies / standards and incidents for own specialized area Conductâ¯project consulting on assessment of risk, definition of required controls, appropriateness of implemented control procedures, vulnerability assessments and any other relevant areas Lead or contribute to completion of risk and control assessments for an application portfolio to assess design and operating effectiveness of bank and third-party systems, articulate and document impact of control gaps to the business and the overall Bank, risk mitigation and remediation plans, remediation strategy document as applicable Contribute to the definition, development, and oversight of a global security management strategy and framework Ensure technology, processes, and governance are in place to monitor, detect, prevent, and react to both current and emerging technology / security threats against TDBGâs business Develop on-going Technology Risk reporting, monitoring key trends and defining metrics to regularly measure control effectiveness for own area Work proactively with technology partners / stakeholders and service/platform owners to ensure all technology security components are integrated into the bankâs overall Enterprise Architecture, and any control gaps are addressed. Consult on Regulatory compliance requirements, reporting and questions Provide support and consulting in preparation for Audits and in composing management responses and appropriate remediation activities Participate in computer security incident responses relevant to business (or enterprise wide) and represent respective function and Enterprise position to the business, and business needs to incident response team SHAREHOLDER Adhere to internal policies / procedures, technology control standards, and applicable regulatory guidelines Contribute to the review of internal processes and activities and assist in identifying potential opportunities for improvement Adhere to and advise on / oversee / monitor / enforce enterprise frameworks and methodologies that relate to technology controls / information security activities Influence behavior to reduce risk and foster a strong technology risk management culture throughout the enterprise Remain informed of emerging issues, industry trends and/or relevant changes Define / develop / implement / manage standards, policies, procedures, and solutions that mitigate risk and maximize security, availability of service, efficiency and effectiveness Actively manage relationships with other areas of Technology / businesses / corporate and/or control functions and ensure alignment with enterprise and/or regulatory requirements Keep abreast of emerging issues, trends, and evolving regulatory requirements and assess potential impacts to the Bank Assess / identify key issues and escalate to appropriate levels and relevant stakeholders where required Maintain a culture of risk management and control, supported by effective processes and sound infrastructure an in alignment with risk appetite Participate in business specific / cross-functional / enterprise initiatives as a subject matter expert helping to identify risk / provide guidance May develop / provide / contribute to complex reporting, analysis, and assessments at the functional or enterprise level EMPLOYEE / TEAM Document internal processes and make periodic updates to existing documentation Continuously enhance knowledge / expertise in own area Keep current on emerging trends / developments and grow knowledge of the business, analytical tools and techniques Prioritize and manage own workload to deliver quality results and meet assigned timelines Support a positive work environment that promotes service to the business, quality, innovation and teamwork and ensure timely communication of issues/ points of interest Identify and recommend opportunities to enhance productivity, effectiveness and operational efficiency Establish effective relationships across multiple business and technology partners, program and project managers Participate in knowledge transfer within the team and business units BREADTH & DEPTH Advanced knowledge of one or more technology controls / security domains, disciplines and practices Sound to advanced knowledge of organization, technologyâ¯controls / security/ risk issues May participate on projects of moderate to high complexity Acts as a key resource and subject matter expert in at least one technology niche/ field and/or line of business Generally reports to Manager or Senior Manager EXPERIENCE & EDUCATION University degree Information security certification / accreditation an asset Familiarity with industry standard frameworks (e.g. NIST CSF/800-53, ISO 27001, COBIT, CIS, PCI, GLBA, SOX/ITGC) 5-7years of relevant experience Skills to identify, assess, and monitor technology risks including information security, cyber security, resilience, operations/change management quality, data quality/security, and IT compliance. Strong critical thinking - ability to decompose complex issues into manageable pieces. Ability to articulate ideas, share experiences and skills. Firm commitment to staying informed/abreast of emerging cyber and information security issues, industry trends. Strength in prioritizing and managing your own workload to deliver quality results and meet timelines with limited guidance from management. Knowledge of industry standards and best practices in the areas of technology, information and cyber security, risk management and governance. High flexibility and are comfortable working in a fluid, changing environment. Strong communication, written and presentation skills. Ability to multi-task and manage multiple team and client demands concurrently. Dedicated team player; comfortable with a dynamic work environment. Diligent and resourceful in research and information gathering. Proficiency with enterprise collaboration and productivity tools, including Jira, Confluence, SharePoint, and Microsoft Office Data analysis experience, preferably using Power BI or Tableau Familiarity with Python and generative AI is an asset Familiarity with GRC platforms (e.g. Archer, ServiceNow IRM) Define, develop and/or implement Technology Controls / Information Security related policies, programs, tools and provide specialized expertise and guidance on assessing risks, identifying potential gaps and providing security solutions to mitigate risks and protect the Bank. May participate on projects of moderate to high complexity and provide complex reporting, analysis, and assessments at the functional, business line or enterprise level for own area. Who We Are: TD is one of the world's leading global financial institutions and is the fifth largest bank in North America by branches/stores. Every day, we strive to make every interaction, product, and experience remarkably human and refreshingly simple for over 27 million households and businesses in Canada, the United States and around the world. More than 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper relationships, ensure disciplined execution, and build a simpler, faster banking experience. TD is deeply committed to being a leader in client experience, that is why we believe that all colleagues, no matter where they work, are client facing. Together, we are reimagining what banking can be for our clients, colleagues and communities. Our Total Rewards Package Our Total Rewards package reflects the investments we make in our colleagues to help them and their families achieve their financial, physical, and mental well-being goals. Total Rewards at TD includes a base salary, variable compensation, and several other key plans such as health and well-being benefits, savings and retirement programs, paid time off, banking benefits and discounts, career development, and reward and recognition programs. Learn more Additional Information: Weâre delighted that youâre considering building a career with TD. Through regular development conversations, training programs, and a competitive benefits plan, weâre committed to providing the support our colleagues need to thrive both at work and at home. Please be advised that this job opportunity is subject to provincial regulation for employment purposes. It is imperative to acknowledge that each province or territory within the jurisdiction of Canada may have its own set of regulations, requirements. Colleague Development If youâre interested in a specific career path or are looking to build certain skills, we want to help you succeed. Youâll have regular career, development, and performance conversations with your manager, as well as access to an online learning platform and a variety of mentoring programs to help you unlock future opportunities. If youâre passionate about helping clients and building deep, lasting relationships, TD offers diverse career paths where you can grow your expertise and make a meaningful impact. We're committed to your success and foster a respectful workplace where diverse perspectives are valued, everyone has fair opportunities to grow, and you can unlock your full potential to achieve your career goals. Here at TD, we hire and develop the best. Training & Onboarding We will provide training and onboarding sessions to ensure that youâve got everything you need to succeed in your new role. Interview Process Weâll reach out to candidates of interest to schedule an interview. We do our best to communicate outcomes to all applicants by email or phone call. Accommodation Your accessibility is important to us. Please let us know if youâd like accommodations (including accessible meeting rooms, captioning for virtual interviews, etc.) to help us remove barriers so that you can participate throughout the interview process. We look forward to hearing from you! Language Requirement (Quebec only): Sans Objet US Labor & Employment Posters | California Privacy | Accessibility | FAQ Our Values At TD weâre guided by our purpose to enrich the lives of our customers, communities and colleagues, and share a set of values that shape our culture and guide our behavior. In exchange for how our colleagues show up to help TD succeed, we are committed to delivering a colleague experience grounded in Impact, Growth and a Culture of Care. No matter where you work across TD, we empower you to make an impact at work and in your community, explore and grow your career and be part of our caring and inclusive culture. Our Commitment to Diversity, Equity, and Inclusion At TD, weâre committed to fostering an environment where all colleagues are encouraged to bring their authentic selves to work, experience equitable opportunities, and feel respected and supported. Weâre dedicated to building an inclusive workforce that reflects the diversity of the customers and the communities in which we live and serve. Helping to Make an Impact in Communities â TD Ready Commitment TD has a long-standing commitment to help drive progress towards a more inclusive and sustainable future. Thatâs why we launched the TD Ready Commitment in 2018, now a multi-year North American initiative. Under the TD Ready Commitment, we are targeting a total of C$1 billion by 2030 in community giving across four key, interconnected drivers of change: Financial Security, Vibrant Planet, Connected Communities, and Better Health. Itâs our goal to help support change, nurture progress, and contribute to making the world a better, more inclusive place for our customers, colleagues, and communities. Learn more: Canada | US | Europe & Asia Pacific",
    "work_mode": "onsite",
    "company_key": "td",
    "company_owner": "main",
@@ -4301,21 +4228,26 @@
      "source": "app"
     }
    ],
-   "ats_score": 100,
+   "ats_score": 88,
    "ats_matched": [
     "Python",
     "NIST",
+    "ISO 27001",
     "PCI DSS",
     "Incident Response",
     "ServiceNow",
     "Change Management"
    ],
-   "ats_missing": [],
+   "ats_missing": [
+    "Jira"
+   ],
    "ats_hash": "f197ccaca914",
-   "ats_prev": 67,
+   "description_from": "posting page",
+   "ats_prev": 50,
    "ats_ready": false,
    "ats_added": [
     "NIST",
+    "ISO 27001",
     "PCI DSS"
    ],
    "ats_dropped": []
@@ -4505,6 +4437,11 @@
     "Risk Assessment",
     "Zero Trust"
    ],
+   "work_mode": "onsite",
+   "company_key": "astra north infoteck",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 53,
    "ats_ready": true,
    "ats_added": [
@@ -4514,12 +4451,7 @@
     "TCP/IP",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "astra north infoteck",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "3730ce614a9f34f1",
@@ -4573,6 +4505,11 @@
     "Security+",
     "GCIA"
    ],
+   "work_mode": "onsite",
+   "company_key": "ontario lottery and gaming",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 65,
    "ats_ready": false,
    "ats_added": [
@@ -4581,12 +4518,7 @@
     "DNS",
     "TCP/IP"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "ontario lottery and gaming",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "c5262e19ba0ccd2c",
@@ -4601,7 +4533,7 @@
    "also_on": [],
    "posted": "2026-12-18T05:52:26+00:00",
    "first_seen": "2026-12-18T05:52:26+00:00",
-   "last_seen": "2026-12-19T07:52:00+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 56,
    "reasons": [
     "Elsewhere in Canada",
@@ -4636,11 +4568,6 @@
     "OSCP",
     "AZ-500"
    ],
-   "work_mode": "onsite",
-   "company_key": "long view",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 44,
    "ats_ready": false,
    "ats_added": [
@@ -4651,7 +4578,12 @@
     "IDS/IPS",
     "Linux"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "onsite",
+   "company_key": "long view",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "2aca059af8c93bf7",
@@ -4666,7 +4598,7 @@
    "also_on": [],
    "posted": "2026-12-18T13:13:35+00:00",
    "first_seen": "2026-12-18T13:13:35+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 56,
    "reasons": [
     "US remote, mentions Canada",
@@ -4843,6 +4775,11 @@
     "GCFA",
     "OSCP"
    ],
+   "work_mode": "remote",
+   "company_key": "first due",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 64,
    "ats_ready": false,
    "ats_added": [
@@ -4852,12 +4789,7 @@
     "Cloud Security",
     "Incident Documentation"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "first due",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "bfeb76d2aa1e7c75",
@@ -4939,7 +4871,7 @@
    "also_on": [],
    "posted": "2026-12-14T17:57:17+00:00",
    "first_seen": "2026-12-14T17:57:17+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 52,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5002,41 +4934,6 @@
    "applied_before": []
   },
   {
-   "id": "193b2da79f6e834e",
-   "title": "security operations officer",
-   "company": "Ville de Québec",
-   "location": "Québec (QC), Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50947614",
-   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50947614",
-   "source": "jobbank",
-   "also_on": [],
-   "posted": "2026-12-16T14:00:00+00:00",
-   "first_seen": "2026-12-16T14:00:00+00:00",
-   "last_seen": "2026-12-19T01:16:09+00:00",
-   "score": 52,
-   "reasons": [
-    "1121 km from North York",
-    "Posted in the last 3 days",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "",
-   "description": "Plus account\n\n Sign up for a Plus account to get the most out of your job search and access all the tools available on Job Bank!\n\n Sign up now!\n\n Job market information\n\n security operations officer  \n NOC 64410 \n\n Capitale-Nationale Region \n\n Median wage \n Help - \n\n 23.95 $/hour\n\n Explore this career\n\n Median wage - Help\n\n The median wage is the salary of a given occupation where half the workers earn more than that amount, and half earn less. This information is presented on job postings to help job seekers determine how the salary compares to the amount earned by other workers working the same job. Job Bank preferred indicating the median wage, which is less affected by extremely high or low wages, rather than the average wage which is calculated by adding up all the salaries of a group of people and then dividing that total by the number of people. \n\n Close \n\n Similar job postings\n\n ...within Québec (QC) \n\n• \n night guard \n Résidence Estacade \n\n• \n night watchman/woman \n Maison l'Odyssée \n\n Similar job postings",
-   "description_from": "posting page",
-   "ats_score": null,
-   "ats_matched": [],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [],
-   "work_mode": "onsite",
-   "company_key": "ville de qu bec",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
-   "ats_note": "The description names too few skills to score"
-  },
-  {
    "id": "dd75e6ef4735ffac",
    "title": "SOC Analyst",
    "company": "Outsourced",
@@ -5049,7 +4946,7 @@
    "also_on": [],
    "posted": "2026-12-18T14:50:17+00:00",
    "first_seen": "2026-12-18T14:50:17+00:00",
-   "last_seen": "2026-12-18T20:30:32+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 52,
    "reasons": [
     "2689 km from North York",
@@ -5093,11 +4990,6 @@
     "Palo Alto",
     "Security+"
    ],
-   "work_mode": "onsite",
-   "company_key": "outsourced",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 59,
    "ats_ready": false,
    "ats_added": [
@@ -5111,7 +5003,12 @@
     "Windows",
     "Microsoft 365"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "onsite",
+   "company_key": "outsourced",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "52412ffc67fb6722",
@@ -5141,12 +5038,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "hybrid",
    "company_key": "citizens",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "aebd15430f1c0971",
@@ -5332,78 +5229,6 @@
    "ats_note": "The description names too few skills to score"
   },
   {
-   "id": "7e4895795c02dd87",
-   "title": "Senior Application Security Engineer",
-   "company": "AI2IO",
-   "location": "US",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/6008531137?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/6008531137?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-17T11:05:56+00:00",
-   "first_seen": "2026-12-17T11:05:56+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 51,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$99,750 – $123,375",
-   "description": "Position Title \n Senior Application Security Engineer\n Position Location \n Remote - work virtually from anywhere in the United States\n\n Job Summary \n This role will formalize how application security work is requested, scoped, performed, and tracked, select and implement the tooling that automates our testing, including SAST, SCA, secrets scanning, IaC scanning, DAST, and AI-assisted code review in our Azure DevOps environment, and use that toolchain to produce consistent, repeatable security assessment reports across our application portfolio. The Senior Application Security Engineer reports to security leadership, holds security design approval for in-scope applications, and works directly with developers to get findings fixed rather than only reported.\n\n Essential Functions \n Program and Process \n\n• Design and document a secure software development lifecycle (SSDLC) standard aligned to NIST SP 800-218 (SSDF) and OWASP SAMM, covering requirements, design review, testing, release gates, and vulnerability management \n\n• Build a repeatable application security assessment process, including intake, scoping, readiness requirements from the application team, testing, reporting, and closing meetings \n\n• Define severity ratings and remediation timeframes for application findings, and track findings to closure in the ticketing system with escalation for missed targets \n\n• Define release security gates and criteria for in-scope applications, including when a finding blocks a release and how exceptions are approved \n\n• Hold security design approval for in-scope applications, and provide security sign-off on architecture and release readiness \n\n• Produce application security metrics for security leadership, including open findings by severity, remediation performance, and tooling coverage \n\n• Provide secure development artifacts to GRC in support of SOC 2 and ISO/IEC 27001 secure development and change management controls, and in support of customer and partner security requirements \n Assessments and Reporting \n\n• Run security assessments of applications using the standard toolchain, covering static analysis, secrets scanning, dependency and runtime review, IaC scanning, and dynamic or scripted testing where the application can be run \n\n• Validate and triage tool results, separate real issues from false positives, and rate severity based on how the application is deployed and what data it handles, not on scanner scores alone \n\n• Produce a standardized assessment report for each application, including scope and limitations, findings mapped to the OWASP Top 10 and OWASP ASVS, remediation guidance developers can act on, and a remediation roadmap \n\n• Review application design and documentation alongside tool results, including how the application authenticates to Microsoft services (app registrations, Graph permissions, managed identity, and secret storage) and how it handles sensitive data such as tax or personal information \n\n• Conduct threat modeling for new applications and significant changes, and translate the results into concrete security requirements for developers \n\n• Review cloud and infrastructure-as-code configurations supporting in-scope applications, including Azure services and Terraform \n\n• Partner with AI security on assessments of AI-enabled application features, covering the conventional web, API, and authorization layers around them \n\n• Coordinate the response to critical findings such as exposed credentials, including rotation, log review with security operations, and removal from source history \n\n• Scope and coordinate external penetration testing of commercial and high-risk applications, covering the manual and authenticated testing that automated assessments cannot \n Tooling and Pipeline Integration \n\n• Evaluate, select, and implement application security tooling across SAST, SCA, secrets scanning, IaC scanning, DAST, and AI-assisted code review, integrated into Azure DevOps repos and pipelines \n\n• Build a repeatable assessment toolchain and playbook, including scan configurations, scripts, and report templates, so every assessment runs the same way and can be rerun to verify fixes \n\n• Write and maintain custom detection rules for SAST and secrets scanning based on patterns found in our own codebases \n\n• Tune tooling to reduce false positives, set policies by repository and risk tier, and make results visible to developers in pull requests and pipeline runs \n\n• Establish software composition analysis and dependency management practices, including tracking end-of-support runtimes and frameworks \n\n• Integrate tooling findings with the ticketing system so remediation is tracked consistently across all assessments \n Developer Enablement \n\n• Partner with development leadership and architects to embed security into existing code review and release processes without unnecessary friction \n\n• Write secure coding guidelines, reference patterns, and checklists for the languages and frameworks in use \n\n• Deliver secure development training for developers, tailored to the findings and patterns seen in our own code \n\n• Serve as the go-to security contact for development teams on design questions, findings, and remediation approaches\n Performs Other Related Duties as Assigned \n\n What You Bring \n Required \n\n• Hands-on implementation of SAST, SCA, secrets scanning, and DAST tooling, including tool selection, tuning, policy configuration, and developer-facing workflow, not only running scans \n\n• Hands-on experience with web application and API testing tools such as Burp Suite or OWASP ZAP, and the ability to validate whether a reported issue is real and exploitable \n\n• Scripting ability in Python, PowerShell, or JavaScript to automate scans, build test harnesses, and generate reports \n\n• Ability to read C#/.NET code and SQL, and to explain vulnerabilities and fixes in terms developers can act on \n\n• Experience with Azure DevOps or comparable source control and pipeline platforms, including branch policies and pipeline configuration \n\n• Working knowledge of the OWASP Top 10, OWASP API Security Top 10, and OWASP ASVS \n\n• Experience conducting threat modeling and security design reviews \n\n• Working familiarity with Microsoft Azure and Entra ID, including app registrations, managed identities, and application permissions \n\n• Experience defining or operating a vulnerability remediation process with severity ratings and target timeframes \n\n• Strong written communication, including assessment reports, findings with evidence and remediation guidance, and standards documentation \n\n• Ability to work independently as the first application security hire, setting priorities across multiple development teams \n Preferred Qualifications \n\n• Prior professional software development experience, ideally in C#/.NET \n\n• Experience using AI-assisted tooling for code review, finding triage, or report generation \n\n• Experience building an application security program from the ground up, including SSDLC standards and assessment processes \n\n• Experience writing custom rules for tools such as Semgrep, Opengrep, CodeQL, or Gitleaks \n\n• Experience testing LLM-enabled applications, including familiarity with tools such as Garak or PyRIT and with agent and tool-calling architectures such as the Model Context Protocol (MCP) \n\n• Experience with GitHub Advanced Security for Azure DevOps, or with tools such as Snyk, Checkmarx, Veracode, or Fortify \n\n• Experience securing multi-tenant or commercially sold SaaS products, including tenant isolation and customer security reviews \n\n• Experience scanning and reviewing Terraform or other infrastructure-as-code \n\n• Experience supporting SOC 2 or ISO/IEC 27001 audits from the secure development side \n\n• Managed service provider or multi-client environment experience \n\n• Relevant certifications (OSWE, OSCP, Burp Suite Certified Practitioner, GWAPT, CSSLP) \n\n Why ai2io\n\n• Own meaningful feature and workflow design while developing toward product-area responsibility.\n\n• Work across business applications, engineering tools, Revit workflows, automation, and AI-enabled experiences.\n\n• Influence product decisions through user research, usability evidence, prototypes, and clear design judgment.\n\n• Contribute to a shared Figma design system that improves consistency, accessibility, speed, and implementation quality.\n\n• Join a collaborative product organization where Design, Product, Engineering, Quality, and Customer Success solve real user problems together.\n\n What Success Looks Like \n\n• Development teams know how to request an application security assessment, what they need to provide, and what they will receive \n\n• A documented SSDLC standard is in place and followed, with security design review and release gates applied to in-scope applications \n\n• SAST, SCA, and secrets scanning run on in-scope repositories, with findings visible to developers in pull requests and false positives kept low enough that developers trust the results \n\n• Every in-scope application has a current assessment report produced from the standard toolchain, with reassessments before major releases and after significant fixes \n\n• Application findings are tracked to closure within defined remediation timeframes, with overdue items escalated \n\n• AI-enabled features are reviewed jointly with AI security before release \n\n• Commercial products can pass customer and partner security reviews with documented testing results and evidence \n\n• Developers seek out security input early in design rather than at the end of a release \n\n Travel / Relocation Requirements \n\n• Up to 5%, this may include travel to any or all 50 US states\n\n• Travel is defined as physically leaving home on behalf of business activities including but not limited to client sites, meetings with other employees, meeting for business development purposes, running errands on behalf of the business, attending industry conferences, etc.\n\n Education / Experience Requirements \n\n• 5+ years of experience in application security, software development, or penetration testing, including at least 2 years focused on application security \n\n Benefits \n AI2IO offers a very competitive benefits package; highlights include\n\n• Choice of comprehensive medical plans (including two PPO-style plans and a HDHP w/ HSA option)\n\n• Flex spending accounts (FSA)\n\n• Dental and vision plans\n\n• Comprehensive medical, dental and vision benefits extended to spouse / domestic partner and dependent children up to age 26\n\n• 401k with company match and self-directed brokerage account option\n\n• PTO including additional paid time off during the last week of the year\n\n• Company paid life insurance coverage for employees and their eligible dependents\n\n• Short and long-term disability, AD&D coverage\n\n• Professional development opportunities, tuition reimbursement and professional licensing assistance\n\n• Paid parental leave after one year of employment\n\n CO, CA, IL, NY, WA, and Washington DC residents only: In accordance with CO, CA, IL, NY, WA, and Washington DC law, the range provided is AI2IO's reasonable estimate of the base compensation for this role. The actual amount may differ based on non-discriminatory factors such as experience, knowledge, skills, abilities, and location.\n\n AI2IO is an EEO/Affirmative Action Employer and participates in the E-Verify program with the Department of Homeland Security. We encourage diversity in our workforce.\n\n ​NOTICE TO THIRD PARTY AGENCIES: \n AI2IO does not accept unsolicited resumes from recruiters, employment agencies, or other staffing services. Unsolicited resumes include any resume or hiring document sent to AI2IO in the absence of a signed Service Agreement where AI2IO has expressly requested recruitment/staffing services specific to the position at hand. Any unsolicited resumes, including those submitted to hiring managers or other business leaders, will become the property of AI2IO and AI2IO will have the right to hire that candidate without reservation – no fee or other compensation will be owed or paid to the recruiter, employment agency, or other staffing service.",
-   "description_from": "posting page",
-   "ats_score": 70,
-   "ats_matched": [
-    "Automation",
-    "Playbooks",
-    "Python",
-    "PowerShell",
-    "REST APIs",
-    "NIST",
-    "ISO 27001",
-    "SOC 2",
-    "Vulnerability Management",
-    "Detection Engineering",
-    "Log Analysis",
-    "Triage",
-    "Alert Tuning",
-    "Azure",
-    "Entra ID / Azure AD",
-    "Change Management"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "SQL",
-    "OWASP",
-    "Penetration Testing",
-    "Threat Modeling",
-    "Terraform",
-    "Git",
-    "OSCP"
-   ],
-   "ats_prev": 39,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "Playbooks",
-    "NIST",
-    "ISO 27001",
-    "SOC 2",
-    "Azure",
-    "Entra ID / Azure AD"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "ai2io",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
    "id": "ef1106ff00a77ffe",
    "title": "SOC Engineer",
    "company": "Quzara LLC",
@@ -5416,7 +5241,7 @@
    "also_on": [],
    "posted": "2026-12-18T02:27:17+00:00",
    "first_seen": "2026-12-18T02:27:17+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 51,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5545,6 +5370,11 @@
     "CIS Controls",
     "Terraform"
    ],
+   "work_mode": "remote",
+   "company_key": "cynet",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 18,
    "ats_ready": false,
    "ats_added": [
@@ -5556,12 +5386,7 @@
     "Cloud Security",
     "Firewalls"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "cynet",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "4d3373c4b53d43e7",
@@ -5603,6 +5428,11 @@
     "Threat Modeling",
     "CI/CD"
    ],
+   "work_mode": "remote",
+   "company_key": "first due",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 33,
    "ats_ready": false,
    "ats_added": [
@@ -5610,12 +5440,7 @@
     "AWS",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "first due",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "aa4d659cc6685884",
@@ -5667,6 +5492,11 @@
     "CISSP",
     "CCSP"
    ],
+   "work_mode": "remote",
+   "company_key": "first due",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 16,
    "ats_ready": false,
    "ats_added": [
@@ -5680,79 +5510,7 @@
     "Linux",
     "TLS"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "first due",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "16ef9aa858da44eb",
-   "title": "Network Security Engineer II (Remote)",
-   "company": "NSS",
-   "location": "Washington, Washington, D.C., USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/6008180311?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/6008180311?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-17T06:37:46+00:00",
-   "first_seen": "2026-12-17T06:37:46+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 50,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Matches: aws",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [
-    "aws"
-   ],
-   "salary": "$108,215 – $108,215",
-   "description": "NSS has an immediate need for a Network Security Engineer to support cloud and network infrastructure for a federal financial regulatory agency. This is a 100% virtual role. You'll run network security across AWS, Azure and on-premises environments, including a colocation data center being migrated to the cloud. You'll work closely with the agency's security operations, engineering and Zero Trust teams. The environment runs under FedRAMP Moderate and NIST 800-53 Rev. 5.\n\n What you'll do \n\n• Operate and secure networks in AWS and Azure, including AWS Transit Gateway, segmentation, routing and hybrid connectivity to on-premises systems\n\n• Configure and maintain firewalls, IDS/IPS, VPNs and remote access infrastructure\n\n• Deploy and support Zscaler components and other Zero Trust controls in partnership with the agency's Zscaler provider\n\n• Support certificate management and PKI for network devices and services\n\n• Review logs and monitoring data for usage, performance and security issues, and escalate suspected incidents right away\n\n• Triage cybersecurity tickets, gather audit evidence and remediate POA&M findings for network systems\n\n• Plan and carry out network changes through ServiceNow change control, and track project work in JIRA\n\n• Write and maintain network diagrams, standard operating procedures, implementation plans and test procedures\n\n• Take part in an on-call rotation for network incidents\n\n What you'll bring \n\n• 6+ years of hands-on network security engineering experience\n\n• Experience with cloud networking in AWS and/or Azure (VPCs/VNets, security groups and NSGs, Transit Gateway, VPN gateways)\n\n• Working knowledge of firewalls, IDS/IPS, site-to-site and remote access VPNs\n\n• A grasp of certificate and PKI basics and of Zero Trust architecture patterns\n\n• Experience troubleshooting LAN/WAN and connectivity problems in enterprise environments\n\n• Clear written documentation and comfort working with federal stakeholders\n\n• Bachelor's degree in a technical field, or equivalent experience\n\n Nice to have \n\n• Zscaler experience (ZIA, ZPA, Client Connector)\n\n• Splunk for network and security log analysis\n\n• Infrastructure as code (CloudFormation or Terraform)\n\n• Experience in FedRAMP Moderate or NIST 800-53 environments\n\n• Certifications such as CCNP Security, CompTIA Security+, AWS Advanced Networking, Azure Network Engineer Associate or CISSP\n\n Requirements \n\n• U.S. citizenship is required. \n\n• You must pass a pre-start security check (fingerprints and credit check) and a federal background investigation for Public Trust.\n\n• You must get a government PIV card within 45 days of starting.\n\n• Core hours are 8:00 a.m. to 5:30 p.m. Eastern, Monday through Friday, with on-call support as needed.",
-   "description_from": "posting page",
-   "ats_score": 62,
-   "ats_matched": [
-    "Splunk",
-    "NIST",
-    "Log Analysis",
-    "Triage",
-    "Azure",
-    "AWS",
-    "Firewalls",
-    "IDS/IPS",
-    "VPN",
-    "ServiceNow"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Zero Trust",
-    "Terraform",
-    "Zscaler",
-    "Jira",
-    "CISSP",
-    "Security+"
-   ],
-   "ats_prev": 25,
-   "ats_ready": false,
-   "ats_added": [
-    "NIST",
-    "Azure",
-    "AWS",
-    "Firewalls",
-    "IDS/IPS",
-    "VPN"
-   ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "nss",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "546a03aa1861d576",
@@ -5767,7 +5525,7 @@
    "also_on": [],
    "posted": "2026-12-09T23:38:24+00:00",
    "first_seen": "2026-12-09T23:38:24+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5865,7 +5623,7 @@
    "also_on": [],
    "posted": "2026-12-10T18:46:20+00:00",
    "first_seen": "2026-12-10T18:46:20+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6197,6 +5955,40 @@
    "ats_dropped": []
   },
   {
+   "id": "193b2da79f6e834e",
+   "title": "security operations officer",
+   "company": "Ville de Québec",
+   "location": "Québec (QC), Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50947614",
+   "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50947614",
+   "source": "jobbank",
+   "also_on": [],
+   "posted": "2026-12-16T14:00:00+00:00",
+   "first_seen": "2026-12-16T14:00:00+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
+   "score": 49,
+   "reasons": [
+    "1121 km from North York",
+    "Short preview only – score is from the title"
+   ],
+   "matched": [],
+   "salary": "",
+   "description": "Plus account\n\n Sign up for a Plus account to get the most out of your job search and access all the tools available on Job Bank!\n\n Sign up now!\n\n Job market information\n\n security operations officer  \n NOC 64410 \n\n Capitale-Nationale Region \n\n Median wage \n Help - \n\n 23.95 $/hour\n\n Explore this career\n\n Median wage - Help\n\n The median wage is the salary of a given occupation where half the workers earn more than that amount, and half earn less. This information is presented on job postings to help job seekers determine how the salary compares to the amount earned by other workers working the same job. Job Bank preferred indicating the median wage, which is less affected by extremely high or low wages, rather than the average wage which is calculated by adding up all the salaries of a group of people and then dividing that total by the number of people. \n\n Close \n\n Similar job postings\n\n ...within Québec (QC) \n\n• \n night guard \n Résidence Estacade \n\n• \n night watchman/woman \n Maison l'Odyssée \n\n Similar job postings",
+   "description_from": "posting page",
+   "ats_score": null,
+   "ats_matched": [],
+   "ats_hash": "f197ccaca914",
+   "ats_missing": [],
+   "ats_note": "The description names too few skills to score",
+   "work_mode": "onsite",
+   "company_key": "ville de qu bec",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "cc243b48df109b7e",
    "title": "Cyber Security Analyst",
    "company": "Regions Bank",
@@ -6209,7 +6001,7 @@
    "also_on": [],
    "posted": "2026-12-18T13:05:45+00:00",
    "first_seen": "2026-12-18T13:05:45+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6268,76 +6060,6 @@
    "ats_dropped": [],
    "work_mode": "remote",
    "company_key": "regions bank",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "bd2c8b78a5e278a2",
-   "title": "Manager, Cybersecurity Operations - Security Operations Centre (Soc)",
-   "company": "Business Development Bank of Canada",
-   "location": "Montréal, Québec, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/6011040513?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/6011040513?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-19T05:48:35+00:00",
-   "first_seen": "2026-12-19T05:48:35+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 49,
-   "reasons": [
-    "504 km from North York",
-    "Posted in the last 3 days",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "",
-   "description": "We are banking at another level. \n\n Choosing BDC as your employer means working in a healthy, inclusive, and skilled workplace that puts forward the best conditions to bring together unique teams where employees are empowered to act. It also means being at the centre of ambitious economic and financial projects to see further and to do things differently, to fuel the success of Canadian entrepreneurs.\n\n Choosing BDC as your employer also means: \n\n• Flexible and competitive benefits , including an Employee Savings and Investment Plan where BDC matches part of your voluntary contributions, a Defined Benefit Pension Plan, a $750 wellness and health care spending account, to name a few \n\n• In addition to paid vacation each year, five personal days , sick days as necessary , and our offices are closed from December 25 to January 1 \n\n• A hybrid work model that truly balances work and personal life\n\n• Opportunities for learning , training and development , and much more... \n\n Explore the BDC Way in our Culture Book \n\n BDC will be closed from December 25, 2026, through January 4, 2027, inclusive. You may therefore not hear back from us until January. Thank you for your patience and interest. \n\n POSITION OVERVIEW \n BDC is looking for a Manager, Cybersecurity Operations – SOC to lead the day-to-day operation and continued evolution of its Security Operations Centre.\n This is a hands-on leadership role . The successful candidate will lead people and services while retaining enough technical depth to challenge investigations, make sound decisions during major incidents and guide the evolution of BDC's detection and response capabilities.\n\n CHALLENGES TO BE MET \n Lead SOC operations \n\n• Lead the people, processes, technologies and service providers supporting BDC's SOC.\n\n• Establish priorities, manage operational workload and ensure effective monitoring, triage, investigation, escalation and response.\n\n• Ensure effective coverage across SIEM, EDR/XDR, Microsoft 365, cloud security, vulnerability management, WAF, firewall/IPS/DNS and threat intelligence.\n\n• Establish and monitor meaningful operational measures such as MTTD, MTTA, MTTR, alert backlog, false-positive rate, detection coverage, automation rate and incident recurrence.\n\n• Balance Run activities with Improve/Build capacity so the SOC does not become permanently reactive.\n\n Lead cybersecurity incident response \n\n• Provide leadership during significant cybersecurity incidents.\n\n• Assess incident severity, business impact and required escalation.\n\n• Recommend activation of the Cybersecurity Incident Response process and CIRT when warranted.\n\n• Coordinate SOC investigations, containment and escalation with Information Security, IT, business stakeholders and third parties.\n\n• Maintain and continuously improve incident-response playbooks.\n\n• Drive post-incident reviews and ensure lessons learned translate into improved controls, detections and procedures.\n\n Mature detection and response \n\n• Establish a threat-informed detection strategy aligned with BDC's risks and MITRE ATT&CK.\n\n• Improve detection coverage across endpoint, network, cloud, SaaS, containers and emerging AI-enabled environments.\n\n• Promote threat hunting, detection engineering, adversary simulation, table top and purple-team practices.\n\n• Improve signal-to-noise ratio without reducing meaningful security coverage.\n\n• Increase automation and orchestration of repetitive SOC activities.\n\n• Ensure new technologies and business services are sufficiently observable before entering production.\n\n Manage the SOC technology and service ecosystem \n\n• Provide governance and leadership across technologies and capabilities.\n\n Lead third-party security services \n\n• Govern MSSP/MDR and specialist security providers.\n\n• Establish measurable service expectations and escalation paths.\n\n• Challenge service-provider performance rather than treating outsourced monitoring as a black box.\n\n• Ensure external services complement rather than replace internal SOC capabilities.\n\n• Maintain effective relationships for specialized incident response, forensics and threat hunting.\n\n Develop the team \n\n• Recruit, coach and develop SOC analysts and specialists.\n\n• Establish technical development paths and cross-training.\n\n• Reduce key-person dependencies.\n\n• Build succession and coverage for critical SOC capabilities.\n\n• Foster a culture of curiosity, disciplined investigation, continuous learning and blameless improvement.\n\n WHAT WE ARE LOOKING FOR \n Experience \n\n• 10+ years in cybersecurity, with substantial experience in security operations, detection engineering, incident response, threat hunting or adjacent disciplines.\n\n• 5+ years leading a SOC, incident-response team or comparable cyber operations function.\n\n• Demonstrated leadership during significant cybersecurity incidents.\n\n• Experience managing an internal SOC supplemented by MSSP/MDR or specialist third parties.\n\n• Experience operating in a complex enterprise, preferably financial services or another regulated sector.\n\n• Strong understanding of hybrid infrastructure, cloud and identity-centric attack paths.\n\n Technical credibility \n The candidate does not need to be the strongest engineer on the team, but must be able to meaningfully challenge technical decisions involving:\n SIEM • EDR/XDR • SOAR • incident response • MITRE ATT&CK • detection engineering • threat hunting • cloud security • IAM • vulnerability/exposure management • Microsoft 365 security • network security\n\n Leadership competencies \n\n• Calm and decisive under pressure\n\n• Strong situational judgment\n\n• Ability to translate technical risk into business impact\n\n• Coaching and talent development\n\n• Structured operational management\n\n• Strong stakeholder management\n\n• Vendor/service-provider governance\n\n• Continuous-improvement mindset\n\n• Ability to challenge respectfully and make decisions with incomplete information\n\n Proudly one of Canada’s Top 100 Employers and one of Canada’s Best Diversity Employers , we are committed to fostering a diverse, equitable, inclusive and accessible environment where all employees can thrive and feel empowered to bring their whole selves to work. If you require an accommodation to complete your application, please do not hesitate to contact us at accessibility@bdc.ca.\n\n While we appreciate all applications, we advise that only the candidates selected to participate in the recruitment process will be contacted.",
-   "description_from": "posting page",
-   "ats_score": 60,
-   "ats_matched": [
-    "SIEM",
-    "SOAR",
-    "Automation",
-    "Playbooks",
-    "EDR",
-    "XDR",
-    "MITRE ATT&CK",
-    "SOC",
-    "Incident Response",
-    "Threat Hunting",
-    "Threat Intelligence",
-    "Digital Forensics",
-    "Vulnerability Management",
-    "Detection Engineering",
-    "Triage",
-    "Containment",
-    "IAM",
-    "Cloud Security",
-    "Firewalls",
-    "IDS/IPS",
-    "DNS",
-    "Microsoft 365"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [],
-   "ats_prev": 41,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "Playbooks",
-    "Cloud Security",
-    "Firewalls",
-    "IDS/IPS",
-    "DNS",
-    "Microsoft 365"
-   ],
-   "ats_dropped": [],
-   "ats_note": "Job title (Manager, Cybersecurity Operations - Security Operations Centre (Soc)) doesn't match your experience or target roles – skills alone would be 100%",
-   "work_mode": "hybrid",
-   "company_key": "business development bank of",
    "company_owner": "main",
    "also_in": [],
    "applied_before": []
@@ -6531,12 +6253,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "venturesoft",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "bf1b6ec60b603d9e",
@@ -6565,12 +6287,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "ledgent",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "026aa86a868bff00",
@@ -6616,6 +6338,11 @@
     "Kubernetes",
     "Terraform"
    ],
+   "work_mode": "hybrid",
+   "company_key": "alliant insurance",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 21,
    "ats_ready": false,
    "ats_added": [
@@ -6626,12 +6353,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "alliant insurance",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "ee4f88bb13c5b734",
@@ -6722,12 +6444,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "system soft",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "79016c2adf80ec65",
@@ -6817,12 +6539,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "calance",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "077565861c303b5b",
@@ -6890,12 +6612,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "geopaq logic",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "6ac31848a160795a",
@@ -6999,6 +6721,11 @@
     "Security+",
     "GCIA"
    ],
+   "work_mode": "remote",
+   "company_key": "stellent it",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 56,
    "ats_ready": false,
    "ats_added": [
@@ -7012,12 +6739,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "stellent it",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "b03ed38b137c3329",
@@ -7032,7 +6754,7 @@
    "also_on": [],
    "posted": "2026-12-18T02:30:24+00:00",
    "first_seen": "2026-12-18T02:30:24+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7070,64 +6792,6 @@
    "ats_dropped": [],
    "work_mode": "remote",
    "company_key": "vultr",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "4ddb5c5affb12239",
-   "title": "Cybersecurity Analyst",
-   "company": "Interactive Process Technology",
-   "location": "Fort Belvoir, Fairfax County, USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/6011026656?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/6011026656?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-19T05:37:16+00:00",
-   "first_seen": "2026-12-19T05:37:16+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 47,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$105,000 – $112,000",
-   "description": "Cybersecurity Analyst \n\n Fort Belvoir, VA - Remote \n\n At IPT Associates (IPTA), we enjoy solving real-world problems with technology. We work closely with our customers, teammates, experts, and partners to come up with practical solutions that make a difference. Whether it's a government or business organization, we focus on understanding the need and building something that works.\n\n Our Team \n\n At IPTA, everything starts with our people. We're big believers that when you invest in your team, great things happen. That's why we encourage learning, growth, and trying new things-even if you don't have all the answers yet.\n\n Our culture is rooted in fierce determination, fearless integrity, and passionate service -but we also like to keep things collaborative, supportive, and down-to-earth.\n\n We're looking for people who:\n\n• Are curious and excited about technology\n\n• Like solving problems and figuring things out\n\n• Can take initiative but also enjoy working with a team\n\n• Want to keep learning, growing, and challenging themselves\n\n If you're someone who's eager to jump in, learn something new, and make an impact-you'll fit right in here.\n\n Overview: \n\n The Cybersecurity Analyst will support the program by helping implement and operate an automated security-data integration capability and the DevSecOps workflows built on top of it. Working under the direction of senior security engineers, the analyst will help configure an instance of the open-source Security Automation Framework (SAF) to ingest, normalize, correlate, and visualize security assessment data, and will help develop, test, and document workflows that turn that data into authorization-ready products such as Plans of Action and Milestones (POA&Ms). The role supports program security and authorization documentation requirements and works within Government-approved tools, data sources, and processes. Key Responsibilities Automated Security-Data Integration.\n\n Responsibilities: \n\n• Assist in implementing and configuring an instance of the open-source SAF capability, including its command-line tooling and visualization components\n\n• Support ingestion of security assessment data from Government-approved sources, including STIG checklists, security scan results, and other approved data feeds\n\n• Help normalize ingested data into a common format and correlate results across sources so findings can be viewed and compared consistently\n\n• Build and maintain dashboards and views that visualize compliance status, findings, and trends in support of security and authorization documentation\n\n• Perform data quality checks on ingested results and flag gaps, duplicates, or mapping errors to senior engineers for resolution. DevSecOps and Authorization Workflow Enablement \n\n• Help develop, test, and document SAF-enabled workflows that support DevSecOps security automation and security-results analysis\n\n• Support integration of automated security checks into CI/CD pipelines so scan and configuration results are generated, collected, and reviewed on a repeatable basis\n\n• Assist with analysis of security results, including mapping findings to applicable controls and identifying items that require remediation tracking\n\n• Support automated generation and maintenance of POA&M content from assessment results. • Support integration with approved authorization workflows, including eMASS, where Government-furnished access, authorized APIs, applicable schemas, and required permissions are available\n\n• Prepare clear workflow documentation, configuration notes, and user guides, and contribute to test plans and test results for new or modified workflows \n\n• Follow Government configuration management, change control, and security requirements, and escalate issues, access limitations, or data-handling concerns promptly\n\n Requirements: \n\n• 2-4 years of experience in cybersecurity, information assurance, security compliance, or DevSecOps \n\n• Active U.S. Secret clearance \n\n• DoD 8140 baseline certification appropriate to the position (e.g., CompTIA Security+, or an approved equivalent), maintained in good standing \n\n• Working knowledge of the Risk Management Framework (RMF) and NIST SP 800-53 security controls \n\n• Familiarity with DISA Security Technical Implementation Guides (STIGs), STIG checklists, and common vulnerability and configuration scanning outputs \n\n• Understanding of POA&M content and purpose within the authorization process \n\n• Hands-on scripting or automation experience (e.g., Python, JavaScript/Node.js, PowerShell, or Bash) and comfort working with JSON and XML data \n\n• Experience working in Linux and Windows environments and with command-line tools \n\n• Strong written communication skills, with the ability to produce clear technical documentation \n\n• Bachelor's degree in cybersecurity, information systems, computer science, or a related field, or equivalent experience \n\n Preferred Qualifications: \n\n• Experience with eMASS, including familiarity with its data fields, import/export methods, or APIs \n\n• Experience with CI/CD tooling (e.g., GitLab CI, Jenkins, GitHub Actions) and containerization (e.g., Docker)\n\n• Experience with SCAP, Nessus/ACAS, or similar vulnerability and compliance scanners \n\n• Experience with data visualization or dashboard tools\n\n• Exposure to InSpec or other compliance-as-code approaches • Experience supporting Federal or DoD authorization packages\n\n IPTA is an Equal Opportunity/Affirmative Action employer. We are committed to providing equal employment opportunity to all qualified employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, religion, sex, sexual orientation, national origin, age, physical disability, mental disability, medical condition, status as a veteran or disabled veteran or any other characteristic protected by law. We base all employment decisions, including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, returns from lay-off, terminations, and social and recreational programs on the principles of equal employment opportunity. Our employees have diverse backgrounds, skills, and ideas that collectively contribute to a rich working environment and greater opportunity for innovation.\n\n #clearance",
-   "description_from": "posting page",
-   "ats_score": 58,
-   "ats_matched": [
-    "Automation",
-    "Python",
-    "PowerShell",
-    "REST APIs",
-    "NIST",
-    "Windows",
-    "Linux"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Bash",
-    "Docker",
-    "Git",
-    "CI/CD",
-    "Security+"
-   ],
-   "ats_prev": 25,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "NIST",
-    "Windows",
-    "Linux"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "interactive process",
    "company_owner": "main",
    "also_in": [],
    "applied_before": []
@@ -7184,6 +6848,11 @@
     "Palo Alto",
     "Security+"
    ],
+   "work_mode": "remote",
+   "company_key": "ferguson enterprises",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 38,
    "ats_ready": false,
    "ats_added": [
@@ -7196,12 +6865,7 @@
     "TCP/IP",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "ferguson enterprises",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "5b679fed37d87f67",
@@ -7333,6 +6997,11 @@
     "CISSP",
     "CEH"
    ],
+   "work_mode": "hybrid",
+   "company_key": "wcb alberta",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 67,
    "ats_ready": true,
    "ats_added": [
@@ -7342,12 +7011,7 @@
     "Firewalls",
     "IDS/IPS"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "wcb alberta",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "735f6d2adc5958d0",
@@ -7437,60 +7101,6 @@
    "also_in": [],
    "applied_before": [],
    "ats_note": "Only a short preview of this job – open the posting or paste the full description"
-  },
-  {
-   "id": "e0f555c73e3f8c87",
-   "title": "Domain Consultant - Security Operations Transformation",
-   "company": "Palo Alto Networks",
-   "location": "Greater Vancouver, British Columbia, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/6002393653?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/6002393653?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-12T06:00:00+00:00",
-   "first_seen": "2026-12-12T06:00:00+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 46,
-   "reasons": [
-    "3338 km from North York",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$204,800 – $281,600",
-   "description": "Our Mission \n\n At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place.\n\n Who We Are \n\n In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work at each day and is defined by our values: Disruption, Collaboration, Execution, Integrity, and Inclusion. We weave AI into the fabric of everything we do and use it to augment the impact every individual can have. If you are passionate about solving real-world problems and ideating beside the best and the brightest, we invite you to join us!\n\nThis role is remote, but distance is no barrier to impact. Our hybrid teams collaborate across geographies to solve big problems, stay close to our customers, and grow together. You will be part of a culture that values trust, accountability, and shared success where your work truly matters. \n Job Summary \n\n Your Career\n\n As a Domain Consultant for SOC Transformation you will be the expert for our Cortex portfolio, a Next-Gen AI-powered security operations platform. You will play a key role in defining technical solutions that secure a customer’s key business imperatives. You evangelize our industry leading solutions in Security Intelligence and Automation, XDR, Attack Surface Management, SOAR and Incident Response that establish Palo Alto Networks as a customer’s cybersecurity partner of choice.\n\n Your Impact\n\n• Collaborate with account teams to recommend and develop customer solutions within your assigned specialization area\n\n• Present to customers as our expert at all levels in the customer hierarchy, from practitioner to senior leadership\n\n• As the main technical point of contact for Cortex, you will assist and collaborate to respond effectively to RFIs/RFPs.\n\n• Lead and support customer demonstrations that showcase our unique value proposition\n\n• Scope and lead Proof of Value (PoV) projects for prospective customers and partners based on best practices to ensure technical win in your assigned opportunities\n\n• Drive high technical validation and PoV win rates within your assigned specialization area\n\n• Responsible for discussing and highlighting product alignment with customer requirements and differentiation\n\n• Architect solutions that will help our customers strengthen and simplify their security posture\n\n• Document High-Level Design and Key Use Cases to ensure proper implementation and value realization of Palo Alto Networks Solutions\n\n• Help our customers build and develop further their services around Cortex solutions\n\n• Lead conversations about industry trends and emerging changes to the security landscape \n\n• Discuss, with credibility, competitive offers in the marketplace and position ours as the best alternative\n\n• Position Palo Alto Networks or Partner delivered services as appropriate to ensure proper implementation and value realization of Palo Alto Networks solutions\n\n• Initiate projects to improve individual team’s performance\n\n• Implement organizational policies & help others adopt\n\n• Act as a conduit for customer feedback to Product Management, Technical Marketing, competitor intelligence, and R&D to create requirements and deliver product features for our customers\n\n Qualifications \n Your Experience\n\n• 6+ years experience in Security Operations or pre-sales/sales engineering within SIEM, SOAR, SOC, and/or XDR/EDR environments\n\n• IBM QRadar design, deployment, and/or pre-sales experience highly desirable\n\n• Experience in working with customers, demonstrating problem-solving skills and a can-do attitude\n\n• Solid understanding of Security Operations Center processes \n\n• Advanced knowledge of SIEM and/or SOAR solutions\n\n• Scripting experience is a plus - Python preferred\n\n• This is a field sales position where travel requirements may be required to support in person customer meetings, please discuss with the recruiter on the specifics for this position.\n\n• Proficient in English\n\n Compensation Disclosure \n\n The compensation offered for this position will depend on qualifications, experience, and work location. For candidates who receive an offer at the posted level, the starting base salary (for non-sales roles) or base salary + commission target (for sales/com-missioned roles) is expected to be the annual range listed below. The offered compensation may also include restricted stock units and a bonus. A description of our employee benefits may be found here.\n\n$204,800.00 - $281,600.00/yr \n Our Commitment \n\n We’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\n\n We are committed to providing reasonable accommodations for all qualified individuals with a disability. If you require assistance or accommodation due to a disability or special need, please contact us at accommodations@paloaltonetworks.com.\n\n Palo Alto Networks is an equal opportunity employer. We celebrate diversity in our workplace, and all qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or other legally protected characteristics.\n\n All your information will be kept confidential according to EEO guidelines.\n\nIs role eligible for Immigration Sponsorship? No. Please note that we will not sponsor applicants for work visas for this position.",
-   "description_from": "posting page",
-   "ats_score": 55,
-   "ats_matched": [
-    "SIEM",
-    "QRadar",
-    "SOAR",
-    "Automation",
-    "EDR",
-    "XDR",
-    "Python",
-    "SOC",
-    "Incident Response",
-    "Detection Engineering"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Palo Alto"
-   ],
-   "ats_prev": 44,
-   "ats_ready": false,
-   "ats_added": [
-    "QRadar",
-    "Automation"
-   ],
-   "ats_dropped": [],
-   "ats_note": "Job title (Domain Consultant - Security Operations Transformation) doesn't match your experience or target roles – skills alone would be 91%",
-   "work_mode": "hybrid",
-   "company_key": "palo alto networks",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
   },
   {
    "id": "a21c571e4f6e5c7f",
@@ -7606,6 +7216,84 @@
    "ats_dropped": []
   },
   {
+   "id": "9649c63df5ddacd8",
+   "title": "Senior Security Platform Developer, Security Automation (Python, Splunk SOAR)",
+   "company": "Sunlife",
+   "location": "Toronto, Ontario, Canada",
+   "country": "CA",
+   "remote": false,
+   "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Toronto-Ontario/Senior-Security-Platform-Developer--Security-Automation--Python--Splunk-SOAR-_JR00128881",
+   "apply_url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Toronto-Ontario/Senior-Security-Platform-Developer--Security-Automation--Python--Splunk-SOAR-_JR00128881",
+   "source": "workday",
+   "also_on": [],
+   "posted": "2026-12-18T00:00:00+00:00",
+   "first_seen": "2026-12-18T00:00:00+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
+   "score": 46,
+   "reasons": [
+    "12 km from North York",
+    "Posted in the last 3 days",
+    "Matches: splunk soar, python, rest apis, firewalls, linux, aws",
+    "Asks for 7+ yrs – you have 5"
+   ],
+   "matched": [
+    "splunk soar",
+    "python",
+    "rest apis",
+    "firewalls",
+    "linux",
+    "aws"
+   ],
+   "salary": "",
+   "description": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do. \n\n At Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\n\n When you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\n\n Discover how you can make a difference in the lives of individuals, families and communities around the world.\n\n Job Description: \n Role Summary: \n\n The Security Automation & Orchestration team builds automation that connects and enhances security capabilities across Security Operations. Working across technologies such as SIEM, endpoint security, cloud security, perimeter security, email security, cryptographic security, and other security platforms, the team develops solutions using Splunk SOAR, Python, APIs, and related technologies. Our automation helps monitor the health and configuration of security platforms, process and action security intelligence, identify gaps in security coverage, generate alerts and tickets, collect operational metrics, and remove repetitive manual work. Rather than owning a single security product, the team works across the Security Operations technology ecosystem, partnering with platform and operations teams to improve efficiency, reliability, consistency, and scale.\n\n What will you do? \n\n• In Splunk SOAR, the successful candidate will design, develop, test and maintain complex automation solutions and playbooks using Python , integrating security platforms, APIs and enterprise systems to automate security and operational processes.\n\n• Within the Ansible Automation Platform, design and develop reusable automation workflows and components using YAML to support activities such as account provisioning, certificate management and the deployment and configuration of new systems.\n\n• Act as a senior technical escalation point for the automation platforms, troubleshooting complex application, integration, API, authentication and workflow issues and providing technical guidance during incident resolution.\n\n• Provide technical leadership and mentorship to junior and intermediate engineers , including code reviews, troubleshooting assistance, solution design guidance and the promotion of development and automation best practices.\n\n• Meet with stakeholders to translate business and security requirements into technical designs and automation solutions , identifying opportunities to simplify processes, reduce manual effort and improve reliability.\n\n• Lead the technical design and implementation of automation solutions supporting security initiatives and enterprise-level projects, including proof-of-concept/proof-of-technology activities, evaluation of new capabilities, integration with existing technologies and transition into production.\n\n• Establish and promote development standards and engineering practices for security automation, including source control, code quality, testing, error handling, logging, documentation, reusable components and maintainability.\n\n• Identify and lead continuous improvement opportunities across security platforms and operational processes, including addressing technical debt, improving automation reliability and reducing repetitive manual work.\n\n• Own solutions throughout their lifecycle , including design, development, testing, implementation, production support, maintenance and eventual retirement or replacement.\n\n• Lead the transition and operationalization of project deliverables into BAU, including defining support models, operational procedures, monitoring, RACI documentation, knowledge transfer and technical readiness for teams assuming ongoing support responsibilities.\n\n• Develop and maintain cyber security playbooks, technical documentation, procedures and knowledge-base articles supporting Incident Management, CSIRT and security operations.\n\n• Provide technical consultation and influence solution direction across projects involving security automation and supported security platforms, identifying architectural, operational and integration risks early in the development lifecycle.\n\n• Participate in the team's 24x7 on-call support rotation and serve as an escalation resource during major incidents , providing advanced troubleshooting, technical consultation, root-cause analysis and recommendations to prevent recurrence.\n\n• Collaborate with infrastructure, application, security and architecture teams to develop scalable and supportable integrations between security platforms and enterprise systems.\n\n• Drive automation maturity within the team by identifying opportunities for reusable frameworks, common libraries and standardized integration patterns rather than developing one-off solutions.\n\n What you need to succeed? \n\n• 5+ years of Python development experience , with demonstrated experience designing, developing, testing and supporting production-level automation and integrations.\n\n• An Information Technology university degree/college diploma in a related discipline, or equivalent combination of education and 7+ years of relevant Information Technology experience .\n\n• 5+ years of experience within Cyber Security, Security Engineering, Platform Engineering, DevOps or a related technical discipline.\n\n• Strong experience developing and integrating solutions using REST APIs, JSON, authentication mechanisms and enterprise systems , with the ability to independently troubleshoot complex integration issues.\n\n• Strong understanding of software development practices , including source control (Git), code reviews, testing, error handling, logging, debugging and maintainable software design.\n\n• Demonstrated ability to act as a technical escalation point , independently diagnosing complex problems and providing technical direction during production incidents and major incident situations.\n\n• Professional designation in IT or Cyber Security, such as CISSP, CISM, CISA, GIAC, AWS or CompTIA Security+ , is preferred.\n\n Preferred skills: \n\n• Experience with SOAR tools (Splunk SOAR, Cortex XSOAR, etc)\n\n• Development experience 5+ years (Python, YAML, etc)\n\n• Experience with Ansible development.\n\n• Experience planning, researching, and developing security policies, standards, and procedures.\n\n• Knowledge of one or more:  end-point detection and response, intrusion detection, crypto technologies, certificate management, email security, web content filtering technologies, cloud security.\n\n• Knowledge of Security Information and Event Management platforms including log types.\n\n• Experience with Windows and Linux based operating systems.\n\n• Experience in deploying enterprise level technology via managed projects.\n\n• Knowledge of networking technologies, firewalls, web application firewalls and intrusion prevention systems.\n\n• Knowledge of cloud technologies.\n\n• Knowledge of disaster recovery, technologies, and methods.\n\n• Strong communicator spoken and written with the ability to communicate technical issues to peers and management.\n\n Must be able to satisfactorily complete applicable background checks prior to the start date and during employment, in accordance with Sun Life’s policies and practices.\n\n What’s in it for you: \n\n• We’re honoured to be recognized as a 2026 Best Workplaces in Canada by Great Place to Work® Canada.\n\n• We are thrilled to be recognized by Excellence Canada with their top-level certification, the Canada Order of Excellence for Mental Health at Work® ,  for prioritizing employee well-being, fostering a positive work culture, and achieving excellence in mental health. \n\n• Wellness programs that support the three pillars of your health – mental, physical, and financial\n\n• The opportunity to move along a variety of career paths with amazing networking potential.\n\n• As a hybrid organization, you and your leader use business and Client needs to choose where you work, at home or in the office\n\n The Base Pay range is for the primary location for which the job is posted. It may vary depending on the work location of the successful candidate or other factors. In addition to Base Pay, eligible Sun Life employees participate in various incentive plans, payment under which is discretionary and subject to individual and company performance. Certain sales focused roles have sales incentive plans based on individual or group sales results. \n\n Diversity and inclusion have always been at the core of our values at Sun Life. A diverse workforce with wide perspectives and creative ideas benefits our Clients, the communities where we operate and all of us as colleagues. We welcome applications from qualified individuals from all backgrounds.\n\n Persons with disabilities who need accommodation in the application process, or those needing job postings in an alternative format, may e-mail a request to thebrightside@sunlife.com .\n\n We are proud to be a hybrid organization that offers our employees the choice and flexibility to work from both the office and virtually based on the needs of the business, our Clients and you.\n\n We may use artificial intelligence to support candidate sourcing, screening, interview scheduling. \n\n We thank all applicants for showing an interest in this position. Only those selected for an interview will be contacted.\n\n Salary Range: \n100,000/100 000 - 143,000/143 000 \n Job Category: \nIT - Technology Services \n Posting End Date: \n29/12/2026",
+   "ats_score": 45,
+   "ats_matched": [
+    "SIEM",
+    "Splunk",
+    "SOAR",
+    "Splunk SOAR",
+    "Automation",
+    "Playbooks",
+    "Python",
+    "REST APIs",
+    "Email Security",
+    "AWS",
+    "Cloud Security",
+    "Firewalls",
+    "IDS/IPS",
+    "Windows",
+    "Linux"
+   ],
+   "ats_hash": "f197ccaca914",
+   "ats_missing": [
+    "Cortex XSOAR",
+    "Git",
+    "CISSP",
+    "CISM",
+    "Security+"
+   ],
+   "ats_prev": 18,
+   "ats_ready": false,
+   "ats_added": [
+    "Automation",
+    "Playbooks",
+    "Email Security",
+    "AWS",
+    "Cloud Security",
+    "Firewalls",
+    "IDS/IPS",
+    "Windows",
+    "Linux"
+   ],
+   "ats_dropped": [],
+   "ats_note": "Job title (Senior Security Platform Developer, Security Automation (Python, Splunk SOAR)) doesn't match your experience or target roles – skills alone would be 75%",
+   "work_mode": "onsite",
+   "company_key": "sunlife",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
    "id": "d486d59976553e35",
    "title": "Senior Security Operations Lead",
    "company": "PBC Solutions",
@@ -7618,7 +7306,7 @@
    "also_on": [],
    "posted": "2026-12-18T05:33:04+00:00",
    "first_seen": "2026-12-18T05:33:04+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 46,
    "reasons": [
     "3377 km from North York",
@@ -7823,12 +7511,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "guidepoint security",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "dd26e0d772a4fc4b",
@@ -7874,18 +7562,18 @@
     "CI/CD",
     "OSCP"
    ],
+   "work_mode": "remote",
+   "company_key": "fanatics betting gaming",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 36,
    "ats_ready": false,
    "ats_added": [
     "AWS",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "fanatics betting gaming",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "3590ff575df6ba09",
@@ -8037,7 +7725,7 @@
    "also_on": [],
    "posted": "2026-12-14T07:17:10+00:00",
    "first_seen": "2026-12-14T07:17:10+00:00",
-   "last_seen": "2026-12-19T07:52:00+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8076,11 +7764,6 @@
     "macOS",
     "GCFA"
    ],
-   "work_mode": "hybrid",
-   "company_key": "dragonfli",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 60,
    "ats_ready": false,
    "ats_added": [
@@ -8090,7 +7773,12 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "hybrid",
+   "company_key": "dragonfli",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "f9343cb018563908",
@@ -8119,101 +7807,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "inspyr",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "598c6fccabb3aec8",
-   "title": "DAE/SI Cyber Threat Analyst (Remote)",
-   "company": "A.C. Coy",
-   "location": "Falls Church City, Virginia, USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/6005251326?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/6005251326?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-15T11:41:18+00:00",
-   "first_seen": "2026-12-15T11:41:18+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 44,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Title matches your search",
-    "Matches: security monitoring",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [
-    "security monitoring"
-   ],
-   "salary": "$127,699 – $127,699",
-   "description": "• Tier One Technologies is looking for a Detection & Automation Engineering (DAE) / Super Intelligence (SI) Cyber Threat Analyst to support CISO Operations in designing, implementing, and maintaining automated/Super Intelligence security detection, integration capabilities across enterprise security monitoring technologies for our direct US Government client. \n\n• This semi-remote Contract-to-Hire position can start in Falls Church, VA, Raleigh, NC or Eagan, MN.\n\n• SELECTED CANDIDATES WITHOUT REQUIRED CLEARANCE WILL BE SUBJECT TO A FEDERAL GOVERNMENT BACKGROUND INVESTIGATION TO RECEIVE IT.\n\n• Detection Engineering & Automation/SI: Build automation/SI and integration workflows to improve detection and response.\n\n• Security platform integration: Integrate and optimize security technologies (e.g., SIEM, EDR, SOAR, threat intelligence) into a cohesive detection architecture.\n\n• Requirements-to-implementation: Perform requirements analysis and translate operational security needs into technical specifications and implementable solutions.\n\n• Testing & validation: Execute testing, evaluation, and validation of detections and automation/SI workflows; drive continuous improvements based on results and operational feedback.\n\n• Security data analysis: Analyze telemetry to identify anomalies, trends, and detection gaps; recommend and implement detection enhancements.\n\n• Documentation & sustainment: Create and maintain technical documentation, SOPs, and runbooks to support reliable operations.\n\n• Cross-functional coordination: Work closely with SOC, threat intelligence, and incident response teams to align detections to threat priorities and operational processes.\n\n• Emerging capability evaluation: Research and assess new security and SI/ML capabilities to enhance detection effectiveness.\n\n• A degree from an accredited College/University in the applicable field of services is required. If an individual's degree is not in the applicable field, then 4 additional years of related experience is required.\n\n• 8+ years of experience with cyber security operations, threat hunting, and incident response.\n\n• 2+ years of experience developing and implementing Splunk SOAR automation playbooks preferred.\n\n• 1+ year of experience developing and implementing SentinelOne Hyperautomation workflows preferred.\n\n Critical Technical Knowledge Areas\n\n• Security automation and orchestration (SOAR) Tools: SentinelOne, SentinelOne Hyperautomation, Splunk Enterprise Security, Splunk SOAR Playbook Automation\n\n• Artificial Intelligence (AI) Security\n\n• Programming/scripting (Python, PowerShell, Bash)\n\n• API integration and development\n\n• SOC operations and processes\n\n• Threat intelligence lifecycle and analysis\n\n• Incident response methodologies\n\n Technical Knowledge Areas (Beneficial)\n\n• Operating systems (Windows/Linux/Unix)\n\n• Cloud platforms (AWS/Azure/GCP)\n\n• Detection engineering methodologies\n\n• Network protocols and architecture\n\n• Security architecture and design\n\n Frameworks, Standards & Compliance Expectations\n\n• NIST SP 800-53 Security Controls\n\n• CIS Controls\n\n• MITRE ATT&CK Framework\n\n Important/beneficial\n\n• CISA NICE Framework \n\n• ISO 27001/27002 \n\n• FISMA \n\n• FedRAMP\n\n• OMB Circulars and Federal Cybersecurity Directives\n\n• Privacy Act\n\n Important / Beneficial\n\n• Malware analysis (Important)\n\n• Digital forensics procedures (Important)\n\n• Risk assessment methodologies (Important)\n\n• Machine learning and SI for security (Important)\n\n Certification Requirements\n\n• CompTIA Security+ (or equivalent baseline)\n\n• One of: GCIA, GCIH, or CompTIA CySA+\n\n• Programming/scripting certification or demonstrated proficiency (e.g., Python, PowerShell, similar)\n\n Certification Preferred\n\n• CISSP or GIAC Security Essentials (GSEC)\n\n• Comptia SecAI+\n\n• GMON (or similar continuous monitoring/detection-focused certification)\n\n• Excellent oral and written communication skills.\n\n• Must be able to obtain a Position of Public Trust Clearance.\n\n• All candidates must be a US Citizen or have permanent residence status (Green Card).\n\n• Candidate must have lived in the United States for the past 5 years.\n\n• Cannot have more than 6 months travel outside the United States within the last 5 years. Military Service excluded.",
-   "description_from": "posting page",
-   "ats_score": 81,
-   "ats_matched": [
-    "SIEM",
-    "Splunk",
-    "Splunk Enterprise Security",
-    "SOAR",
-    "Splunk SOAR",
-    "Automation",
-    "Playbooks",
-    "EDR",
-    "SentinelOne",
-    "Python",
-    "PowerShell",
-    "REST APIs",
-    "MITRE ATT&CK",
-    "NIST",
-    "ISO 27001",
-    "SOC",
-    "Incident Response",
-    "Threat Hunting",
-    "Threat Intelligence",
-    "Digital Forensics",
-    "Malware Analysis",
-    "Detection Engineering",
-    "Security Monitoring",
-    "Azure",
-    "AWS",
-    "Windows",
-    "Linux",
-    "CySA+",
-    "GCIH"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Bash",
-    "CIS Controls",
-    "Risk Assessment",
-    "GCP",
-    "CISSP",
-    "Security+",
-    "GCIA"
-   ],
-   "ats_prev": 56,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "Playbooks",
-    "SentinelOne",
-    "NIST",
-    "ISO 27001",
-    "Azure",
-    "AWS",
-    "Windows",
-    "Linux"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "a c coy",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "2f3f596eb670be0d",
@@ -8242,12 +7841,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "danaher",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "6ea8d11b6c14539e",
@@ -8256,13 +7855,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5998245513?se=2mz8MoH78RGjB5T7eGCwdw&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
-   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=2mz8MoH78RGjB5T7eGCwdw&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "url": "https://www.adzuna.com/land/ad/5998245513?se=Dqhoctn78RGyXvd8pZbabg&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
+   "apply_url": "https://www.adzuna.com/land/ad/5998245513?se=Dqhoctn78RGyXvd8pZbabg&utm_medium=api&utm_source=f5c1f59c&v=E8599E8A75CA02D22CFDE8817CB0B36DBD0E6B3F",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-10T13:39:44+00:00",
    "first_seen": "2026-12-10T13:39:44+00:00",
-   "last_seen": "2026-12-19T07:52:00+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8283,12 +7882,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "stanley david and associates",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
+   "applied_before": []
   },
   {
    "id": "3bb2474c5cb034e8",
@@ -8303,7 +7902,7 @@
    "also_on": [],
    "posted": "2026-12-10T23:08:28+00:00",
    "first_seen": "2026-12-10T23:08:28+00:00",
-   "last_seen": "2026-12-18T20:30:32+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8360,11 +7959,6 @@
     "Okta",
     "Security+"
    ],
-   "work_mode": "remote",
-   "company_key": "fixity",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": [],
    "ats_prev": 58,
    "ats_ready": false,
    "ats_added": [
@@ -8380,7 +7974,12 @@
     "Linux",
     "Incident Documentation"
    ],
-   "ats_dropped": []
+   "ats_dropped": [],
+   "work_mode": "remote",
+   "company_key": "fixity",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
   },
   {
    "id": "8aa12ee994c28374",
@@ -8442,68 +8041,6 @@
     "IDS/IPS"
    ],
    "ats_dropped": []
-  },
-  {
-   "id": "68d7a245f7e01c77",
-   "title": "Staff Security Engineer",
-   "company": "Apollo GraphQL",
-   "location": "Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/6011025905?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/6011025905?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-19T05:36:58+00:00",
-   "first_seen": "2026-12-19T05:36:58+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 42,
-   "reasons": [
-    "2689 km from North York",
-    "Posted in the last 3 days",
-    "Title matches your search",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$210,000 – $255,000",
-   "description": "AI has changed the economics of finding vulnerabilities. Researchers, attackers, and our own tools can now surface flaws faster than most security programs were built to absorb. Are you the security engineer who finds that exciting rather than terrifying? Someone who thinks like an attacker but works like a builder: who can point AI at a codebase, separate the real findings from the noise, and turn what you learn into guardrails so that class of bug never ships again? Someone who still shows up sharp when an incident needs an expert hand? If so, we want to talk to you.\n\n As a Staff Security Engineer at Apollo, you'll work across application security, product security, and security operations, with a particular focus on how AI is reshaping all three. You'll help us find our own vulnerabilities before anyone else does, build the pipeline that gets them triaged and fixed fast, and partner with engineering teams to harden the API platform. This is a high-impact, high-ownership role on a small team where your work directly shapes how Apollo earns customer trust in the AI era.\n\nWhat you’ll do \n• Run AI-assisted offensive security against our own products (agentic pentesting, AI code review, and fuzzing across our router, platform, and AI agent services) with the judgment to separate real findings from noise\n\n• Own the intake-to-fix pipeline for vulnerabilities from every source, including external researchers, AI tooling, scanners, and industry-wide CVE disclosures: triage, prioritize, route to owning teams, and drive fixes to closure\n\n• Verify fixes, including AI-proposed patches. A reproduction isn't a proof, and a patch that compiles isn't a fix\n\n• Partner with engineering teams on threat modeling and security reviews for new features and architecture changes, especially authentication, authorization, OAuth/SSO, multi-tenancy, and secrets handling\n\n• Turn recurring vulnerability classes into paved roads: secure defaults, shared libraries, CI/CD checks, and guardrails engineers actually use\n\n• Evolve Apollo's application security program, including SAST/DAST, dependency and supply chain scanning, and secure coding standards\n\n• Secure AI-powered product features and agentic systems, from MCP servers and tool access to token exchange and the trust boundaries between them\n\n• Make sure what we fix is something we can detect, driving logging, monitoring, and alerting coverage so we can answer \"was this exploited?\" with evidence\n\n• Coordinate response to security reports, and partner with Legal, Support, and Customer Success on customer communication and coordinated disclosure\n\n• Guide secure adoption of AI across Apollo - from internal use by engineers to AI-powered product features\n\n• Maintain adherence to SOC 2 and other security frameworks, and handle security escalations from Sales and Customer Success\n\n• Participate in our on-call rotation (we keep this lightweight and reasonable)\n\nWho you are \n• Genuinely energized by AI-era security problems. You've been experimenting with LLMs to find bugs, triage findings, or automate response, and you have opinions about where they shine and where they fall short\n\n• Experienced in application and product security, familiar with OWASP, threat modeling, secure code review, and API security patterns, especially authentication and authorization\n\n• Comfortable reading and writing code: you can reproduce a bug, write the fix, or review someone else's\n\n• Calm and methodical under a flood of reports. You can tell a critical from a duplicate quickly and keep a dozen threads moving without dropping one\n\n• Has shipped developer-facing security tooling or guardrails, things engineers actually use\n\n• Understands the full stack from cloud infrastructure (AWS, GCP) up through the API and application layer\n\n• Knows how to work with developers in ways that actually improve security culture (not just file findings)\n\n• Strong communicator who can explain threats and mitigations clearly to engineers, executives, and customers alike\n\n• Motivated by outcomes - not just closing tickets, but eliminating whole classes of vulnerabilities\n\n Minimum requirements\n\n• 6+ years in security engineering, with significant depth in application or product security and working experience in security operations\n\n• Hands-on experience finding and validating vulnerabilities in real-world systems (pentesting, bug bounty, red teaming, or security research)\n\n• Strong foundation in AppSec: threat modeling, SAST/DAST, dependency management, secure SDLC practices\n\n• Experience running or significantly improving a vulnerability management or disclosure program, including triage, prioritization, and remediation SLAs\n\n• Practical experience applying AI or automation to security work, such as building agents, LLM-assisted code review, or automated triage\n\n• Experience building and automating security tooling in at least one programming language\n\n• Proven ability to lead or coordinate incident response across multiple teams\n\n• Track record of influencing security culture across an engineering organization without direct authority\n\n• Familiarity with SOC 2, ISO 27001, or similar security frameworks\n\n Nice to have\n\n• Experience securing AI/LLM-powered or agentic systems (MCP servers, tool calling, OAuth token exchange, prompt injection)\n\n• Experience on the receiving end of a bug bounty or responsible disclosure program, including researcher communication and coordinated disclosure (GHSA/CVE)\n\n• Background in OAuth 2.0/OIDC, SSO, and multi-tenant authorization design\n\n• Experience securing GraphQL APIs, federation, or API gateway patterns\n\n• Comfortable in Rust or TypeScript codebases\n\n• Hands-on experience with threat hunting and detection engineering\n\n• Familiarity with software supply chain security (SBOM, Sigstore, dependency auditing)\n\n• Familiarity with Terraform, Kubernetes, or other modern infrastructure stacks\n\n• Prior experience supporting enterprise customer audits or due diligence processes\n\nAbout Apollo Whether you binge-watch a series on Netflix, plan faraway vacations from your phone, or read international news online, you’ve likely used Apollo’s technology this week. Apollo supports some of the largest GraphQL platforms in the world.\n\n We’re not looking to rest on our laurels though, we’re aiming to change how software is built. Apollo wants to empower every software team to build an amazing user experience across any number of clients, without dealing with a barrage of API endpoints.\n\n Equal to all of that, Apollo is intent on becoming the company where you can see your career grow through challenging work, collaborating with incredible teammates, and accomplishing the unattainable.",
-   "description_from": "posting page",
-   "ats_score": 62,
-   "ats_matched": [
-    "Automation",
-    "REST APIs",
-    "ISO 27001",
-    "SOC 2",
-    "Incident Response",
-    "Threat Hunting",
-    "Vulnerability Management",
-    "Detection Engineering",
-    "Triage",
-    "AWS"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "OWASP",
-    "Threat Modeling",
-    "GCP",
-    "Kubernetes",
-    "Terraform",
-    "CI/CD"
-   ],
-   "ats_prev": 38,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "ISO 27001",
-    "SOC 2",
-    "AWS"
-   ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "apollo graphql",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
   },
   {
    "id": "70ef008b84f1e600",
@@ -8569,58 +8106,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "7 kings code",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "f26f7684ace4d746",
-   "title": "Application Security Engineer (Remote)",
-   "company": "Johnson Controls",
-   "location": "Glendale, Maricopa County, USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/6001421849?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/6001421849?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-12T11:20:16+00:00",
-   "first_seen": "2026-12-12T11:20:16+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 41,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Title matches your search",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$78,000 – $94,000",
-   "description": "About Us \n Johnson Controls, a global leader in thermal management, mission-critical building systems, energy efficiency, and decarbonization, helps customers use energy more productively, reduce carbon emissions, and operate with the precision and resilience required in rapidly expanding industries such as data centers, healthcare, pharmaceuticals, advanced manufacturing, and higher education. For more than 140 years, Johnson Controls has delivered performance where it really matters. Backed by advanced technology, lifecycle services and an industry-leading field organization, we elevate customer performance, turn goals into real-world results and help move society forward.\n\n What We Offer \n\n• Competitive salary and comprehensive benefits package.\n\n• Remote work opportunity.\n\n• Opportunities for professional development and career growth.\n\n• Collaborative and innovative work environment.\n\n• Exposure to advanced cybersecurity technologies and practices.\n\n• Opportunities to work with global teams on high-impact cybersecurity initiatives.\n\n What You Will Do \n In this high-impact opportunity within the Application Security organization, you will report directly to the Manager, Application Security.\n You will drive continuous improvement initiatives aligned with our cybersecurity maturity framework and roadmap, ensuring proactive management of security and data privacy risks across the full lifecycle of our products, applications, platforms, and service offerings.\n\n You will apply your expertise in secure software development practices to ensure security and privacy by design requirements are fulfilled and that applications are delivered with strong cybersecurity as a core feature.\n In this role, you will play a pivotal role in managing cybersecurity risk, differentiating Johnson Controls, and enabling business success.\n\n How You Will Do It \n\n• Provide cybersecurity expertise and guidance to application development teams, security champions, and business leaders throughout all phases of the software development lifecycle (SDLC).\n\n• Drive policy compliance and quality across secure SDLC activities, including security requirements, security architecture, threat and attack modeling, supply chain security, code reviews, SAST, DAST, IAST, penetration testing, and security hardening.\n\n• Architect security and privacy by design and secure-by-default principles into mobile, embedded systems, and cloud applications.\n\n• Drive efforts to quantify residual product and application cybersecurity risks and identify appropriate security controls.\n\n• Review application architectures to identify security design gaps and vulnerabilities, collaborating with development teams to remediate or mitigate cybersecurity risks.\n\n• Assist in coordinating third-party penetration testing engagements with product development teams.\n\n• Partner with engineers and product managers to identify solutions that meet cybersecurity requirements.\n\n• Maintain current knowledge of emerging security threats, vulnerabilities, and attack techniques that could impact products and applications.\n\n• Support cybersecurity incident response operations, training, and exercises, including exploitation analysis and countermeasure testing.\n\n• Assist in coordinating and tracking vulnerability remediation activities to ensure timely risk mitigation.\n\n• Promote security awareness and support cybersecurity training and certification initiatives for people and products.\n\n• Support periodic reporting to senior executive leadership on application security program health, cybersecurity risks, mitigation activities, and emerging trends.\n\n• Apply agile project management practices to coordinate resources, track milestones, and manage deliverables.\n\n• Support internal cybersecurity audits and assessments to identify risks and recommend mitigation actions.\n\n• Identify cybersecurity improvement opportunities that enhance developer productivity, application security, and customer experience.\n\n• Support cybersecurity risk assessments and technology evaluations to strengthen organizational security capabilities.\n\n What We Look For \nRequired Qualifications \n• Bachelor's degree (BS/BA) in Cybersecurity, Computer Science, Engineering, or a related technical field.\n\n• Relevant professional experience in cybersecurity, application security, or related technical disciplines.\n\n• Knowledge of cybersecurity compliance requirements, regulations, industry standards, and certifications.\n\n• Understanding of secure software development practices and application security principles.\n\n• Excellent written, verbal, and presentation skills, with the ability to communicate cybersecurity concepts effectively.\n\n• Strong interpersonal, organizational, and collaboration skills.\n\n• Customer-focused approach with the ability to explain complex technical information to technical and nontechnical audiences.\n\n• Ability to collaborate effectively with application development teams, engineers, product managers, and business stakeholders.\n\nPreferred Qualifications \n• Professional cybersecurity certifications such as: Certified Information Systems Security Professional (CISSP). GIAC Security Essentials Certification (GSEC). CompTIA Security+. Other relevant cybersecurity certifications.\n\n• Experience working with Operational Technology (OT), including control systems and building management systems.\n\n Additional Position Details\n\n• Work Arrangement: Remote.\n\n• Travel: Occasional travel of up to 10–15%, including international travel.\n\n #LI-Remote\n\n SALARY RANGE : $78,000 - $94,000 (Salary to be determined by the education, experience, knowledge, skills, and abilities of the applicant, internal equity, and alignment with market data.) This position includes a competitive benefits package. The posted salary range reflects the target compensation for this role. However, we recognize that exceptional candidates may bring unique skills and experiences that exceed the typical profile. If you believe your background warrants consideration beyond the stated range, we encourage you to apply. To support an efficient and fair hiring process, we may use technology assisted tools, including artificial intelligence (AI), to help identify and evaluate candidates. All hiring decisions are ultimately made by human reviewers. For details, please visit the About Us tab on the Johnson Controls Careers site at https://jobs.johnsoncontrols.com/about-us\n\n Johnson Controls International plc. is an equal employment opportunity and affirmative action employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, protected veteran status, genetic information, sexual orientation, gender identity, status as a qualified individual with a disability or any other characteristic protected by law. To view more information about your equal opportunity and non-discrimination rights as a candidate, visit EEO is the Law. If you are an individual with a disability and you require an accommodation during the application process, please visit here.",
-   "description_from": "posting page",
-   "ats_score": 33,
-   "ats_matched": [
-    "Incident Response",
-    "Vulnerability Management"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Penetration Testing",
-    "Risk Assessment",
-    "CISSP",
-    "Security+"
-   ],
-   "ats_prev": 33,
-   "ats_ready": false,
-   "ats_added": [],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "johnson controls",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "817ab41afe9debf2",
@@ -8706,7 +8197,7 @@
    "also_on": [],
    "posted": "2026-12-10T19:11:04+00:00",
    "first_seen": "2026-12-10T19:11:04+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 39,
    "reasons": [
     "Remote, North America / anywhere",
@@ -8784,7 +8275,7 @@
    "also_on": [],
    "posted": "2026-12-17T19:32:16+00:00",
    "first_seen": "2026-12-17T19:32:16+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8896,6 +8387,11 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "work_mode": "remote",
+   "company_key": "crowdstrike",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 91,
    "ats_ready": true,
    "ats_added": [
@@ -8904,69 +8400,7 @@
    "ats_dropped": [
     "Vulnerability Management",
     "Security Control Validation"
-   ],
-   "work_mode": "remote",
-   "company_key": "crowdstrike",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "9f9b5776e94ee0ba",
-   "title": "Senior Threat Hunting Intelligence Analyst - CAO Elite (Remote - US East / Central)",
-   "company": "CrowdStrike",
-   "location": "Sacramento, Sacramento County, USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/land/ad/6008257795?se=Znu5tbX78RGDYYfaVJH30w&utm_medium=api&utm_source=f5c1f59c&v=2ECEEFAD06A9426CBBBCD8BD3E8FB31688EB95AF",
-   "apply_url": "https://www.adzuna.com/land/ad/6008257795?se=Znu5tbX78RGDYYfaVJH30w&utm_medium=api&utm_source=f5c1f59c&v=2ECEEFAD06A9426CBBBCD8BD3E8FB31688EB95AF",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-13T08:11:28+00:00",
-   "first_seen": "2026-12-13T08:11:28+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
-   "score": 38,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$99,973 – $99,973",
-   "description": "USA - Remote, TX USA - Remote Full time R31252 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn't changed - we're here to stop breaches, and we've redefined modern security with the world's most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We're always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. **About the Role:** CrowdStrike's Counter Adversary Operations (CAO) Elite is looking for a highly motivated, self-driven, detailed-oriented, and experienced Senior Analyst dedicated to making a difference in global security by protecting organizations against the most advanced attackers in the world. In this role, you will leverage CrowdStrike CAO's extensive resources to provide advanced threat hunting expertise and intelligence analysis to safeguard our customers' environments. You will develop a trusted partnership by helping customers identify and operationalize timely, actionable, and relevant threat intelligence and threat hunt findings. You'll work directly with some of the world's largest and most targeted organizations, briefing findings on live nation-state and criminal activity up to the CISO and executive level. This position offers exceptional growth opportunities, blending technical mastery with strategic advisory services, all powered by CrowdStrike's world-class intelligence and hunting capabilities. You'll also work at the leading edge of AI-driven security operations, creating, directing, and supervising AI agents to accelerate your hunting and intelligence work. After a period of learning our custom-built tool suite, workflows, and methodologies you will join other CAO Elite Analysts protecting our customer's networks by performing tailored threat hunting and customer specific threat intelligence operations, including: + Executing sophisticated threat hunting operations + Providing high value, actionable, threat intelligence aligned to the customer's requirements using your expertise and knowledge of the threat landscape + Delivering high-impact briefings and recommendations spanning threat hunting, dark web, and intelligence information relevant to your customer + Responding to customers' ad hoc requests for information and support + Building lasting partnerships with customers As you grow in the role you will have opportunities to undertake research, improve our threat hunting service, develop specialized intelligence knowledge, and work with other CrowdStrike teams across a broad range of topics and projects. **Am I a CAO Elite Analyst?** + Are you passionate about threat hunting, threat intelligence, and dark web monitoring? + Do you love working with customers and interacting with stakeholders from SOC analysts to CISOs? + Are you a skilled communicator who enjoys crafting and delivering targeted presentations? + Do you crave new and innovative work that leads the way? **What You'll Do:** + Maintain ownership of assigned customer accounts, facilitate high levels of customer satisfaction, and be a trusted advisor for CAO Elite customers + Perform threat hunting, research dark web data, and research tailored threat intelligence for CAO Elite customers based on their specific requirements and environment + Prepare and deliver customer presentations relating to intelligence reports, dark web alerts, and threat hunting findings on a regular basis + Respond to customer requests relating to threat intelligence, threat hunting, and dark web monitoring **What You'll Need:** All candidates must possess the following qualifications: + 3 - 5 years of experience in two (or more) of the following areas: Incident response or security operations Threat hunting Cyber Threat intelligence Dark web monitoring + Exemplary organizational skills with the ability to communicate both executive and detailed level findings to clients; ability to effectively communicate tasks, guidance, and methodology with internal teams. + Demonstrated ability to utilize AI and autonomous agents to enhance threat intelligence analysis and deliver measurable customer outcomes. + Presentation Delivery: a background in presenting, briefing, and delivering reports to stakeholders ranging from individual contributors to executives. + Incident Handling: experience conducting threat hunting or managing incident response for organizations, investigating targeted threats such as the Advanced Persistent Threat, Organized Crime, and Hacktivists. + Intelligence Tradecraft: knowledge of cyber threat intelligence terminology and data communication concepts and technologies. + Willingness and ability to support a rotational weekend on-call schedule to ensure continuous support for critical customer requirements + Ability to travel on short notice, up to 5% of the time. + Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. **Bonus Points:** + Familiarity with LogScale or similar query languages used in large-scale threat hunting + Understanding of contemporary scripting languages + Familiarity with application programming interfaces (API) \\#LI-AM6 **Benefits of Working at CrowdStrike:** + Market leader in compensation and equity awards + Comprehensive physical and mental wellness programs + Competitive vacation and holidays for recharge + Paid parental and adoption leaves + Professional development opportunities for all employees regardless of level or role + Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections + Vibrant office culture with world class amenities + Great Place to Work Certified across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com . Find out more about your rights as an applicant. (http://www.eeoc.gov/sites/default/files/2023-06/22-088\\_EEOC\\_KnowYourRights6.12ScreenRdr.pdf) CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation (https://www.e-verify.gov/sites/default/files/everify/posters/EVerifyParticipationPoster.pdf) Right to Work For detailed information about the U.S. benefits package, please click here (http://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/page/a78c53e64ec61001f47d48a4699e0000) . The base salary range for this position for all U.S. candidates is $85,000 - $120,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that includes health insurance, 401k and paid time off. CrowdStrike is committed to fair and equitable compensation practices. Placement within the pay range is dependent on a variety of factors including, but not limited to, relevant work experience, skills, certifications, job level, supervisory status, and location. It is expected that all employees maintain legal entitlement to work in the country they're hired into. Where permitted by applicable law, applicants selected to move forward in the hiring process are subject to background checks, including but not limited to criminal record, credit, and/or reference checks. Expected Close Date of Job Posting is:02-11-2027 CrowdStrike was founded in 2011 to fix a fundamental problem: The sophisticated attacks that were forcing the world's leading businesses into the headlines could not be solved with existing malware-based defenses. Founder George Kurtz realized that a brand new approach was needed - one that combines the most advanced endpoint protection with expert intelligence to pinpoint the adversaries perpetrating the attacks, not just the malware. There's much more to the story of how Falcon has redefined endpoint protection but there's only one thing to remember about CrowdStrike: We stop breaches.",
-   "reposted": "2026-12-17T07:56:26+00:00",
-   "description_from": "posting page",
-   "resume_pdf": "data/resumes/9f9b5776e94ee0ba.pdf",
-   "resume_docx": "data/resumes/9f9b5776e94ee0ba.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
-   "cover_letter": "Hello CrowdStrike hiring team,\n\nI'm applying for the Senior Threat Hunting Intelligence Analyst - CAO Elite (Remote - US East / Central) role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help CrowdStrike.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "threat hunting"
-   ],
-   "tailor_method": "keyword",
-   "profile_hash": "55b628600ac6",
-   "ats_score": 100,
-   "ats_matched": [
-    "CrowdStrike Falcon",
-    "REST APIs",
-    "SOC",
-    "Incident Response",
-    "Threat Hunting",
-    "Threat Intelligence",
-    "Malware Analysis"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [],
-   "ats_prev": 100,
-   "ats_ready": true,
-   "ats_added": [],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "crowdstrike",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   ]
   },
   {
    "id": "dace69560e582760",
@@ -8981,7 +8415,7 @@
    "also_on": [],
    "posted": "2026-12-14T14:34:12+00:00",
    "first_seen": "2026-12-14T14:34:12+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 38,
    "reasons": [
     "US remote – may be for US residents only",
@@ -9050,12 +8484,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "global solutions group",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "858ef0cfd1c4269e",
@@ -9130,7 +8564,7 @@
    "also_on": [],
    "posted": "2026-12-11T21:29:59+00:00",
    "first_seen": "2026-12-11T21:29:59+00:00",
-   "last_seen": "2026-12-19T14:07:45+00:00",
+   "last_seen": "2026-12-19T18:23:58+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
