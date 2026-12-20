@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:45:25+00:00",
+ "updated": "2026-12-20T03:46:09+00:00",
  "profiles": {
   "main": "Cybersecurity Analyst"
  },
@@ -133,6 +133,17 @@
     "date": "2026-12-13",
     "status": "applied",
     "job_id": "91fff3eed6d344bf",
+    "source": "app"
+   }
+  ],
+  "source code": [
+   {
+    "title": "RQ00226 - Security Analyst - Intermediate",
+    "company": "Source Code",
+    "profile": "main",
+    "date": "2026-12-20",
+    "status": "applied",
+    "job_id": "f4326d3cf7368adb",
     "source": "app"
    }
   ],
