@@ -1,33 +1,33 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 392s, eluta 125s, adzuna 54s, company_boards 18s, amazon_jobs 17s
-fetched 4471 raw postings
-118 passed filters, 55 unique
-closed check: 120 links checked, 3 closed postings removed
-tailoring  60 AI  RQ00226 - Security Analyst - Intermediate @ Source Code
-tailoring  67 AI  Detection Engineer II @ Instacart
-tailoring  66 AI  Senior Security Engineer @ VoPay International
-tailoring  66 AI  Senior Cloud Security Engineer @ Jane
-tailoring  66 AI  Senior Consultant - Microsoft Sentinel and Defender Engineer @ EY
-tailoring  65 AI  Security Engineer II @ Cover Genius
-tailoring  64 AI  Cyber Security Incident Response Analyst @ Woodbine Entertainment
-tailoring  64 AI  Cyber Security Analyst Risk Compliance @ Woodbine Entertainment Group
-tailoring  64 AI  Senior Security Incident Response Engineer @ Jobgether
-tailoring  64 AI  Cloud Cybersecurity Threat Detection Engineer @ Schaeffler
-tailoring  63 AI  Security Operations Engineer @ Tailscale
-tailoring  62 AI  Cloud Security Engineer @ Clio Job on T-Net
-tailoring  62 AI  Onsite SOC Analyst Microsoft Sentinel @ ValueMomentum, Inc.
-tailoring  62 AI  Security Operations Analyst @ Alignerr
-tailoring  62 AI  Data Security Engineer @ Canadian Imperial Bank of Commerce
-tailoring  62 AI  Threat Analyst 2 @ Sophos
+slowest sources: workday 132s, eluta 125s, adzuna 59s, jobbank 48s, remotive 17s
+fetched 4533 raw postings
+101 passed filters, 73 unique
+closed check: 109 links checked, 0 closed postings removed
+tailoring  68 kw  Senior Security Operations Analyst- ClubLink Corporate Office @ ClubLink
+tailoring  68 kw  Senior Security Operations Engineer @ Jobgether
+tailoring  66 kw  Senior Security Engineer, Customer Identity Security & Anti-Abuse @ Jane
 tailoring  62 kw  Infra Security Engineer @ Apptad Inc
 tailoring  62 kw  Incident Response Analyst @ Alignerr Corp.
 tailoring  62 kw  Product Security Engineer @ Trojan Technologies
 tailoring  62 kw  Senior Cybersecurity Incident Response Engineer @ Blackline Safety
 tailoring  62 kw  Specialized Computer Analyst (1124) Cybersecurity Analyst @ Cree Board of Health and Social Services of James Bay
 tailoring  62 kw  Application Security Analyst @ Kal Tire
-tailoring  59 kw  CYBERSECURITY ANALYST @ la Vie en Rose
-tailoring  57 kw  Incident Response Sr. Consultant (Remote, CAN) @ Crowdstrike
-tailoring  57 kw  Security Engineer / Architect @ Chartwell
-done: 135 jobs listed, 0 new, 25 tailored, 0 prep, 0 requests
-== main finished in 635s (exit 0)
-cross-profile: 1 profiles, 115 companies, 0 found in more than one profile, 16 companies applied to before
+tailoring  56 kw  Senior Security Engineer, Application Security @ Flex
+tailoring  56 kw  Lead Security Analyst - Incident Response @ OpenText
+tailoring  56 kw  SOC Analyst, Senior @ Long View Systems
+tailoring  54 kw  SOC Analyst L2 (Analyste SOC – Niveau 2) @ Audensiel Canada
+tailoring  53 kw  Senior Security Operations & Detection Engineer @ First Due
+tailoring  53 kw  Senior Cybersecurity Specialist - SOC Level 2 (12 months contract) @ Ontario Lottery and Gaming Corporation
+tailoring  52 kw  SOC Analyst @ Outsourced
+tailoring  52 kw  Senior Security Engineer, Incident Response @ Hackerone
+tailoring  52 kw  Senior Security Engineer, Identity and Access Management @ HackerOne
+tailoring  52 kw  Principal Security Engineer - API Security @ Citizens
+tailoring  51 kw  SOC Engineer @ Quzara LLC
+tailoring  51 kw  Remote- Sr IAM security engineer- Entra ID, PAM, SiteMinder, @ Empower Professionals
+tailoring  51 kw  Cyber Threat Analyst @ Zolon Tech Solutions Inc
+tailoring  51 kw  Senior PKI Security Engineer @ Pinnacle Technical Resources
+tailoring  51 kw  Senior Azure Infrastructure & Security Engineer - Remote / Telecommute @ CYNET SYSTEMS
+tailoring  51 kw  Senior Application Security Engineer @ First Due
+done: 134 jobs listed, 0 new, 25 tailored, 0 prep, 0 requests
+== main finished in 204s (exit 0)
+cross-profile: 1 profiles, 113 companies, 0 found in more than one profile, 16 companies applied to before
