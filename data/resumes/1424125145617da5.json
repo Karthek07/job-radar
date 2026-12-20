@@ -1,0 +1,67 @@
+{
+ "method": "claude",
+ "headline": "Senior SOC Analyst | Microsoft Sentinel & Defender XDR | KQL, Logic Apps Automation | Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, currently investigating complex Level 2 incidents with Microsoft Sentinel and Defender XDR at CI Financial. Writes and tunes KQL queries, analytics rules, hunting queries, workbooks and watchlists, and automates enrichment and response with Sentinel automation rules, Azure Logic Apps, Python and REST APIs. Previously managed Level 2 incidents for enterprise clients at Infosys, where automation reduced incident response time by approximately 40%. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "Defender for Endpoint",
+  "KQL",
+  "Sentinel Automation Rules",
+  "Azure Logic Apps",
+  "Incident Response",
+  "Threat Hunting",
+  "Detection Engineering",
+  "SIEM Rule Tuning",
+  "MITRE ATT&CK",
+  "Security Event Correlation",
+  "Investigation Timeline Reconstruction",
+  "REST APIs",
+  "ServiceNow",
+  "Microsoft Entra ID",
+  "Cloud Security Monitoring",
+  "Root Cause Analysis"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Performed EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, understand attack activity, determine root causes and support containment and remediation.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear EY Hiring Team,\n\nI am writing to apply for the Senior Security Operations Analyst role focused on Microsoft Sentinel and Defender. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of SOC and Blue Team experience across financial services and enterprise environments.\n\nAt CI Financial, I investigate complex Level 2 incidents using Microsoft Sentinel, Defender XDR and Defender for Endpoint. I develop and optimize KQL queries, analytics rules, hunting queries, workbooks and watchlists, and I automate enrichment, notifications and ticketing with Sentinel automation rules, Azure Logic Apps, Python and REST APIs. I also correlate endpoint, identity, email, cloud and network evidence to determine scope and recommend remediation, and I support junior analysts with investigations and escalations.\n\nAt Infosys, I managed Level 2 incidents for enterprise clients and automated alert enrichment and ticketing, reducing incident response time by approximately 40%. I hold the SC-200, CompTIA CySA+ and GIAC GCIH certifications, and I document investigations in ServiceNow for technical and non-technical stakeholders.\n\nI would welcome the chance to bring this experience to EY's managed detection and response services in Vancouver.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on Sentinel, Defender XDR, KQL and Logic Apps automation plus SC-200 and ServiceNow. Biggest gap is that the master data shows no explicit MSSP/multi-customer MDR role, Azure Lighthouse, or CI/CD for Sentinel content, and no work authorization is listed to mention.",
+ "keywords_matched": [
+  "incident response",
+  "threat hunting",
+  "detection engineering",
+  "servicenow",
+  "microsoft sentinel",
+  "sentinel automation rules",
+  "azure logic apps",
+  "microsoft defender xdr",
+  "defender for endpoint",
+  "mitre att&ck"
+ ],
+ "keywords_missing": []
+}

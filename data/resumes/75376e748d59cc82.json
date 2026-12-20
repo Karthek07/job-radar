@@ -1,0 +1,88 @@
+{
+ "method": "claude",
+ "headline": "Microsoft Sentinel & Defender XDR Analyst | KQL Detections | Logic Apps SOAR | Splunk, QRadar | SC-200",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, with hands-on Microsoft Sentinel, Defender XDR and KQL experience. Develops and optimizes KQL queries, Sentinel analytics rules, workbooks, watchlists and dashboards, and automates enrichment and ticketing with automation rules, Azure Logic Apps, Python, PowerShell and REST APIs. Reduced incident response time by approximately 40% through Splunk SOAR automation. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Microsoft Sentinel",
+  "KQL",
+  "Sentinel Automation Rules",
+  "Azure Logic Apps",
+  "Microsoft Defender XDR",
+  "Defender for Endpoint",
+  "Detection Engineering",
+  "SIEM Rule Tuning",
+  "Security Playbook Development",
+  "Splunk Enterprise Security",
+  "Splunk SOAR",
+  "IBM QRadar",
+  "Python",
+  "PowerShell",
+  "REST APIs",
+  "Microsoft Entra ID",
+  "MITRE ATT&CK",
+  "LogRhythm",
+  "Log Analysis",
+  "Threat Detection",
+  "AWS",
+  "Active Directory",
+  "Cloud Security Monitoring",
+  "Firewalls"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear EY Hiring Team,\n\nI am applying for the Microsoft Sentinel SIEM/SOAR Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years of SOC and Blue Team experience across financial services and enterprise environments, and I currently work in Microsoft Sentinel and Defender XDR daily as a Level 2 SOC Analyst at CI Financial.\n\nIn that role I develop and optimize KQL queries, Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives. I also automate incident enrichment, notifications, ticketing and response workflows with Sentinel automation rules, Azure Logic Apps, Python, PowerShell and REST APIs, and I perform log source validation and data connector reviews to find monitoring gaps.\n\nAt Infosys I worked with Splunk Enterprise Security, IBM QRadar and Sentinel, and reduced incident response time by approximately 40% by automating enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications.\n\nI would welcome the chance to bring this hands-on Sentinel and automation experience to EY's client engagements. Thank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: hands-on Sentinel KQL, analytics rules, Logic Apps automation and SC-200, plus Splunk/QRadar experience. Biggest gap: no stated experience with AMA/DCR ingestion, Bicep/Terraform, cost optimization or SIEM migrations, and no listed work authorization or consulting background.",
+ "keywords_matched": [
+  "threat detection",
+  "threat hunting",
+  "detection engineering",
+  "servicenow",
+  "splunk enterprise security",
+  "microsoft sentinel",
+  "ibm qradar",
+  "logrhythm",
+  "kql",
+  "sentinel automation rules",
+  "azure logic apps",
+  "python",
+  "powershell",
+  "rest apis",
+  "microsoft defender xdr",
+  "defender for endpoint",
+  "mitre att&ck",
+  "tcp/ip",
+  "dns",
+  "tls",
+  "firewalls",
+  "linux",
+  "active directory",
+  "aws",
+  "microsoft entra id"
+ ],
+ "keywords_missing": []
+}

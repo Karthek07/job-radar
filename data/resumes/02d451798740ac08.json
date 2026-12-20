@@ -1,0 +1,67 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response & Threat Hunting | CrowdStrike, Sentinel, Splunk | Python Automation",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, investigating incidents across cloud (Azure, AWS), identity, endpoint and email telemetry. Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Hands-on with CrowdStrike Falcon, Splunk Enterprise Security and Microsoft Sentinel for detection tuning, threat hunting with MITRE ATT&CK, and EDR-based forensic triage. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Threat Hunting",
+  "CrowdStrike Falcon",
+  "Splunk Enterprise Security",
+  "Python",
+  "REST APIs",
+  "Splunk SOAR",
+  "Security Playbook Development",
+  "Workflow Automation",
+  "EDR-Based Forensic Analysis",
+  "MITRE ATT&CK",
+  "AWS",
+  "SIEM Rule Tuning",
+  "SentinelOne",
+  "Log Analysis",
+  "Threat Detection",
+  "IAM",
+  "Microsoft Sentinel"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Investigate cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats and misconfigurations.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and operationalize threat intelligence feeds and IOCs to identify emerging threats.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
+    "Performed EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, determine root causes and support containment and remediation.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Asana Hiring Team,\n\nI am applying for the Senior Security Engineer, Threat Response role. I am a Cybersecurity Analyst based in North York, ON, with 5+ years in SOC and Blue Team operations, currently a Level 2 SOC Analyst at CI Financial and previously at Infosys.\n\nYour emphasis on engineering-led detection and response matches my work. At Infosys I automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%. At CI Financial I build Sentinel automation rules, Logic Apps workflows and SOAR playbooks, and I develop and tune KQL analytics rules to improve detection accuracy and reduce false positives.\n\nI investigate incidents across Azure and AWS, identity and endpoint telemetry, use CrowdStrike Falcon for EDR-based forensic triage and root cause analysis, and hunt proactively using MITRE ATT&CK. I also support junior analysts and write incident reports for technical and non-technical stakeholders, which fits your collaborative approach with engineering teams.\n\nI hold SC-200, CompTIA CySA+ and GIAC GCIH certifications. I would welcome the chance to discuss how I can help strengthen Asana's detection and response in Vancouver.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: SOAR/Python automation with the roughly 40% response-time reduction, plus CrowdStrike, SIEM and cloud incident investigation. Biggest gap: no documented software supply chain/CI/CD investigation, detection-as-code (Panther, Git/PR workflows), Okta or macOS EDR experience, and the role requires Vancouver relocation.",
+ "keywords_matched": [
+  "incident response",
+  "threat detection",
+  "threat hunting",
+  "log analysis",
+  "python",
+  "rest apis",
+  "sentinelone",
+  "mitre att&ck",
+  "aws",
+  "iam"
+ ],
+ "keywords_missing": []
+}

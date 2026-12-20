@@ -1,0 +1,60 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Financial Services | Firewall, Proxy & Network Traffic Analysis | SOC Level 2 | Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, including current Level 2 work at CI Financial. Hands-on with firewall, DNS, proxy and IDS/IPS log analysis, TCP/IP, VPN and TLS, using these to identify command-and-control activity and support containment and remediation. Reduced incident response time by approximately 40% by automating enrichment and ticketing with Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications, and collaborates with network, cloud and IAM teams.",
+ "skills": [
+  "TCP/IP",
+  "Firewalls",
+  "IDS/IPS",
+  "VPN",
+  "DNS",
+  "Proxy Logs",
+  "HTTP/HTTPS",
+  "TLS",
+  "Network Traffic Analysis",
+  "Linux",
+  "Windows Server",
+  "PowerShell",
+  "Python",
+  "REST APIs",
+  "Security Control Validation",
+  "Security Tool Health Checks",
+  "ServiceNow",
+  "Change Management"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Sky Systems, Inc Hiring Team,\n\nI am writing to apply for the Senior Network Security Engineer role in Montréal. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments, currently as a Level 2 SOC Analyst at CI Financial.\n\nMy work is closely tied to network security. At Infosys, I analyzed firewall, DNS, proxy and IDS/IPS logs to identify command-and-control activity, and I work daily with TCP/IP, VPN, TLS and Linux and Windows environments. I have collaborated with network, cloud and IAM teams to coordinate incident response and document remediation, and I am comfortable with Python, PowerShell and REST APIs for automation; at Infosys this reduced incident response time by approximately 40%.\n\nI should be transparent that my hands-on experience is in security monitoring, investigation and response rather than administering F5, Check Point, Fortinet or Infoblox platforms. I bring a strong security foundation, clear communication with technical and non-technical stakeholders, and the ability to work independently and as part of a team. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications and communicate fluently in English.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can contribute.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is your financial services experience and firewall/DNS/proxy/IDS-IPS log analysis with TCP/IP fundamentals. The biggest gap is the lack of hands-on administration of F5, Check Point, Fortinet and Infoblox, plus CISSP/CCSA/CCSE and the on-site Montréal requirement (you're based in North York, ON).",
+ "keywords_matched": [
+  "tcp/ip",
+  "dns",
+  "vpn"
+ ],
+ "keywords_missing": []
+}

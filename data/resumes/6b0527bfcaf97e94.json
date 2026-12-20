@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | SIEM & SOAR Automation | Incident Response | Cloud (AWS, Azure) & IAM Security",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, focused on incident response, threat detection and automating security workflows. Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Experienced operating SIEM, EDR/XDR and cloud security monitoring across Microsoft Sentinel, Splunk ES, CrowdStrike Falcon, Azure and AWS. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
  "skills": [
-  "Threat Detection",
+  "Incident Response",
+  "Splunk SOAR",
   "Python",
+  "PowerShell",
+  "REST APIs",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "Workflow Automation",
+  "Cloud Security Monitoring",
+  "Microsoft Azure",
   "AWS",
   "IAM",
-  "SOC Level 2",
-  "Forensic Triage",
-  "Splunk Enterprise Security",
+  "Microsoft Entra ID",
+  "Conditional Access",
+  "Detection Engineering",
+  "Security Tool Health Checks",
   "CrowdStrike Falcon",
-  "TCP/IP",
-  "MITRE ATT&CK",
-  "Cyber Defense Center (CDC)",
-  "EDR-Based Forensic Analysis",
-  "Microsoft Sentinel",
-  "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Monitoring",
-  "Endpoint Telemetry Analysis"
+  "Azure Logic Apps"
  ],
  "experience": [
   {
@@ -31,8 +31,8 @@
     "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
     "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
     "Investigate cloud security alerts across Microsoft Azure and AWS, including suspicious access, identity threats and misconfigurations.",
-    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
-    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access."
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps across SIEM and endpoint tooling.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
     "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
     "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
-    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
     "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
     "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
-    "Investigated phishing, BEC and email threats using Proofpoint, Abnormal Security and Defender for Office 365, including email header analysis, malicious URL investigation and message tracing."
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Cohere hiring team,\n\nI'm applying for the Senior Security Operations Engineer role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Cohere.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Cohere hiring team,\n\nI am applying for the Senior Security Operations Engineer role. I am a Cybersecurity Analyst based in North York, ON, Canada, with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, and Cohere's security-first approach to enterprise AI is what draws me to this position.\n\nAt Infosys, I automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%. At CI Financial, I continue this work with Sentinel automation rules, Azure Logic Apps and SOAR playbooks, and I investigate cloud security alerts across Azure and AWS, including identity threats and misconfigurations. I also run security tool health checks, log source validation and EDR coverage reviews to find monitoring gaps.\n\nI have operated SIEM and EDR/XDR platforms including Microsoft Sentinel, Splunk Enterprise Security and CrowdStrike Falcon, collaborated with cloud and IAM teams on incident response, and explained incidents to both technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications.\n\nI would welcome the chance to discuss how my hands-on incident response and automation experience can support Cohere's security team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: SOAR/Python automation with the roughly 40% response time reduction, plus SIEM/EDR operations and Azure/AWS alert investigation. Biggest gap: no documented experience with Terraform/IaC, Kubernetes, GCP/OCI, Golang or CI/CD, which the role emphasizes; work authorization for the US is also not stated in your data.",
  "keywords_matched": [
   "threat detection",
   "python",
