@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, SIEM & Log Analysis | Sentinel, Splunk ES | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience across financial services and enterprise environments, focused on security incident response, SIEM and log management, and threat detection. Level 2 SOC Analyst at CI Financial investigating complex incidents, correlating endpoint, identity, email, cloud and network data, and recommending remediation. Reduced incident response time by approximately 40% by automating enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "Log Analysis",
+  "Security Event Correlation",
+  "SIEM Rule Tuning",
+  "Root Cause Analysis",
+  "Forensic Triage",
+  "Vulnerability Management",
+  "Log Source Validation",
+  "Security Tool Health Checks",
+  "Microsoft Entra ID",
+  "IAM",
+  "Firewalls",
+  "IDS/IPS",
+  "Python",
+  "PowerShell",
+  "NIST CSF"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear McGill University Hiring Team,\n\nI am writing to apply for the IT Security Analyst position. I am a Cybersecurity Analyst based in North York, ON, with 5+ years of SOC and Blue Team experience in financial services and enterprise environments, and I am drawn to the role's focus on incident response, SIEM and log management, and protecting the confidentiality, integrity and availability of university data.\n\nAt CI Financial, I investigate complex security incidents as a Level 2 SOC Analyst, correlating endpoint, identity, email, cloud and network logs to determine scope and recommend remediation. I also perform security tool health checks and log source validation to identify monitoring gaps, and I document evidence, root cause and remediation in ServiceNow for technical and non-technical stakeholders. Previously at Infosys, I managed Level 2 incidents for enterprise clients and used Splunk Enterprise Security for monitoring and correlation. I reduced incident response time by approximately 40% by automating enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n\nI hold SC-200, CompTIA CySA+ and GIAC GCIH certifications and a Bachelor of Computer Applications. I would welcome the chance to bring this experience to McGill's security program and discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on incident response, SIEM/log correlation and tool health checks with Splunk and Sentinel, plus a Bachelor's degree and well over 3 years of experience. Biggest gaps are the desired CISSP/CISA, audit/compliance and vendor risk assessment work, SQL/database administration, French proficiency, and authorization to work and willingness to be based in Quebec, none of which ar",
+ "keywords_matched": [
+  "incident response",
+  "vulnerability management"
+ ],
+ "keywords_missing": []
+}

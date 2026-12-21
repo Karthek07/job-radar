@@ -1,0 +1,61 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Threat Hunting & Threat Intelligence | Incident Response | MITRE ATT&CK | SOC Level 2",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, focused on threat intelligence, proactive threat hunting and end-to-end incident response. Investigates phishing, compromised accounts, credential theft and malware using EDR-based forensic triage, MITRE ATT&CK and threat intelligence feeds, then prepares incident reports for technical and non-technical stakeholders. Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Cyber Threat Intelligence",
+  "Incident Response",
+  "Threat Intelligence Feeds",
+  "Malware Investigation",
+  "EDR-Based Forensic Analysis",
+  "Vulnerability Management",
+  "Threat Hunting",
+  "MITRE ATT&CK",
+  "Proactive and Event-Driven Threat Hunting",
+  "IOC/IOA Analysis",
+  "Root Cause Analysis",
+  "Investigation Timeline Reconstruction",
+  "Security Event Correlation",
+  "Detection Engineering",
+  "KQL",
+  "SPL",
+  "Python",
+  "Identity Threat Detection"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats.",
+    "Analyze alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Investigate phishing and email threats using Proofpoint, Abnormal Security and Microsoft Defender for Office 365.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity.",
+    "Performed EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, understand attack activity, determine root causes and support containment and remediation.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Investigated phishing, BEC and email threats using Proofpoint, Abnormal Security and Defender for Office 365, including email header analysis, malicious URL investigation and message tracing."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Google Ads Hiring Team,\n\nI am applying for the Senior Security Analyst role. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of SOC and Blue Team experience across financial services and enterprise environments, and the posting's focus on tracking account hijacking, phishing and related threats before they scale matches the work I do every day.\n\nAt CI Financial, I investigate compromised accounts, credential theft, malware and phishing as a Level 2 SOC Analyst, and I run proactive threat hunts using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK while analyzing threat intelligence feeds and IOCs. At Infosys, I performed EDR-based forensic analysis to reconstruct incident timelines and determine root cause, and I hunted for lateral movement and suspicious authentication using SPL and KQL. I also reduced incident response time by approximately 40% by automating enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n\nI regularly document findings and prepare incident reports for technical and non-technical stakeholders, and I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications. I would welcome the chance to bring this experience to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: threat hunting with MITRE ATT&CK, phishing and account compromise investigations, and forensic-style incident response. Biggest gap: no documented experience with cybercrime underground forum research, ad fraud, or briefing executives, and no stated work authorization in the data, so confirm that before applying.",
+ "keywords_matched": [
+  "incident response",
+  "vulnerability management",
+  "malware analysis",
+  "cyber threat intelligence"
+ ],
+ "keywords_missing": []
+}

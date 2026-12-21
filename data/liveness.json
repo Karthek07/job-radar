@@ -1130,8 +1130,8 @@
  "2464c9ccfafad7e8": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-12-03T18:15:44.161198+00:00",
-  "v": 3
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
  },
  "72517d9d23ec3393": {
   "state": "open",
@@ -3230,7 +3230,7 @@
  "76f11bd2aab50eed": {
   "state": "unknown",
   "reason": "HTTP 403",
-  "at": "2026-12-20T12:16:16.010648+00:00",
+  "at": "2026-12-21T18:55:35.069411+00:00",
   "v": 5
  },
  "e0f555c73e3f8c87": {
@@ -3728,7 +3728,7 @@
  "9d7a0f5926c08bfa": {
   "state": "open",
   "reason": "",
-  "at": "2026-12-15T15:36:55.670052+00:00",
+  "at": "2026-12-21T18:55:35.069411+00:00",
   "v": 5
  },
  "4c800be5f360f4bb": {
@@ -3752,7 +3752,7 @@
  "afdf4157b4bdf957": {
   "state": "open",
   "reason": "",
-  "at": "2026-12-15T15:36:55.670052+00:00",
+  "at": "2026-12-21T18:55:35.069411+00:00",
   "v": 5
  },
  "598e4478ed7716c4": {
@@ -4515,6 +4515,240 @@
   "state": "unknown",
   "reason": "HTTP 403",
   "at": "2026-12-21T18:19:22.138065+00:00",
+  "v": 5
+ },
+ "5917226ead6c5a16": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "a2b35efd7dfefadf": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "3c079973a0d95cfb": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "aabeb53737717679": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "08fd170d58d1c57d": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "ca33f6a3786c71e3": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "4e20b51250b3258c": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "478f38d1a0e3572f": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "9f666d113f2f2dd4": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "3814a928c5a5eebb": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "dbd059571c5262b6": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "d73d5f90d07d68de": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "e321d58ee0fe6bd7": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "51c33e8e6fb6a6b9": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "17eab2bcc7e118e1": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "3769d5359b0d52d9": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "b12c3b53e6ce2677": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "18b11895962800cc": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "a0bd7ac27f6b82af": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "aea3a8a9d594f2d0": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "c1544ef5ef103a92": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "a1cfddadf25dde0a": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "c91fd4241b5992f3": {
+  "state": "unknown",
+  "reason": "no apply link on the job board's page",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "4b65838d1e4a8b16": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "5bb3a347dae1814b": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "a81d05138fe84b10": {
+  "state": "unknown",
+  "reason": "the job board didn't pass us on to the employer",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "40e744a3803dce76": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "490dc6ab4d78ae46": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "b0f85770f1b877cb": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "20f5603acb2b4b0d": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "c7e02a8031773420": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "6085448823cd0137": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "5a644ae590158962": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "002b6315170066f0": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "9e1e1ac5ecb8614b": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "e0e287827e3ff9ea": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "cd56ec39d516616b": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "5c6e758a5002eed2": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
+  "v": 5
+ },
+ "17447e06dfa3f831": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-21T18:55:35.069411+00:00",
   "v": 5
  }
 }

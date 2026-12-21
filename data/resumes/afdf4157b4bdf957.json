@@ -1,0 +1,61 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Threat Intelligence, Threat Hunting & MITRE ATT&CK | SOC Level 2 | Financial Services",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, working with threat intelligence feeds, IOCs and MITRE ATT&CK to hunt threats and investigate incidents. Analyzes threat intelligence and IOCs alongside endpoint, identity, email, cloud and network telemetry to identify emerging threats and command-and-control activity. Reduced incident response time by approximately 40% by automating threat intelligence lookups, alert enrichment and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications, and communicates findings to technical and non-technical stakeholders.",
+ "skills": [
+  "Cyber Threat Intelligence",
+  "Threat Intelligence Feeds",
+  "MITRE ATT&CK",
+  "Proactive and Event-Driven Threat Hunting",
+  "Threat Hunting",
+  "Malware Investigation",
+  "Malware Analysis",
+  "Vulnerability Management",
+  "IOC/IOA Analysis",
+  "Security Event Correlation",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "KQL",
+  "SPL",
+  "CrowdStrike Falcon",
+  "Splunk SOAR",
+  "Python",
+  "Detection Engineering"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats.",
+    "Automate incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity.",
+    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Hello Questrade hiring team,\n\nI'm applying for the Cyber Threat Intelligence Specialist role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Questrade.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match: hands-on threat hunting, MITRE ATT&CK, threat intelligence feed and IOC analysis, malware investigation and SOAR automation in financial services. Biggest gap: no listed experience with a TIP, dark web/OSINT monitoring, ISAC participation, finished intelligence products (actor profiles, quarterly landscape reports) or reverse engineering, so be ready to address those honestly in t",
+ "keywords_matched": [
+  "threat hunting",
+  "malware analysis",
+  "cyber threat intelligence",
+  "mitre att&ck"
+ ],
+ "keywords_missing": []
+}
