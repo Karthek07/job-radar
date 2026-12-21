@@ -326,7 +326,7 @@ def main(argv=None):
             if j.get("posted") and _when(j["posted"]) - _when(orig) > timedelta(days=3):
                 j["reposted"] = j["posted"]
             j["posted"] = orig
-        seen[k] = earliest(seen.get(k), j.get("posted"), started)
+        seen.setdefault(k, started)  # the date this job was first FOUND (stale removal counts from it), not its posting date
     seen_cut = now - timedelta(days=SEEN_DAYS)
     seen = {k: v for k, v in seen.items() if _when(v) and _when(v) > seen_cut}
 
@@ -355,7 +355,7 @@ def main(argv=None):
             "id": jid, "title": j["title"], "company": j["company"], "location": j["location"], "country": j.get("country", ""),
             "remote": j.get("remote", False), "url": j["url"], "apply_url": j.get("apply_url") or j["url"], "source": j["source"],
             "also_on": j.get("also_on", []), "posted": earliest(j.get("posted"), old.get("posted")),
-            "first_seen": earliest(old.get("first_seen"), seen.get(k)) or started, "last_seen": started,
+            "first_seen": seen.get(k) or old.get("first_seen") or started, "last_seen": started,
             "score": j["score"], "reasons": j["reasons"], "matched": j["matched"], "salary": j.get("salary", ""),
             # keep the full text fetched from the posting page; a later search only brings the job board's teaser again
             "description": max(j["description"][:liveness.MAX_DESC], old.get("description", ""), key=len),
@@ -372,6 +372,8 @@ def main(argv=None):
         if k in added_keys:
             retailor_ids.add(jid)
 
+    for r in merged.values():  # the memory holds the date each job was first found
+        r["first_seen"] = seen.get(dedupe_key(r)) or r.get("first_seen") or started
     # jobs that stay listed for weeks are often evergreen or "ghost" postings
     stale_days = cfg.get("filters", {}).get("stale_days", 30)
     if stale_days:
