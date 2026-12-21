@@ -1,26 +1,26 @@
 {
- "method": "keyword",
- "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
- "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
+ "method": "claude",
+ "headline": "Senior SOC L2 & Incident Response Analyst | Threat Hunting, Detection Engineering, Root Cause Analysis",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, leading Level 2 incident investigations, threat hunting, containment and root-cause analysis. Improves detection engineering in Microsoft Sentinel (KQL) and Splunk ES (SPL), reducing false positives, and reduced incident response time by approximately 40% through automation with Splunk SOAR, Python, PowerShell and REST APIs. Mentors junior analysts and communicates findings to technical and non-technical stakeholders. Holds SC-200, CompTIA CySA+ and GIAC GCIH.",
  "skills": [
   "Incident Response",
   "Threat Hunting",
   "Detection Engineering",
+  "Root Cause Analysis",
+  "Advanced Security Investigations",
+  "Incident Scope Assessment",
   "Vulnerability Management",
-  "Security Playbook Development",
-  "SOC Level 2",
-  "Forensic Triage",
-  "Splunk Enterprise Security",
-  "CrowdStrike Falcon",
-  "TCP/IP",
-  "MITRE ATT&CK",
-  "Cyber Defense Center (CDC)",
-  "EDR-Based Forensic Analysis",
   "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "KQL",
+  "SPL",
+  "MITRE ATT&CK",
+  "CrowdStrike Falcon",
   "Microsoft Defender XDR",
-  "DNS",
-  "NIST CSF",
-  "Security Monitoring"
+  "Security Playbook Development",
+  "SIEM Rule Tuning",
+  "Remediation Coordination",
+  "NIST Incident Response"
  ],
  "experience": [
   {
@@ -29,10 +29,10 @@
     "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
     "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
     "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
-    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope, support root-cause analysis and recommend remediation.",
     "Support containment through endpoint isolation, account disabling, password resets, session revocation and access restrictions.",
-    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders.",
-    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats."
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
    ]
   },
   {
@@ -41,15 +41,16 @@
     "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
     "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
     "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
-    "Performed EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, understand attack activity, determine root causes and support containment and remediation.",
-    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
-    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
-    "Monitored and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR."
+    "Led EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, determine root causes and support containment and remediation.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards to improve detection.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow."
    ]
   }
  ],
  "projects": [],
- "cover_letter": "Hello Blackline Safety hiring team,\n\nI'm applying for the Senior Cybersecurity Incident Response Engineer role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Blackline Safety.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "cover_letter": "Dear Blackline Safety hiring team,\n\nI am writing to apply for the Senior Cybersecurity Incident Response Engineer role in Calgary. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of SOC and Blue Team experience across financial services and enterprise environments, and your focus on investigations, threat hunting and detection engineering matches my work closely.\n\nAt CI Financial I investigate complex Level 2 incidents, correlate endpoint, identity, email, cloud and network logs to determine scope, and support containment and remediation. I also develop KQL queries and Microsoft Sentinel analytics rules that improve detection accuracy and reduce false positives. At Infosys I managed Level 2 incidents for enterprise clients, performed root cause analysis, and cut incident response time by approximately 40% by automating enrichment and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n\nI enjoy supporting junior analysts through investigations and escalations, and I explain findings clearly to technical and non-technical stakeholders. I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications, plus a Bachelor of Computer Applications.\n\nI would welcome the chance to discuss how I can help reduce technical exposure at Blackline Safety.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is hands-on incident response, threat hunting, root-cause analysis and detection tuning with SIEM/EDR tools. Biggest gaps are the 7-year experience minimum (you have 5+), plus no listed pen-test analysis, tabletop exercises or exposure-based vulnerability prioritization experience; the role is also in Calgary and work authorization isn't in your data.",
  "keywords_matched": [
   "incident response",
   "threat hunting",
