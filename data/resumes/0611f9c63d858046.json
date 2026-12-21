@@ -1,0 +1,61 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response & Security Operations | ISO 27001, PCI DSS, NIST CSF | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments, with working knowledge of ISO 27001, PCI DSS, NIST CSF and SOC 2. Experienced in documenting incident investigations and remediation in ServiceNow, preparing incident reports for technical and non-technical stakeholders, and collaborating across SOC, network, cloud and IAM teams. Reduced incident response time by approximately 40% through automation with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Incident Response",
+  "ISO 27001",
+  "PCI DSS",
+  "NIST CSF",
+  "NIST Incident Response",
+  "SOC 2",
+  "Incident Documentation",
+  "ServiceNow",
+  "SOC Reporting",
+  "Security Dashboards",
+  "Security Policy Reviews",
+  "Vulnerability Management",
+  "Security Control Validation",
+  "Change Management",
+  "Remediation Coordination",
+  "Security Tool Health Checks",
+  "Log Source Validation",
+  "Cyber Threat Intelligence"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring and control gaps.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Performed EDR-based forensic analysis by correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, determine root causes and support containment and remediation.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Alcohol and Gaming Commission of Ontario Hiring Team,\n\nI am writing to apply for the Cybersecurity Analyst, Compliance position. I am a Cybersecurity Analyst based in North York, Ontario, with more than five years of experience in SOC and Blue Team operations across financial services and enterprise environments, and I am drawn to the AGCO's role in regulating Ontario in the public interest.\n\nAt CI Financial, I investigate complex security incidents as a Level 2 SOC Analyst, document evidence, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders. I also perform security tool health checks, log source validation and coverage reviews to identify monitoring gaps. At Infosys, I collaborated with SOC, network, cloud and IAM teams to coordinate incident response, and I automated alert enrichment and ticketing, reducing incident response time by approximately 40%.\n\nI am familiar with ISO 27001, PCI DSS, NIST CSF and SOC 2, and I hold SC-200, CompTIA CySA+ and GIAC GCIH certifications. I would welcome the chance to bring my incident response experience to your team and to grow further in security compliance and risk.\n\nThank you for your consideration.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is the 5+ years of security experience, incident response documentation and process work, GIAC GCIH certification, and familiarity with ISO 27001, PCI DSS and NIST CSF. Biggest gap is direct policy drafting, audit management, risk management and project leadership experience, which this compliance-focused role emphasizes and his background lacks; he also has no CISSP, CISA or CRISC",
+ "keywords_matched": [
+  "incident response",
+  "security dashboards",
+  "nist csf",
+  "iso 27001"
+ ],
+ "keywords_missing": []
+}
