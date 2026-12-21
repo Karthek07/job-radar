@@ -1,21 +1,23 @@
 {
   "_readme": "What the engine searches for. Filled in from your resume the first time; change it any time in Search preferences.",
   "queries": [
-    "Senior SOC Analyst",
+    "Cybersecurity Analyst",
+    "Security Analyst",
+    "SOC Analyst",
+    "SOC Analyst Tier 2",
+    "Information Security Analyst",
     "SOC Analyst L2",
+    "Senior SOC Analyst",
+    "Senior Security Analyst",
+    "Security Operations Analyst",
+    "Cyber Security Analyst II",
     "Incident Response Analyst",
     "Senior Incident Response Analyst",
-    "Security Incident Responder",
-    "Security Operations Analyst",
     "Threat Detection Analyst",
-    "Threat Analyst",
     "MDR Analyst",
-    "Microsoft Sentinel Engineer",
-    "Security Operations Engineer",
     "Detection Engineer",
-    "Threat Detection Engineer",
-    "SIEM Engineer",
-    "Cybersecurity Analyst"
+    "Security Operations Engineer",
+    "Threat Detection Engineer"
   ],
   "title_terms": {
     "required": [
@@ -39,13 +41,46 @@
       "cyber analyst",
       "sentinel",
       "splunk",
-      "security engineer"
+      "security engineer",
+      "threat analyst",
+      "cyber threat",
+      "threat intelligence",
+      "forensics"
     ],
-    "weighted": {},
+    "weighted": {
+      "cybersecurity analyst": 30,
+      "soc analyst": 30,
+      "security operations center analyst": 30,
+      "security analyst": 28,
+      "information security analyst": 28,
+      "it security analyst": 28,
+      "cyber analyst": 24,
+      "security operations analyst": 26,
+      "cyber defense analyst": 26,
+      "incident response": 20,
+      "threat detection": 18,
+      "threat hunting": 18,
+      "mdr": 18,
+      "detection & response": 18,
+      "detection and response": 18,
+      "security operations": 16,
+      "detection engineer": 16,
+      "soc": 8,
+      "siem": 12,
+      "security monitoring": 8,
+      "blue team": 8,
+      "sentinel": 10,
+      "splunk": 10,
+      "security engineer": 4,
+      "threat analyst": 18,
+      "cyber threat": 18,
+      "forensics": 12,
+      "threat intelligence": 16
+    },
     "seniority": {
       "senior": 4,
       "sr": 4,
-      "ii": 3,
+      "ii": 6,
       "specialist": 0,
       "lead": -10,
       "manager": -15,
@@ -63,7 +98,18 @@
       "assistant": -12,
       "intern": -40,
       "junior": -20,
-      "jr": -20
+      "jr": -20,
+      "tier 2": 8,
+      "tier ii": 8,
+      "level 2": 8,
+      "level ii": 8,
+      "l2": 8,
+      "tier 3": 4,
+      "level 3": 4,
+      "l3": 4,
+      "tier 1": -8,
+      "level 1": -8,
+      "l1": -8
     }
   },
   "exclude_title": [
@@ -85,7 +131,11 @@
     "customer success",
     "partner manager",
     "sales engineer",
-    "solutions consultant"
+    "solutions consultant",
+    "physical security",
+    "loss prevention",
+    "security guard",
+    "securities"
   ],
   "exclude_company": [],
   "description_keywords": {},
@@ -240,5 +290,12 @@
     "hide_lmia": true,
     "stale_days": 10
   },
-  "auto_tailor": true
+  "auto_tailor": true,
+  "focus_titles": [
+    "Cybersecurity Analyst",
+    "Security Analyst",
+    "SOC Analyst",
+    "SOC Analyst Tier 2",
+    "Information Security Analyst"
+  ]
 }

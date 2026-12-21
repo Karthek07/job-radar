@@ -176,7 +176,10 @@ def score(job, cfg):
             age_pts = 3
 
     # ---- title fit
-    t_pts = sum(w for term, w in tt.get("weighted", {}).items() if _has(title, term))
+    t_hits = [w for term, w in tt.get("weighted", {}).items() if _has(title, term)]
+    t_pts = sum(t_hits)
+    if t_hits and max(t_hits) >= 20:
+        reasons.append("Main target role")
     if not tt.get("weighted"):
         # no hand-made weights (new profiles): reward titles close to the person's search phrases
         words = cfg.get("_auto_required", [])

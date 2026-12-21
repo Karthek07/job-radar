@@ -113,8 +113,15 @@ def key_queries(cfg, n):
         qs.sort(key=lambda q: not any(t in q.lower() for t in req))
     if len(qs) <= n:
         return qs
-    start = (int(time.time() // 14400) * n) % len(qs)  # a new window every 4 hours (one search run)
-    return (qs + qs)[start:start + n]
+    # focus titles (the person's main roles) are searched on every run; the other phrases take turns in the slots left
+    want = {f.strip().lower() for f in cfg.get("focus_titles", []) or []}
+    focus = [q for q in qs if q.lower() in want][: max(1, n - 1)]
+    rest = [q for q in qs if q not in focus]
+    k = n - len(focus)
+    if not rest or k <= 0:
+        return focus[:n]
+    start = (int(time.time() // 14400) * k) % len(rest)  # a new window every 4 hours (one search run)
+    return focus + (rest + rest)[start:start + min(k, len(rest))]
 
 
 def query_words(cfg, n=8):
