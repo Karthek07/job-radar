@@ -1,8 +1,11 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 495s, eluta 125s, jobbank 104s, adzuna 53s, amazon_jobs 18s
-fetched 4416 raw postings
-127 passed filters, 64 unique
-closed check: 1 links checked, 0 closed postings removed
-done: 109 jobs listed, 0 new, 0 tailored, 0 prep, 0 requests
-== main finished in 505s (exit 0)
-cross-profile: 1 profiles, 94 companies, 0 found in more than one profile, 16 companies applied to before
+slowest sources: workday 845s, eluta 125s, jobbank 66s, adzuna 64s, amazon_jobs 16s
+fetched 4417 raw postings
+141 passed filters, 74 unique
+closed check: 8 links checked, 1 closed postings removed
+tailoring  60 AI  Digital Forensics & Incident Response (DFIR) Intake &Triage Engineer @ Sophos
+tailoring  54 kw  Junior Cybersecurity Specialist, Incident Response (Contract) @ Questrade
+tailoring  51 kw  Security Analyst, Third-Party Ecosystem Risk Management @ Plaid
+done: 116 jobs listed, 0 new, 3 tailored, 0 prep, 0 requests
+== main finished in 876s (exit 0)
+cross-profile: 1 profiles, 100 companies, 0 found in more than one profile, 16 companies applied to before
