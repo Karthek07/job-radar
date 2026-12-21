@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T18:36:09+00:00",
- "count": 124,
- "new_this_run": 39,
+ "updated": "2026-12-21T19:09:55+00:00",
+ "count": 118,
+ "new_this_run": 0,
  "profile_hash": "55b628600ac6",
  "jobs": [
   {
@@ -100,6 +100,11 @@
     "CloudTrail",
     "Security+"
    ],
+   "work_mode": "remote",
+   "company_key": "alphasense",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 53,
    "ats_ready": true,
    "ats_added": [
@@ -118,12 +123,7 @@
     "Security Monitoring",
     "Threat Detection",
     "TLS"
-   ],
-   "work_mode": "remote",
-   "company_key": "alphasense",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   ]
   },
   {
    "id": "75376e748d59cc82",
@@ -741,6 +741,12 @@
     "CISSP",
     "OSCP"
    ],
+   "work_mode": "hybrid",
+   "company_key": "first national",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
+   "prep": "data/prep/5917226ead6c5a16.md",
    "ats_prev": 17,
    "ats_ready": true,
    "ats_added": [
@@ -748,12 +754,7 @@
     "Firewalls",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "first national",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "a2b35efd7dfefadf",
@@ -833,6 +834,11 @@
     "CISM",
     "CCSP"
    ],
+   "work_mode": "hybrid",
+   "company_key": "independent order of foresters",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 35,
    "ats_ready": true,
    "ats_added": [
@@ -848,12 +854,7 @@
     "DNS",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "independent order of foresters",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "b7ee5b288c737d88",
@@ -1029,6 +1030,11 @@
     "CISM",
     "CCSP"
    ],
+   "work_mode": "onsite",
+   "company_key": "greenshield",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 25,
    "ats_ready": true,
    "ats_added": [
@@ -1041,12 +1047,7 @@
     "Cloud Security",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "greenshield",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "736d7838146dc3e9",
@@ -1182,6 +1183,11 @@
     "CISSP",
     "GCFA"
    ],
+   "work_mode": "hybrid",
+   "company_key": "financeit",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 65,
    "ats_ready": true,
    "ats_added": [
@@ -1190,12 +1196,7 @@
     "AWS",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "financeit",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "62e46d085a3602ac",
@@ -1521,6 +1522,11 @@
     "Risk Assessment",
     "CISSP"
    ],
+   "work_mode": "onsite",
+   "company_key": "alcohol and gaming commission of ontario",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 12,
    "ats_ready": true,
    "ats_added": [
@@ -1529,12 +1535,7 @@
     "PCI DSS",
     "Security Dashboards"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "alcohol and gaming commission of ontario",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "aabeb53737717679",
@@ -1592,15 +1593,15 @@
     "Penetration Testing",
     "Threat Modeling"
    ],
-   "ats_prev": 75,
-   "ats_ready": true,
-   "ats_added": [],
-   "ats_dropped": [],
    "work_mode": "onsite",
    "company_key": "google",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_prev": 75,
+   "ats_ready": true,
+   "ats_added": [],
+   "ats_dropped": []
   },
   {
    "id": "15f482c5dcf7ad93",
@@ -1673,80 +1674,18 @@
     "CISSP",
     "CEH"
    ],
+   "work_mode": "remote",
+   "company_key": "kal tire",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 43,
    "ats_ready": true,
    "ats_added": [
     "Azure",
     "Firewalls"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "kal tire",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "6cd7bc726045238c",
-   "title": "Security Analyst - Remote in Canada",
-   "company": "GoodLife Fitness Centres Inc.",
-   "location": "Remote – Canada",
-   "country": "CA",
-   "remote": true,
-   "url": "https://himalayas.app/companies/goodlife-fitness-centres-inc/jobs/security-analyst-remote-in-canada?utm_source=api",
-   "apply_url": "https://himalayas.app/companies/goodlife-fitness-centres-inc/jobs/security-analyst-remote-in-canada?utm_source=api",
-   "source": "himalayas",
-   "also_on": [
-    "adzuna"
-   ],
-   "posted": "2026-12-19T05:45:19+00:00",
-   "first_seen": "2026-12-19T14:11:47+00:00",
-   "last_seen": "2026-12-21T18:36:09+00:00",
-   "score": 70,
-   "reasons": [
-    "Remote in Canada",
-    "Posted in the last 3 days",
-    "Main target role",
-    "Matches: firewalls, vpn, microsoft azure, aws",
-    "Asks for 3+ yrs – you have 5"
-   ],
-   "matched": [
-    "firewalls",
-    "vpn",
-    "microsoft azure",
-    "aws"
-   ],
-   "salary": "$67,000 – $87,000",
-   "description": "SECURITY ANALYST\n Who is a Security Analyst?\n The Security Analyst is responsible for analyzing, maintaining, and managing GoodLife security systems to ensure secure production and development environments. Escalate or respond to incidents as required, involved in audit and compliance processes, and provide reporting for compliance and investigation.\n What will you be doing?\n\n• Maintain accurate security systems hardware and software inventories\n\n• Maintain and update security systems\n\n• Review and action on security system reports\n\n• Investigate and respond to security system alerts\n\n• Run manual scan jobs as required. (Asset, Virus, Vulnerability, etc.)\n\n• Perform and maintain backups of security system configurations\n\n• Create and respond to Helpdesk security tickets as assigned\n\n• Assist with security project work as required\n\n• Work and collaborate with various vendors and GoodLife partners\n\n• Collaborate with T&I operations to implement and deploy new security systems\n\n• Involved in the process of selecting security systems\n\n• Keep up to date with the latest security trends and news\n\n• Knowledge in cloud systems such as Microsoft Azure, AWS,..Etc.\n\n• Daily, Weekly, Monthly review of various reports and scan jobs\n\n• Create and maintain security operational documentation\n\n Do you have what it takes?\n\n• College diploma in the field of computer science and/or 2-3 years equivalent work experience\n\n• IT and security Certifications are an asset such as \n\n• Cisco Certified Network Associate (CCNA)\n\n• Certified Meraki Network Operator (CMNO)\n\n• Azure Administrator Associate\n\n• Certified Cloud Security Professional (CCSP)\n\n• Azure Security Engineer Associate\n\n• Security +\n\n• 3-5 years of IT related experience\n\n• Solid multi-platform knowledge. A solid understanding of information technology and information security and strong troubleshooting knowledge.\n\n• Experience with IT infrastructure and applications, including network devices, firewalls, VPN, desktop and server configuration, database security… etc. with a goal of eliminating or mitigating security risk.\n\n• Knowledge of compliance such as PCI compliance, and corporate security policies and procedures.\n\n• Experience in implementation and maintenance of various security technologies\n\n• Trustworthy and discretion are a must\n\n• Desire and aptitude to investigate and secure digital systems\n\n• Ability to read and understand technical manuals and procedural documentation\n\n• Ability to create and maintain documentation\n\n• Ability to learn and utilize new tools effectively\n\n• Strong written and oral communication skills\n\n• Understanding of the organization’s goals and objectives\n\n• Self-motivated and directed with a keen attention to detail\n\n• Excellent analytical and problem-solving abilities\n\n• Ability to effectively prioritize and execute tasks in a high-pressure environment\n\n• Strong organizational and time management skills\n\n• Working technical knowledge of current network protocols, operating systems, and standards\n\n• Coding \\ Scripting knowledge would be an asset\n\n• Knowledge of security industry best practices is an asset\n\n• Knowledge in Cloud computing\n\n What's in it for you\n\n• Ongoing training and development to ensure a long and successful career path\n\n• Career advancement opportunities\n\n• Competitive Total Rewards Package\n\n• FREE Fitness membership\n\n• Fun and energetic atmosphere to come to every day!\n\n Compensation:\n It is expected that the selected candidate will start at a base salary of $67,000. This position is eligible for bonuses in addition to the base salary. The annual range of expected compensation for the position is $67,000 - $87,000 determined by performance, time in the position and variable compensation earned.\n This job posting is for an existing vacancy.\n Diversity and Inclusion\n At GoodLife Fitness, we are committed to fostering an inclusive, accessible environment, where all employees and members feel valued, respected and supported. We are dedicated to building a workforce that reflects the diversity of our customers and communities in which we live and serve. We are committed to meeting the accessibility needs of persons with disabilities in a manner that respects their dignity and that is equitable. If you require an accommodation for the recruitment/interview process (including alternate formats of materials, accessible meeting rooms or other accommodation), please let us know and we will work with you to meet your needs.\n Recruitment Fraud Alert\n Many companies are experiencing an increase in recruitment fraud in the form of fake job postings on social media and career sites.\n Protect yourself:\n GoodLife Fitness, Fit4Less, canfitpro, and GoodLife Kids Foundation positions are posted to jobs.goodlifefitness.com and must be applied to via the secure portal on that site; Job offers or requests for banking information or your SIN will never be sent via email, phone, or text message; Please verify that the person you are communicating with has an @goodlifefitness.com, @fit4less.ca, @canfitpro.com, or @goodlifekids.com email address.\n If you currently work for us, Associates should only apply to positions on the Jobs Hub in Workday and all job offers, requests for banking information or your SIN should be completed when logged into Workday. We will never ask you to send this information via email, phone or text.\n Please verify that the person you are communicating with has an @goodlifefitness.com, @fit4less.ca, @canfitpro.com, or @goodlifekids.com email address.\n Originally posted on Himalayas",
-   "ats_score": 86,
-   "ats_matched": [
-    "PCI DSS",
-    "Azure",
-    "AWS",
-    "Cloud Security",
-    "Firewalls",
-    "VPN"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "CCSP"
-   ],
-   "ats_prev": 0,
-   "ats_ready": false,
-   "ats_added": [
-    "PCI DSS",
-    "Azure",
-    "AWS",
-    "Cloud Security",
-    "Firewalls",
-    "VPN"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "goodlife fitness centres",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "73514df618cabccc",
@@ -1960,6 +1899,11 @@
     "Security+",
     "GCIA"
    ],
+   "work_mode": "remote",
+   "company_key": "unqork",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 63,
    "ats_ready": true,
    "ats_added": [
@@ -1970,12 +1914,7 @@
     "SOC 2",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "unqork",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "ca33f6a3786c71e3",
@@ -2045,6 +1984,11 @@
     "CEH",
     "CCSP"
    ],
+   "work_mode": "hybrid",
+   "company_key": "bgis",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 26,
    "ats_ready": true,
    "ats_added": [
@@ -2057,12 +2001,7 @@
     "Cloud Security",
     "Proofpoint"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "bgis",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "74340ee284705f58",
@@ -2209,6 +2148,11 @@
     "CISSP",
     "CISM"
    ],
+   "work_mode": "hybrid",
+   "company_key": "source code",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 21,
    "ats_ready": true,
    "ats_added": [
@@ -2220,12 +2164,7 @@
     "Network Traffic Analysis",
     "Windows"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "source code",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "30027e45b780567c",
@@ -2491,6 +2430,11 @@
     "Security+",
     "GCIA"
    ],
+   "work_mode": "hybrid",
+   "company_key": "clublink",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 65,
    "ats_ready": true,
    "ats_added": [
@@ -2504,12 +2448,7 @@
     "VPN",
     "Windows"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "clublink",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "08fd170d58d1c57d",
@@ -2581,6 +2520,11 @@
     "CISSP",
     "CCSP"
    ],
+   "work_mode": "hybrid",
+   "company_key": "toyota",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 43,
    "ats_ready": true,
    "ats_added": [
@@ -2592,12 +2536,7 @@
     "Firewalls",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "toyota",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "afdf4157b4bdf957",
@@ -2653,15 +2592,15 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_prev": 100,
-   "ats_ready": true,
-   "ats_added": [],
-   "ats_dropped": [],
    "work_mode": "hybrid",
    "company_key": "questrade",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_prev": 100,
+   "ats_ready": true,
+   "ats_added": [],
+   "ats_dropped": []
   },
   {
    "id": "662a4b0ec344c34e",
@@ -2892,6 +2831,11 @@
     "GCFA",
     "OSCP"
    ],
+   "work_mode": "remote",
+   "company_key": "hashgraph",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 61,
    "ats_ready": true,
    "ats_added": [
@@ -2899,12 +2843,7 @@
     "Playbooks",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "hashgraph",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "c5262e19ba0ccd2c",
@@ -2969,6 +2908,11 @@
     "OSCP",
     "AZ-500"
    ],
+   "work_mode": "onsite",
+   "company_key": "long view",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 44,
    "ats_ready": true,
    "ats_added": [
@@ -2979,12 +2923,7 @@
     "IDS/IPS",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "long view",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "5a7d874c218fae74",
@@ -3459,15 +3398,15 @@
     "Risk Assessment",
     "CISSP"
    ],
-   "ats_prev": 60,
-   "ats_ready": true,
-   "ats_added": [],
-   "ats_dropped": [],
    "work_mode": "onsite",
    "company_key": "mcgill university",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_prev": 60,
+   "ats_ready": true,
+   "ats_added": [],
+   "ats_dropped": []
   },
   {
    "id": "28892c5a747c8982",
@@ -3783,17 +3722,17 @@
     "GCFA",
     "CEH"
    ],
+   "work_mode": "hybrid",
+   "company_key": "sophos",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 79,
    "ats_ready": true,
    "ats_added": [
     "Email Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "sophos",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "9147122e104c235b",
@@ -4163,6 +4102,11 @@
     "Palo Alto",
     "Security+"
    ],
+   "work_mode": "onsite",
+   "company_key": "outsourced",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 59,
    "ats_ready": true,
    "ats_added": [
@@ -4176,12 +4120,7 @@
     "Windows",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "outsourced",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "478f38d1a0e3572f",
@@ -4236,6 +4175,11 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "work_mode": "hybrid",
+   "company_key": "ia financial",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 50,
    "ats_ready": true,
    "ats_added": [
@@ -4243,12 +4187,7 @@
     "NIST",
     "ISO 27001"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "ia financial",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "40e744a3803dce76",
@@ -4354,6 +4293,11 @@
     "Security+",
     "GCIA"
    ],
+   "work_mode": "remote",
+   "company_key": "channel management",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 57,
    "ats_ready": true,
    "ats_added": [
@@ -4369,12 +4313,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "channel management",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "9f666d113f2f2dd4",
@@ -4451,6 +4390,11 @@
     "Security+",
     "CCSP"
    ],
+   "work_mode": "hybrid",
+   "company_key": "pursue diverse",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 44,
    "ats_ready": true,
    "ats_added": [
@@ -4462,12 +4406,7 @@
     "Cloud Security",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "pursue diverse",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "19d226be6917f5b8",
@@ -4522,6 +4461,11 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "work_mode": "hybrid",
+   "company_key": "la vie en rose",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 64,
    "ats_ready": true,
    "ats_added": [
@@ -4530,12 +4474,7 @@
     "Firewalls",
     "IDS/IPS"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "la vie en rose",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "fb56e9206dba2045",
@@ -4595,6 +4534,11 @@
     "Risk Assessment",
     "CISSP"
    ],
+   "work_mode": "remote",
+   "company_key": "plaid",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 22,
    "ats_ready": true,
    "ats_added": [
@@ -4604,12 +4548,7 @@
     "ISO 27001",
     "SOC 2"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "plaid",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "bc141d24129a33ee",
@@ -4685,6 +4624,11 @@
     "Penetration Testing",
     "Fortinet"
    ],
+   "work_mode": "onsite",
+   "company_key": "cree board of health and social of james bay",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 48,
    "ats_ready": true,
    "ats_added": [
@@ -4697,12 +4641,7 @@
     "Windows",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "cree board of health and social of james bay",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "345dcbd2ec76b04d",
@@ -4831,15 +4770,15 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_prev": 100,
-   "ats_ready": true,
-   "ats_added": [],
-   "ats_dropped": [],
    "work_mode": "onsite",
    "company_key": "ontinue ag",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_prev": 100,
+   "ats_ready": true,
+   "ats_added": [],
+   "ats_dropped": []
   },
   {
    "id": "417a2865012abcbf",
@@ -5028,6 +4967,11 @@
     "Git",
     "CI/CD"
    ],
+   "work_mode": "remote",
+   "company_key": "cohere",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 36,
    "ats_ready": true,
    "ats_added": [
@@ -5036,12 +4980,7 @@
     "AWS",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "cohere",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "54e0104c70f563b7",
@@ -5533,17 +5472,17 @@
     "Regex",
     "YARA"
    ],
+   "work_mode": "hybrid",
+   "company_key": "sophos",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 56,
    "ats_ready": true,
    "ats_added": [
     "Automation"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "sophos",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "6967875745ac7a5c",
@@ -5724,12 +5663,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "first american",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "e321d58ee0fe6bd7",
@@ -5799,6 +5738,11 @@
     "GCFA",
     "OSCP"
    ],
+   "work_mode": "remote",
+   "company_key": "antigen security",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 61,
    "ats_ready": false,
    "ats_added": [
@@ -5814,12 +5758,7 @@
     "Windows",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "antigen security",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "cc243b48df109b7e",
@@ -6014,6 +5953,11 @@
     "Security+",
     "CCSP"
    ],
+   "work_mode": "onsite",
+   "company_key": "kpmg",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 32,
    "ats_ready": false,
    "ats_added": [
@@ -6024,12 +5968,7 @@
     "Cloud Security",
     "Windows"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "kpmg",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "b185020ff8d936fa",
@@ -6082,6 +6021,11 @@
    "ats_missing": [
     "Security+"
    ],
+   "work_mode": "hybrid",
+   "company_key": "kairos power",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 57,
    "ats_ready": false,
    "ats_added": [
@@ -6091,12 +6035,7 @@
     "Firewalls",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "kairos power",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "76f11bd2aab50eed",
@@ -6141,6 +6080,11 @@
     "CISSP",
     "CEH"
    ],
+   "work_mode": "remote",
+   "company_key": "glint",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 33,
    "ats_ready": false,
    "ats_added": [
@@ -6148,12 +6092,7 @@
     "PCI DSS",
     "Firewalls"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "glint",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "152a5d217c301909",
@@ -6248,6 +6187,11 @@
    "ats_missing": [
     "Security+"
    ],
+   "work_mode": "remote",
+   "company_key": "wow remote teams",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 68,
    "ats_ready": false,
    "ats_added": [
@@ -6258,12 +6202,7 @@
     "Windows",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "wow remote teams",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "490dc6ab4d78ae46",
@@ -6322,18 +6261,18 @@
     "Wireshark",
     "CEH"
    ],
+   "work_mode": "remote",
+   "company_key": "dmi",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 70,
    "ats_ready": false,
    "ats_added": [
     "TCP/IP",
     "Network Traffic Analysis"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "dmi",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "ef1106ff00a77ffe",
@@ -6501,6 +6440,11 @@
    "ats_missing": [
     "Risk Assessment"
    ],
+   "work_mode": "hybrid",
+   "company_key": "banner bank",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 40,
    "ats_ready": false,
    "ats_added": [
@@ -6513,12 +6457,7 @@
     "VPN",
     "Windows"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "banner bank",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "91a79a9b1f6b3587",
@@ -6658,6 +6597,11 @@
     "macOS",
     "Jira"
    ],
+   "work_mode": "remote",
+   "company_key": "tailscale",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 33,
    "ats_ready": true,
    "ats_added": [
@@ -6665,70 +6609,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "tailscale",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "4ddb5c5affb12239",
-   "title": "Cybersecurity Analyst",
-   "company": "Interactive Process Technology",
-   "location": "Fort Belvoir, Fairfax County, USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/6011026656?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/6011026656?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-19T05:37:16+00:00",
-   "first_seen": "2026-12-19T14:11:47+00:00",
-   "last_seen": "2026-12-21T18:36:09+00:00",
-   "score": 47,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Posted in the last 3 days",
-    "Main target role",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$105,000 – $112,000",
-   "description": "Cybersecurity Analyst \n\n Fort Belvoir, VA - Remote \n\n At IPT Associates (IPTA), we enjoy solving real-world problems with technology. We work closely with our customers, teammates, experts, and partners to come up with practical solutions that make a difference. Whether it's a government or business organization, we focus on understanding the need and building something that works.\n\n Our Team \n\n At IPTA, everything starts with our people. We're big believers that when you invest in your team, great things happen. That's why we encourage learning, growth, and trying new things-even if you don't have all the answers yet.\n\n Our culture is rooted in fierce determination, fearless integrity, and passionate service -but we also like to keep things collaborative, supportive, and down-to-earth.\n\n We're looking for people who:\n\n• Are curious and excited about technology\n\n• Like solving problems and figuring things out\n\n• Can take initiative but also enjoy working with a team\n\n• Want to keep learning, growing, and challenging themselves\n\n If you're someone who's eager to jump in, learn something new, and make an impact-you'll fit right in here.\n\n Overview: \n\n The Cybersecurity Analyst will support the program by helping implement and operate an automated security-data integration capability and the DevSecOps workflows built on top of it. Working under the direction of senior security engineers, the analyst will help configure an instance of the open-source Security Automation Framework (SAF) to ingest, normalize, correlate, and visualize security assessment data, and will help develop, test, and document workflows that turn that data into authorization-ready products such as Plans of Action and Milestones (POA&Ms). The role supports program security and authorization documentation requirements and works within Government-approved tools, data sources, and processes. Key Responsibilities Automated Security-Data Integration.\n\n Responsibilities: \n\n• Assist in implementing and configuring an instance of the open-source SAF capability, including its command-line tooling and visualization components\n\n• Support ingestion of security assessment data from Government-approved sources, including STIG checklists, security scan results, and other approved data feeds\n\n• Help normalize ingested data into a common format and correlate results across sources so findings can be viewed and compared consistently\n\n• Build and maintain dashboards and views that visualize compliance status, findings, and trends in support of security and authorization documentation\n\n• Perform data quality checks on ingested results and flag gaps, duplicates, or mapping errors to senior engineers for resolution. DevSecOps and Authorization Workflow Enablement \n\n• Help develop, test, and document SAF-enabled workflows that support DevSecOps security automation and security-results analysis\n\n• Support integration of automated security checks into CI/CD pipelines so scan and configuration results are generated, collected, and reviewed on a repeatable basis\n\n• Assist with analysis of security results, including mapping findings to applicable controls and identifying items that require remediation tracking\n\n• Support automated generation and maintenance of POA&M content from assessment results. • Support integration with approved authorization workflows, including eMASS, where Government-furnished access, authorized APIs, applicable schemas, and required permissions are available\n\n• Prepare clear workflow documentation, configuration notes, and user guides, and contribute to test plans and test results for new or modified workflows \n\n• Follow Government configuration management, change control, and security requirements, and escalate issues, access limitations, or data-handling concerns promptly\n\n Requirements: \n\n• 2-4 years of experience in cybersecurity, information assurance, security compliance, or DevSecOps \n\n• Active U.S. Secret clearance \n\n• DoD 8140 baseline certification appropriate to the position (e.g., CompTIA Security+, or an approved equivalent), maintained in good standing \n\n• Working knowledge of the Risk Management Framework (RMF) and NIST SP 800-53 security controls \n\n• Familiarity with DISA Security Technical Implementation Guides (STIGs), STIG checklists, and common vulnerability and configuration scanning outputs \n\n• Understanding of POA&M content and purpose within the authorization process \n\n• Hands-on scripting or automation experience (e.g., Python, JavaScript/Node.js, PowerShell, or Bash) and comfort working with JSON and XML data \n\n• Experience working in Linux and Windows environments and with command-line tools \n\n• Strong written communication skills, with the ability to produce clear technical documentation \n\n• Bachelor's degree in cybersecurity, information systems, computer science, or a related field, or equivalent experience \n\n Preferred Qualifications: \n\n• Experience with eMASS, including familiarity with its data fields, import/export methods, or APIs \n\n• Experience with CI/CD tooling (e.g., GitLab CI, Jenkins, GitHub Actions) and containerization (e.g., Docker)\n\n• Experience with SCAP, Nessus/ACAS, or similar vulnerability and compliance scanners \n\n• Experience with data visualization or dashboard tools\n\n• Exposure to InSpec or other compliance-as-code approaches • Experience supporting Federal or DoD authorization packages\n\n IPTA is an Equal Opportunity/Affirmative Action employer. We are committed to providing equal employment opportunity to all qualified employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, religion, sex, sexual orientation, national origin, age, physical disability, mental disability, medical condition, status as a veteran or disabled veteran or any other characteristic protected by law. We base all employment decisions, including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, returns from lay-off, terminations, and social and recreational programs on the principles of equal employment opportunity. Our employees have diverse backgrounds, skills, and ideas that collectively contribute to a rich working environment and greater opportunity for innovation.\n\n #clearance",
-   "description_from": "posting page",
-   "ats_score": 58,
-   "ats_matched": [
-    "Automation",
-    "Python",
-    "PowerShell",
-    "REST APIs",
-    "NIST",
-    "Windows",
-    "Linux"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Bash",
-    "Docker",
-    "Git",
-    "CI/CD",
-    "Security+"
-   ],
-   "ats_prev": 25,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "NIST",
-    "Windows",
-    "Linux"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "interactive process",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "f1192a3bd178ed22",
@@ -6810,6 +6691,11 @@
     "CISM",
     "Security+"
    ],
+   "work_mode": "remote",
+   "company_key": "ensemble health partners",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 18,
    "ats_ready": false,
    "ats_added": [
@@ -6817,12 +6703,7 @@
     "ISO 27001",
     "SOC 2"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "ensemble health partners",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "b0f85770f1b877cb",
@@ -6880,6 +6761,11 @@
     "GCP",
     "Wireshark"
    ],
+   "work_mode": "remote",
+   "company_key": "akamai",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 65,
    "ats_ready": false,
    "ats_added": [
@@ -6889,12 +6775,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "akamai",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "735f6d2adc5958d0",
@@ -7173,18 +7054,18 @@
    "ats_missing": [
     "Palo Alto"
    ],
+   "work_mode": "remote",
+   "company_key": "acestack",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 40,
    "ats_ready": false,
    "ats_added": [
     "Firewalls",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "acestack",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "9649c63df5ddacd8",
@@ -7308,6 +7189,11 @@
    "ats_missing": [
     "Security+"
    ],
+   "work_mode": "remote",
+   "company_key": "military veterans and diverse job seekers",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 38,
    "ats_ready": false,
    "ats_added": [
@@ -7316,12 +7202,7 @@
     "IDS/IPS",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "military veterans and diverse job seekers",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "2ac03e687529baa2",
@@ -7405,6 +7286,11 @@
    "ats_missing": [
     "Elastic / ELK"
    ],
+   "work_mode": "hybrid",
+   "company_key": "questrade",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 65,
    "ats_ready": true,
    "ats_added": [
@@ -7416,12 +7302,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "questrade",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "6085448823cd0137",
@@ -7454,12 +7335,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "The description names too few skills to score",
    "work_mode": "remote",
    "company_key": "first american",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "The description names too few skills to score"
   },
   {
    "id": "23015936cd45845f",
@@ -7593,6 +7474,11 @@
    "ats_missing": [
     "YARA"
    ],
+   "work_mode": "remote",
+   "company_key": "infinite computer",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 69,
    "ats_ready": false,
    "ats_added": [
@@ -7601,12 +7487,7 @@
     "NIST",
     "Network Traffic Analysis"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "infinite computer",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "002b6315170066f0",
@@ -7652,6 +7533,11 @@
    "ats_missing": [
     "Data Loss Prevention"
    ],
+   "work_mode": "remote",
+   "company_key": "golden 1 talent acquisition team",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 38,
    "ats_ready": false,
    "ats_added": [
@@ -7660,12 +7546,7 @@
     "VPN",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "golden 1 talent acquisition team",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "c1544ef5ef103a92",
@@ -7725,6 +7606,11 @@
    "ats_missing": [
     "Security+"
    ],
+   "work_mode": "remote",
+   "company_key": "antigen security",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 68,
    "ats_ready": false,
    "ats_added": [
@@ -7737,12 +7623,7 @@
     "Windows",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "antigen security",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "a0bd7ac27f6b82af",
@@ -7781,6 +7662,11 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "work_mode": "remote",
+   "company_key": "alphanumeric",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 25,
    "ats_ready": false,
    "ats_added": [
@@ -7791,12 +7677,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "alphanumeric",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "18b11895962800cc",
@@ -7859,6 +7740,11 @@
     "Regex",
     "macOS"
    ],
+   "work_mode": "remote",
+   "company_key": "kohl s",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 64,
    "ats_ready": false,
    "ats_added": [
@@ -7870,12 +7756,7 @@
     "Linux",
     "Endpoint Investigation"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "kohl s",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "aea3a8a9d594f2d0",
@@ -7930,6 +7811,11 @@
     "GCP",
     "Security+"
    ],
+   "work_mode": "remote",
+   "company_key": "near shore cyber",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 61,
    "ats_ready": false,
    "ats_added": [
@@ -7941,47 +7827,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "near shore cyber",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "b12c3b53e6ce2677",
-   "title": "Information Security Analyst",
-   "company": "Harvey Nash",
-   "location": "US",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/5998944532?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/5998944532?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-10T23:06:40+00:00",
-   "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-21T18:36:09+00:00",
-   "score": 43,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Main target role",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$115,192 – $115,192",
-   "description": "Position:\n Information Security Analyst \n Location:\n Frankfort, KY (Remote) \n Status:\n Contract \n Estimated Duration:\n Long-Term Indefinite Contract \n Starts\n READY TO HIRE\n\n Job :\n Cabinet, Division of Enterprise\nand Technology, is seeking an Information Security Analyst. Located in\nFrankfort, Kentucky, CABINET is responsible for the daily administration of\nthree state administered retirement systems with over $24.9 billion in combined\nassets. These systems have a membership of approximately 421,000 state and\nlocal government employees in the client, including state employees, state\npolice officers, city, and county employees, as well as non-teaching staff of\nlocal school boards and regional universities.\n\nThe Division of Enterprise and Technology is responsible for protecting and\nsafeguarding the confidentiality, integrity and availability of the network,\nsystems, and applications. The team consists of technology professionals\nwho provide information security services in consulting, coordinating, and\nimplementing services by partnering with agency stakeholders. \n\n Desired Qualifications: \n\n• Experience in Information Security with network analysis, design, monitoring or fraud investigations. \n\n• Experience coordinating and managing working meetings related to security efforts. \n\n• Experience facilitating and documenting projects for security related efforts.\n\n• Experience with security analysis and monitoring systems and logs.\n\n• Experience with security event analysis and researching anomalies. \n\n• Experience with security system design to protect IT infrastructure and mitigate vulnerabilities. \n\n• Experience with categorizing security related issues and taking appropriate actions.\n\n• Documentation Skills – Create, organize, and communicate information in a written format in a concise and accurate manner.\n\n• Communication Skills – Communicates timely and clearly. Communication skills can be verbal, non-verbal, and written.\n\n• Organization – Establish priorities systematically, excellent time management, planning and scheduling, and coordination of resources.\n\n• Teamwork – Willingness to pitch in to complete projects and meet deadlines.\n\n Responsibilities may include, but are not\nlimited to: \n\n· Coordinate working meetings related\nto various security efforts. \n\n· Facilitating engagements, responses,\nand mitigation of findings from assessments. \n\n · Perform advanced level monitoring\nand analysis of network and system logs for malicious activities, anomalies,\ndata leakage and compliance with policies. \n\n· Maintain and review identified\nmetrics for the information security branch. \n\n · Conduct and review assessments of\ninfrastructure environment for vulnerabilities and work to mitigate them to\nimprove organization security posture. \n\n· Investigate information security\nincidents, complete incident reports, and provide guidance for remediation and\nmitigation. \n\n· Coordinate and participate with\nsecurity related projects, analyze business processes, work with business and\ntechnical teams to mitigate risks.\n\n· Document, facilitate and make\nsecurity related recommendations for improvements. \n\n· Facilitate the response\nplanning process for identified risks, including engagement of technical and\nbusiness teams. \n\n· Develop, recommend, implement,\nand maintain information security practices, techniques, procedures, training,\nand awareness material. \n\n· Facilitate review and\nassessment of security policies.\n\nBonus Qualifications:\n\n• Network+\n\n• Security+\n\n• CISSP",
-   "description_from": "posting page",
-   "ats_score": null,
-   "ats_matched": [],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [],
-   "ats_note": "The description names too few skills to score",
-   "work_mode": "remote",
-   "company_key": "harvey nash",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "9827f3d050d759dc",
@@ -8056,6 +7902,11 @@
    "ats_missing": [
     "CI/CD"
    ],
+   "work_mode": "onsite",
+   "company_key": "ey",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 70,
    "ats_ready": true,
    "ats_added": [
@@ -8066,12 +7917,7 @@
     "Entra ID / Azure AD",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "onsite",
-   "company_key": "ey",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "5a644ae590158962",
@@ -8122,6 +7968,11 @@
    "ats_missing": [
     "Bash"
    ],
+   "work_mode": "remote",
+   "company_key": "bonapolia",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 69,
    "ats_ready": false,
    "ats_added": [
@@ -8129,12 +7980,7 @@
     "Playbooks",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "bonapolia",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "a1cfddadf25dde0a",
@@ -8167,12 +8013,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "geopaq logic",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "2464c9ccfafad7e8",
@@ -8236,6 +8082,11 @@
     "GCFA",
     "CEH"
    ],
+   "work_mode": "hybrid",
+   "company_key": "valiant",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 46,
    "ats_ready": false,
    "ats_added": [
@@ -8248,12 +8099,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "valiant",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "9e1e1ac5ecb8614b",
@@ -8302,6 +8148,11 @@
    ],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
+   "work_mode": "remote",
+   "company_key": "compassmsp",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 54,
    "ats_ready": false,
    "ats_added": [
@@ -8312,12 +8163,7 @@
     "VPN",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "compassmsp",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "fe002a47317a8877",
@@ -8463,6 +8309,11 @@
     "CISSP",
     "GCFA"
    ],
+   "work_mode": "remote",
+   "company_key": "hackerone",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 52,
    "ats_ready": true,
    "ats_added": [
@@ -8471,12 +8322,7 @@
     "SentinelOne",
     "AWS"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "hackerone",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "e916a58f94ffbb31",
@@ -8535,6 +8381,11 @@
    "ats_missing": [
     "GCP"
    ],
+   "work_mode": "remote",
+   "company_key": "lemon",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 33,
    "ats_ready": true,
    "ats_added": [
@@ -8542,12 +8393,7 @@
     "AWS",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "lemon",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "bd2c8b78a5e278a2",
@@ -8576,108 +8422,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "onsite",
    "company_key": "business development bank of",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "4b65838d1e4a8b16",
-   "title": "Computer System Security Analyst (remote) (Computer Sys Security Anlyst 3) 31098",
-   "company": "Huntington Ingalls Industries",
-   "location": "Fairfax, Fairfax County, USA",
-   "country": "US",
-   "remote": true,
-   "url": "https://www.adzuna.com/details/5989541616?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.com/details/5989541616?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-04T07:44:07+00:00",
-   "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-21T18:36:09+00:00",
-   "score": 39,
-   "reasons": [
-    "US remote – may be for US residents only",
-    "Main target role",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$69,676 – $69,676",
-   "description": "Requisition Number: 31098 Required Travel: 0 - 10% Employment Type: Full Time/Salaried/Exempt Anticipated Salary Range: $90,727.00 - $125,000.00 Security Clearance: None Level of Experience: Senior Meet HII's Mission Technologies Division Our team of more than 7,000 professionals worldwide delivers all-domain expertise and advanced technologies in service of mission partners across the globe. Mission Technologies is leading the next evolution of national defense - the data evolution - by accelerating a breadth of national security solutions for government and commercial customers. Our capabilities range from C5ISR, AI and Big Data, cyber operations and synthetic training environments to fleet sustainment, environmental remediation and the largest family of unmanned underwater vehicles in every class. Find the role that's right for you. Apply today. We look forward to meeting you. To learn more about Mission Technologies, click here for a short video: https://vimeo.com/732533072 Leadership Mindset at HII - Mission Technologies Leadership at HII is a mindset, not a title. Through our Leadership Capability Framework, we define how every employee grows, leads, and contributes-regardless of role. It sets the standard for how you can develop yourself and what you can expect from leaders across our organization. We look for candidates who want to grow in alignment with these capabilities: + Know & Grow Your People - Commit to learning and supporting team success. + Build Relationships - Communicate openly, collaborate well, and build trust. + Take Ownership - Deliver on commitments and take pride in your work. + Customer First - Focus on the mission and those we serve. + Shape the Future - Bring ideas, curiosity, and continuous improvement. + Act with Urgency - Take initiative and follow through with purpose. These capabilities guide how all employees contribute to our shared success across Mission Technologies. Summary: HII Mission Technologies is seeking a Computer System Security Analyst to join our Cloud Engineering DevSecOps team. This role has the flexibility to work a remote schedule. Working alongside cloud and cybersecurity professionals, you'll support mission-critical systems and help ensure the security and compliance of our cloud environments. As a Computer System Security Analyst, you'll directly contribute to and consult on System Security Plans and CMMC assessments, in addition to evaluating system and network security posture, system components, STIG compliance and automation, and vulnerability management. As part of our cloud security team, you'll help provide effective prevention, detection, and response capabilities to address the constantly evolving threat landscape. Together, we are an integral part of an important mission. What You Will Do: + Performs CMMC level 2 assessment planning, preparation, and validation based on NIST SP 800-171. + Responsible for all liaison activities with business groups for system security plan development, diagrams, artifacts and evidence collection. Provide guidance and subject matter expertise on NIST 800-171 controls and provide recommendations for system and application design, deficiency mitigation and security best practices. + Responsible for validation of system security requirements, cybersecurity controls, and compliance with HII policies and guidelines. + Participate in CMMC assessment reviews, in-briefs, and out-briefs, + Consult on a wide range of security issues including (but not limited to) secure system architectures, auditing and logging, identity management, authentication and authorization, configuration management, business continuity, operations security, cryptography, regulatory compliance, and internal threat detection and mitigation. + Able to independently perform information technology security research on various security technologies and topics and prepare both technical and non-technical reports for management. + Able to compose clear and structured technical, procedural, process and policy documentation for readers of varying technical levels + Participate in the planning, implementation, management and growth of security tools, services and capabilities for the Cloud Engineering Team, including utilizing services on Amazon Web Services (AWS) Gov Cloud and Azure GCC High. + Engage with customers on security issues including vulnerability management, proposed security architecture implementations and other security issues. + Participate in the technology strategy, vision, requirements, and solutions for Cloud Engineering Team security initiatives. + Employ a security first approach to all tasks and cloud development and minimize risk for the Cloud Engineering Team to meet company, program and customer objectives. + Collaborate remotely with the Cloud Engineering's Development, Cybersecurity, and Operations teams to enhance security operations and automation. + Work in an Agile environment to collaborate with multiple teams to implement Cloud Engineering products and services, focusing on security-focused automation and CMMC compliance. + Utilizes experience and judgment to plan and accomplish goals. Works under only general direction. Independently determines and develops approach to solutions. Work is reviewed upon completion for adequacy in meeting objectives. Contributes to the completion of specific programs and projects. Failure to obtain results or erroneous decisions or recommendations would typically result in serious program delays and considerable expenditure of resources. What We're Looking For: + 5 years relevant experience with Bachelors in related field; 3 years relevant experience with Masters in related field; 0 years' experience with PhD or Juris Doctorate in related field; or High School Diploma or equivalent and 9 years relevant experience. + Previous experience and proficiency with NIST SP 800-171 and 800-171a, DFARS 252.204-7012, CMMC 2.0, and related NIST standards + Previous experience and proficiency working with remote teams + Previous experience and proficiency with at least one scripting/programming language (e.g., Bash, PowerShell, Python) + Previous experience and proficiency with version control systems (Git) and with Continuous Integration and Continuous Delivery (CI/CD) tooling and platforms (Gitlab, JFrog) + Previous experience and proficiency with AWS and Azure cloud service providers + Previous experience and proficiency with Windows Server, RHEL and Ubuntu + Previous experience working with an agile team + Strong interpersonal communication skills and curiosity to continuously learn + Strong writing and editing skills, with a strong attention to detail and the ability to translate complex concepts into understandable, actionable language. + Possess strong customer service skills and customer-focused mindset + Ability to develop and present in-depth training sessions on advanced compliance topics and practices to technical and non-technical personnel in the Division. + The selected candidate will be required to attend an onsite meeting to meet the team in person during onboarding. #Remote The listed salary range for this role is intended as a good faith estimate based on the role's location, expectations, and responsibilities. When extending an offer, HII's Mission Technologies division takes a variety of factors into consideration which include, but are not limited to, the role's function and a candidate's education or training, work experience, and key skills. HII is more than a job - it's an opportunity to build a new future. We offer competitive benefits such as best-in-class medical, dental and vision plan choices; wellness resources; employee assistance programs; Savings Plan Options (401(k)); financial planning tools, life insurance; employee discounts; paid holidays and paid time off; tuition reimbursement; as well as early childhood and post-secondary education scholarships. Bonus/other non-recurrent compensation is occasionally offered for qualified positions, and if applicable to this role will be addressed by the recruiter at the screening phase of application. Why HII We build the world's most powerful, survivable naval ships and defense technology solutions that safeguard our seas, sky, land, space and cyber. Our workforce includes skilled tradespeople; artificial intelligence, machine learning (AI/ML) experts; engineers; technologists; scientists; logistics experts; and business administration professionals. Recognized as one of America's top large company employers, we are a values and ethics driven organization that puts people's safety and well-being first. Regardless of your role or where you serve, at HII, you'll find a supportive and welcoming environment, competitive benefits, and valuable educational and training programs for continual career growth at every stage of your career. Together we are working to ensure a future where everyone can be free and thrive. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, physical or mental disability, age, or veteran status or any other basis protected by federal, state, or local law. Do You Need Assistance? If you need a reasonable accommodation for any part of the employment process, please send an e-mail to buildyourcareer@hii-co.com and let us know the nature of your request and your contact information. Reasonable accommodations are considered on a case-by-case basis. Please note that only those inquiries concerning a request for reasonable accommodation will be responded to from this email address. Additionally, you may also call 1-844-849-8463 for assistance. Press #3 for HII Mission Technologies.",
-   "description_from": "posting page",
-   "ats_score": 77,
-   "ats_matched": [
-    "Automation",
-    "Python",
-    "PowerShell",
-    "NIST",
-    "Vulnerability Management",
-    "Threat Detection",
-    "Azure",
-    "AWS",
-    "Cloud Security",
-    "Windows"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Bash",
-    "Git",
-    "CI/CD"
-   ],
-   "ats_prev": 31,
-   "ats_ready": false,
-   "ats_added": [
-    "Automation",
-    "NIST",
-    "Azure",
-    "AWS",
-    "Cloud Security",
-    "Windows"
-   ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "huntington ingalls industries",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "c91fd4241b5992f3",
-   "title": "Info Security Analyst",
-   "company": "ICONMA, LLC",
-   "location": "Toronto, Ontario, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/5994438737?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/5994438737?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-08T05:45:09+00:00",
-   "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-21T18:36:09+00:00",
-   "score": 39,
-   "reasons": [
-    "12 km from North York",
-    "Main target role",
-    "Asks for 10+ yrs – well above your 5",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$120,660 – $130,436",
-   "description": "Job DescriptionJob DescriptionOur client, a Banking company, is looking for a Info Security Analyst for their Toronto, ON, Hybrid location.\n\n Responsibilities: \n• Supporting multiple projects\n\n• Sitting with different teams to be their IT risk and cybersecurity advisor to make sure their projects are secure\n\n Requirements: \n• 10+ years of information security and risk assessment/advisory experience\n\n• Strong communication skills (written and verbal)\n\n• Strong stakeholder management experience\n\n• Strong relationship management\n\n• CISSP, CISA or any other risk/cybersecurity certifications\n\n• Experience with risk assessment for AI projects – highly desirable\n\n• Prior banking or financial institution experience\n\n• Strong understanding of regulatory/compliance frameworks within the banking industry\n\n• Strong understanding of PCI\n\n Why Should You Apply? \n• Health Benefits\n\n• Referral Program\n\n• Excellent growth and advancement opportunities\n Why Should You Apply? \n• Health Benefits\n\n• Referral Program",
-   "description_from": "posting page",
-   "ats_score": null,
-   "ats_matched": [],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [],
-   "ats_note": "The description names too few skills to score",
-   "work_mode": "hybrid",
-   "company_key": "iconma",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "e0e287827e3ff9ea",
@@ -8737,6 +8487,11 @@
     "Security+",
     "CCSP"
    ],
+   "work_mode": "remote",
+   "company_key": "guidepoint security",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 27,
    "ats_ready": false,
    "ats_added": [
@@ -8746,12 +8501,7 @@
     "AWS",
     "Cloud Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "guidepoint security",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "d486d59976553e35",
@@ -8811,6 +8561,11 @@
     "GCIA",
     "GCFA"
    ],
+   "work_mode": "hybrid",
+   "company_key": "pbc",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 66,
    "ats_ready": false,
    "ats_added": [
@@ -8821,12 +8576,7 @@
     "Cloud Security",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "pbc",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "5bb3a347dae1814b",
@@ -8855,12 +8605,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "remote",
    "company_key": "nasscomm",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "29343bca34f7e7b0",
@@ -8982,6 +8732,11 @@
     "GCFA",
     "AZ-500"
    ],
+   "work_mode": "remote",
+   "company_key": "kraft kennedy",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 45,
    "ats_ready": false,
    "ats_added": [
@@ -8992,12 +8747,7 @@
     "Windows",
     "Linux"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "kraft kennedy",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "cd56ec39d516616b",
@@ -9048,6 +8798,11 @@
     "Security+",
     "CEH"
    ],
+   "work_mode": "remote",
+   "company_key": "georgia farm bureau",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 53,
    "ats_ready": false,
    "ats_added": [
@@ -9056,12 +8811,7 @@
     "IDS/IPS",
     "DNS"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "georgia farm bureau",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "5c6e758a5002eed2",
@@ -9099,104 +8849,17 @@
     "Security+",
     "CEH"
    ],
+   "work_mode": "hybrid",
+   "company_key": "lucayan",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 25,
    "ats_ready": false,
    "ats_added": [
     "NIST"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "lucayan",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "a81d05138fe84b10",
-   "title": "Associate Director, Digital Forensics & Incident Response (DFIR)",
-   "company": "ISA Cybersecurity",
-   "location": "Etobicoke, Toronto, Canada",
-   "country": "CA",
-   "remote": false,
-   "url": "https://www.adzuna.ca/details/6012208661?utm_medium=api&utm_source=f5c1f59c",
-   "apply_url": "https://www.adzuna.ca/details/6012208661?utm_medium=api&utm_source=f5c1f59c",
-   "source": "adzuna",
-   "also_on": [],
-   "posted": "2026-12-18T03:40:00+00:00",
-   "first_seen": "2026-12-18T03:40:00+00:00",
-   "last_seen": "2026-12-21T18:36:09+00:00",
-   "score": 35,
-   "reasons": [
-    "15 km from North York",
-    "Main target role",
-    "Matches: incident response",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [
-    "incident response"
-   ],
-   "salary": "$135,000 – $180,000",
-   "description": "About the Role\n\n The Associate Director, Digital Forensics and Incident Response (DFIR) is the technical and operational authority for ISA Cybersecurity's Digital Forensics & Incident Response (DFIR) function and holds expert-level command of the Security Incident Response service during client engagements. The role is structured as a Subject Matter Expert and Incident Commander: technical authority, judgment under pressure, and external-grade SME presence are the primary contributions.\n\n The Associate Director, DFIR leads the Response side of ISA's Protect-Detect-Respond operating model through influence, process and playbook ownership, and direct command on every Emergency and IR Retainer engagement. People-leadership behaviors including coaching analysts, championing career pathways, and modelling composure under stress are valued and expected to grow over time.\n\n The successful candidate will have extensive experience in personally commanding and leading ransomware, business email compromise, data exfiltration, and complex multi-vector engagements, and will be recognized externally as a subject-matter expert in incident response and digital forensics.\n\n About Us: \n\n ISA Cybersecurity is a proudly Canadian cyber and AI services and solutions provider. Trusted by over 500 clients from SMB to global enterprise, we empower organizations to safeguard their most critical assets and adopt AI securely. Through our highly customizable Cyber 360 and AI 360 offerings, we deliver a comprehensive range of governance, assurance, engineering protection, detection, and response services for the public and private sectors. Backed by over three decades of operational experience and a vast network of highly specialized and certified experts, we leverage cutting-edge technologies and AI to ensure that clients achieve their privacy, security, and business goals. \n\n We operate in a remote-first environment. Office presence is typically less than 20% of the time, varying by role and work requirements. Our office space, located at Bloor and Islington, is a collaborative space designed for in-person meetings and drop-ins. We enjoy hosting in-person quarterly townhalls and social events throughout the year to encourage teambuilding and collaboration.\n\n Key Responsibilities\n\n• Serve as Incident Commander for all IR Retainer engagements and Emergency IRs delivered by ISA Cybersecurity.\n\n• Lead digital forensic investigations across endpoint, server, network, mobile, and cloud sources.\n\n• Manage a team of Incident Response Security Analysts.\n\n• Ensure chain-of-custody discipline suitable for legal proceedings.\n\n• Develop, manage, and continuously refine DFIR processes, procedures, playbooks, and runbooks (DFIR policy authorship is out of scope and sits with other functions).\n\n• Conduct regular reviews and updates to DFIR people, processes, and technologies to ensure alignment with organizational objectives and the evolving threat landscape.\n\n• Present incident and digital evidence reports to key stakeholders including law enforcement, legal counsel, and clients; Lead post-incident reporting and client walk-throughs and translate lessons learned into process, playbook, tooling, and training improvements.\n\n• Educate internal and external stakeholders on incident identification and response best practices.\n\n• Support presales activities including proposals, Statements of Work (SOWs), and RFP responses.\n\n• Lead ISA’s efforts to secure and maintain placement on cyber insurance vendor panels.\n\n• Own the technical quality of the DFIR practice in alignment with the Security Incident Response (SIR) service card.\n\n• Integrate threat intelligence into incident analysis and feed TTPs back into detection content and hunting hypotheses.\n\n• Identify, define, track, and report on DFIR metrics; run continuous-improvement cycles against them to drive service-quality and operational outcomes.\n\n• Lead and manage the IR readiness program including IR Plan engagements, Tabletop Exercises (TTX), and Playbook development and/or validation.\n\n• Serve as a senior client-facing voice during engagements and a trusted advisor between them; brief executives, boards, regulators, legal counsel, and law enforcement as required.\n\n• Represent ISA externally as a recognized DFIR subject matter expert — publications, speaking engagements, industry forums, IR community participation, etc.\n\n• Collaborate closely with SOC leadership, analysts, and Service Owners to ensure incident response remains tightly integrated with detection capabilities and aligned to the broader evolution of ISA's service portfolio.\n\n• Coach DFIR analysts and Incident Managers through technical authority, case-based pairing, and matrix influence; participate in hiring panels and rotation planning.\n\n Required Qualifications & Experience\n\n• 10+ years of progressive experience in cybersecurity, with at least 7 years in incident response and digital forensics roles.\n\n• Demonstrated experience as Incident Commander on multiple high-severity engagements (e.g., ransomware, BEC, APT intrusion, large-scale data breach).\n\n• Expert-level knowledge of the incident response lifecycle, containment and eradication strategies, and digital forensic methodologies.\n\n• Hands-on expertise across host, network, memory, mobile, and cloud forensics, including chain-of-custody discipline suitable for legal proceedings.\n\n• Proficient working with Windows, Linux, and MacOS\n\n• Experience with multi-cloud forensics (AWS, Azure, GCP, Microsoft 365, Google Workspace) and SaaS-platform investigations.\n\n• Experience with OSINT (Open-Source Intelligence), including gathering and correlating publicly available information to support threat actor attribution, infrastructure mapping, and exposure analysis, and translating findings into actionable intelligence for client engagements.\n\n• Working knowledge of multiple security control families such as EDR, SIEM, SOAR, NDR, identity, email security, DLP, and their use during response.\n\n• Deep familiarity with MITRE ATT&CK and current ransomware/APT TTPs.\n\n• Working knowledge of NIST SP 800-61, ISO 27035, ISO 27001:2022, NIST CSF, SOC 2, and CSA CCM.\n\n• Demonstrated ability to identify, define, track, and report on operational and service-quality metrics, and to run continuous-improvement cycles against them.\n\n• Excellent leadership-by-influence, executive communication, and stakeholder management skills; must be able to communicate clearly under pressure and to non-technical audiences.\n\n• Trusted advisor presence; ability to brief client executives and boards on cyber risk, governance, and resilience between as well as during incidents.\n\n• Bachelor’s degree in computer science, Information Security, or related field, or equivalent professional experience.\n\n• Willingness to participate in 24x7 on-call rotation for IR Retainers and Emergency IRs.\n\n• Ability to obtain Government of Canada security clearance.\n\n• Strong English language skills, written and verbal.\n\n Nice to Have\n\n• People leadership experience including coaching, mentoring, performance feedback, hiring panels, even where the role has not formally carried direct reports.\n\n• Experience leading or contributing to MSSP service delivery including contractual SLAs, RACI models, 24x7 operations, and onboarding/transition workflows.\n\n• Recognized externally as a subject matter expert through published research, conference talks, MITRE ATT&CK contributions, media commentary, or industry awards.\n\n• Experience supporting law enforcement engagements (RCMP NC3, CCCS/CCIRC, FBI Cyber), Anton Piller orders, expert witness testimony, or regulatory investigations.\n\n• Experience with dark web monitoring and social-media threat monitoring.\n\n• Multilingual capability is an asset.\n\n Certifications\n\n• Required: CISSP\n\n• Strongly preferred: GCIH, GCFA, GCIA, GX-FA, GSE\n\n• Preferred: OSCP, CISM, CCSP, EnCE, CHFI, ECIH\n\n• Cloud (any of): AWS Security Specialty, Azure Security Engineer, Google Professional Cloud Security Engineer\n\n Why Join Us?\n\n At ISA Cybersecurity we lead with our \"Why\". Our Why is to make people feel safe. This not only applies to the result of services that we provide to our clients, but how people feel when interacting with us. Whether you're an employee of ISA or a client we want you to feel safe and supported. Each one of our team members is expected to uphold this leadership quality and embrace it through consistent demonstration of our core values of Explore, Persevere, Adapt and Uplift.\n\n We are proud to offer a variety of employee friendly programs that enable our team to perform at their best. \n\n Highlights of our programs and policies include: \n\n• Flexible sick and personal days for all employees\n\n• Generous health plan with enhanced mental health resources and programs\n\n• Professional development opportunities and education reimbursement up to $2,000 annually for all employees\n\n• Maternity and parental leave top-up\n\n• Employee referral bonus of $2,000\n\n• Competitive salaries complemented with RRSP matching and bonus programs\n\n• Distance remote working policy\n\n• LinkedIn Learning access for all team members\n\n We also place great value on celebrating the contributions of all employees through the following service recognition programs: \n\n• Service anniversary recognition and generous five-year milestone service awards\n\n• President’s Club recognizing special achievement awards: Team Member of the Year for Sales, CIOC and Cyber Services, the Rich Uhrich Founder’s Award that is nominated on by all employees and four President’s Awards (Risk Taker, Lost Without You, Money Maker and On the Rise)\n\n• Spot rewards providing opportunities for instant peer recognition\n\n Information-sharing and team-building initiatives include: \n\n• Annual kick-off meeting to communicate our strategic priorities\n\n• Quarterly town hall meetings\n\n• Regular team get togethers and client events\n\n• Scheduled employee feedback surveys and goal setting focus groups\n\n Thank you for your interest in joining ISA Cybersecurity. Our team looks forward to reviewing your application. We will be reaching out to you directly if your experience matches our needs.\n\n Vacancy Status: This posting is for an existing vacancy. \nSalary Range: $135,000-$157,500- $180,000\n\n AI Disclosure: ISA Cybersecurity does not currently use artificial intelligence tools as part of our recruitment process. \n\n Accessibility:\n\n ISA Cybersecurity is committed to providing accommodations for applicants with disabilities. If you require specific accommodation because of a disability or medical need, please inform ISAs Human Resources team (peopleoperations@e-isa.com) so arrangements can be made for appropriate accommodation to be in place during the recruitment process.",
-   "description_from": "posting page",
-   "ats_score": 43,
-   "ats_matched": [
-    "SIEM",
-    "SOAR",
-    "Playbooks",
-    "EDR",
-    "MITRE ATT&CK",
-    "NIST",
-    "ISO 27001",
-    "SOC 2",
-    "SOC",
-    "Incident Response",
-    "Threat Intelligence",
-    "Digital Forensics",
-    "Email Security",
-    "Detection Engineering",
-    "Containment",
-    "Azure",
-    "AWS",
-    "Cloud Security",
-    "Windows",
-    "Linux",
-    "Microsoft 365",
-    "GCIH"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "Data Loss Prevention",
-    "GCP",
-    "macOS",
-    "CISSP",
-    "CISM",
-    "GCIA",
-    "GCFA",
-    "OSCP",
-    "CCSP"
-   ],
-   "ats_prev": 21,
-   "ats_ready": false,
-   "ats_added": [
-    "Playbooks",
-    "NIST",
-    "ISO 27001",
-    "SOC 2",
-    "Email Security",
-    "Azure",
-    "AWS",
-    "Cloud Security",
-    "Windows",
-    "Linux",
-    "Microsoft 365"
-   ],
-   "ats_dropped": [],
-   "ats_note": "Job title (Associate Director, Digital Forensics & Incident Response (DFIR)) doesn't match your experience or target roles – skills alone would be 71%",
-   "work_mode": "remote",
-   "company_key": "isa cybersecurity",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   }
  ]
 }
