@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Network Security Monitoring, Firewall & IDS/IPS Log Analysis | Incident Response",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments. Analyzes firewall, DNS, proxy and IDS/IPS logs and investigates network-based threats, handling Level 2 incident triage, containment and root cause analysis. Hands-on with Microsoft Sentinel and Splunk Enterprise Security; reduced incident response time by approximately 40% through automation. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "IDS/IPS",
+  "VPN",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "Azure Logic Apps",
+  "Network Traffic Analysis",
+  "Firewalls",
+  "Security Monitoring",
+  "Incident Response",
+  "Incident Escalation",
+  "Vulnerability Management",
+  "TCP/IP",
+  "DNS",
+  "Proxy Logs",
+  "Security Event Correlation",
+  "Incident Documentation",
+  "Security Control Validation",
+  "NIST CSF"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Correlate network, endpoint, identity, email and cloud logs to analyze security events, determine incident scope and recommend remediation.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Analyzed firewall, IDS/IPS, DNS and proxy logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Used Splunk Enterprise Security for real-time security monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Fop experts conseils inc. hiring team,\n\nI am applying for the Network Security Analyst position in Brossard. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in Security Operations Center and Blue Team work across financial services and enterprise environments.\n\nYour mandate centres on monitoring network activity, analyzing security events and handling incidents. At Infosys, I analyzed firewall, DNS, proxy and IDS/IPS logs to identify command-and-control activity, and worked with network, cloud and IAM teams to coordinate incident response. I also managed Level 2 incidents, including containment, remediation and root cause analysis, and reduced incident response time by approximately 40% by automating enrichment and ticketing.\n\nAt CI Financial, I investigate complex incidents as a Level 2 SOC Analyst, correlate network, endpoint, identity and cloud logs, and document evidence and remediation in ServiceNow. I work with Microsoft Sentinel, which your posting lists, and have used Splunk Enterprise Security for monitoring and investigations. I hold the SC-200, CompTIA CySA+ and GIAC GCIH certifications.\n\nI would welcome the opportunity to discuss how my experience can support your clients' network security.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match is security monitoring and incident handling (firewall and IDS/IPS log analysis, Sentinel, Splunk), but the gaps are major: you have 5+ years against 8-15 as a network security analyst (10 in IT), no CCIE Security or CWNE, and no listed French, firewall configuration, segmentation or Agile framework experience. Before applying, check your French ability and willingness to work on s",
+ "keywords_matched": [
+  "ids/ips",
+  "vpn"
+ ],
+ "keywords_missing": []
+}

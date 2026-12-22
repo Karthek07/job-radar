@@ -1,0 +1,62 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Forensic Triage, Incident Response & Root Cause Analysis | GCIH, CySA+, SC-200",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations, focused on forensic triage, incident response and root cause analysis. Performs EDR-based forensic analysis with CrowdStrike Falcon and Microsoft Defender for Endpoint, correlating logs and endpoint evidence to build incident timelines and scope. Reduced incident response time by approximately 40% at Infosys through SOAR and scripting automation. Holds GCIH, CySA+ and SC-200.",
+ "skills": [
+  "Forensic Triage",
+  "EDR-Based Forensic Analysis",
+  "Incident Response",
+  "Root Cause Analysis",
+  "Malware Analysis",
+  "Firewalls",
+  "Linux",
+  "Windows Server",
+  "Vulnerability Management",
+  "PCI DSS",
+  "Security Monitoring",
+  "Investigation Timeline Reconstruction",
+  "Security Event Correlation",
+  "Endpoint Evidence Review",
+  "Log Analysis",
+  "Incident Documentation",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders.",
+    "Correlate and analyze endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Performed EDR-based forensic analysis, correlating endpoint activity, security events and investigation evidence to reconstruct incident timelines, understand attack activity, determine root causes and support containment and remediation.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
+    "Used Splunk Enterprise Security (SIEM) for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear OpenText Hiring Team,\n\nI am applying for the Lead Security Analyst position in the Waterloo region. I am a Cybersecurity Analyst based in North York, Ontario, with 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n\nAt CI Financial, I investigate complex incidents as a Level 2 SOC Analyst. I perform EDR-based forensic triage with CrowdStrike Falcon and Microsoft Defender for Endpoint, establish incident timelines, assess scope, and support containment and remediation. I document evidence and root cause, prepare reports for technical and non-technical stakeholders, and support junior analysts with investigations.\n\nAt Infosys, I conducted forensic triage of malware infections, compromised accounts and credential theft, and analyzed firewall, DNS, proxy and IDS/IPS logs. I also automated enrichment and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.\n\nI hold the GCIH, CySA+ and SC-200 certifications. I would welcome the chance to discuss how my investigation experience can support OpenText's forensics program and its internal and external customers.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: EDR-based forensic triage, log correlation, root cause analysis and incident reporting. Biggest gap: your data shows no EnCase, FTK or chain-of-custody experience (also no CISSP/CISA/CISM), so add these only if you truly have them, and confirm you're eligible for Reliability Status screening.",
+ "keywords_matched": [
+  "security monitoring",
+  "incident response",
+  "vulnerability management",
+  "root cause analysis",
+  "linux"
+ ],
+ "keywords_missing": []
+}
