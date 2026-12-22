@@ -1,12 +1,8 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 908s, eluta 126s, adzuna 56s, company_boards 26s, amazon_jobs 18s
-fetched 4801 raw postings
-202 passed filters, 120 unique
-closed check: 119 links checked, 2 closed postings removed
-tailoring  60 AI  information technology (IT) security analyst @ Fop experts conseils inc.
-tailoring  60 AI  network security analyst @ Fop experts conseils inc.
-tailoring  60 AI  Lead Security Analyst @ opentext
-tailoring  55 kw  Cybersecurity Analyst - Compliance @ GTI Fabrication
-done: 134 jobs listed, 8 new, 4 tailored, 0 prep, 0 requests
-== main finished in 1027s (exit 0)
+slowest sources: eluta 128s, workday 121s, adzuna 87s, amazon_jobs 19s, remotive 18s
+fetched 4887 raw postings
+195 passed filters, 109 unique
+closed check: 118 links checked, 1 closed postings removed
+done: 133 jobs listed, 0 new, 0 tailored, 0 prep, 0 requests
+== main finished in 204s (exit 0)
 cross-profile: 1 profiles, 118 companies, 0 found in more than one profile, 17 companies applied to before
