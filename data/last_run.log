@@ -1,8 +1,10 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: eluta 128s, workday 121s, adzuna 87s, amazon_jobs 19s, remotive 18s
-fetched 4887 raw postings
-195 passed filters, 109 unique
-closed check: 118 links checked, 1 closed postings removed
-done: 133 jobs listed, 0 new, 0 tailored, 0 prep, 0 requests
-== main finished in 204s (exit 0)
+slowest sources: workday 133s, eluta 131s, adzuna 56s, amazon_jobs 18s, remotive 18s
+fetched 4693 raw postings
+198 passed filters, 113 unique
+closed check: 120 links checked, 1 closed postings removed
+tailoring  58 kw  Security Analyst - Remote in Canada @ GoodLife Fitness
+tailoring  54 kw  Senior Security Operations Center (SOC) Analyst @ Placements24
+done: 135 jobs listed, 4 new, 2 tailored, 0 prep, 0 requests
+== main finished in 222s (exit 0)
 cross-profile: 1 profiles, 118 companies, 0 found in more than one profile, 17 companies applied to before
