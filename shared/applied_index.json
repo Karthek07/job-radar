@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:47:53+00:00",
+ "updated": "2026-12-23T15:06:30+00:00",
  "profiles": {
   "main": "Cybersecurity Analyst"
  },
@@ -56,6 +56,17 @@
     "date": "2026-12-15",
     "status": "applied",
     "job_id": "b7ee5b288c737d88",
+    "source": "app"
+   }
+  ],
+  "ey": [
+   {
+    "title": "Microsoft Sentinel SIEM/SOAR Engineer",
+    "company": "EY",
+    "profile": "main",
+    "date": "2026-12-23",
+    "status": "applied",
+    "job_id": "75376e748d59cc82",
     "source": "app"
    }
   ],
