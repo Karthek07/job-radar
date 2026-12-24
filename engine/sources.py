@@ -606,14 +606,19 @@ def workingnomads(cfg, report):
 
 
 def jsearch(cfg, report, state):
-    """JSearch (RapidAPI) = Google for Jobs: LinkedIn, Indeed, Glassdoor, ZipRecruiter... Once a day to fit the free tier."""
+    """JSearch (RapidAPI) = Google for Jobs: LinkedIn, Indeed, Glassdoor, ZipRecruiter... The day's free-tier searches are spread
+    over the search runs (jsearch_per_run each, every ~4 hours), so new LinkedIn/Indeed jobs arrive within hours, not once a day."""
     key = (os.environ.get("RAPIDAPI_KEY") or "").strip()
     if not key:
         report["jsearch"] = "skipped (no RAPIDAPI_KEY secret)"
         return []
     today = datetime.now(timezone.utc).date().isoformat()
-    if state.get("jsearch_day") == today:
-        report["jsearch"] = "already ran today (free tier: once a day)"
+    if state.get("jsearch_day") != today:
+        state["jsearch_day"], state["jsearch_day_calls"] = today, 0
+    per_day = cfg.get("jsearch_per_day", 6)
+    done = state.get("jsearch_day_calls", 0)
+    if done >= per_day:
+        report["jsearch"] = f"today's {per_day} free searches are used; more tomorrow"
         return []
     month = today[:7]
     if state.get("jsearch_month") != month:
@@ -628,8 +633,10 @@ def jsearch(cfg, report, state):
     where = [", ".join(p.split(",")[:2]).strip() for p in places(cfg)][:2] + [COUNTRY_NAMES.get(country, "")]
     plan = [(f"{q} in {where[i % len(where)]}", country) for i, q in enumerate(key_queries(cfg, 5))] + \
            [(f"{key_queries(cfg, 1)[0] if key_queries(cfg, 1) else 'jobs'} remote", country)]
-    for q, country in plan[: min(cfg.get("jsearch_per_day", 6), left)]:
+    take = min(cfg.get("jsearch_per_run", 1), per_day - done, left)
+    for q, country in (plan[done % len(plan):] + plan)[:take]:  # the next search(es) in today's list
         state["jsearch_calls"] = state.get("jsearch_calls", 0) + 1
+        state["jsearch_day_calls"] = state.get("jsearch_day_calls", 0) + 1
         params = {"query": q, "country": country, "date_posted": cfg.get("jsearch_date_posted", "3days")}  # fresh jobs first
         hdr = {"X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"}
         r = get("https://jsearch.p.rapidapi.com/search-v2", params=params, headers=hdr, timeout=60, retries=1)
@@ -659,8 +666,8 @@ def jsearch(cfg, report, state):
                              posted=to_iso(j.get("job_posted_at_datetime_utc")), description=j.get("job_description") or "",
                              salary=_money(j.get("job_min_salary"), j.get("job_max_salary"), "$")))
         time.sleep(1)
-    if jobs or "jsearch_error" not in report:
-        state["jsearch_day"] = today  # a failed attempt doesn't use up the day
+    if not jobs and "jsearch_error" in report:
+        state["jsearch_day_calls"] = done  # a failed attempt doesn't use up the day's searches
     report["jsearch"] = len(jobs)
     report["jsearch_used_this_month"] = state.get("jsearch_calls", 0)
     return jobs
