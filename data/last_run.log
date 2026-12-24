@@ -1,9 +1,10 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 132s, eluta 128s, adzuna 55s, company_boards 23s, amazon_jobs 19s
-fetched 4632 raw postings
-182 passed filters, 114 unique
-closed check: 130 links checked, 1 closed postings removed
-tailoring  50 kw  Forward Deployed Detection and Response Consultant, Cyber Defence, National Security, Mandiant @ Google LLC
-done: 141 jobs listed, 2 new, 1 tailored, 0 prep, 0 requests
-== main finished in 211s (exit 0)
+slowest sources: workday 269s, eluta 125s, adzuna 54s, amazon_jobs 20s, jsearch 18s
+fetched 4646 raw postings
+193 passed filters, 120 unique
+closed check: 121 links checked, 4 closed postings removed
+tailoring  58 kw  Security Analyst - PKI @ FP Inc.
+tailoring  53 kw  Technical Security Engineer / Technical Security Analyst @ Purview Services
+done: 141 jobs listed, 3 new, 2 tailored, 0 prep, 0 requests
+== main finished in 356s (exit 0)
 cross-profile: 1 profiles, 120 companies, 0 found in more than one profile, 18 companies applied to before
