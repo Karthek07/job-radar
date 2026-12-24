@@ -1,8 +1,9 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 131s, eluta 124s, adzuna 57s, amazon_jobs 18s, remotive 17s
-fetched 4773 raw postings
-163 passed filters, 100 unique
-closed check: 0 links checked, 0 closed postings removed
-done: 120 jobs listed, 0 new, 0 tailored, 0 prep, 0 requests
-== main finished in 150s (exit 0)
-cross-profile: 1 profiles, 101 companies, 0 found in more than one profile, 19 companies applied to before
+slowest sources: eluta 133s, workday 96s, adzuna 53s, amazon_jobs 18s, remotive 17s
+fetched 4735 raw postings
+165 passed filters, 103 unique
+closed check: 106 links checked, 0 closed postings removed
+tailoring  57 kw  Information Security Analyst, I (2nd Shift) @ BCS365
+done: 122 jobs listed, 2 new, 1 tailored, 0 prep, 0 requests
+== main finished in 198s (exit 0)
+cross-profile: 1 profiles, 103 companies, 0 found in more than one profile, 19 companies applied to before
