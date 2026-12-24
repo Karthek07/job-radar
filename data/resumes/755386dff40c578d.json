@@ -1,0 +1,62 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Cloud, Endpoint & Identity Security | Incident Response | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years of SOC and Blue Team experience across financial services and enterprise environments. Investigates security incidents across endpoint, identity, cloud and network sources, assessing scope, root cause and remediation. Reduced incident response time by approximately 40% through automation with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Vulnerability Management",
+  "Security Control Validation",
+  "Remediation Coordination",
+  "Cloud Security Monitoring",
+  "IAM",
+  "Microsoft Entra ID",
+  "Conditional Access",
+  "Microsoft Azure",
+  "AWS",
+  "Windows Server",
+  "Linux",
+  "Defender for Endpoint",
+  "CrowdStrike Falcon",
+  "NIST CSF",
+  "ISO 27001",
+  "MITRE ATT&CK",
+  "Security Policy Reviews",
+  "Incident Response"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Investigate cloud security alerts across Microsoft Azure and AWS, including identity threats, suspicious access and misconfigurations.",
+    "Identify monitoring gaps through security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews.",
+    "Document investigation evidence, timelines, root cause and remediation in ServiceNow, and prepare incident reports for technical and non-technical stakeholders.",
+    "Correlate endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, document remediation in ServiceNow, improve detection rules and reduce false positives.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear Sanimax Hiring Team,\n\nI am applying for the Cybersecurity Analyst position in Montréal. I bring 5+ years of Security Operations Center and Blue Team experience across financial services and enterprise environments, and I am based in North York, Ontario.\n\nAt CI Financial, I investigate complex security incidents as a Level 2 SOC Analyst. My work includes reviewing cloud security alerts across Microsoft Azure and AWS, including identity threats and misconfigurations. I also check security tool health, log sources and EDR agent coverage to identify monitoring gaps, and I prepare incident reports for technical and non-technical stakeholders.\n\nPreviously, at Infosys, I worked with SOC, network, cloud and IAM teams to coordinate incident response and document remediation for enterprise clients. I also automated alert enrichment, threat intelligence lookups and ticketing, reducing incident response time by approximately 40%.\n\nYour role combines risk identification, remediation follow-through and collaboration across teams. My investigation background, familiarity with NIST CSF, ISO 27001 and MITRE ATT&CK, and SC-200, CySA+ and GCIH certifications give me a strong foundation to contribute.\n\nI would welcome the opportunity to discuss how I can support your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Your strongest match is hands-on cloud, identity and endpoint security with cross-team remediation; the biggest gap is that your experience bullets don't show risk assessments, vulnerability management, access reviews or MSP/MSSP oversight, so add real examples if you have them. Your data also lists no work authorization or French/Spanish ability, and you should be ready to address commuting or re",
+ "keywords_matched": [
+  "vulnerability management",
+  "mitre att&ck",
+  "iam",
+  "nist csf",
+  "iso 27001"
+ ],
+ "keywords_missing": []
+}
