@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:34:27+00:00",
+ "updated": "2026-12-24T17:37:02+00:00",
  "profiles": {
   "main": "Cybersecurity Analyst"
  },
@@ -199,6 +199,17 @@
     "date": "2026-12-04",
     "status": "applied",
     "job_id": "e009caae0932d354",
+    "source": "app"
+   }
+  ],
+  "vdart": [
+   {
+    "title": "SOC Analyst",
+    "company": "VDart Inc",
+    "profile": "main",
+    "date": "2026-12-24",
+    "status": "applied",
+    "job_id": "11f7a013e0c00018",
     "source": "app"
    }
   ]
