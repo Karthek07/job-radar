@@ -4984,5 +4984,11 @@
   "reason": "the job board didn't pass us on to the employer",
   "at": "2026-12-24T17:32:59.490796+00:00",
   "v": 5
+ },
+ "803b2de3023f0f32": {
+  "state": "unknown",
+  "reason": "HTTP 403",
+  "at": "2026-12-24T18:15:53.971391+00:00",
+  "v": 5
  }
 }

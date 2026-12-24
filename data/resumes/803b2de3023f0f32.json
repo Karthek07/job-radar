@@ -1,0 +1,76 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Incident Response, EDR Forensic Triage & Threat Hunting | SC-200, CySA+, GCIH",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments. Level 2 investigator of phishing, malware, compromised accounts and credential theft, with EDR-based forensic triage, scoping and root cause analysis. Reduced incident response time by approximately 40% by automating enrichment and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH.",
+ "skills": [
+  "Incident Response",
+  "Endpoint Investigation",
+  "SentinelOne",
+  "Microsoft Defender XDR",
+  "Microsoft Entra ID",
+  "Conditional Access",
+  "Forensic Triage",
+  "Root Cause Analysis",
+  "MITRE ATT&CK",
+  "Firewalls",
+  "Vulnerability Management",
+  "PowerShell",
+  "Python",
+  "Active Directory",
+  "TCP/IP",
+  "SIEM Rule Tuning",
+  "Security Playbook Development",
+  "NIST CSF",
+  "Log Analysis",
+  "VPN",
+  "Network Traffic Analysis",
+  "Windows Server"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Monitor, triage and investigate alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud, covering compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Investigate phishing and email threats using Proofpoint, Abnormal Security and Microsoft Defender for Office 365.",
+    "Support junior SOC analysts with incident investigations, technical troubleshooting, and escalation procedures.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify visibility gaps."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Investigated phishing, business email compromise (BEC) and email threats using Proofpoint, Abnormal Security and Defender for Office 365, including email header analysis, malicious URL investigation and message tracing.",
+    "Analyzed firewall, DNS, proxy and IDS/IPS logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, tune detection rules, reduce false positives and document remediation in ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear BlueBird IT Solutions Inc Hiring Team,\n\nI am applying for the Cybersecurity Analyst position. Protecting the clinics, pharmacies and practices that hold patient information calls for careful investigation, and that is the work I do.\n\nI have more than five years of SOC and Blue Team experience. At CI Financial, I investigate complex incidents as a Level 2 SOC Analyst, performing forensic triage with CrowdStrike Falcon and Microsoft Defender for Endpoint, building timelines, assessing scope and supporting containment. I also investigate phishing and compromised accounts, and support junior analysts with investigations and escalations.\n\nAt Infosys, I managed Level 2 incidents for enterprise clients, investigated business email compromise, and analyzed firewall, DNS and proxy logs. By automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, I reduced incident response time by approximately 40%.\n\nI hold the SC-200, CompTIA CySA+ and GIAC GCIH certifications. I am based in North York, close to your headquarters, and would welcome the chance to discuss how I can help protect BlueBird iT and its healthcare clients.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: Level 2 incident response, EDR triage, phishing/BEC and Microsoft security work, plus CySA+, SC-200 and GCIH; biggest gap: no Adlumin, Fortinet, healthcare/PHIPA or stated MSP experience, and SentinelOne appears in your skills list but in no experience bullet, so be ready to explain your hands-on level. Before applying, confirm you meet the driver's licence, reliable vehicle and b",
+ "keywords_matched": [
+  "incident response",
+  "endpoint investigation",
+  "log analysis",
+  "python",
+  "powershell",
+  "sentinelone",
+  "mitre att&ck",
+  "tcp/ip",
+  "dns",
+  "firewalls",
+  "vpn",
+  "network traffic analysis",
+  "windows server",
+  "active directory",
+  "conditional access"
+ ],
+ "keywords_missing": []
+}
