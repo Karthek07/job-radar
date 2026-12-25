@@ -1,8 +1,13 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: eluta 133s, workday 133s, adzuna 53s, amazon_jobs 19s, remotive 17s
-fetched 4736 raw postings
-163 passed filters, 101 unique
-closed check: 108 links checked, 0 closed postings removed
-done: 118 jobs listed, 2 new, 0 tailored, 0 prep, 0 requests
-== main finished in 203s (exit 0)
-cross-profile: 1 profiles, 100 companies, 0 found in more than one profile, 19 companies applied to before
+slowest sources: workday 133s, eluta 130s, adzuna 54s, amazon_jobs 17s, remotive 17s
+fetched 4771 raw postings
+174 passed filters, 106 unique
+closed check: 114 links checked, 0 closed postings removed
+tailoring  68 AI  Senior Information Security Analyst @ Asure Software
+tailoring  67 AI  Information Security Analyst @ MatchBox Consulting Group
+tailoring  65 AI  Security Analyst – Remote in Canada GoodLife Fitness Centres @ The Cloud Forge
+tailoring  50 kw  Software Security Analyst | Remoto @ Alignerr Corp.
+tailoring  50 kw  Application Software Security Analyst @ Alignerr Corp.
+done: 122 jobs listed, 5 new, 5 tailored, 0 prep, 0 requests
+== main finished in 249s (exit 0)
+cross-profile: 1 profiles, 102 companies, 0 found in more than one profile, 19 companies applied to before
