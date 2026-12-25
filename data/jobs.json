@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T13:42:27+00:00",
- "count": 122,
- "new_this_run": 5,
+ "updated": "2026-12-25T19:50:09+00:00",
+ "count": 121,
+ "new_this_run": 0,
  "profile_hash": "55b628600ac6",
  "jobs": [
   {
@@ -17,7 +17,7 @@
    "also_on": [],
    "posted": "2026-11-21T18:09:16+00:00",
    "first_seen": "2026-12-03T18:33:15+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 90,
    "reasons": [
     "Remote in Canada",
@@ -695,7 +695,7 @@
    "also_on": [],
    "posted": "2026-11-28T05:08:53+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 72,
    "reasons": [
     "12 km from North York",
@@ -849,7 +849,7 @@
    "also_on": [],
    "posted": "2026-12-03T18:33:15+00:00",
    "first_seen": "2026-12-03T18:33:15+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 72,
    "reasons": [
     "12 km from North York",
@@ -931,7 +931,7 @@
    "also_on": [],
    "posted": "2026-12-18T05:40:05+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 72,
    "reasons": [
     "12 km from North York",
@@ -1113,7 +1113,7 @@
    "also_on": [],
    "posted": "2026-12-02T05:32:08+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 68,
    "reasons": [
     "14 km from North York",
@@ -1200,7 +1200,7 @@
    "also_on": [],
    "posted": "2026-12-12T11:38:42+00:00",
    "first_seen": "2026-12-19T07:55:56+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 68,
    "reasons": [
     "Remote in Canada",
@@ -1369,12 +1369,12 @@
    "ats_matched": [],
    "ats_hash": "f197ccaca914",
    "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
    "work_mode": "onsite",
    "company_key": "asure",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description"
   },
   {
    "id": "d56c2c1b30513f0c",
@@ -1462,6 +1462,11 @@
     "Security+",
     "AZ-500"
    ],
+   "work_mode": "hybrid",
+   "company_key": "matchbox consulting",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 54,
    "ats_ready": true,
    "ats_added": [
@@ -1471,12 +1476,7 @@
     "Entra ID / Azure AD",
     "Abnormal Security"
    ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "matchbox consulting",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "662a4b0ec344c34e",
@@ -1534,7 +1534,7 @@
    "also_on": [],
    "posted": "2026-12-19T13:38:15+00:00",
    "first_seen": "2026-12-19T14:11:47+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 66,
    "reasons": [
     "US remote – may be for US residents only",
@@ -1654,7 +1654,7 @@
    "also_on": [],
    "posted": "2026-12-19T00:00:00+00:00",
    "first_seen": "2026-12-20T03:45:25+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 65,
    "reasons": [
     "3379 km from North York",
@@ -1759,7 +1759,7 @@
    "also_on": [],
    "posted": "2026-12-19T10:43:09+00:00",
    "first_seen": "2026-12-20T17:22:12+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 65,
    "reasons": [
     "854 km from North York",
@@ -1863,7 +1863,7 @@
    "also_on": [],
    "posted": "2026-12-20T05:38:49+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 65,
    "reasons": [
     "2689 km from North York",
@@ -1994,6 +1994,11 @@
    "ats_missing": [
     "CCSP"
    ],
+   "work_mode": "remote",
+   "company_key": "cloud forge",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 0,
    "ats_ready": true,
    "ats_added": [
@@ -2004,12 +2009,7 @@
     "Firewalls",
     "VPN"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "cloud forge",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "5a7d874c218fae74",
@@ -2177,13 +2177,13 @@
    "location": "Canada, Canada",
    "country": "CA",
    "remote": false,
-   "url": "https://jooble.org/desc/6063605184903444087?ckey=SOC+Analyst&rgn=55130&pos=2&groupId=33608&elckey=5145620214437398374&p=1&aq=-6087180597245059106&cid=27367&jobAge=199&brelb=100&bscr=99.05876&scr=99.05876",
-   "apply_url": "https://jooble.org/desc/6063605184903444087?ckey=SOC+Analyst&rgn=55130&pos=2&groupId=33608&elckey=5145620214437398374&p=1&aq=-6087180597245059106&cid=27367&jobAge=199&brelb=100&bscr=99.05876&scr=99.05876",
+   "url": "https://jooble.org/desc/6063605184903444087?ckey=SOC+Analyst&rgn=55130&pos=2&groupId=33608&elckey=-2674821171875207324&p=1&aq=4718121753263514400&cid=27367&jobAge=205&brelb=100&bscr=98.14885&scr=98.14885",
+   "apply_url": "https://jooble.org/desc/6063605184903444087?ckey=SOC+Analyst&rgn=55130&pos=2&groupId=33608&elckey=-2674821171875207324&p=1&aq=4718121753263514400&cid=27367&jobAge=205&brelb=100&bscr=98.14885&scr=98.14885",
    "source": "jooble",
    "also_on": [],
    "posted": "2026-12-02T00:00:00+00:00",
    "first_seen": "2026-12-24T18:26:17+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 62,
    "reasons": [
     "6296 km from North York",
@@ -2229,7 +2229,7 @@
    ],
    "posted": "2026-12-18T00:36:50+00:00",
    "first_seen": "2026-12-18T02:56:48+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 62,
    "reasons": [
     "Remote in Canada",
@@ -2306,7 +2306,7 @@
    "also_on": [],
    "posted": "2026-12-18T05:52:26+00:00",
    "first_seen": "2026-12-19T07:55:56+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 62,
    "reasons": [
     "Elsewhere in Canada",
@@ -2386,7 +2386,7 @@
    "also_on": [],
    "posted": "2026-12-24T05:47:59+00:00",
    "first_seen": "2026-12-24T17:15:40+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 62,
    "reasons": [
     "504 km from North York",
@@ -2457,7 +2457,7 @@
    "also_on": [],
    "posted": "2026-12-20T05:38:24+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 61,
    "reasons": [
     "2689 km from North York",
@@ -2721,7 +2721,7 @@
    "also_on": [],
    "posted": "2026-12-09T19:31:27+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 59,
    "reasons": [
     "US remote – may be for US residents only",
@@ -2940,7 +2940,7 @@
    "also_on": [],
    "posted": "2026-12-04T05:08:34+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 58,
    "reasons": [
     "2689 km from North York",
@@ -2978,6 +2978,50 @@
    "ats_dropped": [],
    "work_mode": "onsite",
    "company_key": "ontinue ag",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": []
+  },
+  {
+   "id": "3ccd6b4b6f85d7f2",
+   "title": "SOC Analyst III",
+   "company": "Sentinel Blue",
+   "location": "Remote",
+   "country": "UNKNOWN",
+   "remote": true,
+   "url": "https://jooble.org/away/-4997590220053220712?p=1&pos=15&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=61&brelb=15&scr=1978.3506&bscr=1978.3506&aq=5446304170585479208&elckey=3352672443624789959",
+   "apply_url": "https://jooble.org/away/-4997590220053220712?p=1&pos=15&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=61&brelb=15&scr=1978.3506&bscr=1978.3506&aq=5446304170585479208&elckey=3352672443624789959",
+   "source": "jooble",
+   "also_on": [],
+   "posted": "2026-12-11T00:00:00+00:00",
+   "first_seen": "2026-12-24T18:26:17+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
+   "score": 58,
+   "reasons": [
+    "Location unclear",
+    "Posted in the last 3 days",
+    "Main target role",
+    "Short preview only – score is from the title"
+   ],
+   "matched": [],
+   "salary": "$90k - $130k",
+   "description": "...Sentinel Blue is seeking a Security Operations Center ( SOC) Analyst III to join our Overwatch Team. In this role, the SOC Analyst III...  ...coverage. \n Provide technical guidance, training, and feedback to Tier 1 and 2 analysts to improve their triage capabilities and knowledge....",
+   "resume_pdf": "data/resumes/3ccd6b4b6f85d7f2.pdf",
+   "resume_docx": "data/resumes/3ccd6b4b6f85d7f2.docx",
+   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
+   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
+   "cover_letter": "Hello Sentinel Blue hiring team,\n\nI'm applying for the SOC Analyst III role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Sentinel Blue.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+   "keywords_missing": [],
+   "keywords_matched": [],
+   "tailor_method": "keyword",
+   "profile_hash": "55b628600ac6",
+   "ats_score": null,
+   "ats_matched": [],
+   "ats_hash": "f197ccaca914",
+   "ats_missing": [],
+   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
+   "work_mode": "remote",
+   "company_key": "sentinel blue",
    "company_owner": "main",
    "also_in": [],
    "applied_before": []
@@ -3195,7 +3239,7 @@
    "also_on": [],
    "posted": "2026-12-22T06:16:02+00:00",
    "first_seen": "2026-12-22T17:33:12+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 57,
    "reasons": [
     "90 km from North York",
@@ -3269,7 +3313,7 @@
    "also_on": [],
    "posted": "2026-12-24T16:30:59+00:00",
    "first_seen": "2026-12-24T22:50:48+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 57,
    "reasons": [
     "US remote – may be for US residents only",
@@ -3428,7 +3472,7 @@
    "also_on": [],
    "posted": "2026-12-16T05:41:44+00:00",
    "first_seen": "2026-12-16T23:03:51+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 56,
    "reasons": [
     "504 km from North York",
@@ -3580,7 +3624,7 @@
    "also_on": [],
    "posted": "2026-12-18T05:32:32+00:00",
    "first_seen": "2026-12-19T01:19:37+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 56,
    "reasons": [
     "504 km from North York",
@@ -3847,7 +3891,7 @@
    "also_on": [],
    "posted": "2026-12-20T05:49:59+00:00",
    "first_seen": "2026-12-21T09:08:36+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 54,
    "reasons": [
     "12 km from North York",
@@ -3915,7 +3959,7 @@
    "also_on": [],
    "posted": "2026-12-20T05:40:06+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 53,
    "reasons": [
     "12 km from North York",
@@ -4120,7 +4164,7 @@
    ],
    "posted": "2026-12-05T02:31:23+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 52,
    "reasons": [
     "US remote – may be for US residents only",
@@ -4215,49 +4259,6 @@
    "ats_dropped": [],
    "work_mode": "remote",
    "company_key": "antigen security",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
-   "id": "3ccd6b4b6f85d7f2",
-   "title": "SOC Analyst III",
-   "company": "Sentinel Blue",
-   "location": "Remote",
-   "country": "UNKNOWN",
-   "remote": true,
-   "url": "https://jooble.org/away/-4997590220053220712?p=1&pos=18&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=343&brelb=15&scr=1942.5938&bscr=1942.5938&aq=-5746086727533957628&elckey=-7273630243772155959",
-   "apply_url": "https://jooble.org/away/-4997590220053220712?p=1&pos=18&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=343&brelb=15&scr=1942.5938&bscr=1942.5938&aq=-5746086727533957628&elckey=-7273630243772155959",
-   "source": "jooble",
-   "also_on": [],
-   "posted": "2026-12-11T00:00:00+00:00",
-   "first_seen": "2026-12-24T18:26:17+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
-   "score": 52,
-   "reasons": [
-    "Location unclear",
-    "Main target role",
-    "Short preview only – score is from the title"
-   ],
-   "matched": [],
-   "salary": "$90k - $130k",
-   "description": "...Sentinel Blue is seeking a Security Operations Center ( SOC) Analyst III to join our Overwatch Team. In this role, the SOC Analyst III...  ...coverage. \n Provide technical guidance, training, and feedback to Tier 1 and 2 analysts to improve their triage capabilities and knowledge....",
-   "resume_pdf": "data/resumes/3ccd6b4b6f85d7f2.pdf",
-   "resume_docx": "data/resumes/3ccd6b4b6f85d7f2.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
-   "cover_letter": "Hello Sentinel Blue hiring team,\n\nI'm applying for the SOC Analyst III role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Sentinel Blue.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [],
-   "tailor_method": "keyword",
-   "profile_hash": "55b628600ac6",
-   "ats_score": null,
-   "ats_matched": [],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [],
-   "ats_note": "Only a short preview of this job – open the posting or paste the full description",
-   "work_mode": "remote",
-   "company_key": "sentinel blue",
    "company_owner": "main",
    "also_in": [],
    "applied_before": []
@@ -4377,75 +4378,6 @@
    "ats_dropped": []
   },
   {
-   "id": "9d7a0f5926c08bfa",
-   "title": "Threat Intelligence Analyst",
-   "company": "Sophos",
-   "location": "Canada",
-   "country": "CA",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/sophos/e5c6f4a3-6b65-45d3-bf34-2f33d31267a2",
-   "apply_url": "https://jobs.ashbyhq.com/sophos/e5c6f4a3-6b65-45d3-bf34-2f33d31267a2/application",
-   "source": "ashby",
-   "also_on": [],
-   "posted": "2026-12-15T02:02:08+00:00",
-   "first_seen": "2026-12-15T15:31:36+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
-   "score": 50,
-   "reasons": [
-    "Remote in Canada",
-    "Matches: incident response, python, cyber threat intelligence, mitre att&ck",
-    "Asks for 4+ yrs – you have 5"
-   ],
-   "matched": [
-    "incident response",
-    "python",
-    "cyber threat intelligence",
-    "mitre att&ck"
-   ],
-   "salary": "CA$107K – CA$179K • Offers Bonus",
-   "description": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities.\n\nRole Summary\n\nAs a Threat Intelligence Analyst supporting our Managed Detection & Response (MDR) Team, you will leverage your experience, skills, and cybersecurity knowledge of the threat actor landscape to convert threat data into actionable intelligence information to ultimately better protect our customers from evolving threats. A primary focus of this role will be to analyze and enrich both Sophos case data, internal intelligence, and OSINT to better track and defend against active campaigns. \n\nWhat You Will Do:\n\n - Execute strategic and tactical operations focused on developing, applying, and communicating a deep understanding of cyber threat actors, campaigns and nation-state-level threats.\n\n - Assess the capabilities of threat actors and identify new methods for tracking and identification of new activity through Open Source and Private Source intelligence feeds\n\n - Translate actor TTPs into actionable insight (novel signals) that drive continuous product improvements\n\n - Provide security and threat intelligence thought leadership to stakeholders\n\n - Perform open-source intelligence (OSINT) collection and analysis, identifying relevant indications of cyber threats, malicious code, malicious websites, and vulnerabilities.\n\n - Continuously improve and optimize threat intelligence processes, tools, and methodologies to enhance the team's ability to detect and respond to emerging threats, and proactively identify opportunities for automation and efficiency gains.\n\nWhat You Will Bring\n\n - 4+ years of professional experience as a Cyber Threat Intelligence Analyst or similar incident response role with intelligence component\n\n - Expertise providing intelligence support during emerging threats or industry-wide events\n\n - Experience leveraging MITRE ATT&CK categorization to align observed threat actor activity to Tactics, Techniques, and Procedures (TTPs).\n\n - Experience investigating eCrime campaigns and producing actionable intelligence for both tactical and strategic consumption\n\n - Ability to communicate effectively, both in writing and verbally, for delivery briefings to varied audiences of technical, operational, and senior client staff.\n\n - Familiarity with Python, Jupyter notebooks, SQL, regex, and Yara\n\n - Flexibility to rapidly pivot priorities based on emerging threats\n\nDesirable Skills\n\n - Flexibility for occasional meetings in other regional time zones\n\n - Experience turning intelligence requirements into both internal and customer-facing work products\n\n - Experience working directly with Threat Intelligence Platforms (TIPs)\n\n - Experience tracking both eCrime and State Sponsored threat groups\n\n - Experience leveraging AI to accelerate automation projects\n\n - Cybersecurity certifications (preferred)\n\n - BA or BS degree (preferred)\n   \n   \n\nIn Canada, the base salary for this role ranges from $107,000 to $179,000. In addition to base salary, we offer additional  compensation including bonus eligibility and a comprehensive benefits package.  A candidate’s specific pay within this range will depend on a variety of factors, including job-related skills, training, location, experience, relevant education, certifications, and other business and organizational needs. \n\n \n\n#li-remote\n\n#li-ND2\n\nWhat does remote mean at Sophos?\nSophos supports flexible ways of working, with many roles offered remotely and others working in a hybrid model. For remote roles, you may work remotely within the location specified in the job posting. Candidates must reside in and be authorized to work in that location. Our teams collaborate across locations and time zones, using technology to stay connected and deliver results.\n\n \n\nOur Commitment To You\n\nSophos welcomes applicants with diverse experiences, perspectives, and backgrounds. We believe great ideas come from different ways of thinking, and we are committed to building a workplace where people can contribute, grow, and succeed.\n\nWe evaluate all candidates based on job-related skills, qualifications, and experience, and are committed to providing equal employment opportunities consistent with applicable laws and regulations.\n\nIf you require a reasonable accommodation during any stage of the recruitment process, please let your recruiter know. Any information shared will be used only to evaluate and provide the requested accommodation.",
-   "resume_pdf": "data/resumes/9d7a0f5926c08bfa.pdf",
-   "resume_docx": "data/resumes/9d7a0f5926c08bfa.docx",
-   "headline": "Cybersecurity Analyst | SOC Level 2 & Blue Team | Incident Response & Threat Hunting",
-   "summary": "Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response. Hands-on experience with Microsoft Sentinel, Microsoft Defender XDR, Splunk Enterprise Security, and CrowdStrike Falcon for security monitoring, log analysis, endpoint investigations, and EDR-based forensic analysis. Skilled in KQL, SPL, SIEM, EDR/XDR, threat intelligence, and MITRE ATT&CK, with experience investigating phishing, malware, compromised accounts, credential theft, and network-based threats. Experienced in security event correlation, endpoint evidence analysis, investigation timeline reconstruction, and root cause analysis.",
-   "cover_letter": "Hello Sophos hiring team,\n\nI'm applying for the Threat Intelligence Analyst role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Sophos.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
-   "keywords_missing": [],
-   "keywords_matched": [
-    "incident response",
-    "python",
-    "cyber threat intelligence",
-    "mitre att&ck"
-   ],
-   "tailor_method": "keyword",
-   "profile_hash": "55b628600ac6",
-   "ats_score": 67,
-   "ats_matched": [
-    "Automation",
-    "Python",
-    "MITRE ATT&CK",
-    "Incident Response",
-    "Threat Intelligence",
-    "Vulnerability Management"
-   ],
-   "ats_hash": "f197ccaca914",
-   "ats_missing": [
-    "SQL",
-    "Regex",
-    "YARA"
-   ],
-   "ats_prev": 56,
-   "ats_ready": true,
-   "ats_added": [
-    "Automation"
-   ],
-   "ats_dropped": [],
-   "work_mode": "hybrid",
-   "company_key": "sophos",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
-  },
-  {
    "id": "64459adc2f9cbb23",
    "title": "Cyber Security Analyst II (Remote VA,NC)",
    "company": "First Citizens Bank",
@@ -4531,15 +4463,15 @@
     "OWASP",
     "Penetration Testing"
    ],
-   "ats_prev": 50,
-   "ats_ready": true,
-   "ats_added": [],
-   "ats_dropped": [],
    "work_mode": "remote",
    "company_key": "alignerr",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_prev": 50,
+   "ats_ready": true,
+   "ats_added": [],
+   "ats_dropped": []
   },
   {
    "id": "1ca762cdac8d56ac",
@@ -4584,15 +4516,15 @@
     "OWASP",
     "Penetration Testing"
    ],
-   "ats_prev": 50,
-   "ats_ready": true,
-   "ats_added": [],
-   "ats_dropped": [],
    "work_mode": "remote",
    "company_key": "alignerr",
    "company_owner": "main",
    "also_in": [],
-   "applied_before": []
+   "applied_before": [],
+   "ats_prev": 50,
+   "ats_ready": true,
+   "ats_added": [],
+   "ats_dropped": []
   },
   {
    "id": "e80c1cdc02f483d6",
@@ -4607,7 +4539,7 @@
    "also_on": [],
    "posted": "2026-12-23T12:54:52+00:00",
    "first_seen": "2026-12-23T19:57:41+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 50,
    "reasons": [
     "504 km from North York",
@@ -4870,7 +4802,7 @@
    "also_on": [],
    "posted": "2026-12-23T23:44:39+00:00",
    "first_seen": "2026-12-24T08:49:20+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -4935,13 +4867,13 @@
    "location": "Capitol, Richmond, USA",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/6019694774?se=dmvtHmkA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=1F03F8B0EC3123DFABB605182FBC9C9C83CBBEC3",
-   "apply_url": "https://www.adzuna.com/land/ad/6019694774?se=dmvtHmkA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=1F03F8B0EC3123DFABB605182FBC9C9C83CBBEC3",
+   "url": "https://www.adzuna.com/land/ad/6019694774?se=EMDQfZwA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=1F03F8B0EC3123DFABB605182FBC9C9C83CBBEC3",
+   "apply_url": "https://www.adzuna.com/land/ad/6019694774?se=EMDQfZwA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=1F03F8B0EC3123DFABB605182FBC9C9C83CBBEC3",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-24T04:43:44+00:00",
    "first_seen": "2026-12-25T05:56:33+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 49,
    "reasons": [
     "US remote – may be for US residents only",
@@ -4976,7 +4908,7 @@
    "also_on": [],
    "posted": "2026-12-15T20:16:42+00:00",
    "first_seen": "2026-12-15T20:16:42+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 48,
    "reasons": [
     "504 km from North York",
@@ -5023,13 +4955,13 @@
    "location": "Santa Ana, Orange County, USA",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/6007715476?se=dmvtHmkA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=B8C3A02A8F68B5F27B166D1BD0721744D0B8C33E",
-   "apply_url": "https://www.adzuna.com/land/ad/6007715476?se=dmvtHmkA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=B8C3A02A8F68B5F27B166D1BD0721744D0B8C33E",
+   "url": "https://www.adzuna.com/land/ad/6007715476?se=EMDQfZwA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=B8C3A02A8F68B5F27B166D1BD0721744D0B8C33E",
+   "apply_url": "https://www.adzuna.com/land/ad/6007715476?se=EMDQfZwA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=B8C3A02A8F68B5F27B166D1BD0721744D0B8C33E",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-06T04:00:18+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5074,7 +5006,7 @@
    ],
    "posted": "2026-12-10T05:14:07+00:00",
    "first_seen": "2026-12-19T14:11:47+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 47,
    "reasons": [
     "Remote in Canada",
@@ -5299,7 +5231,7 @@
    "also_on": [],
    "posted": "2026-12-24T18:54:08+00:00",
    "first_seen": "2026-12-24T22:50:48+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 47,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5353,7 +5285,7 @@
    ],
    "posted": "2026-12-05T00:13:01+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5566,7 +5498,7 @@
    "also_on": [],
    "posted": "2026-12-20T20:28:10+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 46,
    "reasons": [
     "504 km from North York",
@@ -5699,7 +5631,7 @@
    "also_on": [],
    "posted": "2026-12-21T23:25:10+00:00",
    "first_seen": "2026-12-22T08:51:32+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5833,7 +5765,7 @@
    "also_on": [],
    "posted": "2026-12-22T00:40:25+00:00",
    "first_seen": "2026-12-22T08:51:32+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5904,7 +5836,7 @@
    "also_on": [],
    "posted": "2026-12-22T05:54:18+00:00",
    "first_seen": "2026-12-24T17:15:40+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -5975,7 +5907,7 @@
    "also_on": [],
    "posted": "2026-12-22T10:08:57+00:00",
    "first_seen": "2026-12-23T19:57:41+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 46,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6046,7 +5978,7 @@
    "also_on": [],
    "posted": "2026-12-09T19:31:02+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6104,7 +6036,7 @@
    "also_on": [],
    "posted": "2026-12-17T19:32:16+00:00",
    "first_seen": "2026-12-17T22:02:02+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6180,7 +6112,7 @@
    "also_on": [],
    "posted": "2026-12-17T23:16:31+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6250,7 +6182,7 @@
    "also_on": [],
    "posted": "2026-12-18T03:20:43+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 45,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6344,13 +6276,13 @@
    "location": "Remote",
    "country": "UNKNOWN",
    "remote": true,
-   "url": "https://jooble.org/away/6167083322225475860?p=1&pos=5&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=415&brelb=15&scr=7481.3306&bscr=7481.3306&aq=-5746086727533957628&elckey=-7273630243772155959",
-   "apply_url": "https://jooble.org/away/6167083322225475860?p=1&pos=5&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=415&brelb=15&scr=7481.3306&bscr=7481.3306&aq=-5746086727533957628&elckey=-7273630243772155959",
+   "url": "https://jooble.org/away/3470112453108271065?p=1&pos=4&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=421&brelb=15&scr=7559.373&bscr=7559.373&aq=5446304170585479208&elckey=3352672443624789959",
+   "apply_url": "https://jooble.org/away/3470112453108271065?p=1&pos=4&rgn=55157&cid=27367&ckey=SOC+Analyst+Tier+2&jobAge=421&brelb=15&scr=7559.373&bscr=7559.373&aq=5446304170585479208&elckey=3352672443624789959",
    "source": "jooble",
    "also_on": [],
    "posted": "2026-12-08T00:00:00+00:00",
    "first_seen": "2026-12-24T18:26:17+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 44,
    "reasons": [
     "Location unclear",
@@ -6470,7 +6402,7 @@
    "also_on": [],
    "posted": "2026-12-19T05:37:16+00:00",
    "first_seen": "2026-12-19T14:11:47+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6527,7 +6459,7 @@
    "also_on": [],
    "posted": "2026-12-21T05:33:23+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6598,7 +6530,7 @@
    "also_on": [],
    "posted": "2026-12-21T16:29:47+00:00",
    "first_seen": "2026-12-22T08:51:32+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6655,7 +6587,7 @@
    "also_on": [],
    "posted": "2026-12-21T16:33:52+00:00",
    "first_seen": "2026-12-22T02:08:27+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6684,13 +6616,13 @@
    "location": "Reston, Fairfax County, USA",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/6016469820?se=6qkZHWkA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=f5c1f59c&v=A1C7D7478F5966BC4060CAD56C2C07BEEA122B5B",
-   "apply_url": "https://www.adzuna.com/land/ad/6016469820?se=6qkZHWkA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=f5c1f59c&v=A1C7D7478F5966BC4060CAD56C2C07BEEA122B5B",
+   "url": "https://www.adzuna.com/land/ad/6016469820?se=4FTwe5wA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=A1C7D7478F5966BC4060CAD56C2C07BEEA122B5B",
+   "apply_url": "https://www.adzuna.com/land/ad/6016469820?se=4FTwe5wA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=A1C7D7478F5966BC4060CAD56C2C07BEEA122B5B",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-21T20:40:25+00:00",
    "first_seen": "2026-12-22T02:08:27+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 44,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6724,7 +6656,7 @@
    "also_on": [],
    "posted": "2026-12-24T00:19:36+00:00",
    "first_seen": "2026-12-24T00:19:36+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 44,
    "reasons": [
     "1121 km from North York",
@@ -6770,7 +6702,7 @@
    "also_on": [],
    "posted": "2026-12-04T04:28:56+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6829,7 +6761,7 @@
    "also_on": [],
    "posted": "2026-12-06T07:17:13+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -6908,7 +6840,7 @@
    "also_on": [],
    "posted": "2026-12-07T06:13:03+00:00",
    "first_seen": "2026-12-24T17:15:40+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7121,7 +7053,7 @@
    "also_on": [],
    "posted": "2026-12-10T23:06:40+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 43,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7308,6 +7240,11 @@
     "GCFA",
     "OSCP"
    ],
+   "work_mode": "remote",
+   "company_key": "uv cyber",
+   "company_owner": "main",
+   "also_in": [],
+   "applied_before": [],
    "ats_prev": 53,
    "ats_ready": false,
    "ats_added": [
@@ -7321,12 +7258,7 @@
     "Linux",
     "Microsoft 365"
    ],
-   "ats_dropped": [],
-   "work_mode": "remote",
-   "company_key": "uv cyber",
-   "company_owner": "main",
-   "also_in": [],
-   "applied_before": []
+   "ats_dropped": []
   },
   {
    "id": "a98184ba2447bbbb",
@@ -7341,7 +7273,7 @@
    "also_on": [],
    "posted": "2026-12-24T05:47:39+00:00",
    "first_seen": "2026-12-24T17:15:40+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 42,
    "reasons": [
     "2700 km from North York",
@@ -7473,7 +7405,7 @@
    "also_on": [],
    "posted": "2026-12-24T07:57:48+00:00",
    "first_seen": "2026-12-25T05:56:33+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 42,
    "reasons": [
     "Elsewhere in Canada",
@@ -7574,7 +7506,7 @@
    "also_on": [],
    "posted": "2026-11-27T16:57:58+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7655,7 +7587,7 @@
    "also_on": [],
    "posted": "2026-12-01T11:48:19+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7787,7 +7719,7 @@
    "also_on": [],
    "posted": "2026-12-17T09:18:13+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7825,7 +7757,7 @@
    "also_on": [],
    "posted": "2026-12-17T23:08:21+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 41,
    "reasons": [
     "US remote – may be for US residents only",
@@ -7880,13 +7812,13 @@
    "location": "Canada, Canada",
    "country": "CA",
    "remote": false,
-   "url": "https://jooble.org/desc/-7567438024229755129?ckey=Cybersecurity+Analyst&rgn=55130&pos=1&groupId=44021&elckey=-4655269925867866664&p=1&aq=5792926088745896402&cid=27367&jobAge=103&brelb=100&bscr=18.50909&scr=18.50909",
-   "apply_url": "https://jooble.org/desc/-7567438024229755129?ckey=Cybersecurity+Analyst&rgn=55130&pos=1&groupId=44021&elckey=-4655269925867866664&p=1&aq=5792926088745896402&cid=27367&jobAge=103&brelb=100&bscr=18.50909&scr=18.50909",
+   "url": "https://jooble.org/desc/-7567438024229755129?ckey=Cybersecurity+Analyst&rgn=55130&pos=1&groupId=44021&elckey=5971032761529079254&p=1&aq=2319424341847241310&cid=27367&jobAge=109&brelb=100&bscr=18.32069&scr=18.32069",
+   "apply_url": "https://jooble.org/desc/-7567438024229755129?ckey=Cybersecurity+Analyst&rgn=55130&pos=1&groupId=44021&elckey=5971032761529079254&p=1&aq=2319424341847241310&cid=27367&jobAge=109&brelb=100&bscr=18.32069&scr=18.32069",
    "source": "jooble",
    "also_on": [],
    "posted": "2026-12-21T01:27:12+00:00",
    "first_seen": "2026-12-24T18:26:17+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 41,
    "reasons": [
     "6296 km from North York",
@@ -7922,7 +7854,7 @@
    "also_on": [],
    "posted": "2026-12-11T16:34:01+00:00",
    "first_seen": "2026-12-22T17:33:12+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 40,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8037,7 +7969,7 @@
    "also_on": [],
    "posted": "2026-12-19T17:42:11+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 40,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8093,13 +8025,13 @@
    "location": "Grand Central, Manhattan, USA",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/5987950889?se=dmvtHmkA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=956AB6768FF7E7FB3ED266DABAFC692506540CFD",
-   "apply_url": "https://www.adzuna.com/land/ad/5987950889?se=dmvtHmkA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=956AB6768FF7E7FB3ED266DABAFC692506540CFD",
+   "url": "https://www.adzuna.com/land/ad/5987950889?se=EMDQfZwA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=956AB6768FF7E7FB3ED266DABAFC692506540CFD",
+   "apply_url": "https://www.adzuna.com/land/ad/5987950889?se=EMDQfZwA8hG9T98GgRMdPQ&utm_medium=api&utm_source=f5c1f59c&v=956AB6768FF7E7FB3ED266DABAFC692506540CFD",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-03T08:11:33+00:00",
    "first_seen": "2026-12-23T13:44:05+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8193,7 +8125,7 @@
    "also_on": [],
    "posted": "2026-12-04T07:44:07+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 39,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8253,7 +8185,7 @@
    "also_on": [],
    "posted": "2026-12-19T05:27:07+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 39,
    "reasons": [
     "2689 km from North York",
@@ -8319,7 +8251,7 @@
    "also_on": [],
    "posted": "2026-12-19T05:48:35+00:00",
    "first_seen": "2026-12-19T14:11:47+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 38,
    "reasons": [
     "504 km from North York",
@@ -8388,7 +8320,7 @@
    "also_on": [],
    "posted": "2026-12-22T00:20:06+00:00",
    "first_seen": "2026-12-23T05:57:41+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 37,
    "reasons": [
     "Remote in Canada",
@@ -8465,7 +8397,7 @@
    "also_on": [],
    "posted": "2026-12-18T05:33:04+00:00",
    "first_seen": "2026-12-18T15:03:20+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 36,
    "reasons": [
     "3377 km from North York",
@@ -8540,7 +8472,7 @@
    "also_on": [],
    "posted": "2026-11-27T15:50:12+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8614,7 +8546,7 @@
    "also_on": [],
    "posted": "2026-11-29T19:30:20+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8678,7 +8610,7 @@
    "also_on": [],
    "posted": "2026-12-01T16:59:31+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
@@ -8720,13 +8652,13 @@
    "location": "US",
    "country": "US",
    "remote": true,
-   "url": "https://www.adzuna.com/land/ad/6005268983?se=pOizIGkA8hGYBL21MuPLcA&utm_medium=api&utm_source=f5c1f59c&v=B71D3F8CBE844135A8DEB7431F22EAC52342FBA5",
-   "apply_url": "https://www.adzuna.com/land/ad/6005268983?se=pOizIGkA8hGYBL21MuPLcA&utm_medium=api&utm_source=f5c1f59c&v=B71D3F8CBE844135A8DEB7431F22EAC52342FBA5",
+   "url": "https://www.adzuna.com/land/ad/6005268983?se=jDi8f5wA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=B71D3F8CBE844135A8DEB7431F22EAC52342FBA5",
+   "apply_url": "https://www.adzuna.com/land/ad/6005268983?se=jDi8f5wA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f5c1f59c&v=B71D3F8CBE844135A8DEB7431F22EAC52342FBA5",
    "source": "adzuna",
    "also_on": [],
    "posted": "2026-12-15T11:59:29+00:00",
    "first_seen": "2026-12-21T18:36:09+00:00",
-   "last_seen": "2026-12-25T13:42:27+00:00",
+   "last_seen": "2026-12-25T19:50:09+00:00",
    "score": 35,
    "reasons": [
     "US remote – may be for US residents only",
