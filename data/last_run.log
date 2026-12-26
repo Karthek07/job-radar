@@ -1,8 +1,9 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 209s, eluta 133s, adzuna 54s, amazon_jobs 18s, remotive 17s
-fetched 4662 raw postings
-156 passed filters, 99 unique
-closed check: 108 links checked, 1 closed postings removed
-done: 119 jobs listed, 0 new, 0 tailored, 0 prep, 0 requests
-== main finished in 281s (exit 0)
-cross-profile: 1 profiles, 100 companies, 0 found in more than one profile, 19 companies applied to before
+slowest sources: workday 132s, eluta 125s, adzuna 55s, amazon_jobs 16s, remotive 16s
+fetched 4645 raw postings
+151 passed filters, 101 unique
+closed check: 112 links checked, 1 closed postings removed
+tailoring  50 kw  Senior Incident Response & Threat Hunter @ Tekstraton
+done: 122 jobs listed, 3 new, 1 tailored, 0 prep, 0 requests
+== main finished in 209s (exit 0)
+cross-profile: 1 profiles, 102 companies, 0 found in more than one profile, 19 companies applied to before
