@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:15:31+00:00",
+ "updated": "2026-12-29T23:12:11+00:00",
  "profiles": {
   "main": "Cybersecurity Analyst"
  },
@@ -23,6 +23,17 @@
     "date": "2026-12-03",
     "status": "applied",
     "job_id": "445473f54ee0089a",
+    "source": "app"
+   }
+  ],
+  "arctiq": [
+   {
+    "title": "SOC Analyst (CAN)",
+    "company": "Arctiq",
+    "profile": "main",
+    "date": "2026-12-29",
+    "status": "applied",
+    "job_id": "a022393e56a94c4c",
     "source": "app"
    }
   ],
