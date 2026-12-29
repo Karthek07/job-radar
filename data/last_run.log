@@ -1,9 +1,8 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 130s, eluta 125s, adzuna 55s, amazon_jobs 18s, remotive 16s
-fetched 4605 raw postings
-153 passed filters, 97 unique
-closed check: 110 links checked, 1 closed postings removed
-tailoring  64 AI  Senior Security Analyst @ Intellistack
-done: 121 jobs listed, 1 new, 1 tailored, 0 prep, 0 requests
-== main finished in 218s (exit 0)
-cross-profile: 1 profiles, 101 companies, 0 found in more than one profile, 19 companies applied to before
+slowest sources: eluta 1625s, jobbank 1583s, workday 133s, adzuna 71s, amazon_jobs 19s
+fetched 4361 raw postings
+137 passed filters, 81 unique
+closed check: 101 links checked, 1 closed postings removed
+done: 104 jobs listed, 2 new, 0 tailored, 0 prep, 0 requests
+== main finished in 1683s (exit 0)
+cross-profile: 1 profiles, 88 companies, 0 found in more than one profile, 19 companies applied to before
