@@ -1,0 +1,59 @@
+{
+ "method": "claude",
+ "headline": "SOC Analyst | SIEM Monitoring & Incident Response | Microsoft Sentinel & Splunk ES | CySA+, SC-200",
+ "summary": "SOC Analyst with 5+ years of experience in security monitoring, alert investigation and incident response across financial services and enterprise environments. Currently a Level 2 SOC Analyst at CI Financial, with hands-on experience in Microsoft Sentinel, Splunk Enterprise Security, Defender XDR and CrowdStrike Falcon. Reduced incident response time by approximately 40% at Infosys by automating alert enrichment, threat intelligence lookups and ticketing. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Security Monitoring",
+  "Microsoft Sentinel",
+  "Splunk Enterprise Security",
+  "Incident Response",
+  "Incident Triage",
+  "Incident Escalation",
+  "Log Analysis",
+  "Microsoft Defender XDR",
+  "CrowdStrike Falcon",
+  "Endpoint Containment",
+  "Threat Detection",
+  "NIST Incident Response",
+  "MITRE ATT&CK",
+  "SIEM Rule Tuning",
+  "Security Playbook Development",
+  "KQL",
+  "SPL",
+  "ServiceNow"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Monitor and analyze security alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Support incident containment through endpoint isolation, account disabling, password resets, session revocation and access restrictions.",
+    "Automate SOC incident enrichment, alert notifications, ticket creation and response workflows using Sentinel automation rules, Azure Logic Apps, SOAR playbooks, Python, PowerShell and REST APIs.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Monitored SIEM and security tools, investigating alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Used Splunk Enterprise Security for real-time monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow.",
+    "Investigated phishing, BEC and email threats using Proofpoint, Abnormal Security and Defender for Office 365, including email header analysis, malicious URL investigation and message tracing."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear WhatJobs Direct Hiring Team,\n\nI am applying for the Security Operations Center (SOC) Analyst position with your client in Oakville. I am based in North York, Ontario, and bring 5+ years of SOC and Blue Team experience across financial services and enterprise environments.\n\nAs a Level 2 SOC Analyst at CI Financial, I investigate and respond to security incidents, prioritizing them by severity, business impact and SLA requirements. I analyze alerts from Microsoft Sentinel and Defender XDR, perform forensic triage with CrowdStrike Falcon and Defender for Endpoint, and support containment through actions such as endpoint isolation and session revocation.\n\nPreviously, at Infosys, I managed Level 2 incidents for enterprise clients and used Splunk Enterprise Security for real-time monitoring and investigation. I also contributed to better SOC processes by automating alert enrichment, threat intelligence lookups and ticketing, reducing incident response time by approximately 40%.\n\nI hold a Bachelor of Computer Applications, along with SC-200, CompTIA CySA+ and GIAC GCIH certifications. I would welcome the chance to discuss how my experience can support your client's security monitoring and incident response.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Strongest match: SIEM monitoring, alert analysis, containment and SOC process improvement; the main risk is being overqualified (5+ years and Level 2 against a 1-3 year role), so confirm the salary and level. The posting appears to be a recruiter or aggregator listing for an unnamed client, and your data has no work authorization, so be ready to confirm that and your availability for hybrid work i",
+ "keywords_matched": [
+  "security monitoring",
+  "incident response"
+ ],
+ "keywords_missing": []
+}
