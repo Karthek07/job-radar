@@ -1,9 +1,13 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 133s, eluta 130s, adzuna 72s, remotive 17s, amazon_jobs 16s
-fetched 4414 raw postings
-181 passed filters, 108 unique
-closed check: 97 links checked, 0 closed postings removed
-tailoring  66 AI  Senior Cybersecurity Analyst @ STARS
-done: 110 jobs listed, 1 new, 1 tailored, 0 prep, 0 requests
-== main finished in 244s (exit 0)
+slowest sources: eluta 133s, workday 78s, adzuna 53s, amazon_jobs 19s, jobbank 18s
+fetched 4385 raw postings
+176 passed filters, 112 unique
+closed check: 105 links checked, 1 closed postings removed
+tailoring  68 AI  Cybersecurity Analyst - Threat Detection @ WhatJobs Direct
+tailoring  58 kw  Information Security Analyst @ WhatJobs Direct
+tailoring  56 kw  Senior SOC Analyst @ uvcyber
+tailoring  53 kw  Level 3 Cybersecurity Analyst (SOC) @ Onepoint
+tailoring  52 kw  Senior Threat Intelligence Analyst @ WhatJobs Direct
+done: 110 jobs listed, 6 new, 5 tailored, 0 prep, 0 requests
+== main finished in 232s (exit 0)
 cross-profile: 1 profiles, 94 companies, 0 found in more than one profile, 20 companies applied to before
