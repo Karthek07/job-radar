@@ -1,0 +1,61 @@
+{
+ "method": "claude",
+ "headline": "Cybersecurity Analyst | Network Threat Detection, Incident Response & Forensic Triage | SIEM & IDS/IPS",
+ "summary": "Cybersecurity Analyst with 5+ years in SOC and Blue Team operations across financial services and enterprise environments. Investigates security incidents as a Level 2 SOC Analyst at CI Financial, with forensic triage, SIEM monitoring in Microsoft Sentinel and Splunk, and analysis of firewall, DNS, proxy and IDS/IPS logs. Reduced incident response time by approximately 40% at Infosys through SOAR and scripting automation. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "Network Traffic Analysis",
+  "Incident Response",
+  "Firewalls",
+  "IDS/IPS",
+  "VPN",
+  "Splunk Enterprise Security",
+  "Microsoft Sentinel",
+  "Forensic Triage",
+  "Cyber Threat Intelligence",
+  "NIST Incident Response",
+  "Threat Detection",
+  "TCP/IP",
+  "DNS",
+  "Proxy Logs",
+  "Threat Hunting",
+  "Vulnerability Management",
+  "Security Policy Reviews",
+  "MITRE ATT&CK"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Correlate network, endpoint, identity, email and cloud logs to determine incident scope and recommend remediation.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats.",
+    "Support incident containment through endpoint isolation, account disabling, password resets, session revocation and access restrictions.",
+    "Perform security tool health checks, log source validation, data connector reviews and EDR agent coverage reviews to identify monitoring gaps."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Analyzed firewall, IDS/IPS, DNS and proxy logs and threat intelligence feeds to identify command-and-control activity and emerging threats.",
+    "Used Splunk Enterprise Security SIEM for real-time security monitoring, log correlation and investigations, developing and optimizing SPL queries, correlation searches and dashboards.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Dear WhatJobs Direct Hiring Team,\n\nI am applying for the Senior Telecom Network Security Analyst position in Hamilton. I am based in North York, Ontario, and bring 5+ years of Security Operations Center and Blue Team experience across financial services and enterprise environments.\n\nAt CI Financial, I investigate complex security incidents as a Level 2 SOC Analyst. I correlate network, endpoint, identity, email and cloud logs to determine incident scope, perform EDR-based forensic triage, and hunt for threats using MITRE ATT&CK and threat intelligence.\n\nAt Infosys, I analyzed firewall, DNS, proxy and IDS/IPS logs to identify command-and-control activity, and used Splunk Enterprise Security for real-time monitoring and investigations. I also automated alert enrichment, threat intelligence lookups and ticketing, reducing incident response time by approximately 40%.\n\nMy certifications include GIAC Certified Incident Handler, CompTIA CySA+ and Microsoft SC-200. While my background is in financial services and enterprise environments rather than telecom specifically, my network log analysis and incident response experience is directly relevant to protecting your infrastructure.\n\nI would welcome the opportunity to discuss how I can contribute to your team.\n\nSincerely,\nKarthek Cholleti",
+ "fit_notes": "Your strongest match is SIEM monitoring, incident response, forensic triage and firewall/IDS/IPS log analysis; the biggest gap is the required 5+ years in telecom, which your data doesn't show. It also shows no penetration testing or hands-on firewall/IDS administration, and no CISSP or Security+ (though the posting lists these as examples), so be ready to address these.",
+ "keywords_matched": [
+  "incident response",
+  "threat detection",
+  "firewalls",
+  "ids/ips"
+ ],
+ "keywords_missing": []
+}

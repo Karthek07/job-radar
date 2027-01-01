@@ -1,9 +1,14 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 131s, eluta 125s, adzuna 54s, remotive 16s, amazon_jobs 15s
-fetched 4324 raw postings
-126 passed filters, 82 unique
-closed check: 79 links checked, 0 closed postings removed
-tailoring  50 kw  Senior Incident Response & Threat Hunter @ Tekstraton
-done: 85 jobs listed, 0 new, 1 tailored, 0 prep, 0 requests
-== main finished in 214s (exit 0)
-cross-profile: 1 profiles, 71 companies, 0 found in more than one profile, 20 companies applied to before
+slowest sources: workday 133s, eluta 130s, adzuna 52s, jobbank 38s, jsearch 35s
+fetched 4350 raw postings
+155 passed filters, 94 unique
+closed check: 86 links checked, 0 closed postings removed
+tailoring  72 AI  Senior Telecom Network Security Analyst @ WhatJobs Direct
+tailoring  72 AI  Senior Cybersecurity Analyst @ WhatJobs Direct
+tailoring  66 AI  Information Security Analyst @ WhatJobs Direct
+tailoring  60 AI  Network Security Analyst @ WhatJobs Direct
+tailoring  53 kw  SOC Analyst Remote / Telecommute Jobs @ Elite Government Strategy
+tailoring  53 kw  SOC Senior Cyber Threat Analyst, Tier 3 - Threat Intelligence / Remote / Telecommute Jobs @ Nightwing
+done: 94 jobs listed, 11 new, 6 tailored, 0 prep, 0 requests
+== main finished in 280s (exit 0)
+cross-profile: 1 profiles, 77 companies, 0 found in more than one profile, 20 companies applied to before
