@@ -1,10 +1,9 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 131s, eluta 125s, jobbank 113s, adzuna 63s, amazon_jobs 18s
-fetched 4268 raw postings
-143 passed filters, 88 unique
-closed check: 93 links checked, 2 closed postings removed
-tailoring  72 AI  Cyber Security Analyst @ The Redpath Group
-tailoring  61 AI  L2 SOC Analyst - Remote, 24/7 Security Operations @ Quzara LLC
-done: 99 jobs listed, 3 new, 2 tailored, 0 prep, 0 requests
-== main finished in 263s (exit 0)
-cross-profile: 1 profiles, 79 companies, 0 found in more than one profile, 20 companies applied to before
+slowest sources: eluta 133s, workday 133s, adzuna 53s, jobbank 49s, amazon_jobs 19s
+fetched 4252 raw postings
+145 passed filters, 91 unique
+closed check: 91 links checked, 2 closed postings removed
+tailoring  50 kw  Senior Information Security Analyst (Remote) @ First American Financial Corporation
+done: 100 jobs listed, 1 new, 1 tailored, 0 prep, 0 requests
+== main finished in 238s (exit 0)
+cross-profile: 1 profiles, 80 companies, 0 found in more than one profile, 20 companies applied to before
