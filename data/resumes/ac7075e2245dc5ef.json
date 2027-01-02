@@ -1,0 +1,58 @@
+{
+ "method": "claude",
+ "headline": "Level 2 SOC Analyst | Microsoft Sentinel & Defender XDR | Incident Response & Threat Hunting",
+ "summary": "Level 2 SOC Analyst with 5+ years of experience in SOC and Blue Team operations, investigating and responding to security incidents with Microsoft Sentinel and Defender XDR. Currently handles complex incidents at CI Financial, and previously managed Level 2 incidents for enterprise clients at Infosys. Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs. Holds SC-200, CompTIA CySA+ and GIAC GCIH certifications.",
+ "skills": [
+  "SOC Level 2",
+  "Microsoft Sentinel",
+  "Microsoft Defender XDR",
+  "Defender for Endpoint",
+  "KQL",
+  "Security Monitoring",
+  "Incident Response",
+  "Incident Triage",
+  "Advanced Security Investigations",
+  "Threat Hunting",
+  "Log Analysis",
+  "Security Event Correlation",
+  "MITRE ATT&CK",
+  "CrowdStrike Falcon",
+  "Microsoft Entra ID",
+  "Sentinel Automation Rules",
+  "Azure Logic Apps",
+  "Incident Escalation"
+ ],
+ "experience": [
+  {
+   "id": "ci-financial",
+   "bullets": [
+    "Investigate and respond to complex security incidents as a Level 2 SOC Analyst, prioritizing investigations by severity, business impact and SLA requirements.",
+    "Perform EDR-based forensic triage using CrowdStrike Falcon and Microsoft Defender for Endpoint, reviewing endpoint telemetry and security events to investigate suspicious activity, establish incident timelines, assess incident scope, and support containment and remediation.",
+    "Develop and optimize KQL queries, Microsoft Sentinel analytics rules, hunting queries, workbooks, watchlists and dashboards, improving detection accuracy and reducing false positives.",
+    "Monitor and analyze security alerts from Microsoft Sentinel, Defender XDR, Defender for Endpoint, Identity, Office 365 and Cloud to investigate compromised accounts, credential theft, malware, suspicious sign-ins and unauthorized access.",
+    "Respond to incidents by supporting containment through endpoint isolation, account disabling, password resets, session revocation and access restrictions.",
+    "Investigate threats by correlating endpoint, identity, email, cloud and network logs to determine incident scope and recommend remediation.",
+    "Conduct proactive threat hunting using Sentinel, Defender XDR, CrowdStrike Falcon and MITRE ATT&CK, and analyze threat intelligence feeds and IOCs to identify emerging threats."
+   ]
+  },
+  {
+   "id": "infosys",
+   "bullets": [
+    "Managed and investigated Level 2 SOC incidents for enterprise clients, performing threat analysis, triage, containment, remediation and root cause analysis.",
+    "Automated alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs, reducing incident response time by approximately 40%.",
+    "Conducted forensic triage of security incidents involving malware infections, compromised accounts, credential theft, unauthorized access and suspicious endpoint activity by analyzing endpoint telemetry, system events and security logs to identify indicators of compromise and establish incident scope.",
+    "Monitored security events and investigated alerts across Splunk, Microsoft Sentinel, IBM QRadar, CrowdStrike Falcon and Microsoft Defender XDR.",
+    "Conducted proactive and event-driven threat hunting using SPL, KQL, CrowdStrike telemetry and MITRE ATT&CK to identify lateral movement, suspicious authentication and malicious activity.",
+    "Investigated endpoint threats with CrowdStrike Falcon and Microsoft Defender for Endpoint, including malware investigations, behavioral analysis, threat hunting and containment.",
+    "Collaborated with SOC, network, cloud and IAM teams to coordinate incident response, improve detection rules, reduce false positives and document remediation in ServiceNow."
+   ]
+  }
+ ],
+ "projects": [],
+ "cover_letter": "Hello Quzara LLC hiring team,\n\nI'm applying for the L2 SOC Analyst - Remote, 24/7 Security Operations role. Cybersecurity Analyst with 5+ years of experience in Security Operations Center (SOC) and Blue Team operations across financial services and enterprise environments, specializing in Level 2 security incident investigation, forensic triage, threat detection, threat hunting, and incident response.\n\nA few things I'd bring:\n• 5+ years of experience in SOC and Blue Team operations across financial services and enterprise environments.\n• Reduced incident response time by approximately 40% by automating alert enrichment, threat intelligence lookups and ticketing with Splunk SOAR, Python, PowerShell and REST APIs.\n• Level 2 SOC Analyst at CI Financial investigating complex security incidents.\n• Managed and investigated Level 2 SOC incidents for enterprise clients at Infosys.\n\nI'm currently Cybersecurity Analyst at CI Financial, and I'd welcome a conversation about how I can help Quzara LLC.\n\nKarthek Cholleti\n+1 647 873 5383 · karthekcholleti1@gmail.com",
+ "fit_notes": "Strongest match: Level 2 incident response with Microsoft Sentinel, Defender and KQL, backed by SC-200 and 5+ years in SOC. Biggest gap to check: you're in Canada and your data lists no US work authorization, so confirm they can hire you remotely (your data also doesn't mention MXDR, Log Analytics by name or 24/7 shift work).",
+ "keywords_matched": [
+  "microsoft sentinel"
+ ],
+ "keywords_missing": []
+}

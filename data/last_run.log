@@ -1,8 +1,10 @@
 == Cybersecurity Analyst (main) in .
-slowest sources: workday 177s, eluta 129s, adzuna 54s, amazon_jobs 19s, jobbank 19s
-fetched 4304 raw postings
-150 passed filters, 87 unique
-closed check: 87 links checked, 1 closed postings removed
-done: 96 jobs listed, 4 new, 0 tailored, 0 prep, 0 requests
-== main finished in 279s (exit 0)
-cross-profile: 1 profiles, 77 companies, 0 found in more than one profile, 20 companies applied to before
+slowest sources: workday 131s, eluta 125s, jobbank 113s, adzuna 63s, amazon_jobs 18s
+fetched 4268 raw postings
+143 passed filters, 88 unique
+closed check: 93 links checked, 2 closed postings removed
+tailoring  72 AI  Cyber Security Analyst @ The Redpath Group
+tailoring  61 AI  L2 SOC Analyst - Remote, 24/7 Security Operations @ Quzara LLC
+done: 99 jobs listed, 3 new, 2 tailored, 0 prep, 0 requests
+== main finished in 263s (exit 0)
+cross-profile: 1 profiles, 79 companies, 0 found in more than one profile, 20 companies applied to before
